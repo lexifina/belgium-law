@@ -1,0 +1,11 @@
+# 7 juillet 2003. - Arrêté ministériel portant nomination du médiateur francophone tel que visé à l'article 7, § 1er, de l'arrêté royal du 1er avril 2003 réglant la composition et le fonctionnement de la Commission fédérale " Droit du patient " instituée par l'article 16 de la loi du 22 août 2002 relative aux droits du patient.
+
+SERVICE PUBLIC FEDERAL SANTE PUBLIQUE, SECURITE DE LA CHAINE ALIMENTAIRE ET ENVIRONNEMENT
+
+7 JUILLET 2003. - Arrêté ministériel portant nomination du médiateur francophone tel que visé à l'article 7, § 1er, de l'arrêté royal du 1er avril 2003 réglant la composition et le fonctionnement de la Commission fédérale « Droit du patient » instituée par l'article 16 de la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 26/09/2002 numac 2002022737 source ministere des affaires sociales, de la sante publique et de l'environnement Loi relative aux droits du patient fermer relative aux droits du patient
+
+Le Ministre de la Santé publique, Vu la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 26/09/2002 numac 2002022737 source ministere des affaires sociales, de la sante publique et de l'environnement Loi relative aux droits du patient fermer relative aux droits du patient, notamment l'article 16;
+
+Vu l'arrêté royal du 1er avril 2003 réglant la composition et le fonctionnement de la Commission fédérale « Droit du patient » instituée par l'article 16 de la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 26/09/2002 numac 2002022737 source ministere des affaires sociales, de la sante publique et de l'environnement Loi relative aux droits du patient fermer relative aux droits du patient, notamment l'article 7, § 1er, Arrête : Article unique. Est nommé en tant que médiateur francophone tel que visé à l'article 7, § 1er, de l'arrêté royal du 1er avril 2003 réglant la composiiton et le fonctionnement de la Commission fédérale « Droit du patient » instituée par l'article 16 de la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 26/09/2002 numac 2002022737 source ministere des affaires sociales, de la sante publique et de l'environnement Loi relative aux droits du patient fermer relative aux droits du patient : - Verhaegen, M.-N. Bruxelles, le 7 juillet 2003.
+
+J. TAVERNIER
