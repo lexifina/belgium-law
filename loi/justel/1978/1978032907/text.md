@@ -1,0 +1,3 @@
+# 29 MARS 1978. _ Loi portant approbation de la Convention n° 123 concernant l'âge minimum d'admission aux travaux souterrains dans les mines, adoptée à Genève le 22 juin 1965 par la Conférence générale de l'Organisation internationale du Travail au cours de sa quarante-neuvième session
+
+Article 1. Article1. Article unique. La Convention n° 123 concernant l'âge minimum d'admission aux travaux souterrains dans les mines, adoptée à genève le 22 juin 1965 par la Conférence générale de l'Organisation internationale du Travail au cours de sa quarante-neuvième session sortira son plein et entier effet. <voir cn:1965-06-22/30>
