@@ -1,0 +1,15 @@
+# 11 JUILLET 1994. - Arrêté royal rendant obligatoire la convention collective de travail du 24 mars 1993, conclue au sein de la Commission paritaire de l'ameublement et de l'industrie transformatrice du bois, fixant le taux de la cotisation des employeurs au "Fonds de sécurité d'existence de l'ameublement et de l'industrie transformatrice du bois".
+
+Article 1. Est rendue obligatoire la convention collective de travail du 24 mars 1993, reprise en annexe, conclue au sein de la Commission paritaire de l'ameublement et de l'industrie transformatrice du bois, fixant le taux de la cotisation des employeurs au "Fonds de sécurité d'existence de l'ameublement et de l'industrie transformatrice du bois".
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 11 juillet 1994.
+ALBERT
+Par le Roi:
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE
+
+Art. N. Commission paritaire de l'ameublement et de l'industrie transformatrice du bois. - Convention collective de travail du 24 mars 1993. - Fixation du montant de la cotisation des employeurs au "Fonds de sécurité d'existence de l'ameublement et de l'industrie transformatrice du bois" (Convention enregistrée le 8 juin 1993 sous le numéro 32.781/CO/126).
+(Pour la CCT, voir %%1993-03-24/38%%).
