@@ -1,0 +1,9 @@
+# 11 JANVIER 1994. - Circulaire n° 386. - Interruption à mi-temps de la carrière professionnelle.
+
+Article M. L'arrêté royal du 30 décembre 1993, paru dans le Moniteur belge du 12 janvier 1994 a modifié l'arrêté royal du 28 février 1991 instaurant à titre temporaire l'interruption à mi-temps de la carrière professionnelle dans les administrations de l'Etat. Ainsi, la possibilité d'obtenir une interruption de carrière à mi-temps a été étendue à une période maximale de cinq ans. A l'exception des membres du personnel énumérés à l'article 2 de l'arrêté modificatif, l'interruption de carrière à mi-temps est un droit à partir du 1er janvier 1994, y compris pour les membres du personnel titulaires d'un grade jusqu'au rang 12 inclus.
+L'article 4 de l'arrêté existant relatif aux modalités de remplacement pour l'interruption de carrière à mi-temps est abrogé. Ainsi, l'obligation de remplacer deux membres du personnel bénéficiant d'une interruption de carrière à mi-temps par un contractuel à temps plein est supprimée. Cela peut également se faire dorénavant par l'engagement de deux contractuels à mi-temps.
+Néanmoins, je souhaite rappeler que l'engagement du contractuel appelé à remplacer un agent statutaire en interruption de carrière mi-temps ne peut se faire que dans un grade de recrutement.
+Comme c'était déjà le cas pour l'interruption de carrière à temps plein, certaines fonctions peuvent de nouveau être exclues du bénéfice de l'interruption de carrière à mi-temps, et cela pour des raisons inhérentes au bon fonctionnement du service. Je demande par conséquent aux autorités de tenir compte, en excluant éventuellement certaines fonctions, de celles qui sont déjà exclues et d'harmoniser les deux.
+Ces exclusions doivent évidemment être soumises à la négociation syndicale.
+Le Ministre de la Fonction publique,
+L. Tobback.
