@@ -1,20 +1,24 @@
 {
   "id": "1998009227",
-  "title": "6 mars 1998. - Loi d'intégration du service d'enquêtes du Comité supérieur de Contrôle à la police judiciaire près les parquets. -",
-  "act": "NUMAC 1998009227",
+  "title": "6 MARS 1998. - Loi d'intégration du service d'enquêtes du Comité supérieur de Contrôle à la police judiciaire près les parquets. -",
+  "act": "NUMAC 1998009227, dossier 1998-03-06/35",
   "made": "1998-03-06",
   "published": "1998-03-31",
-  "in_force": "1998-03-31",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 31 mars 1998; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er avril 2001)",
-  "kind": "enactment",
-  "text_as_of": "1998-03-31",
-  "source_url": "https://etaamb.openjustice.be/fr/1998009227.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2001-04-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er avril 2001 (En vigueur : 01-04-2001); entrée en vigueur du texte : 1 janvier 1998",
+  "kind": "consolidation",
+  "text_as_of": "2001-04-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1998/03/06/1998009227/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1998009227.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2001-04-01"
+    "Source": "Justice",
+    "Publication": "1998-03-31",
+    "Numéro": "1998009227",
+    "page": "9759",
+    "Dossier numéro": "1998-03-06/35",
+    "Entrée en vigueur": "1 janvier 1998",
+    "Statut": "repealed"
   },
   "history": "current-only"
 }
