@@ -1,0 +1,37 @@
+# 26 MARS 1998. - Ordonnance portant assentiment aux Actes internationaux ci-après :
+
+Article 1. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. Les Actes internationaux suivants sortiront, en ce qui concerne la Région de Bruxelles-Capitale, leur plein et entier effet :
+
+- Accord entre le Royaume de Belgique et la Conférence de la Charte de l'Energie, fait à Bruxelles le 26 octobre 1995;
+
+- Accord de siège entre le Royaume de Belgique et la Ligue des Etats Arabes, fait à Bruxelles le 16 novembre 1995;
+
+- Accord de siège entre le Royaume de Belgique et l'Agence de Coopération culturelle et technique, fait à Bruxelles le 16 novembre 1995.
+
+Article 3. Ces accords de siège entrent en vigueur en date de leur signature.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Donné à Bruxelles, le 26 mars 1998.
+
+Le Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, de l'Emploi, du Logement et des Monuments et Sites,
+
+Ch. PICQUE
+
+Le Ministre de l'Economie, des finances, du Budget de l'Energie et des Relations extérieures,
+
+J. CHABERT
+
+Le Ministre de l'Aménagement du Territoire, des Travaux publics et du Transport,
+
+H. HASQUIN
+
+Le Ministre de la Fonction publique, du Commerce extérieur, de la Recherche scientifique, de la Lutte contre l'Incendie et de l'Aide médicale urgente,
+
+R. GRIJP
+
+Le Ministre de l'Environnement et de la Politique de l'Eau, de la Rénovation, de la Conservation de la Nature et de la Propreté publique,
+
+D. GOSUIN
