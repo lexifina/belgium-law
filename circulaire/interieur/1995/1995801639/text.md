@@ -1,0 +1,10 @@
+# 10 AVRIL 1995. - Circulaire relative à la célébration de la "Journée de l'Europe" le 9 mai 1995.
+
+Article M. La "Journée de l'Europe" est célébrée le 9 mai. Une impulsion déterminante en faveur de l'unification de l'Europe a été donnée le 9 mai 1950 par la déclaration prononcée à cette date par M. Robert Schuman (1886-1963), à l'époque Ministre français des Affaires extérieures, plaidant pour l'érection d'une organisation européenne supranationale. Ce mouvement a donné lieu â la création de la CECA en 1951, suivie en 1958 de la CEE et d'Euratom.
+Les chefs d'Etat et de gouvernement de l'Union européenne ont décidé, lors du Sommet de Milan de 1985, de commémorer cette journée comme étant celle où les guerres entre les Etats membres appartiendraient définitivement au passé.
+Cette année, les services de la Commission européenne organisent une action spéciale pour focaliser l'attention des citoyens de l'Union européenne sur la journée du 9 mai. C'est ainsi que la Commission imprimera des affiches et des dépliants en prévision de cette journée, qui seront diffusés par ses bureaux dans )es différents Etats membres.
+Je me fais l'interprète de la Commission en vous adressant la présente circulaire. Conformément à l'article 1er, alinéa 2, de l'arrêté royal du 5 juillet 1974 concernant le pavoisement des édifices publics (Moniteur belge du 10 juillet 1974), y inséré par l'arrêté royal du 23 mars 1989 (Moniteur belge du 7 avril 1989) et modifié par l'arrêté royal du 6 septembre 1993 (Moniteur belge du 9 septembre 1993), le drapeau européen doit être arboré ce jour-là aux édifices publics.
+Le Bureau belge de la Commission européenne a fourni à la plupart des bibliothèques publiques du matériel d'exposition qui peut être utilement employé à cette occasion et, le cas échéant, être prêté aux écoles et aux associations en les invitant à y consacrer des activités spécifiques. En même temps, le Bureau mettra de la documentation sur l'Europe, telle que des affiches, dépliants et cartes postales, à la disposition des administrations communales.
+Bruxelles, le 10 avril 1995.
+Le Ministre de l'Intérieur,
+J. Vande Lanotte.
