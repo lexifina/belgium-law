@@ -1,0 +1,39 @@
+# 26 avril 1999. - Arrêté royal modifiant l'arrêté royal n° 20 du 20 juillet 1970 fixant les taux de la taxe sur la valeur ajoutée et déterminant la répartition des biens et des services selon ces taux.
+
+26 AVRIL 1999. - Arrêté royal modifiant l'arrêté royal n° 20 du 20 juillet 1970 fixant les taux de la taxe sur la valeur ajoutée et déterminant la répartition des biens et des services selon ces taux (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu le Code de la taxe sur la valeur ajoutée, notamment l'article 37, modifié par la loi du 28 décembre 1992;
+
+Vu l'annexe à l'arrêté royal n° 20 du 20 juillet 1970 fixant les taux de la taxe sur la valeur ajoutée et déterminant la répartition des biens et des services selon ces taux, notamment la rubrique X, § 1er, A, du tableau B, modifiée par l'arrêté royal du 29 décembre 1992;
+
+Vu l'avis de l'Inspecteur des Finances du 13 avril 1999;
+
+Vu l'accord du Ministre du Budget du 20 avril 1999;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, remplacé par la loi du 4 juillet 1989 et modifié par la loi du 4 août 1996Documents pertinents retrouvés type loi prom. 04/08/1996 pub. 08/06/2005 numac 2005015073 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à la Convention entre le Royaume de Belgique et la République gabonaise tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 14 janvier 1993 type loi prom. 04/08/1996 pub. 30/06/1998 numac 1998015016 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992 type loi prom. 04/08/1996 pub. 24/07/1997 numac 1996015142 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de la Convention entre le Royaume de Belgique et la République Arabe d'Egypte tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée au Caire le 3 janvier 1991 type loi prom. 04/08/1996 pub. 21/10/1999 numac 1999015088 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Protocole entre le gouvernement du Royaume de Belgique et le gouvernement de la République française relatif aux allocations de naissance, signé à Bruxelles, le 26 avril 1993 type loi prom. 04/08/1996 pub. 19/05/1999 numac 1999015018 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992. - Addendum fermer;
+
+Vu l'urgence motivée par le fait qu'il convient, pour ce qui concerne le taux réduit de 12 p.c., de mettre au plus tôt le 1er mai 1999 les maisons de soins psychiatriques et les initiatives d'habitation protégée sur le même pied que les complexes d'habitations pour l'hébergement des personnes âgées, des sans-abri et des personnes en difficulté, et qu'il y a lieu, dès lors d'informer le plus rapidement possible les intéressés de ce changement de taux;
+
+Sur la proposition de Notre Ministre des Finances et de l'avis de Nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.A la rubrique X, § 1er, A, d), du tableau B de l'annexe à l'arrêté royal n° 20 du 20 juillet 1970 fixant les taux de la taxe sur la valeur ajoutée et déterminant la répartition des biens et des services selon ces taux, modifiée par l'arrêté royal du 29 décembre 1992, sont apportées les modifications suivantes : a) les mots « et des personnes en difficulté » sont remplacés par les mots « , des personnes en difficulté, des personnes souffrant de troubles psychiques, des handicapés mentaux et des patients psychiatriques »;b) le § 1er, A, d), est complété comme suit : « 5° des maisons de soins psychiatriques qui hébergent d'une manière durable, en séjour de jour et de nuit, des personnes présentant un trouble psychique chronique stabilisé, ou des handicapés mentaux, et qui sont reconnues comme telles par l'autorité compétente;6° des bâtiments où s'effectuent, au titre d'initiative d'habitation protégée, reconnue comme telle par l'autorité compétente, l'hébergement d'une manière durable, en séjour de jour et de nuit, et l'accompagnement des patients psychiatriques;».
+
+Art. 2. Le présent arrêté entre en vigueur le 1er mai 1999.
+
+Art. 3. Notre Ministre des Finances est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 26 avril 1999.
+
+ALBERT Par le Roi : Le Ministre des Finances, J.-J. VISEUR _______ Note (1) Références au Moniteur belge : Loi du 3 juillet 1969Documents pertinents retrouvés type loi prom. 03/07/1969 pub. 02/05/2013 numac 2013000278 source service public federal interieur Code de la taxe sur la valeur ajoutée fermer, Moniteur belge du 17 juillet 1969; Loi du 28 décembre 1992, Moniteur belge du 31 décembre 1992;
+
+Arrêté royal du 20 juillet 1970, Moniteur belge du 31 juillet 1970;
+
+Arrêté royal du 29 décembre 1992, Moniteur belge du 31 décembre 1992, (4e éd.);
+
+Lois coordonnées sur le Conseil d'Etat, arrêté royal du 12 janvier 1973, Moniteur belge du 21 mars 1973;
+
+Loi du 4 juillet 1989, Moniteur belge du 25 juillet 1989;
+
+Loi du 4 août 1996Documents pertinents retrouvés type loi prom. 04/08/1996 pub. 08/06/2005 numac 2005015073 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à la Convention entre le Royaume de Belgique et la République gabonaise tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 14 janvier 1993 type loi prom. 04/08/1996 pub. 30/06/1998 numac 1998015016 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992 type loi prom. 04/08/1996 pub. 24/07/1997 numac 1996015142 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de la Convention entre le Royaume de Belgique et la République Arabe d'Egypte tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée au Caire le 3 janvier 1991 type loi prom. 04/08/1996 pub. 21/10/1999 numac 1999015088 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Protocole entre le gouvernement du Royaume de Belgique et le gouvernement de la République française relatif aux allocations de naissance, signé à Bruxelles, le 26 avril 1993 type loi prom. 04/08/1996 pub. 19/05/1999 numac 1999015018 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992. - Addendum fermer, Moniteur belge du 20 août 1996.
