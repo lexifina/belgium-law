@@ -1,0 +1,8 @@
+# 27 FEVRIER 1970. _ Arrêté royal relatif aux pensions de retraite et de survie de travailleur indépendant dont peuvent bénéficier les ressortissants des Etats-Unis d'Amérique.
+
+Article 1. § 1er. L'article 57, alinéa 1er de l'arrêté royal du 22 décembre 1967 portant règlement général relatif à la pension de retraite et de survie des travailleurs indépendants n'est pas appliqué lorsque le bénéficiaire est un ressortissant des Etats-Unis d'Amérique.
+§ 2. Les ressortissants des Etats-Unis d'Amérique sont, pour l'application de l'article 144 du même arrêté royal, assimilés aux personnes visées au 1° de ce dernier article.
+
+Art. 2. Le présent arrêté entre en vigueur le premier jour du mois qui suit celui au cours duquel il aura été publié au Moniteur belge.
+
+Art. 3. Notre Ministre des Classes moyennes est chargé de l'exécution du présent arrêté.
