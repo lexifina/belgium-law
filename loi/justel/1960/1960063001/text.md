@@ -1,0 +1,3 @@
+# 30 JUIN 1960. - Loi portant approbation de la Convention entre le Royaume de Belgique, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas concernant le transfert du contrôle des personnes vers les frontières extérieures du territoire du Benelux, signée à Bruxelles le 11 avril 1960
+
+Article 1. Article1. Article unique. La convention entre le Royaume de Belgique, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas concernant le transfert du contrôle des personnes vers les frontières extérieures du territoire du Benelux, signée à Bruxelles le 11 avril 1960, sortira son plein et entier effet. <Pour la Convention, voir CN : 1960-04-11/30>
