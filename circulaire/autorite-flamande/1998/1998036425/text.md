@@ -1,0 +1,17 @@
+# Omzendbrief van 1 december 1998 BA 98/11 betreffende de openbaarheid van bestuur - retributie voor afschriften van bestuursdocumenten
+
+Artikel 32 van de Grondwet verleent eenieder het recht om elk bestuursdocument te raadplegen en er een afschrift van te krijgen, behoudens in de gevallen en onder de voorwaarden bepaald door de wet, het decreet of de ordonnantie.
+
+Voor de provincies en gemeenten werd dit algemeen principe nader uitgewerkt in de wet van 12 november 1997 betreffende de openbaarheid van bestuur in de provincies en gemeenten. Artikel 13 van deze wet bepaalt dat voor de afgifte van bestuursdocumenten een vergoeding kan gevraagd worden waarvan het bedrag wordt vastgesteld door de provincie- of gemeenteraad. In het tweede lid van hetzelfde artikel wordt hier uitdrukkelijk aan toegevoegd dat deze vergoeding in geen geval meer mag bedragen dan de kostprijs.
+
+De wetgever heeft ervoor willen zorgen dat het bedrag van de vergoeding geen belemmering zou vormen bij de uitoefening van het grondwettelijk recht om afschriften van bestuursdocumenten te verkrijgen. Uit de parlementaire voorbereidingen van de wet blijkt dat zelfs personeelskosten niet in de kostprijs mogen verrekend worden:
+
+"Bij het bepalen van de kostprijs kan rekening gehouden worden met de kosten van het papier en eventueel met de afschrijving van de fotokopieermachine. Personeelskosten, portokosten,... worden hierbij in principe niet in aanmerking genomen, tenzij in uitzonderlijke gevallen, bijvoorbeeld wanneer een personeelslid een gehele dag wordt geïmmobiliseerd omdat er zoveel moet worden gekopieerd."(Gedr. St., Kamer, 1996-1997, 871/5, blz. 15)
+
+Eenzelfde interpretatie werd door de federale minister van Binnenlandse Zaken reeds gegeven over het vergelijkbaar artikel 84, § 2 van de Nieuwe Gemeentewet waarin bepaald is dat de vergoeding die aan gemeenteraadsleden gevraagd wordt voor afschriften, in geen geval meer mag bedragen dan de kostprijs. In antwoord op een parlementaire vraag stelde de minister eveneens dat de kostprijs die in overweging moet worden genomen enkel de kosten voor reproductie van de documenten moet inhouden, maar niet de tijd die een klerk nodig heeft om een afschrift te maken, vermits dit een vaste kost betreft. (Parlementaire vraag van 8 december 1995 van de heer Bertrand, Kamer, Vragen en Antwoorden 1995 - 1996, blz. 25)
+
+Voor retributieverordeningen op het leveren van administratieve prestaties betekent dit derhalve dat het tarief voor de afgifte van afschriften van bestuursdocumenten aan particulieren en voor de afgifte van afschriften aan gemeenteraadsleden niet hoger mag zijn dan de kostprijs. Personeelskosten zijn niet inbegrepen in deze kostprijs. Bestaande nog lopende verordeningen die hiermee in strijd zouden zijn dienen zo spoedig mogelijk aangepast te worden. Ze zijn immers dode letter en dus niet afdwingbaar.
+
+Rekening houdend met de bovenstaande argumenten bepalen de gemeente- en provincieraden autonoom de tarieven van de retributie op de afgifte van afschriften.
+
+De federale overheid heeft het bedrag van de vergoedingen voor het ontvangen van afschriften van bestuursdocumenten bij koninklijk besluit van 30 augustus 1996 vastgelegd. Zo bedraagt de vergoeding voor een afschrift, in zwart/wit, op A4 formaat BEF 2. Dit besluit geldt enkel voor afschriften van bestuursdocumenten ontvangen van federale administratieve diensten. Desgewenst kunnen de tarieven van de gemeentelijke en provinciale verordeningen hier natuurlijk wel op afgestemd worden.
