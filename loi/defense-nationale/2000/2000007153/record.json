@@ -1,20 +1,24 @@
 {
   "id": "2000007153",
-  "title": "25 mai 2000. - Loi relative à la mise en disponibilité de certains militaires du cadre actif des forces armées.",
-  "act": "NUMAC 2000007153",
+  "title": "25 MAI 2000. - Loi relative à la mise en disponibilité de certains militaires du cadre actif des forces armées.",
+  "act": "NUMAC 2000007153, dossier 2000-05-25/31",
   "made": "2000-05-25",
   "published": "2000-06-29",
-  "in_force": "2000-06-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 juin 2000; première version, avant le texte consolidé Justel déjà publié (en vigueur 17 avril 2001)",
-  "kind": "enactment",
-  "text_as_of": "2000-06-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2000007153.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2001-04-17",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 17 avril 2001 (En vigueur :** 17-04-2001); entrée en vigueur du texte : 20 août 2000",
+  "kind": "consolidation",
+  "text_as_of": "2001-04-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2000/05/25/2000007153/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2000007153.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la defense nationale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2001-04-17"
+    "Source": "Défense Nationale",
+    "Publication": "2000-06-29",
+    "Numéro": "2000007153",
+    "page": "22832",
+    "Dossier numéro": "2000-05-25/31",
+    "Entrée en vigueur": "20 août 2000",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
