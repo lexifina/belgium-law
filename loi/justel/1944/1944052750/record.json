@@ -1,0 +1,23 @@
+{
+  "id": "1944052750",
+  "title": "27 MAI 1944. - ARRETE-LOI étendant la compétence des conseils de guerre et abrégeant la procédure pour certaines infractions",
+  "act": "NUMAC 1944052750, dossier 1944-05-27/30",
+  "made": "1944-05-27",
+  "published": "1944-09-02",
+  "in_force": "1944-09-02",
+  "in_force_basis": "Justel: Entrée en vigueur : 2 septembre 1944",
+  "kind": "enactment",
+  "text_as_of": "1944-09-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1944/05/27/1944052750/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1944052750.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1944-09-02",
+    "Numéro": "1944052750",
+    "page": "888888",
+    "Dossier numéro": "1944-05-27/30",
+    "Entrée en vigueur": "2 septembre 1944",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
