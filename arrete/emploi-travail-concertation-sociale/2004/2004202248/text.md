@@ -1,0 +1,25 @@
+# 15 juillet 2004. - Arrêté royal modifiant l'arrêté royal du 11 juillet 1975 instituant des sous-commissions paritaires pour l'industrie des cuirs et peaux et des produits de remplacement, fixant leur dénomination et leur compétence et en fixant leur nombre de membres.
+
+15 JUILLET 2004. - Arrêté royal modifiant l'arrêté royal du 11 juillet 1975 instituant des sous-commissions paritaires pour l'industrie des cuirs et peaux et des produits de remplacement, fixant leur dénomination et leur compétence et en fixant leur nombre de membres (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer sur les conventions collectives de travail et les commissions paritaires, notamment l'article 41;
+
+Vu l'arrêté royal du 11 juillet 1975 instituant des sous-commissions paritaires pour l'industrie des cuirs et peaux et des produits de remplacement, fixant leur dénomination et leur compétence et en fixant leur nombre de membres, modifié notamment par les arrêtés royaux des 4 mai 1983 et 4 mai 1992;
+
+Sur la proposition de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.L'article 2, point 2, de l'arrêté royal du 11 juillet 1975 instituant des sous-commissions paritaires pour l'industrie des cuirs et peaux et des produits de remplacement, fixant leur dénomination et leur compétence et en fixant leur nombre de membres, est remplacé par la disposition suivante : "2. La Sous-commission paritaire de l'industrie de la chaussure, des bottiers et des chausseurs est composée de dix membres effectifs et de dix membres suppléants. »
+
+Art. 2. Le présent arrêté entre en vigueur le jour de la nomination des membres de cette sous-commission paritaire.
+
+Art. 3. Notre Ministre de l'Emploi est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 15 juillet 2004.
+
+ALBERT Par le Roi : Le Ministre de l'Emploi, F. VANDENBROUCKE _______ Note (1) Références au Moniteur belge : Loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer, Moniteur belge du 15 janvier 1969. Arrêté royal du 11 juillet 1975, Moniteur belge du 6 août 1975.
+
+Arrêté royal du 4 mai 1983, Moniteur belge du 21 mai 1983.
+
+Arrêté royal du 4 mai 1992, Moniteur belge du 2 juin 1992.
