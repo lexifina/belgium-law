@@ -1,0 +1,37 @@
+# 14 DECEMBRE 1993. - Loi ajustant le budget général des dépenses de l'année budgétaire 1991. - Section " 14. Affaires étrangères et Commerce extérieur "
+
+Article 1. Les crédits non dissociés ouverts au budget général des dépenses de l'année 1991 sous la section " Ministère des Affaires étrangères et du Commerce extérieur " et la division " Direction générale de la Politique " pour le programme 14-53-4 libellé " Aide humanitaire " sont majorés de 100 millions de francs.
+
+Article 2. Les crédits ouverts par la présente loi seront couverts par les ressources générales du Trésor.
+
+Article 3. La présente loi entre en vigueur le jour de sa publication au Moniteur belge.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 14 décembre 1993.
+
+ALBERT
+
+Par le Roi :
+
+Le Vice-Premier Ministre et Ministre des Affaires étrangères,
+
+W. CLAES
+
+Le Vice-Premier Ministre et Ministre du Budget,
+
+H. VAN ROMPUY
+
+Le Ministre des Finances,
+
+Ph. MAYSTADT
+
+Le Ministre du Commerce extérieur et des Affaires européennes,
+
+R. URBAIN
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+M. WATHELET
