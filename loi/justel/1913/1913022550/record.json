@@ -1,0 +1,23 @@
+{
+  "id": "1913022550",
+  "title": "25 FEVRIER 1913. - Loi interdisant le commerce de la coque du Levant",
+  "act": "NUMAC 1913022550, dossier 1913-02-25/30",
+  "made": "1913-02-25",
+  "published": "1913-03-07",
+  "in_force": "1913-03-17",
+  "in_force_basis": "Justel: Entrée en vigueur : 17 mars 1913",
+  "kind": "enactment",
+  "text_as_of": "1913-03-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1913/02/25/1913022550/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1913022550.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1913-03-07",
+    "Numéro": "1913022550",
+    "page": "1573",
+    "Dossier numéro": "1913-02-25/30",
+    "Entrée en vigueur": "17 mars 1913",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
