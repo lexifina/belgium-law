@@ -1,0 +1,9 @@
+# 14 MAI 1993. - Arrêté royal relatif à l'occupation de travailleuses la nuit dans une entreprise relevant de la Commission paritaire pour l'import, l'export, le transit et le commerce extérieur et pour les bureaux maritimes et d'expédition.
+
+Article 1. Le présent arrêté est applicable aux employées, occupées dans la section de vente de tickets et des réservations, de l'entreprise P/O European Ferries, à Zeebrugge, et à leur employeur.
+
+Art. 2. Les employées visées à l'article 1er peuvent être occupées la nuit.
+
+Art. 3. Le présent arrêté produit ses effets le 1er mars 1993.
+
+Art. 4. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
