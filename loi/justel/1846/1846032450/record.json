@@ -1,0 +1,23 @@
+{
+  "id": "1846032450",
+  "title": "24 MARS 1846. - Loi sur la vente des effets militaires",
+  "act": "NUMAC 1846032450, dossier 1846-03-24/30",
+  "made": "1846-03-24",
+  "published": "1846-03-26",
+  "in_force": "1846-04-05",
+  "in_force_basis": "Justel: Entrée en vigueur : 5 avril 1846",
+  "kind": "enactment",
+  "text_as_of": "1846-04-05",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1846/03/24/1846032450/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1846032450.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1846-03-26",
+    "Numéro": "1846032450",
+    "page": "777",
+    "Dossier numéro": "1846-03-24/30",
+    "Entrée en vigueur": "5 avril 1846",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
