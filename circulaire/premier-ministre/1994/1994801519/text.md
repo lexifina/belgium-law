@@ -1,0 +1,10 @@
+# 30 MAI 1994. - Circulaire. - Marchés publics de fournitures. - Directive 93/36/CEE du 14 juin 1993 portant coordination des procédures de passation des marchés publics de fournitures.
+
+Article M. Le 14 juin 1994, les dispositions de la directive 93/36/CEE entreront en vigueur. Cette directive relative aux marchés publics de fournitures coordonne les textes des directives antérieures 77/62/CEE et 88/295/CEE.
+Elle apporte également une modification substantielle au champ d'application de la mise en concurrence au niveau européen des marchés publics de fournitures "classiques" atteignant un montant estimé hors T.V.A. de 8,2 millions de francs.
+Il en résulte que l'arrêté royal du 8 décembre 1988 relatif à la mise en concurrence dans le cadre des Communautés européennes de certains marchés publics de fournitures doit être appliqué à partir du 14 juin 1994 par l'ensemble des pouvoirs adjudicateurs et non plus seulement par ceux cités limitativement à l'article 3 dudit arrêté.
+De façon pragmatique, il suffit de se référer à l'article 3 de l'arrêté royal du 1er août 1990 relatif à la mise en concurrence dans le cadre des Communautés européennes de certains marchés publics de travaux, dans lequel le champ d'application pour les travaux correspond déjà à celui désormais fixé pour les fournitures.
+Dans l'attente de l'entrée en vigueur totale de la nouvelle loi du 24 décembre 1993, prévue pour le début de 1995, les pouvoirs adjudicateurs devront donc tenir compte simultanément de la loi du 14 juillet 1976 et de ses mesures d'exécution ainsi que de l'arrêté royal du 8 décembre 1988 tel qu'interprété. Une disposition claire, inconditionnelle et suffisamment précise d'une directive comme en l'espèce, l'emporte en effet en tant que norme de droit supérieur.
+Mes Services (Chancellerie, Section des Marchés publics, tél. 02/501.02.11, fax 02/513.08.73) sont à la disposition des pouvoirs adjudicateurs pour toute information complémentaire portant sur l'application de la directive 93/36/CEE.
+Le Premier Ministre,
+J.-L. Dehaene.
