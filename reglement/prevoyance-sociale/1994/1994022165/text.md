@@ -1,0 +1,35 @@
+# 16 MARS 1994. - Règlement modifiant l'arrêté royal du 31 décembre 1963 portant règlement des indemnités en matière d'assurance obligatoire soins de santé et indemnités.
+
+Article 1. L'article 36 de l'arrêté royal du 31 décembre 1963 portant règlement des indemnités en matière d'assurance obligatoire soins de santé et indemnités, modifié par le règlement du 20 mai 1992, est remplacé par la disposition suivante :
+" Article 36. § 1er. Si le travailleur est occupé à temps partiel dans les conditions visées à l'article 101, § 1er, de l'arrêté royal du 25 novembre 1991 portant réglementation du chômage, la rémunération perdue est égale à la somme, d'une part, du produit de la multiplication de la rémunération perdue visée à l'article 27, par une fraction dont le numérateur est égal au montant des allocations de chômage accordées pendant le mois de référence et dont le dénominateur est égal au montant, non réduit, de l'allocation de chômage, multiplié par 26, et, d'autre part, de la rémunération perdue visée à l'article 23 ou lorsqu'il s'agit d'un enseignant temporaire, à l'article 24.
+Toutefois, si la rémunération visée à l'alinéa premier est inférieure à celle à laquelle le titulaire pourrait prétendre en vertu de l'article 27, l'indemnité d'incapacité de travail est calculée sur base de cette dernière rémunération. Cette disposition ne s'applique qu'au cours d'une période d'incapacité de travail durant laquelle le montant de l'indemnité d'incapacité de travail n'est pas limité en vertu de l'article 225 de l'arrêté royal du 4 novembre 1963 susvisé.
+Pendant la période visée à l'article 57, § 1er, 1°, 2° ou 3° de la loi du 9 août 1963 susvisée, la rémunération perdue est fixée conformément à l'alinéa premier mais sans tenir compte de la rémunération perdue visée à l'article 23 ou 24.
+Pour l'application du présent article, il y a lieu d'entendre par mois de référence, le mois civil visé à l'article 101, § 1er, de l'arrêté royal du 25 novembre 1991 précité, qui précède immédiatement celui au cours duquel a débuté l'incapacité de travail.
+Lorsque la période de référence visée à l'alinéa précédent ne permet pas de déterminer le coefficient de réduction à appliquer à la rémunération perdue visée à l'article 27, il y a lieu de tenir compte d'une autre période de référence qui prend cours le premier jour du mois civil au cours duquel l'incapacité de travail a débuté et se termine la veille du début de l'incapacité de travail.
+Le dénominateur de la fraction est, dans ce cas, égal au montant non réduit, de l'allocation de chômage multiplié par le nombre de jours ouvrables de cette seconde période, le numérateur correspondant au montant des allocations de chômage accordées pour la même période. Si le titulaire n'a été occupé à temps partiel dans les conditions susvisées qu'à partir d'une date ultérieure, la période de référence ne prend toutefois cours qu'à partir de cette dernière date.
+En cas d'application des dispositions visées à l'article 101, § 1er, alinéa 6, de l'arrêté royal du 25 novembre 1991 précité, le dénominateur de la fraction doit être réduit du nombre de jours soustraits en application de cet article.
+§ 2. Si le travailleur à temps partiel avec maintien des droits bénéficie d'une allocation de garantie de revenus conformément aux dispositions de l'article 131bis de l'arrêté royal du 25 novembre 1991 précité, les dispositions du § 1er sont applicables au calcul de l'indemnité. La fraction visant à réduire la rémunération perdue visée à l'article 27 a, dans ce cas, pour numérateur, le montant brut de l'allocation de garantie de revenus accordée pour le mois de référence et pour dénominateur, le montant de l'allocation de référence déterminée conformément aux articles 75bis, alinéa 1er, et 75quater, de l'arrêté ministériel du 27 mai 1993 modifiant l'arrêté ministériel du 26 novembre 1991 portant les modalités d'application de la réglementation du chômage.
+§ 3. Si le travailleur à temps partiel avec maintien des droits n'a pas demandé le bénéfice de l'allocation de garantie de revenus visée à l'article 131bis de l'arrêté royal du 25 novembre 1991 précité, ou n'a pas droit à ladite allocation, la rémunération perdue est égale à la rémunération perdue visée à l'article 23, ou, s'il agit d'un enseignant temporaire, à l'article 24.
+Toutefois, à l'expiration de la période d'application du montant de l'indemnité d'incapacité de travail, visée à l'article 225 de l'arrêté royal du 4 novembre 1963 précité, ladite rémunération ne peut être inférieure à celle à laquelle le titulaire pourrait prétendre en vertu de l'article 27. "
+
+Art. 2. A l'annexe III du même arrêté, modifié par les règlements des 22 décembre 1989 et 20 mai 1992, sont apportées les modifications suivantes :
+1° La rubrique 28 est remplacée par la rubrique suivante :
+" 28. 1. L'intéressé est-il un travailleur occupé à temps partiel dans les conditions visées à l'article 101, § 1er, de l'arrêté royal du 25 novembre 1991 :
+oui ... non ...
+Mentionnez pour le mois civil précédant celui au cours duquel a débuté l'incapacité de travail, le nombre d'allocations de chômage comme visé à l'article 101, § 1er, de l'arrêté royal du 25 novembre 1991, avant application du pourcentage de réduction visé à l'alinéa 8, de cette disposition (Si aucune allocation n'a été octroyée pour le mois de référence, il y a lieu de transmettre le dernier document de calcul du montant des allocations de chômage.) :
+... ...
+2. L'intéressé est-il un travailleur à temps partiel avec maintien des droits, bénéficiant d'une allocation de garantie de revenus dans les conditions visées à l'article 131bis de l'arrêté royal du 25 novembre 1991 :
+oui ... non ...
+Mentionnez pour le mois civil précédant celui au cours duquel a débuté l'incapacité de travail, le montant brut de l'allocation de garantie de revenus accordée conformément audit article 131bis (Si aucune allocation n'a été octroyée pour le mois de référence, il y a lieu de transmettre le dernier document de calcul du montant des allocations de chômage.) :
+... ... ...
+3. L'intéressé est-il un travailleur à temps partiel avec maintien des droits, qui n'a pas demandé à bénéficier de l'allocation de garantie de revenus visées à l'article 131bis de l'arrêté royal du 25 novembre 1991 ou qui n'a pas droit à ladite allocation :
+oui ... non ...
+Si oui, mentionnez sous le point 25.3, a), ci-dessus, le dernier code-chiffre ou le dernier code-lettre attribué à l'intéressé avant l'obtention du statut de travailleur à temps partiel avec maintien des droits. "
+2° le renvoi (Si aucune allocation n'a été octroyée pour le mois de référence, il y a lieu de transmettre le dernier document de calcul du montant des allocations de chômage.) sous la rubrique 28.1, alinéa 2, et 28.2, alinéa 2, est rédigé comme suit :
+" (2) Si aucune allocation n'a été octroyée pour le mois de référence, il y a lieu de transmettre le dernier document de calcul du montant des allocations de chômage. "
+
+Art. 3. Le présent règlement produit ses effets le 1er juin 1993.
+L'administrateur général,
+(signé) R. Schutyser.
+Le président,
+(signé) W. Beinaert.
