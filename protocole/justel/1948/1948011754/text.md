@@ -1,0 +1,7 @@
+# 17 JANVIER 1948. - Protocole relatif aux allocations en cas de chômage.
+
+Art. M. <Pour des raisons techniques dans ce texte un article fictif a été créé>
+Les Hautes Parties contractantes, soucieuses de la situation des travailleurs qui se rendent d'un pays dans l'autre, se trouvent en chômage au lieu de leur nouvelle résidence, décident, sans préjudice de l'application des dispositions du Traité de travail entre la Belgique et la France de prendre en faveur des dits travailleurs, les mesures suivantes :
+Les ressortissants belges quittant, en France un travail salarié pour se rendre en Belgique, bénéficient dès leur entrée sur le territoire belge, des prestations de l'assurance-chômage.
+Le Gouvernement français s'engage, en cas d'institution en France d'une assurance-chômage, à envisager l'adoption des dispositions nécessaires pour faire bénéficier les ressortissants français quittant, en Belgique, un travail salarié pour se rendre en France, des prestations de la dite assurance, dès leur entrée sur le territoire français, dès lors que les intéressés réunissaient les conditions pour bénéficier du régime belge de l'assurance-chômage.
+Le Gouvernement français s'engage, d'autre part, en attendant l'institution, en France, d'une assurance-chômage, à donner aux services compétents toutes instructions utiles pour assurer l'application dans l'esprit le plus libéral, de la réglementation en vigueur sur l'aide aux travailleurs sans emploi, aux ressortissants français rentrés sur le territoire français après avoir quitté en Belgique un travail salarié.
