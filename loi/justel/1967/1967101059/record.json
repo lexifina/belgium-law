@@ -1,0 +1,23 @@
+{
+  "id": "1967101059",
+  "title": "10 OCTOBRE 1967. - Loi contenant le Code judiciaire",
+  "act": "NUMAC 1967101059, dossier 1967-10-10/34",
+  "made": "1967-10-10",
+  "published": "1967-10-31",
+  "in_force": "1967-10-31",
+  "in_force_basis": "date de publication au Moniteur belge (31 octobre 1967); Justel: Entrée en vigueur : indéterminée",
+  "kind": "enactment",
+  "text_as_of": "1967-10-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101059/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1967101059.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1967-10-31",
+    "Numéro": "1967101059",
+    "page": "11360",
+    "Dossier numéro": "1967-10-10/34",
+    "Entrée en vigueur": "indéterminée",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
