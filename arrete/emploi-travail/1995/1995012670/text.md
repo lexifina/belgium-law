@@ -1,0 +1,15 @@
+# 16 OCTOBRE 1995. - Arrêté royal rendant obligatoire la convention collective de travail n° 61 du 25 juillet 1995 conclue au sein du Conseil national du Travail, instaurant et déterminant, pour 1996, la procédure de mise en oeuvre et les conditions d'octroi d'un régime d'indemnisation complémentaire au bénéfice de certains travailleurs âgés licenciés, occupés dans une branche d'activité qui ne relève pas d'une commission paritaire instituée ou lorsque la commission paritaire instituée ne fonctionne pas.
+
+Article 1. Est rendue obligatoire la convention collective de travail n° 61, reprise en annexe, conclue le 25 juillet 1995 au sein du Conseil national du Travail, instaurant et déterminant, pour 1996, la procédure de mise en oeuvre et les conditions d'octroi d'un régime d'indemnisation complémentaire au bénéfice de certains travailleurs âgés licenciés, occupés dans une branche d'activité qui ne relève pas d'une commission paritaire instituée ou lorsque la commission paritaire instituée ne fonctionne pas.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 16 octobre 1995.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Convention collective de travail n° 61 du 25 juillet 1995 instaurant et déterminant, pour 1996, la procédure de mise en oeuvre et les conditions d'octroi d'un régime d'indemnisation complémentaire au bénéfice de certains travailleurs âgés licenciés, occupés dans une branche d'activité qui ne relève pas d'une commission paritaire instituée ou lorsque la commission paritaire instituée ne fonctionne pas (Convention enregistrée le 16 août 1995 sous le n° 38721/CO/300).
+(Pour la CCT, voir %%1995-07-25/35%%).
