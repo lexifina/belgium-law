@@ -1,0 +1,7 @@
+# 16 JANVIER 1984. _ Arrêté royal portant exécution des articles 25 et 26 de l'arrêté royal n° 230 du 21 décembre 1983 relatif au stage et à l'insertion professionnelle des jeunes.
+
+Article 1. La surveillance de l'application des dispositions de l'arrêté royal n° 230 du 21 décembre 1983 relatif au stage et à l'insertion professionnelle des jeunes est exercée par les fonctionnaires et agents visées aux articles 1er, 2 et 3 de l'arrêté royal du 10 novembre 1971 désignant les fonctionnaires et agents chargés de surveiller l'application de la loi sur le travail du 16 mars 1971 et de ses arrêtés d'exécution.
+
+Art. 2. (abrogé) <AR 1989-01-27/31, art. 5, 002; En vigueur : 1989-01-01>
+
+Art. 3. Notre Ministre de la Justice et Notre Ministre de l'Emploi et du Travail sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
