@@ -1,0 +1,23 @@
+# 30 JANVIER 1995. - Arrêté royal. Ministres d'Etat. - Nominations.
+
+Article 1. Sont nommés Ministres d'Etat :
+M. F. Swaelen, ancien Ministre, ancien membre de la Chambre des Représentants, président du Sénat;
+M. Ch.-F. Nothomb, ancien Vice-Premier Ministre, président de la Chambre des Représentants;
+M. G. Verhofstadt, ancien Vice-Premier Ministre, membre de la Chambre des Représentants;
+M. Ph. Moureaux, ancien Vice-Premier Ministre, membre de la Chambre des Représentants;
+M. H. Schiltz, ancien Vice-Premier Ministre, ancien membre de la Chambre des Représentants, sénateur;
+M. L. Tobback, ancien Ministre; ancien membre de la Chambre des Représentants, sénateur;
+Mme A. Neyts-Uyttebroeck, ancien Secrétaire d'Etat, ancien membre de la Chambre des Représentants, membre du Parlement européen;
+Mme M. Aelvoet, ancien sénateur, ancien membre de la Chambre des Représentants, Membre du Parlement européen;
+M. L. Michel, membre de la Chambre des Représentants;
+M. J. Daras, ancien-membre de la Chambre des Représentants, sénateur;
+M. G. Deprez, membre du Parlement européen.
+
+Art. 2. Le présent arrêté entre en vigueur ce jour.
+
+Art. 3. Notre Premier Ministre est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 30 janvier 1995.
+ALBERT
+Par le Roi :
+Le Premier Ministre,
+J.-L. DEHAENE
