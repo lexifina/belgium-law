@@ -1,0 +1,5 @@
+# 10 AVRIL 1986. _ Arrêté royal rejetant la requête tendant à modifier les conditions d'exercice de l'activité professionnelle d'entrepreneur tailleur de pierres dans les petites et moyennes entreprises du commerce et de l'artisanat, introduite par la Fédération belge des Associations des Maîtres Tailleurs de Pierres et publiée au Moniteur belge du 9 octobre 1981, conformément aux dispositions de la loi du 15 décembre 1970 sur l'exercice des activités professionnelles dans les petites et moyennes entreprises du commerce et de l'artisanat.
+
+Article 1. La requête tendant à modifier l'arrêté royal du 13 avril 1965 instaurant des conditions d'exercice de l'activité professionnelle d'entrepreneur tailleur de pierres dans les petites et moyennes entreprises du commerce et de l'artisanat, introduite par la Fédération belge des Associations des Maîtres Tailleurs de Pierres et publiée au Moniteur belge du 9 octobre 1981, est rejetée.
+
+Art. 2. Notre Ministre des Classes moyennes et Notre Secrétaire d'Etat aux Classes moyennes sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
