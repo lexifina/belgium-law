@@ -1,0 +1,31 @@
+# 18 MARS 1995. - Article 17 de la loi du 8 décembre 1992 relative à la protection de la vie privée à l'égard des traitements de données à caractère personnel.
+
+Article M. Toutes les dispositions de la loi du 8 décembre 1992 relative à la protection de la vie privée à l'égard des traitements de données à caractère personnel sont à présent entrées en vigueur.
+Cela signifie notamment que tous les traitements automatisés de données à caractère personnel doivent désormais être déclarés à la Commission de la protection de la vie privée, conformément à l'article 17 de cette loi et à l'arrêté royal n° 12 du 7 mars 1995 relatif à la contribution à verser lors de la déclaration des traitements de données à caractère personnel à la Commission de la protection de la vie privée (Moniteur belge du 7 mars 1995, p. 5661).
+Des formulaires ou des disquettes sont mis à la disposition des maîtres de fichier pour accomplir cette déclaration.
+Ils peuvent être obtenus gratuitement auprès de la Commission de la protection de la vie privée, boîte postale n° 3, Bruxelles 37, 1000 Bruxelles.
+Ils peuvent aussi être commandés à cette Commission par téléfax au n° 02/542.72.23.
+Il est évidemment nécessaire que le maître du fichier précise la langue (français ou néerlandais) dans laquelle il désire recevoir les disquettes ou les formulaires.
+Les disquettes à haute densité de 1,44 MB délivrées par la Commission renferment un logiciel permettant aux maîtres de fichier de remplir leurs déclarations dans le respect des rubriques du formulaire, à l'aide d'un micro ordinateur géré par un système d'exploitation DOS.
+Le support magnétique ou le formulaire doivent être dûment complétés et être datés et signés à l'emplacement prévu, puis être renvoyés à la Commission de la protection de la vie privée boîte postale n° 4, Bruxelles 37, 1000 Bruxelles.
+(Attention : il s'agit d'un numéro de boîte postale différent de celui cité ci-dessus à propos de l'obtention des supports magnétiques et des formulaires).
+La preuve du paiement du montant de la contribution correspondant au type de traitement déclaré doit accompagner la déclaration. Cette preuve consiste soit dans une copie du bulletin de virement ou de versement sur le compte n° 000-2005601-29 de la Commission de la protection de la vie privée sur lequel est apposé le cachet de l'institution financière qui a accompli le transfert, soit dans un extrait de compte ou un autre document attestant que le paiement a bien été effectué.
+Les organisations professionnelles, telles que les associations professionnelles membres de la Fédération des Entreprises de Belgique ou de l'Union des Classes moyennes, et les secrétariats sociaux sont invités à établir des déclarations standards dont la partie décrivant le traitement est pré-remplie en fonction des activités communes de la plupart de leurs affiliés.
+Ces organisations peuvent également introduire d'une manière groupée les déclarations standards de leurs affiliés sur une même bande magnétique. A cette fin, elles peuvent utilement contacter préalablement la cellule informatique du secrétariat de la Commission de la protection de la vie privée aux numéros de téléphone 02/542.72.14 (en néerlandais) et 02/542.72.15 (en français).
+Le montant de la contribution à payer dépend de la nature du traitement déclaré et du type de déclaration. Les déclarations les moins onéreuses sont celles effectuées sur un support magnétique. La modulation du coût de la contribution due lors de la déclaration a d'ailleurs été établie en tenant compte de la charge de travail différente qu'entraîne pour la Commission de la protection de la vie privée chaque type de déclaration.
+Le tarif est le suivant :
+1° Déclaration sur support magnétique :
+- sept mille francs pour chaque traitement poursuivant l'un des buts visés sous les rubriques I et J du lexique des buts;
+- cinq mille francs pour chaque traitement poursuivant l'un des buts mentionnés sous les rubriques A1.01, 01.02, A1.03, A2.01, A2.02, A2.03, A3.01, A4.01, A5.01, B1.01 et Z.01 du lexique des buts;
+- mille cinq cents francs pour chaque traitement poursuivant l'un des autres buts visés dans le lexique des buts;
+2° Déclaration sur formulaire en papier :
+- huit mille francs pour chaque traitement poursuivant l'un des buts visés sous les rubriques I et J du lexique des buts;
+- six mille francs pour chaque traitement poursuivant l'un des buts mentionnés sous les rubriques A1.01, A1.02, A1.03, A2.01 A2.02, A2.03, A3.01, A4.01, A5.01, B1.01 et Z.01 du lexique des buts;
+- trois mille francs pour chaque traitement poursuivant l'un des autres buts visés dans le lexique des buts;
+3° Autres types de déclaration :
+Dix mille francs pour chaque traitement, quel que soit le but poursuivi.
+Le lexique des buts qui est cité ci-dessus à plusieurs reprises a été publié à l'Annexe II de l'arrêté royal n° 12 du 7 mars 1995. Il est également joint aux formulaires et aux supports magnétiques destinés à accomplir la déclaration d'un traitement.
+Après avoir reçu la déclaration complétée et la preuve du paiement de la contribution, la Commission envoie au déclarant un accusé de réception et un exemplaire des informations contenues dans la déclaration telles qu'elle les a introduites dans son système informatique.
+Le déclarant doit alors vérifier, dans un délai de quinze jours, si ces informations concordent bien avec sa déclaration et signaler à la Commission les rectifications à y apporter éventuellement. Cette vérification est très importante puisque ce sont les informations enregistrées dans le système informatique de la Commission de la protection de la vie privée qui feront foi.
+L'accusé de réception émis par la Commission n'a qu'une valeur conditionnelle : si le paiement de la contribution n'est pas effectivement enregistré sur le compte n° 000-2005601-29, la déclaration est considérée comme nulle et non avenue et, par conséquent, le traitement de données à caractère personnel auquel elle se rapporte ne peut débuter ou, s'il existait avant le 1er mars 1995, il ne peut être poursuivi au-delà du 30 novembre 1995.
+Je tiens à souligner que la déclaration est obligatoire pour tous les traitements automatisés de données à caractère personnel. La violation de cette obligation est sanctionnée pénalement, conformément à l'article 39, 7° et 8°, de la loi du 8 décembre 1992.
