@@ -1,0 +1,3 @@
+# 13 JUILLET 1951. _ Loi portant approbation de la Convention internationale n° 87 concernant la liberté syndicale et la protection du droit syndical, adoptée à San Francisco, le 9 juillet 1948, par la conférence générale de l'Organisation internationale du Travail, au cours de sa trente et unième session
+
+Article 1. Article1. Article unique. _ La Convention Internationale concernant la liberté syndicale et la protection du droit syndical adoptée à San-Francisco, le 9 juillet 1948, par la Conférence Générale de l'Organisation internationale du Travail, au cours de sa 31ème session, sortira son plein et entier effet. <voir cn:1948-07-09/01>
