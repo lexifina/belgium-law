@@ -1,0 +1,13 @@
+# 28 MAI 1982. - Arrêté de l'Exécutif de la Communauté française portant fixation pour 1982, des critères objectifs de répartition du Fonds spécial de l'aide sociale de la Région wallonne entre les centres publics d'aide sociale de la Communauté française.
+
+Article 1. Le présent arrêté est applicable pour la répartition de la partie du Fonds spécial de l'aide sociale de la Région wallonne, revenant aux centres publics d'aide sociale de la Communauté française, pour l'année 1982.
+
+Art. 2. La dotation visée à l'article précédent est répartie entre les centres publics d'aide sociale de la Communauté française suivant les critères fixés par l'arrêté royal du 19 octobre 1981 portant fixation, pour l'année 1981, des critères objectifs de répartition du Fonds spécial de l'aide sociale de la Région wallonne entre les centres publics d'aide sociale de la Communauté française.
+
+Art. 3. Les services du Ministère de l'Intérieur sont chargés de la liquidation des montants revenant à chaque centre public d'aide sociale.
+Les relevés numériques nécessaires à cet effet leur sont fournis par l'Exécutif de la Communauté française sur la base des données rassemblées au moyen du questionnaire annexé à l'arrêté royal du 19 octobre 1981 précité.
+
+Art. 4. § 1er. S'il est constaté après répartition qu'une erreur a été commise au détriment d'un centre public d'aide sociale, la somme dont celui-ci a été privé lui est allouée à l'occasion de la répartition correspondante afférente à une année ultérieure. Cette somme est calculée suivant les bases de la répartition au cours de laquelle l'erreur a été commise.
+§ 2. En cas d'erreur commise au profit d'un centre public d'aide sociale, un arrêté du Ministre-Membre de l'Exécutif de la Communauté française chargé du Fonds spécial de l'aide sociale, ordonne la récupération de la somme allouée indûment, laquelle sera ajoutée à la part du Fonds spécial revenant aux centres publics d'aide sociale de la Communauté française, pour l'année en cours.
+
+Art. 5. Le présent arrêté produit ses effets le 1er janvier 1982.
