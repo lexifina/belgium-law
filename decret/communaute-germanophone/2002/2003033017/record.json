@@ -1,20 +1,24 @@
 {
   "id": "2003033017",
-  "title": "2 décembre 2002. - Décret contenant le budget général des dépenses de la Communauté germanophone pour l'année budgétaire 2003 (TRADUCTION).",
-  "act": "NUMAC 2003033017",
+  "title": "2 DECEMBRE 2002. - Décret contenant le budget général des dépenses de la Communauté germanophone pour l'année budgétaire 2003 (TRADUCTION).",
+  "act": "NUMAC 2003033017, dossier 2002-12-02/40",
   "made": "2002-12-02",
   "published": "2003-05-21",
-  "in_force": "2003-05-21",
-  "in_force_basis": "publication tardive au Moniteur belge le 21 mai 2003 (acte du 2 décembre 2002); texte tel que publié au Moniteur belge le 21 mai 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 octobre 2003)",
-  "kind": "enactment",
-  "text_as_of": "2003-05-21",
-  "source_url": "https://etaamb.openjustice.be/fr/2003033017.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2003-10-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 octobre 2003 (En vigueur :** 10-10-2003); entrée en vigueur du texte : 31 mai 2003",
+  "kind": "consolidation",
+  "text_as_of": "2004-06-04",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2002/12/02/2003033017/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003033017.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute germanophone",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2003-10-10"
+    "Source": "Communauté germanophone",
+    "Publication": "2003-05-21",
+    "Numéro": "2003033017",
+    "page": "27708",
+    "Dossier numéro": "2002-12-02/40",
+    "Entrée en vigueur": "31 mai 2003",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
