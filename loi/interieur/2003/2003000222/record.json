@@ -1,0 +1,24 @@
+{
+  "id": "2003000222",
+  "title": "11 MARS 2003. - Loi portant diverses modifications des législations relatives à l'élection du Parlement européen ainsi que son annexe",
+  "act": "NUMAC 2003000222, dossier 2003-03-11/41",
+  "made": "2003-03-11",
+  "published": "2003-04-17",
+  "in_force": "2003-04-27",
+  "in_force_basis": "Justel: Entrée en vigueur : 27 avril 2003",
+  "kind": "enactment",
+  "text_as_of": "2003-04-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/03/11/2003000222/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003000222.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Source": "Intérieur",
+    "Publication": "2003-04-17",
+    "Numéro": "2003000222",
+    "page": "19476",
+    "Dossier numéro": "2003-03-11/41",
+    "Entrée en vigueur": "27 avril 2003",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
