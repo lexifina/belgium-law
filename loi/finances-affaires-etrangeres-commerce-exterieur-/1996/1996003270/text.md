@@ -1,0 +1,27 @@
+# 15 AVRIL 1996. - Loi relative à la participation de la Belgique à la quatrième augmentation générale du capital de la Banque asiatique de Développement
+
+Article 1. La présente loi règle une matière visée à l'article 78 de la Constitution.
+
+Article 2. Le Roi est autorisé à porter la souscription de la Belgique au capital-actions de la Banque asiatique de Développement de 60,2 à 120,4 millions de dollars des Etats-Unis, conformément à la Résolution n° 232 adoptée par le Conseil des Gouverneurs de la Banque le 22 mai 1994.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Châteauneuf-de-Grasse, le 15 avril 1996.
+
+ALBERT
+
+Par le Roi :
+
+Le Vice-Premier Ministre et Ministre des Finances,
+
+Ph. MAYSTADT
+
+Le Ministre des Affaires étrangères,
+
+E. DERYCKE
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+S. DE CLERCK
