@@ -1,20 +1,24 @@
 {
   "id": "2001012825",
-  "title": "10 août 2001. - Loi relative à la conciliation entre l'emploi et la qualité de vie.",
-  "act": "NUMAC 2001012825",
+  "title": "10 AOUT 2001. - Loi relative à la conciliation entre l'emploi et la qualité de vie.",
+  "act": "NUMAC 2001012825, dossier 2001-08-10/59",
   "made": "2001-08-10",
   "published": "2001-09-15",
-  "in_force": "2001-09-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 septembre 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2004)",
-  "kind": "enactment",
-  "text_as_of": "2001-09-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2001012825.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2004 (En vigueur :** 01-01-2004); entrée en vigueur du texte : 1 janvier 2001 A33 A34 A35 1 juillet 2001 (ART. 2 - ART. 4) 15 septembre 2001 (ART. 22) (ART. 24,§2) 1 octobre 2001 (ART. 5 - ART. 13) A13 1 janvier 2002 (ART. 14 - ART. 21) (ART. 23 - ART. 24,§1) (ART. 25 - ART. 26) A25 1 juillet 2002 (ART. 27 - ART. 32) (ART. 33 - ART. 35) (Art.27) (Art.29) (Art.32) 1 janvier 2003 A3",
+  "kind": "consolidation",
+  "text_as_of": "2004-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2001/08/10/2001012825/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001012825.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de l'emploi et du travail",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-01-01"
+    "Source": "Emploi et Travail",
+    "Publication": "2001-09-15",
+    "Numéro": "2001012825",
+    "page": "30949",
+    "Dossier numéro": "2001-08-10/59",
+    "Entrée en vigueur": "1 janvier 2001 A33 A34 A35 1 juillet 2001 (ART. 2 - ART. 4) 15 septembre 2001 (ART. 22) (ART. 24,§2) 1 octobre 2001 (ART. 5 - ART. 13) A13 1 janvier 2002 (ART. 14 - ART. 21) (ART. 23 - ART. 24,§1) (ART. 25 - ART. 26) A25 1 juillet 2002 (ART. 27 - ART. 32) (ART. 33 - ART. 35) (Art.27) (Art.29) (Art.32) 1 janvier 2003 A3",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
