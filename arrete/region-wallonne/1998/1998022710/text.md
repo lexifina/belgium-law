@@ -1,0 +1,5 @@
+# 17 décembre 1998. - Arrêté du Gouvernement wallon relatif aux modalités d'entrée et de sortie du régime de décentralisation.
+
+MINISTERE DES AFFAIRES SOCIALES, DE LA SANTE PUBLIQUE ET DE L'ENVIRONNEMENT
+
+Institut national d'assurance maladie-invalidité. - Commission de profils pour les prestations effectuées au sein des établissements hospitaliers et les journées d'entretien instituée auprès du Service de soins de santé. - Démission. - Nomination Par arrêté royal du 21 octobre 1998, qui produit ses effets le 1er septembre 1998, démission honorable de son mandat de membre suppléant de la Commission de profils pour les prestations effectuées au sein des établissements hospitaliers et les journées d'entretien instituée auprès du Service des soins de santé de l'Institut national d'assurance maladie-invalidité, est accordée à M. Guillaume, J. Par le même arrêté, est nommée à ladite commission, Mme Lona, M., en qualité de membre suppléant, au titre de représentante d'un organisme assureur, en remplacement de M. Guillaume, J., dont elle achèvera le mandat.
