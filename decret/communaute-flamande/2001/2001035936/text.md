@@ -1,0 +1,17 @@
+# 13 JUILLET 2001. - Décret portant approbation du traité entre le Royaume des Pays-Bas et la Communauté flamande de la Belgique relatif à la " transnationale Universiteit Limburg " (université transnationale Limburg), signé à Maastricht, le 18 janvier 2001 (TRADUCTION)
+
+Article 1. Le présent décret règle une matière communautaire.
+
+Article 2. Le traité conclu entre le Royaume des Pays-Bas et la Communauté flamande de Belgique relatif à la " transnationale Universiteit Limburg " (université transnationale Limburg), signé à Maastricht, le 18 janvier 2001, aura son entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 13 juillet 2001.
+
+Le Ministre-Président du Gouvernement flamand, Ministre flamand des Finances, du Budget, de la Politique extérieure et des Affaires européennes,
+
+P. DEWAEL
+
+La Ministre flamande de l'Enseignement et de la Formation,
+
+Mme M. VANDERPOORTEN.
