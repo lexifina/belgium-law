@@ -1,0 +1,3 @@
+# Omzendbrief van 2 maart 2004 nr. 35 betreffende de steun van het Vlaams Landbouwinvesteringsfonds (VLIF) voor mens- en milieuvriendelijke vogelschrikapparatuur
+
+De land- en tuinbouwers, hun verenigingen en de door het VLIF erkende kredietinstellingen wordt ter kennis gebracht dat met ingang van 1 januari 2004, onder de algemene VLIF-voorwaarden, aanvragen voor investeringen in vaste en verplaatsbare installaties (b.v. imitatieroofvogels, care-eye-ballonnen, afschrikwindmolentjes, vogelnetten) gericht op het beperken van schade door vogels en/of ander wild met uitzondering van knalapparatuur (type luchtkanon) kunnen genieten van 40 % VLIF-steun.
