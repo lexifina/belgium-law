@@ -1,0 +1,16 @@
+# 10 DECEMBRE 1996. - Arrêté royal modifiant l'arrêté royal du 28 avril 1994 concernant les modalités d'émission de la loterie à billets, appelée "TELE-KWINTO", loterie publique organisée par la Loterie nationale ainsi que l'arrêté royal du 2 mars 1995 concernant les modalités d'émission de la loterie à billets, appelée "SCRRATCH", loterie publique organisée par la Loterie nationale.
+
+Article 1. L'article 8, § 4, de l'arrêté royal du 28 avril 1994 concernant les modalités d'émission de la loterie à billets, appelée "TELE-KWINTO", loterie publique organisée par la Loterie nationale, modifié par les arrêtés royaux des 29 septembre 1995 et 8 décembre 1995, est remplacé par la disposition suivante :
+"§ 4. Les billets dont la date de clôture de la vente est fixée au 31 décembre 1995 ou au 31 décembre 1996, peuvent être respectivement vendus jusqu'au 30 juin 1996 et 31 décembre 1997. Corrélativement, les délais liés au paiement des lots, visés aux paragraphes 1er, 2 et 3 courent, pour ces billets, respectivement à partir du 30 juin 1996 et 31 décembre 1997. "
+
+Art. 2. L'article 7, § 5, de l'arrêté royal du 2 mars 1995 concernant les modalités d'émission de la loterie à billets, appelée "SCRRATCH", loterie publique organisée par la Loterie nationale, modifié par les arrêtés royaux des 29 septembre 1995 et 8 décembre 1995, est remplacé par la disposition suivante :
+"§ 5. Les billets dont la date de clôture de la vente est fixée au 31 décembre 1995 ou au 31 décembre 1996, peuvent être respectivement vendus jusqu'au 30 juin 1996 et 31 décembre 1997. Corrélativement, les délais liés au paiement des lots, visés aux paragraphes 2, 3 et 4 courent, pour ces billets, respectivement à partir du 30 juin 1996 et 31 décembre 1997. "
+
+Art. 3. Le présent arrêté entre en vigueur le 31 décembre 1996.
+
+Art. 4. Notre Ministre des Finances est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 10 décembre 1996.
+ALBERT
+Par le Roi :
+Le Ministre des Finances,
+Ph. MAYSTADT
