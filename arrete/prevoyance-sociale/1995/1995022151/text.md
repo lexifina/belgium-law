@@ -1,0 +1,17 @@
+# 6 AVRIL 1995. - Arrêté royal modifiant l'arrêté royal du 29 octobre 1987 portant exécution de l'article 18bis des lois coordonnées relatives aux allocations familiales pour travailleurs salariés.
+
+Article 1. L'article 1er de l'arrêté royal du 29 octobre 1987 portant exécution de l'article 18bis des lois coordonnées relatives aux allocations familiales pour travailleurs salariés, modifié par les arrêtés royaux des 13 septembre 1990 et 9 février 1995, est remplacé par la disposition suivante :
+"Article 1. L'Office national d'allocations familiales pour travailleurs salariés est autorisé à confier l'établissement du droit aux prestations familiales et le paiement de celles-ci à la Société nationale des chemins de fer belges.".
+
+Art. 2. A l'article 2 du même arrêté, les mots "les employeurs désignés" et "effectuent" sont remplacés respectivement par les mots "l'employeur désigné" et "effectue".
+
+Art. 3. A l'article 3 du même arrêté, les mots "les employeurs désignés", "sont" et "responsables" sont remplacés respectivement par les mots "l'employeur désigné", "est" et "responsable".
+
+Art. 4. Le présent arrêté produit ses effets le 1er décembre 1994.
+
+Art. 5. Notre Ministre des Affaires sociales est chargée de l'exécution du présent arrêté.
+Donné à Châteauneuf-de-Grasse, le 6 avril 1995.
+ALBERT
+Par le Roi :
+La Ministre des Affaires sociales,
+Mme M. DE GALAN
