@@ -1,0 +1,27 @@
+# 11 NOVEMBRE 2002. - Loi relative à la souscription de la Belgique au capital de la Société interaméricaine d'Investissement
+
+Article 1. La présente loi règle une matière visée à l'article 78 de la Constitution.
+
+Article 2. Le Roi est autorisé à souscrire, au nom de la Belgique,169 actions du capital de la Société interaméricaine d'Investissement valant chacune USD 10 000 et à consentir une contribution de USD 1 690 000 pour les années 2001 à 2007, conformément aux Résolutions n° CII/AG-5/99 et CII/AG-2/01 relatives à l'augmentation du capital de la Société interaméricaine d'Investissement adoptées par son Conseil des Gouverneurs les 14 décembre 1999 et 16 mars 2001.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 11 novembre 2002.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+L. MICHEL
+
+Le Ministre des Finances,
+
+D. REYNDERS
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+M. VERWILGHEN.
