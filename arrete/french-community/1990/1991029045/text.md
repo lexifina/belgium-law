@@ -1,0 +1,9 @@
+# 12 NOVEMBRE 1990. - Arrêté de l'Exécutif de la Communauté française fixant les indemnités pour frais de parcours allouées au président et aux membres de la Cellule permanente d'Education pour la Santé.
+
+Article 1. Les président, vice-président et membres étrangers aux administrations de la Communauté française de la Cellule permanente d'Education pour la Santé, ainsi que les personnes étrangères aux administrations de la Communauté française à la collaboration desquelles il est fait appel, ont droit au remboursement de leurs frais de parcours entre leur domicile et le siège de la Cellule, aux conditions suivantes :
+1° Ceux qui utilisent pour leurs déplacements les moyens de transport en commun sont remboursés de leurs frais sur base des tarifs officiels. Si ces moyens de transport comportent plusieurs classes, ils sont remboursés au prix du ticket de première classe.
+2° Ceux qui utilisent leur véhicule personnel ont droit à une indemnité kilométrique déterminée conformément au tableau annexé à l'arrêté royal du 18 janvier 1965 portant réglementation générale en matière de frais de parcours, modifié par l'arrêté ministériel du 29 avril 1977 et par l'arrêté royal du 12 décembre 1984. La puissance imposable du véhicule admise pour la liquidation de l'indemnité ne pourra dépasser 7 CV.
+
+Art. 2. L'indemnité de frais de parcours est fixée par jour de présence constaté au registre tenu à cet effet.
+
+Art. 3. Le présent arrêté produit ses effets le 1er janvier 1989.
