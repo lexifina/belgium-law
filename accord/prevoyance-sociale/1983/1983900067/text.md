@@ -1,0 +1,18 @@
+# 28 DECEMBRE 1983. - Accord national médico-mutualiste.
+
+Art. M. A. La nouvelle nomenclature élaborée par le Conseil technique médical entrera en vigueur le 1er janvier 1984.
+B. Pour les prestations concernant les avis, visites, consultations et frais de déplacement des médecins de médecine générale, les avis, consultations et frais de déplacement des médecins-spécialistes, ainsi que la surveillance des bénéficiaires hospitalisés, la valeur de la lettre-clé est augmentée de 5 p.c. par rapport à la valeur en vigueur au 31 décembre 1983.
+C. Pour les prestations de dialyse rénale effectuées en milieu hospitalier, la valeur de la lettre-clé est réduite de 10 p.c. par rapport à la valeur en vigueur au 31 décembre 1983.
+D. Pour les prestations de médecine nucléaire in vitro, la valeur de la lettre-clé est réduite de 10 p.c. par rapport à la valeur en vigueur au 31 décembre 1983.
+E. Pour les prestations autres que celles visées sous B, C et D ci-dessus, la valeur de la lettre-clé est maintenue à la valeur en vigueur au 31 décembre 1983.
+F. Les taux d'honoraires et de frais de déplacement prévus par le présent accord sont appliqués à tous les bénéficiaires de l'assurance-soins de santé, y compris les veuves, pensionnés, orphelins et invalides visés dans la loi du 9 août 1963, à l'exception des bénéficiaires membres d'un ménage dont les revenus annuels bruts dépassent les montants en vigueur au 31 décembre 1983 pour l'application de cette disposition, augmentés de 5 p.c. Ces montants sont dès lors, à partir de l'entrée en vigueur du présent accord, fixés à :
+soit 744 957 F par ménage, augmentés de 38 800 F par personne à charge, lorsqu'il n'y a qu'un seul titulaire;
+soit 543 198 F par titulaire, augmentés de 38 800 F par personne à charge, lorsqu'il y a plusieurs titulaires.
+G. Le présent accord vient à échéance au plus tôt le 31 décembre 1984; il est reconduit tacitement d'année en année, sauf en ce qui concerne les modalités d'indexation des honoraires et frais de déplacement à partir du 1er janvier 1985, qui feront l'objet d'un avenant au présent accord qui devra être négocié avant la fin de l'année 1984.
+Le présent accord peut toutefois être dénoncé :
+a) soit, par lettre motivée, recommandée à la poste, adressée au Président de la Commission nationale médico-mutualiste par une des parties, avant le 31 octobre de chaque année pour l'année suivante. Une partie est valablement représentée lorsqu'elle réunit au moins six des membres qui la représentent;
+b) soit par tout médecin qui renonce à reconduire les termes du présent accord; dans ce cas, il le fait savoir, par lettre recommandée adressée au Service des soins de santé de l'I.N.A.M.I. avant le 31 octobre d'une année déterminée; cette renonciation prend cours le 1er janvier de l'année suivante.
+Aucune modification de l'arrêté royal établissant la nomenclature des prestations de santé n'est opposable au médecin jusqu'à la fin de l'année au cours de laquelle il a accepté les termes du présent accord.
+En l'absence de manifestation contraire de la volonté du médecin dans les trente jours qui suivent la publication d'une telle modification, celle-ci est toutefois considérée comme incluse dans les termes du présent accord.
+H. Les dispositions de l'accord national médico-mutualiste du 28 mars 1980, à l'exception de son point D _ Liaison à l'index, non modifiées par le présent accord, restent en vigueur.
+La Commission nationale médico-mutualiste se réjouit de prendre acte de la décision des organisations représentatives du Corps médical de recommander aux médecins concernés le respect à partir du 1er janvier 1984 des honoraires prévus par l'accord avant même la mise en vigueur de ce dernier.
