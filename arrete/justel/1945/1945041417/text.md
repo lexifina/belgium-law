@@ -1,0 +1,19 @@
+# 14 AVRIL 1945. - Arrêté ministériel prescrivant l'élaboration d'une statistique mensuelle de l'activité dans l'industrie de l'électricité.
+
+Article 1. Il est dressé, à partir de janvier 1945, une statistique mensuelle relative à l'activité dans l'industrie de l'électricité.
+
+Art. 2. Cette statistique est établie sur la base de renseignements recueillis à l'aide des formulaires annexés au présent arrêté.
+
+Art. 3. Tout chef d'entreprise ou d'établissement ressortissant à la branche d'industrie visée à l'article 1er, doit remplir mensuellement un formulaire modèle A.
+Toutefois, pour les statistiques relatives aux mois de janvier et juillet, il ne remplira que le formulaire modèle B.
+
+Art. 4. Les formulaires sont envoyés gratuitement aux assujettis par les soins du secrétariat professionnel intéressé.
+Ils devront être renvoyés au dit secrétariat professionnel au plus tard le 8 du mois suivant le mois de compte, et pour la première fois au plus tard le dernier jour du mois de la publication du présent arrêté.
+
+Art. 5. Les infractions aux dispositions du présent arrêté sont recherchées, constatées, poursuivies et punies conformément aux dispositions des chapitres II et III de l'arrêté-loi du 22 janvier 1945 concernant la répression des infractions à la réglementation relative à l'approvisionnement du pays.
+
+Art. 6. Le directeur général de l'Office central de Statistique est chargé de l'exécution du présent arrêté.
+
+Art. N1. Annexe 1 : Modèle A. Statistique mensuelle de l'activité industrielle. <non reprise pour des raisons techniques, voir MB 03-06-1945, p. 3568>
+
+Art. N2. Annexe 2 : Modèle B. Statistique mensuelle de l'activité industrielle. <Non reprise pour des raisons techniques, voir MB 03-06-1945, p. 3570>
