@@ -1,0 +1,12 @@
+# 20 JUILLET 1994. - Arrêté du Gouvernement flamand abrogeant l'arrêté du Gouvernement flamand du 23 février 1994 modifiant l'arrêté du Gouvernement flamand du 20 mars 1991 portant exécution de l'article 3, § 1er, du décret du 20 mars 1991 relatif au Fonds d'investissement pour la répartition des subventions en faveur de certains investissements effectués dans la Communauté flamande et la Région flamande par les provinces, les communes ou la Commission communautaire flamande, ou à leur initiative. <Traduction>
+
+Article 1. L'arrêté du Gouvernement flamand du 23 février 1994 modifiant l'arrêté du Gouvernement flamand du 20 mars 1991 portant exécution de l'article 3, § 1er, du décret du 20 mars 1991 relatif au Fonds d'investissement pour la répartition des subventions en faveur de certains investissements effectués dans la Communauté flamande et la Région flamande par les provinces, les communes ou la Commission communautaire flamande, ou à leur initiative est abrogé.
+
+Art. 2. Le Ministre flamand compétent pour les Affaires bruxelloises est chargé de l'exécution du présent arrêté.
+Bruxelles, le 20 juillet 1994.
+Le Ministre-Président du Gouvernement flamand,
+L. VAN DEN BRANDE
+Le Ministre flamand des Travaux publics, de l'Aménagement du Territoire et des Affaires intérieures,
+T. KELCHTERMANS
+Le Ministre flamand de la Culture et des Affaires bruxelloises,
+H. WECKX
