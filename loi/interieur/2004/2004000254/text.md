@@ -1,0 +1,23 @@
+# 25 AVRIL 2004. - Loi modifiant la loi du 23 mars 1989 relative à l'élection du Parlement européen
+
+Article 1. La présente loi règle une matière visée à l'article 78 de la Constitution.
+
+Article 2. A l'article 2, alinéa 2, 1°, de la loi du 23 mars 1989 relative à l'élection du Parlement européen, remplacé par la loi du 16 juillet 1993 et modifié par la loi du 11 avril 1994, ainsi que par l'arrêté royal du 11 avril 1994, sont apportées les modifications suivantes :
+
+A) entre les mots " dès que cette liste est établie ", et les mots ", aux personnes qui agissent au nom d'un parti politique ", sont insérés les mots " et au plus tard 25 jours avant la date de l'élection du Parlement européen, ";
+
+B) entre les mots " Chaque parti politique peut obtenir deux exemplaires ou copies de cette liste à titre gratuit, " et les mots " pour autant qu'il présente une liste de candidats " sont insérés les mots " sur support papier et sur support électronique standardisé, ".
+
+Article 3. L'article 20, alinéa 1er, de la même loi, modifié par les lois des 18 décembre 1998, 19 février 2003 et 5 mars 2004, est complété par la phrase suivante :
+
+" Le sigle ou le logo, ce dernier étant la représentation graphique du nom de la liste, est composé au plus de douze lettres et/ou chiffres et au plus de treize signes. "
+
+Article 4. A l'article 22 de la même loi, modifié par les lois des 16 juillet 1993, 11 avril 1994, 24 mai 1994, 26 juin 2000, 19 février 2003 et 11 mars 2003, ainsi que par l'arrêté royal du 11 avril 1994, sont apportées les modifications suivantes :
+
+A) à l'alinéa 2, 4°, dans le texte de l'article 119bis, alinéa 1er, du Code électoral, tel qu'il doit être lu pour l'élection du Parlement européen, les mots " article 41, 3°, " sont remplacés par les mots " article 41, alinéa 1er, 3°, ";
+
+B) à l'alinéa 2, 8°, dans le texte de l'article 125, alinéa 3, du Code électoral, tel qu'il doit être lu pour l'élection du Parlement européen, les mots " article 41, 1° et 2°, " sont remplacés par les mots " article 41, alinéa 1er, 1 ° à 2°, ".
+
+Article 5. L'article 41, dernier alinéa, de la même loi, inséré par la loi du 5 mars 2004 est complété comme suit :
+
+", à l'exception de celle visée à l'alinéa 1er, 3°, à laquelle il doit être satisfait au plus tard au moment de la remise des actes de présentation ".
