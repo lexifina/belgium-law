@@ -1,0 +1,7 @@
+# 12 JUILLET 1991. - Arrêté royal rendant le régime de pension institué par la loi du 28 avril 1958 applicable au personnel de services administratifs du Conseil autonome de l'Enseignement communautaire.
+
+Article 1. Le régime de pensions instauré par la loi du 28 avril 1958 relative à la pension des membres du personnel de certains organismes d'intérêt public et de leurs ayants droit, est applicable aux membres du personnel des services administratifs du Conseil autonome de l'Enseignement communautaire.
+
+Art. 2. Le présent arrêté produit ses effets le 12 avril 1989.
+
+Art. 3. Notre Ministre des Pensions est chargé de l'exécution du présent arrêté.
