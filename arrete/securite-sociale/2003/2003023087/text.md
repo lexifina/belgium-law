@@ -1,0 +1,17 @@
+# 8 décembre 2003. - Arrêté ministériel exécutant l'arrêté royal du 14 novembre 2003 déterminant les conditions d'agrément des entreprises et organismes d'assurances aux fins de l'exercice des activités d'assurances visées dans l'arrêté royal du 14 novembre 2003 concernant l'octroi d'avantages extra-légaux aux travailleurs salariés visés par l'arrêté royal n° 50 du 24 octobre 1967 relatif à la pension de retraite et de survie des travailleurs salariés et aux personnes visées à l'article 32, alinéa 1er, 1° et 2°, du Code des Impôts sur les Revenus 1992, occupées en dehors d'un contrat de travail.
+
+8 DECEMBRE 2003. - Arrêté ministériel exécutant l'arrêté royal du 14 novembre 2003 déterminant les conditions d'agrément des entreprises et organismes d'assurances aux fins de l'exercice des activités d'assurances visées dans l'arrêté royal du 14 novembre 2003 concernant l'octroi d'avantages extra-légaux aux travailleurs salariés visés par l'arrêté royal n° 50 du 24 octobre 1967 relatif à la pension de retraite et de survie des travailleurs salariés et aux personnes visées à l'article 32, alinéa 1er, 1° et 2°, du Code des Impôts sur les Revenus 1992, occupées en dehors d'un contrat de travail
+
+Le Ministre de l'Emploi, Vu la loi du 12 juillet 1957Documents pertinents retrouvés type loi prom. 12/07/1957 pub. 20/10/2009 numac 2009000692 source service public federal interieur Loi relative à la pension de retraite et de survie des employés. - Coordination officieuse en langue allemande fermer relative à la pension de retraite et de survie des employés, notamment l'article 22, § 2, remplacé par la loi du 28 avril 2003;
+
+Vu l'arrêté royal du 14 novembre 2003 concernant l'octroi d'avantages extra-légaux aux travailleurs salariés visés par l'arrêté royal n° 50 du 24 octobre 1967 relatif à la pension de retraite et de survie des travailleurs salariés et aux personnes visées à l'article 32, alinéa 1er, 1° et 2°, du Code des Impôts sur les Revenus 1992, occupées en dehors d'un contrat de travail; Vu l'arrêté royal du 14 novembre 2003 déterminant les conditions d'agrément des entreprises et organismes d'assurances aux fins de l'exercice des activités d'assurances visées dans l'arrêté royal du 14 novembre 2003 concernant l'octroi d'avantages extra-légaux aux travailleurs salariés visés par l'arrêté royal n° 50 du 24 octobre 1967 relatif à la pension de retraite et de survie des travailleurs salariés et aux personnes visées à l'article 32, alinéa 1er, 1° et 2°, du Code des Impôts sur les Revenus 1992, occupées en dehors d'un contrat de travail, Vu l'avis de l'Inspecteur des Finances, donné le 8 décembre 2003, Arrête :
+
+Article 1er.Pour l'application du présent arrêté, il faut entendre par : L'arrêté royal du 14 novembre 2003 : l'arrêté royal du 14 novembre 2003 déterminant les conditions d'agrément des entreprises et organismes d'assurances aux fins de l'exercice des activités d'assurances visées dans l'arrêté royal du 14 novembre 2003 concernant l'octroi d'avantages extra-légaux aux travailleurs salariés visés par l'arrêté royal n° 50 du 24 octobre 1967 relatif à la pension de retraite et de survie des travailleurs salariés et aux personnes visées à l'article 32, alinéa 1er, 1° et 2° du Code des Impôts sur les Revenus 1992, occupées en dehors d'un contrat de travail.
+
+Art. 2. Le service visé à l'article 3 de l'arrêté royal du 14 novembre 2003 est la Commission bancaire, financière et des Assurances.
+
+Art. 3. Le présent arrêté entre en vigueur le 1er janvier 2004.
+
+Bruxelles, le 8 décembre 2003.
+
+F. VANDENBROUCKE
