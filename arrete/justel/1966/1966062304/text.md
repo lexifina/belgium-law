@@ -1,0 +1,15 @@
+# 23 JUIN 1966. _ Arrêté royal modifiant l'arrêté royal du 4 avril 1962 relatif aux pensions de retraite et de survie des marins naviguant sous pavillon belge. .
+
+Article 1. <Disposition modificative>
+
+Art. 2. <Disposition modificative>
+
+Art. 3. <Disposition modificative>
+
+Art. 4. <Disposition modificative, abrogée AR 21-10-1966, art. 10>
+
+Art. 5. La Caisse de secours et de prévoyance en faveur des marins naviguant sous pavillon belge procède d'office à la revision, conformément au présent arrêté, des droits en matière de pension de retraite ou de survie qui prennent cours effectivement avant le 1er janvier 1966, ainsi que des droits en matière de pension de retraite ou de survie qui prennent cours effectivement et pour la première fois au plus tôt le 1er janvier 1966 et qui ont fait l'objet d'une décision administrative antérieurement à la date de publication du présent arrêté.
+
+Art. 6. Le présent arrêté produit ses effets le 1er janvier 1966.
+
+Art. 7. Notre Ministre de la Prévoyance sociale est chargé de l'exécution du présent arrêté.
