@@ -1,0 +1,11 @@
+# 22 mai 2001. - Arrêté royal modifiant l'arrêté royal du 2 septembre 1980 fixant les conditions dans lesquelles l'assurance obligatoire contre la maladie et l'invalidité intervient dans le coût des spécialités pharmaceutiques et produits assimilés.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2001022342.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2001-06-02. Justel notes no dated amendment.
+
+Made: 2001-05-22. Published: 2001-06-02.
+
+In-force basis: date de publication au Moniteur belge (2 juin 2001); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
