@@ -1,0 +1,13 @@
+# 27 JUIN 1996. - Arrêté du Gouvernement wallon modifiant l'arrêté de l'Exécutif régional wallon du 15 novembre 1990 instaurant l'octroi des chèques-repas pour les membres du personnel des Services de l'Exécutif régional wallon, des cabinets des Ministres de l'Exécutif régional wallon et de certains organismes d'intérêt public soumis à l'autorité, au pouvoir de contrôle ou de tutelle de la Région wallonne.
+
+Article 1. L'article 1er de l'arrêté de l'Exécutif régional wallon du 15 novembre 1990 instaurant l'octroi des chèques-repas pour les membres du personnel des Services de l'Exécutif régional wallon, des cabinets des Ministres de l'Exécutif régional wallon et de certains organismes d'intérêt public soumis à l'autorité, au pouvoir de contrôle ou de tutelle de la Région wallonne, modifié par l'arrêté de l'Exécutif régional wallon du 7 mai 1991 et l'arrêté du Gouvernement wallon du 1er juin 1995, est complété comme suit :
+"16° la Société régionale wallonne du Logement."
+
+Art. 2. Le présent arrêté produit ses effets à la date d'entrée en vigueur du décret instituant l'organisme visé à l'article 1er.
+
+Art. 3. Le Ministre des Affaires intérieures et de la Fonction publique est chargé de l'exécution du présent arrêté.
+Namur, le 27 juin 1996.
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des P.M.E., du Tourisme et du Patrimoine,
+R. COLLIGNON
+Le Ministre des Affaires intérieures et de la Fonction publique,
+B. ANSELME
