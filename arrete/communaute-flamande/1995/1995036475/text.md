@@ -1,0 +1,464 @@
+# 19 JUILLET 1995. - Arrêté du Gouvernement flamand relatif au baguage d'oiseaux à des fins scientifique (TRADUCTION).
+
+Article 1. § 1er. Les chercheurs scientifiques qui collaborent avec l'Institut royal des sciences naturelles de Belgique et les membres des groupes de travail du même institut, énumérés en annexe sous les rubriques A et B, sont autorisés, dans les conditions fixées ci-après, à capturer et à baguer à des fins scientifiques les oiseaux classés comme gibier par l'article 3 du décret sur la chasse du 24 juillet 1991.
+Dans le cadre des activités du Service de baguage les personnes citées à l'alinéa précédent peuvent à tout moment et dans toute la Région flamande :
+1° capturer ou enlever des oiseaux ainsi que leurs nichées, sur le nid ou à d'autres endroits, les transporter aux fins de baguage et les libérer par après.
+2° détenir, transporter et utiliser au maximum (20) appeaux pour la capture d'oiseaux, étant entendu que seuls deux (2) oiseaux par espèce peuvent être détenus.
+Dans des cas exceptionnels, l'ISNB. peut délivrer une autorisation écrite pour la détention d'un nombre plus élevé d'oiseaux.
+3° faire usage de filets de toute sorte, de filets dits "japonais", de nasses et de cages;
+4° faire usage de chants d'oiseaux enregistrés pour attirer les oiseaux.
+5° faire usage d'oiseaux empaillés dont vingt au maximum peuvent être détenus.
+§ 2. Les personnes citées en annexe sous la rubrique C sont autorisées à baguer sur le nid, à des fins scientifiques, les nichées des oiseaux classés comme gibier par l'article 3 du décret sur la chasse du 24 juillet 1991.
+Dans les limites des travaux de baguage autorisés par l'Institut royal des sciences naturelles de Belgique, le baguage des jeunes oiseaux peut s'effectuer en tout temps.
+§ 3. L'autorisation est personnelle et elle est valable jusqu'au 30 juin 1998.
+Elle peut être retirée à tout moment.
+§ 4. Les activités de baguage ne peuvent s'effectuer que si le titulaire de l'autorisation possède, outre l'autorisation, également l'accord écrit du propriétaire du terrain ou de ses ayants droit, même s'il s'agit de domaines de l'Etat. Cet accord mentionnera clairement le nom et l'adresse du propriétaire du terrain ou de ses ayants droit ainsi que les parcelles auxquelles il s'applique et la durée de validité.
+L'intéressé doit être porteur de cet accord écrit ainsi que d'un exemplaire du présent arrêté.
+
+Art. 2. Tous les oiseaux tués par hasard seront envoyés à l'Institut royal des sciences naturelles de Belgique pour compléter les collections ou pour servir dans le cadre des recherches concernant les parasites.
+
+Art. 3. Le présent arrêté doit être montré à chaque demande des agents de la force publique et des gardes chargés de la veiller au respect de la réglementation en matière de chasse et de protection des oiseaux.
+Le titulaire de l'autorisation s'engage également à accepter tout contrôle, même dans son propre logement.
+
+Art. 4. Le présent arrêt produit ses effets le 1er juillet 1995.
+
+Art. 5. Le Ministre flamand qui a la rénovation rurale et la conservation de la nature dans ses attributions est chargé de l'exécution du présent arrêté.
+Bruxelles, le 19 juillet 1995.
+Le Ministre-Président du Gouvernement flamand,
+L. VAN DEN BRANDE
+Le Ministre flamand de l'Environnement et de l'Emploi,
+Th. KELCHTERMANS
+
+### ANNEXE.
+
+Art. N. Annexe.
+
+Art. N1. A. AUTORISATIONS DE CAPTURE 1995-1998 : SCIENTIFIQUES.
+
+ADRIAENSEN Frank Universiteitsplein 1 2610 WILRIJK
+DE BONT A.F. Walenpotstraat 1A 3060 BERTEM
+DE BONT Hilaire Dr. Vandeperrestraat 332 2440 GEEL
+DE BONT Paul Diepvenneke 75 2350 VOSSELAAR
+DE BONT Walter Kantwerkstraat 2 2300 TURNHOUT
+DEGREEF Michel rue A. Robert 37 1315 SART RISBART
+DE LAET Jenny Dennenstraat 65 9100 ST. NIKLAAS
+DE SCHUTTER Geoffroy rue de la Sapiniere 19 1170 BRUXELLES
+DEVILLERS Pierre avenue de l'Oiseau bleu 11 1150 BRUXELLES
+DEVOS Koen Kapelhoek 55 8600 ESEN
+EENS M. Van Dijckstraat 79 2640 MORTSEL
+FIERENS F. Keizershoek 77 2550 KONTICH
+GABRIELS Jan Echellaan 12 3740 MUNSTERBILZEN
+GODDEERIS Boudewijn Langeheide 72 3040 OTTENBURG
+HOUBART Servais Thier du Ry 37 4671 BARCHON
+LIBOIS Roland Les Malheurs 5 4217 HERON
+MATTHYSEN E. L.P. Boonlaan 6 2840 RUMST
+NOLLET Friedel Speelmanstraat 23 9000 GENT
+NOUR N. Boshovestraat 34 2100 DEURNE
+PILLEN Robrecht Braarnbos Oost 11 8200 BRUGGE2
+PINXTEN R. Van Dijckstraat 117 2640 MORTSEL
+ROGGEMAN Walter Gentsesteenweg 161 9300 AALST
+RUWET J.-Cl. Longue Hayoulle 11J22 4620 FLERON
+SEYS Jan Toekomststraat 7 8310 BRUGGE
+SPAEPEN J. Geelsebaan 45 2470 RETIE
+SYMENS Peter Bredabaan 300 2290 WUUSTWEZEL
+TAHON Jacques All. des Marronniers 16 Bte l6 5030 GEMBLOUX
+VAN DE CASTEELE Tom Langerodestraat 63 3040 NEERIJSE
+VANGELUWE Didier avenue de Tervueren 294 A 1150 BRUXELLES
+VERBEECK K. Veldstraat 18 2845 NIEL
+VERHEYEN R.F Lange Lozanastraat 158 2018 ANTWERPEN
+
+Art. N2. B. AUTORISATIONS DE CAPTURE 1995-1998 : GROUPES.
+GROUPE DE TRAVAIL : ALCEDO
+
+CAEKEBEKE Lieven Noordlaan 112 9230 WETTEREN
+COLPAERT Jan Durmstraat 112 9930 ZOMERGEM
+DE REGGE Nico Grote Steenweg Noord 109 9052 GENT-ZWIJNAARDE
+GEERS Valere Frank Baurstraat 49 9000 GENT
+VAN LAEKEN Kathleen Noordlaan 112 9230 WETTEREN
+VAN LANCKER Wim Dr. Dhaenenslaan 30 9820 MERELBEKE
+VAN SLIJCKE Daniel Fr. Uyttenhovestraat 48 9040 SINT-AMANDSBERG
+
+GROUPE DE TRAVAIL : ATHENE
+
+DEBREE Joseph C. Everaertstraat 88 8000 BRUGGE
+VAN PARIJS Alfons Natienlaan 148 8300 KNOKKE-HEIST
+VANTORRE Gerard Pottenbakkerstraat 4 8430 DAMME
+
+GROUPE DE TRAVAIL BOKRIJK
+
+GABRIELS Peter Echellaan 12 3740 MUNSTERBILZEN
+JACOBS Tony Rozenstraat 2 3830 WELLEN
+
+GROUPE DE TRAVAIL BRASSCHAAT
+
+BOEL Francois Oosthoevestraat 153 2950 KAPELLEN
+CLAES Marcel Driegotenkouter 59 9220 HAMME
+COX Jos St. Willebrordusstraat 39 2960 BRECHT
+OUDERMANS Frans Antwerpsesteenweg 436 2390 MALLE
+OUDERMANS Marc Antwerpsesteenweg 436 2390 MALLE
+SANSPEUR Philippe Brechtsebaan 13 2930 BRASSCHAAT
+SCHIETTECATTE Dirk Grote Molenstraat 66 2940 STABROEK
+SCHIETTECATTE Omer Hoge Kaart 96 2930 BRASSCHAAT
+STEEMAN Chris Koning Albertlei 90 2950 KAPELLEN
+VAN HOFSTRAETEN Heikantstraat 23 A 2390 WESTMALLE
+Jozef
+
+GROUPE DE TRAVAIL BUTEO
+
+CORYN Roger rue Fernand Huet 42 4053 EMBOURG
+NINANNE Mario av. du Martin Pecheur 2 1170 BRUXELLES
+POWIS Serge Square Baron Hankar 1 Bte 2 1160 BRUXELLES
+
+GROUPE DE TRAVAIL CINCLUS
+
+RIFFLET Michel rue Longue 5 5670 VIROINVAL-NISMES
+
+GROUPE DE TRAVAIL CREX
+
+MENSCHAERT Luc Heurnestraat 255 9700 OUDENAARDE
+PACKET Daniel M. Huyslaan 30 9870 ZULTE
+TERRY Laurent Gentse Heirweg 52 8790 WAREGEM
+VAN DEN BERGHE Jan Meersestraat 40 9690 KLUISBERGEN
+VANDENBULCKE Myrando Groeneweg 16 8 9870 MACHELEN
+VERHEYE Koen St. Lucasstraat 5 9700 OUDENAARDE
+
+GROUPE DE TRAVAIL CROL
+
+NEF Bruno chemin des Marechaux 27 1300 LIMAL
+
+GROUPE DE TRAVAIL : DE BLANKAART
+
+BOONEFAES Johan St. Walburgapark 1 8630 VEURNE
+CALLENS Luc Steenstraat 29 8760 MEULEBEKE
+CUVELIERDirk Iepersesteenweg 60 8600 DIKSMUIDE
+DEBRUYNE Rudi Het Bedelf 32 8600 DIKSMUIDE
+DESAEVER Robert Helvetiastraat 34 8670 KOKSIJDE
+DUBRUL Dominique Kwademeers 9 8510 BELLEGEM
+ROOTHAERT Norbert Garzebekeveldstraat 12 8660ADINKERKE
+VAN HOE Jozef St. Amandstraat 31 8760 MEULEBEKE
+VERHAEGHE Bart Zuidbroekstraat 11 8600 WOUMEN
+
+GROUPE DE TRAVAIL DE LIST
+
+DE COCK DE RAMEYEN Peerdsbosbaan 23 2900 SCHOTEN
+D.
+GORIS Guido Zandweg 5 2040 BERENDRECHT
+GORIS W. Kattenhoflaan 29 2960 ST.JOB IN'T GOOR
+VANGHEEL W. A. Schneiderlaan 232 2100 DEURNE
+
+GROUPE DE TRAVAIL : DE L'EST
+
+DEFOURNY Hughes rue Moreau 18 4650 HERVE
+DEGROS Emile rue O. Thimus 33 4830 DOLHAIN
+
+GROUPE DE TRAVAIL : DEMERVALLEI
+
+AERTS Kamiel Houwaartseberg 180 A 3390 HOUWAART
+CLERCKX Marcel Testeltsebaan 15 3272 MESSELBROEK
+CRISTAEL Andre Bleidenhoek 9 2230 HERSELT
+CUYPERS Norbert Lochtstraat 40 3272 TESTELT
+DE FRAINE Rogier Molenbergstraat 3 3272 TESTELT
+PEETERS Jan Lochtstraat 10 3272 TESTELT
+VAN DE WEYER Guido Unolaan 69 2620 HEMIKSEM
+WIJNS VERHAEG Leon Wezelpad 39 3980 TESSENDERLO
+
+GROUPE DE TRAVAIL : DENDER-LEIE
+
+BRACQUENE Joris Pastorijstraat 2 9500 GERAARDSBERGEN
+DHAESELEER Wim Leedshouwken 50 9340 LEDE
+HERMANS Clement Gentsestraat 65 9420 ERPE-MERE
+MANNAERT Albert Hertstraat 2 9200 DENDERMONDE
+MANNAERT Jozef Oude Molenstraat 77 9200 DENDERMONDE
+
+GROUPE DE TRAVAIL : DURME
+
+HEBBELINCK Marc Moortelstraat 38 9220 HAMME
+KEARSLEY Lyndon. Kloetstraat 48 9120 MELSELE
+ROELS Fernand Sportstraat 23 9240 ZELE
+VAN ROSTE Paul Gentstraat 35 9250 WAASMUNSTER
+VERCAUTEREN Paul Kernemelkstraat 34 9112 SINAAI
+WITTEVRONGEL Hugo Botermelkstraat 29 9100 SINT-NIKLAAS
+
+GROUPE DE TRAVAIL EMBERIZA
+
+COLLETTE Pierre rue des Moulins 78 4610 BEYNE-HEUSAY
+
+GROUPE DE TRAVAIL : HALLE
+
+BRAECKMANS Antoine Vinkenlaan 27 1501 BUIZINGEN
+DEHAEN Marcel Europalaan 41 1500 HALLE
+ROOSELAER Edwin Hautveld 108 1500 HALLE
+
+GROUPE DE TRAVAIL HESBAY
+
+FRAIPONT Roger Allee du Beau Vivier 86 4102 OUGREE
+NEUVILLE Jean rue des Nonnes 15 4400 AWIRS-FLEMALLE
+POLET Robert Ronheuville 39 4570 MARCHIN
+
+GROUPE DE TRAVAIL : HEUSEUX
+
+PELLEGRIN Henri rue de Heuseux 94/2 4671 BARCHON-BLEGNY
+THOMAS Robert avenue de la Paix 54 4430 ANS
+
+GROUPE DE TRAVAIL : HIRUNDO
+
+CAMERLINCKX Henri Beukendreef 45 1820 STEENOKKERZEEL
+JANSSENS Michel Stationstraat 47 1910 KAMPENHOUT
+MERTENS Frans Schapenbaan 44 1731 RELEGEM
+
+GROUPE DE TRAVAIL IEPER 1
+
+CARDINAEL Dominique chaussee de Warneton 258 7784 BAS WARNETON
+FLAMAND Valere Slijpstraat 38 8957 MESEN
+VENNIN Pierre rue Houwarderie 7 7783 PLOEGSTEERT-
+LE-BIZET
+
+GROUPE DE TRAVAIL IJSEDAL
+
+ERTS Roger Molenstraat 24 1560 HOEILAART
+ARNHEM Jean rue du Bois 138 7866 BOIS DE LESSINES
+SCHLIEDER Johann rue Van Aa 29 1050 IXELLES
+VANSTALLEN Josse Molenstraat 9 1560 HOEILAART
+
+GROUPE DE TRAVAIL : KAPELLEN :
+
+CELIS Wim Oosterlinckhoflaan 4 2180 EKEREN
+DE LANGHE Willy Klein Heiken 134 2950 KAPELLEN
+ROOTHAERT Ludo Bund 116 2180 EKEREN
+WIJNANTS Robert Kraaienheuvel 11 2950 KAPELLEN
+
+GROUPE DE TRAVAIL : KLEIN BRABANT
+
+LAUWERS Luc Mandenmakersstraat 19 2880 BORNEM
+PAUWELS Andre Provinciale baan 54 bus 5 9255 BUGGENHOUT
+PAUWELS Jan Fokstraat 46 2890 ST. AMANDS
+VAN RIET Jules Brevendreef 76 2880 BORNEM
+
+GROUPE DE TRAVAIL : KORTRIJK
+
+DEBAERE Jacques Zuidstraat 27 8530 HARELBEKE
+DECONINCK Marcel Korte straat 1 8570 ANZEGEM
+DEPREZ Roger Avelgemstraat 172 8550 ZWEVEGEM
+LAUWERS Marcel Materzeelstraat 22 8570 INGOOIGEM
+VAN DE PUTTE Freddy Kouterstraat 6 8550 ZWEVEGEM
+VANTIEGHEM Etienne Vichtsesteenweg 87 8570 ANZEGEM
+VANTIEGHEM Martin Wortegemsesteenweg 23 8570 ANZEGEM
+
+GROUPE DE TRAVAIL : KUL
+
+DE BONT Pieter Dr. Vandeperrestraat 332 2440 GEEL
+
+GROUPE DE TRAVAIL : LEUVEN
+
+COLLAERTS Peter Zuurbemde 97 3380 GLABBEEK
+HERROELEN Paul Leuvensesteenweg 347 3370 BOUTERSEM
+HOEBRECHTS Erwin Zoutleeuwstraat 20 3300 TIENEN
+MEEUS Roger Spaanse Kroonlaan 64 3360 KORBEEK LO
+VANAUTGAERDEN Johan Schoolstraat 47 3360 BIERBEEK
+WOUTERS Louis Haverstraat 13 3020 WIJGMAAL-HERENT
+
+GROUPE DE TRAVAIL : LIER
+
+ESCH Marinus Kattenhagenstraat 32 2460 LICHTAART
+LEDEGEN Ignace Kloosterstraat 3C 2200 HERENTALS
+
+GROUPE DE TRAVAIL : LUSCINIA
+
+DE MESEL Dirk Sterrestraat 281 Bus 2 9160 LOKEREN
+NEYT Gustaaf Heirweg 160 9270 LAARNE
+NEYT Prosper Hospitaalstraat 10 9080 BEERVELDE
+THIBAU Stefaan Turfputstraat 22 9290 BERLARE
+VAN BRUSSEL Didier Breestraat 14 9270 LAARNE
+VERSTRAETEN Andre Bokslaarstraat 99 9160 LOKEREN
+
+GROUPE DE TRAVAIL : MENEN
+
+COUSSEMENT Gerard Menenstraat 559 8560 WEVELGEM
+LIEVENS Michel Droncaertstraat 225 8930 LAUWE
+NUTTIN Johnny Leieweg 12 8510 MARKE
+VANTOMME Luc Menenstraat 536 8560 WEVELGEM
+
+GROUPE DE TRAVAIL : NAMUR SUD
+
+ROBERT Georges chaussee de Marche 352 5100 JAMBES
+
+GROUPE DE TRAVAIL :NOORDERKEMPEN
+
+BERCKVENS Ludo Hemelrijkstraat 13 2340 BEERSE
+CLAES K. Hoekske 10 2480 DESSEL
+LEPPENS J. Herestraat 81 2360 OUD-TURNHOUT
+MERGEAY Max Peperstraat 30 2470 RETIE
+MOSTMANS Jos Busselenstraat 3 2340 BEERSE
+SPAEPEN Gustaaf Molsebaan 75 2480 DESSEL
+VERLINDEN Willy Gildenstraat 1A 2330 MERKSPLAS
+
+GROUPE DE TRAVAIL : NOORDWESTERKEMPEN
+
+VAN MEEL Florent Hofstraat 59 2910 ESSEN
+
+GROUPE DE TRAVAIL : NOORD-LIMBURG
+
+DE CLERCK Marc Hayenhoek 16 3910 NEERPELT
+GEUENS Albert Punderhoekstraat 48 3940 HECHTEL-EKSEL
+GEUNES Pierre Holenweg 32 3910 NEERPELT
+KNOOPS Guido Brandstraat 2 3640 KINROOI
+LEHAEN Hubert Marktplein 5 Bus 2 3910 NEERPELT
+PLOEM Ludo Dorp 44 3900 OVERPELT
+QUANTEN Constant Hamonterweg 74 A 3910 NEERPELT
+RUTTEN Pierre Steenovenstraat 13 3940 HECHTEL-EKSEL
+SANDERS Jan Canadastraat 79 3680 NEEROETEREN
+THIJS Paul Holenweg 12 3910 NEERPELT
+VAN DAEL Michel Houtmolenstraat 64 3900 OVERPELT
+VAN ENDERT Karel Koperslagersweg 43 3920 LOMMEL
+VAN HERTEM Johan Gen. Dempseylaan 21 3930 HAMONT-ACHEL
+VAN SANDEN Paul Chrysantenpad 3 3930 HAMONT-ACHEL
+
+GROUPE DE TRAVAIL : PRUNELLA
+
+BUYSSE Jozef Dorpstraat 112 9968 BASSEVELDE
+COLPAERT Erik Burg.M.Goethalslaan 6 9900 EEKLO
+CORNE Jose Eikelstraat 1 Bus 3 9900 EEKLO
+DE LUST Robert Leegstraat 29 9960 ASSENEDE
+DE SMET Walter Albertpolderstraat 25b 9960 ASSENEDE
+GOMMERS Louis Walderdonk 11 9185 WACHTEBEKE
+JANSSENS Roger Doornstraat 41 9940 EVERGEM
+PROVE Walter Oude Bareelstraat 16 9041 OOSTAKKER
+SCHOLLAERT Paul Goochelaarstraat 39 9980 ST. LAUREINS
+VAN DAELE Paul Blommekens 3 9900 EEKLO
+
+GROUPE DE TRAVAIL : SITTA
+
+DEBAERE Eddy Krommestraat 50 9800 ASTENE
+DE BEULE Johan H. Donatusstraat 3 9890 DIKKELVENNE
+EECKHOUT Guy Wurmendries 111 9620 ZOTTEGEM
+ELET Marcel Kleine Lage 27 9620 ZOTTEGEM
+EMBO Tom Oudburgweg 17 9830 SINT-MARTENS-
+LATEM
+EVERAERT Evert Velzekestraat 1 9620 STRIJPEN
+(ZOTTEGEM)
+POLLET Jan Erfgoedlaan 8 9800 DEINZE
+SPANOGHE Geert Sint-Denijslaan 28 9000 GENT
+VERCRUYSSE Ward Wijzemanstraat 5 9000 GENT
+
+GROUPE DE TRAVAIL : STRIX ALUCO
+
+BISCHOP Pierre Dreef 9 3040 HULDENBERG
+STEENSELS Mathieu Abstraat 32 3090 OVERIJSE
+
+GROUPE DE TRAVAIL : TERLINDEN
+
+BEULLENS Willy Pareipoelstraat 38 2800 MECHELEN
+CALLEBAUT Eric Tisseltse Steenweg 109 2830 WILLEBROEK
+CLERMONT Andre Lijsterstraat 31 2830 WILLEBROEK
+DE BOE Jan Adegemstraat 62/201 2800 MECHELEN
+DEBRUN Norbert Parkdreef 90 3001 HEVERLEE
+DE WEERDT August Stuivenbergbaan 229 2800 MECHELEN
+MICHIELS Victor Kon. Albertstraat 68 2800 WALEM
+NIESZ Jean Wupstraat 1 2812 MUIZEN
+VANDER MEIREN Piet Electriciteitsstraat 35 2800 MECHELEN
+Ap. 1105
+VAN GOETHEM Julien Schoolstraat 71 2820 BONHEIDEN
+VAN STEENKISTE Bosstraat 1 1910 KAMPENHOUT
+Steven
+WILLEMSEN Alfons Rijksweg 93 2870 PUURS
+
+GROUPE DE TRAVAIL : TONGEREN
+
+BERDEN Bart Terwouwenstraat 118 3800 SINT-TRUIDEN
+CHRISTIAENS Robert Romeinse Kassei 186 3700 TONGEREN
+GEUTEN Julien Keunenlaan 5 3870 HEERS
+HOUBRECHTS Jean Tommenstraat 22 3730 HOESELT
+LEROI Joseph Beekstraat 65 3700 TONGEREN
+ROYEN Eddy Herenstraat 24 3730 HOESELT
+VAN MARSENILLE Andre Langstraat 98 3806 VELM
+
+GROUPE DE TRAVAIL : TROD-DOKKENE
+
+COOREMAN Wilfried Krapstraat 239 9255 BUGGENHOUT
+DE BOM Bert Pontweg 3 9310 HERDERSEM
+DE MEYER Clement Gentse Steenweg 322 1730 ASSE
+ROOSEMONT Frans Broekeweg 6 1730 ASSE
+VERMEIREN Patrick Beukestraat 142 9255 BUGGENHOUT
+
+GROUPE DE TRAVAIL ZEEBRUGGE
+
+BURGGRAEVE Jan Van Arteveldestraat 33 8020 OOSTKAMP
+CORNELIQ Antoine Werfstraat 32 8000 BRUGGE
+DE LANGHE Bernard Kanariestraat 16 8400 OOSTENDE
+DE RUWE Filip Jagerstraat 8 8200 SINT-MICHIELS
+LINGIER Paul Dorpstraat 128 8450 BREDENE
+PEETERS Mark Consciencestraat 37/2 8370 BLANKENBERGE
+SCHEPENS Philippe Serruyslaan 76-3 8400 OOSTENDE
+VANDENBULCKE Paul Bossuytlaan 78 8310 ASSEBROEK
+VANDOUSSELAERE Brieversweg 331 8310 BRUGGE 3
+Patrick
+VANNIEUWENHUYZE Bessendreef 7 8210 LOPPEM
+Roland
+
+GROUPE DE TRAVAIL : ZWIN
+
+BURGGRAEVE Guido Hoekestraat 108 8300 KNOKKE-HEIST
+CLAES Louis Bruggesteenweg 388 8000 KOOLKERKE
+HUISSEUNE Daniel Pannestraat 7 8301 KNOKKE-HEIST
+LUST Peter Steenstraat 81 8301 KNOKKE-HEIST
+TRIO Robert Ooievaarslaan 10 8300 KNOKKE
+
+Art. N3. C. AUTORISATIONS DE BAGUAGE AU NID 1995-1998.
+
+ACKERMANS Romain Dorpsstraat 23 3020 WINKSELE-HERENT
+AMPE Emmanuel Torhoutsesteenweg 57 bus 8 8200 SINT-ANDRIES
+(Brugge)
+BERGHMANS Herman Wijngaardbos 45 2431 VEERLE
+BROSENS Jaak Kerkendijk 11 2920 KALMTHOUT
+BULTEAU Vincent Av. Nieuwenhuys 27 1310 LA HULPE
+BURGGRAEVE Bart Hoekestraat 108 8300 KNOKKE-HEIST
+CELIS Stefan Stadhouderslaan 4 2180 EKEREN
+COLSON Patrick Achterstraat 31 Bus 1 3700 TONGEREN
+COOREMAN David Krapstraat 116 A 9255 BUGGENHOUT
+COUSSEMENT Roger Blekerijvesting 2 8930 MENEN
+CROEGAERT Jozef Gr. de Granvellelaan 32 2650 EDEGEM
+DE PUTTER Georges Sint Jacobsstraat 32 8000 BRUGGE
+DE SMET Gunter Ed. Blockstraat 9 9050 GENTBRUGGE
+ENGELS Roger Beekstraat 42 3070 KORTENBERG
+GEERS Patrick Frank Baurstraat 49 9000 GENT
+GILIS V. Logen 88 2440 GEEL
+GOOSSENS C. Hertoginstraat 25 2300 TURNHOUT
+GORIS Roger Gagelveldenstraat 77 2170 MERKSEM
+GOSSERIES Axel Avenue L. Wiener 10 1170 BRUXELLES
+GRIMON Marc Nieuwstraat 38 VORSELAAR
+GROOTJANS Jos Brugstraat 121 3000 LEUVEN
+LAEVEREN Paul Drie Engelenstraat 22 2260 TONGERLO-
+WESTERLO
+LUST Patrick Polderstraat 45 8301 KNOKKE-HEIST
+MATTHYSEN Michel C. Jordaenslaan 1 2180 EKEREN
+MELOEN Omer Comercaatsweg 18 9980 ST. LAUREINS
+MOERMAN Bernard Kortestraat 6 8570 ANZEGEM
+NIJSSEN Roger Wild-Broekstraat 14 3700 TONGEREN
+PAESSENS Willy M.de Coenelaan 28 1700 DILBEEK
+PEETERS Luc, Gierlesteenweg 307 2300 TURNHOUT
+QUATAERT Walter Lepelstraat 1 1910 BERG
+REMAUT Han Bergstraat 7 9921 VINDERHOUTE
+SCHEPENS J.-Ph. Cervanteslaan 10 8420 DE HAAN
+SMETS Ludo Baron E. Descampslaan 64 3018 WIJGMAAL
+SMETS Philippe Slachthuisstraat 81 3300 TIENEN
+STASSIN Pierre Dreve du Duc 55 1170 BRUXELLES
+STEVENS Laurent Berggat 2 9890 SEMMERZAKE
+VAN BREEDAM Kristof Rijnamsesteenweg 71 3150 HAACHT
+VAN GASSE Willy Melkaderlaan 91 9120 BEVEREN (Kallo)
+VAN HOVE Johan Achterlee 35 2460 LICHTAART
+VAN HUFFEL Daniel Wilgenstraat 42 2860 ST. KATELIJNE
+WAVER
+VAN KERCKHOVEN Jos Truchelven 10 2260 WESTERLO
+VANPRAET Jurgen Brugsesteenweg 100 8460 ROKSEM
+VAN WEERT Marcel Kesselsesteenweg 25 bus 3 2500 LIER
+VERLINDEN Rudy Kleirijt 62 2330 MERKSPLAS
+VERMEULEN Leon Pevernagestraat 71 8530 HARELBEKE
+VERSTRAETEN Frans Opitterkiezel 205 3960 BREE
+WUYTS Sylvain Kleistraat 7 2220 HEIST-OP-DEN-
+BERG
+
+Bruxelles, le 19 juillet 1995.
+Le Ministre-Président du Gouvernement flamand,
+L. VAN DEN BRANDE
+Le Ministre flamand de l'Environnement et de l'Emploi,
+Th. KELCHTERMANS
