@@ -1,20 +1,24 @@
 {
   "id": "1999027393",
-  "title": "1 avril 1999. - Décret relatif à la conservation et à la protection du patrimoine.",
-  "act": "NUMAC 1999027393",
+  "title": "1 AVRIL 1999. - Décret relatif à la conservation et à la protection du patrimoine.",
+  "act": "NUMAC 1999027393, dossier 1999-04-01/50",
   "made": "1999-04-01",
   "published": "1999-05-22",
-  "in_force": "1999-05-22",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 22 mai 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2004)",
-  "kind": "enactment",
-  "text_as_of": "1999-05-22",
-  "source_url": "https://etaamb.openjustice.be/fr/1999027393.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2004 (En vigueur :** 01-01-2004); entrée en vigueur du texte : 1 juillet 1999",
+  "kind": "consolidation",
+  "text_as_of": "2004-02-06",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1999/04/01/1999027393/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999027393.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-01-01"
+    "Source": "Région Wallonne",
+    "Publication": "1999-05-22",
+    "Numéro": "1999027393",
+    "page": "18224",
+    "Dossier numéro": "1999-04-01/50",
+    "Entrée en vigueur": "1 juillet 1999",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
