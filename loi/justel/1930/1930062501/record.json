@@ -1,0 +1,23 @@
+{
+  "id": "1930062501",
+  "title": "25 JUIN 1930. - Loi relative au contrôle des entreprises d'assurances sur la vie",
+  "act": "NUMAC 1930062501, dossier 1930-06-25/30",
+  "made": "1930-06-25",
+  "published": "1930-07-18",
+  "in_force": "1930-07-28",
+  "in_force_basis": "Justel: Entrée en vigueur : 28 juillet 1930",
+  "kind": "enactment",
+  "text_as_of": "1930-07-28",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1930/06/25/1930062501/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1930062501.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1930-07-18",
+    "Numéro": "1930062501",
+    "page": "3767",
+    "Dossier numéro": "1930-06-25/30",
+    "Entrée en vigueur": "28 juillet 1930",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
