@@ -1,20 +1,24 @@
 {
   "id": "2002031409",
-  "title": "18 juillet 2002. - Ordonnance modifiant l'ordonnance du 29 août 1991 organique de la planification et de l'urbanisme.",
-  "act": "NUMAC 2002031409",
+  "title": "18 JUILLET 2002. - Ordonnance modifiant l'ordonnance du 29 août 1991 organique de la planification et de l'urbanisme.",
+  "act": "NUMAC 2002031409, dossier 2002-07-18/37",
   "made": "2002-07-18",
   "published": "2002-08-07",
-  "in_force": "2002-08-07",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 7 août 2002; première version, avant le texte consolidé Justel déjà publié (en vigueur 12 janvier 2004)",
-  "kind": "enactment",
-  "text_as_of": "2002-08-07",
-  "source_url": "https://etaamb.openjustice.be/fr/2002031409.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-01-12",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 12 janvier 2004 (En vigueur :** 12-01-2004); entrée en vigueur du texte : 7 août 2002",
+  "kind": "consolidation",
+  "text_as_of": "2004-05-26",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2002/07/18/2002031409/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2002031409.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-01-12"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2002-08-07",
+    "Numéro": "2002031409",
+    "page": "34350",
+    "Dossier numéro": "2002-07-18/37",
+    "Entrée en vigueur": "7 août 2002",
+    "Statut": "repealed"
   },
   "history": "current-only"
 }
