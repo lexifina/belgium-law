@@ -1,20 +1,24 @@
 {
   "id": "2001029282",
-  "title": "12 juillet 2001. - Décret autorisant la création des centres techniques de la Communauté française de Strée et de Gembloux.",
-  "act": "NUMAC 2001029282",
+  "title": "12 JUILLET 2001. - Décret autorisant la création des centres techniques de la Communauté française de Strée et de Gembloux.",
+  "act": "NUMAC 2001029282, dossier 2001-07-12/39",
   "made": "2001-07-12",
   "published": "2001-07-21",
-  "in_force": "2001-07-21",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 21 juillet 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2004)",
-  "kind": "enactment",
-  "text_as_of": "2001-07-21",
-  "source_url": "https://etaamb.openjustice.be/fr/2001029282.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2004 (En vigueur :** 01-09-2004); entrée en vigueur du texte : 1 janvier 2001",
+  "kind": "consolidation",
+  "text_as_of": "2004-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2001/07/12/2001029282/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001029282.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-09-01"
+    "Source": "Communauté française",
+    "Publication": "2001-07-21",
+    "Numéro": "2001029282",
+    "page": "24816",
+    "Dossier numéro": "2001-07-12/39",
+    "Entrée en vigueur": "1 janvier 2001",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
