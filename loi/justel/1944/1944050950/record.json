@@ -1,0 +1,23 @@
+{
+  "id": "1944050950",
+  "title": "9 MAI 1944. - ARRETE-LOI relatif au régime de l'état de siège pour la durée du temps de guerre actuel",
+  "act": "NUMAC 1944050950, dossier 1944-05-09/30",
+  "made": "1944-05-09",
+  "published": "1944-09-02",
+  "in_force": "1944-09-02",
+  "in_force_basis": "Justel: Entrée en vigueur : 2 septembre 1944",
+  "kind": "enactment",
+  "text_as_of": "1944-09-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1944/05/09/1944050950/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1944050950.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1944-09-02",
+    "Numéro": "1944050950",
+    "page": "888888",
+    "Dossier numéro": "1944-05-09/30",
+    "Entrée en vigueur": "2 septembre 1944",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
