@@ -1,0 +1,23 @@
+{
+  "id": "1919031650",
+  "title": "16 MARS 1919. - Loi instituant la Société nationale de Crédit à l'Industrie",
+  "act": "NUMAC 1919031650, dossier 1919-03-16/30",
+  "made": "1919-03-16",
+  "published": "1919-03-20",
+  "in_force": "1919-03-30",
+  "in_force_basis": "Justel: Entrée en vigueur : 30 mars 1919",
+  "kind": "enactment",
+  "text_as_of": "1919-03-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1919/03/16/1919031650/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1919031650.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1919-03-20",
+    "Numéro": "1919031650",
+    "page": "1067",
+    "Dossier numéro": "1919-03-16/30",
+    "Entrée en vigueur": "30 mars 1919",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
