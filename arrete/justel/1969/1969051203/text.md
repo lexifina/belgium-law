@@ -1,0 +1,9 @@
+# 12 MAI 1969. _ Arrêté royal fixant le montant des jetons de présence et des indemnités accordés au président et aux membres du conseil national consultatif auprès du fonds de soins médico-socio-pédagogiques pour handicapés.
+
+Article 1. Le montant des jetons de présence et des indemnités, accordés au président et aux membres du conseil national consultatif auprès du fonds de soins médico-socio-pédagogiques pour handicapés, est fixé conformément aux règles de l'arrêté du Régent du 15 juillet 1946 fixant le montant des jetons de présence et les frais alloués aux membres des commissions permanentes ressortissant au département de la Santé publique et de la Famille, modifié par l'arrêté royal du 5 janvier 1960.
+
+Art. 2. Les dispositions de l'article précédent sont d'application à partir de la date de la première séance du conseil susvisé.
+
+Art. 2bis. <AR 20-7-1977> A partir du 1er janvier 1977, par dérogation aux dispositions de l'arrêté du Régent du 15 juillet 1946 modifié par l'arrêté royal du 5 janvier 1960, le montant des jetons de présence est porté à 500 francs pour le président et à 400 francs pour les membres et les experts.
+
+Art. 3. Notre Ministre de la Santé publique est chargé de l'exécution du présent arrêté.
