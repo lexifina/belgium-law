@@ -1,20 +1,24 @@
 {
   "id": "2000003718",
-  "title": "22 décembre 2000. - Loi contenant le budget des voies et moyens de l'année budgétaire 2001.",
-  "act": "NUMAC 2000003718",
+  "title": "22 DECEMBRE 2000. - Loi contenant le budget des voies et moyens de l'année budgétaire 2001.",
+  "act": "NUMAC 2000003718, dossier 2000-12-22/30",
   "made": "2000-12-22",
   "published": "2000-12-29",
-  "in_force": "2000-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2000; première version, avant le texte consolidé Justel déjà publié (en vigueur 15 septembre 2001)",
-  "kind": "enactment",
-  "text_as_of": "2000-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2000003718.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2001-09-15",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 15 septembre 2001 (En vigueur :** 15-09-2001); entrée en vigueur du texte : 1 janvier 2001",
+  "kind": "consolidation",
+  "text_as_of": "2001-09-15",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2000/12/22/2000003718/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2000003718.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere des finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2001-09-15"
+    "Source": "Finances",
+    "Publication": "2000-12-29",
+    "Numéro": "2000003718",
+    "page": "43142",
+    "Dossier numéro": "2000-12-22/30",
+    "Entrée en vigueur": "1 janvier 2001",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
