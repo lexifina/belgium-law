@@ -1,0 +1,21 @@
+# 21 DECEMBRE 1994. - ARRETE ROYAL fixant les délais de préavis dans les entreprises fabriquant des cigarettes et ressortissant à la Commission paritaire de l'industrie du tabac
+
+Article 1. Le présent arrêté s'applique aux employeurs et aux ouvriers des entreprises fabriquant des cigarettes et ressortissant à la Commission paritaire de l'industrie du tabac.
+
+Art. 2. Par dérogation aux dispositions de l'article 59 de la loi du 3 juillet 1978 relative aux contrats de travail, le délai de préavis, dans le cas d'un contrat de travail conclu pour une durée indéterminée, est fixé à :
+1° vingt-huit jours lorsque le congé est donné par l'employeur, quand il s'agit d'ouvriers ayant moins de trois ans d'ancienneté dans l'entreprise;
+2° cinquante-six jours lorsque le congé est donné par l'employeur, quand il s'agit d'ouvriers ayant entre trois et moins de dix ans d'ancienneté dans l'entreprise;
+3° quatre-vingt-quatre jours lorsque le congé est donné par l'employeur, quand il s'agit d'ouvriers ayant entre dix et moins de quinze ans d'ancienneté dans l'entreprise;
+4° nonante-huit jours lorsque le congé est donné par l'employeur, quand il s'agit d'ouvriers ayant entre quinze et moins de vingt ans d'ancienneté dans l'entreprise;
+5° cent vingt-six jours lorsque le congé est donné par l'employeur, quand il s'agit d'ouvriers ayant vingt ans ou plus d'ancienneté dans l'entreprise.
+
+Art. 3. Les préavis notifiés avant l'entrée en vigueur du présent arrêté continuent à sortir leurs effets.
+
+Art. 4. Le présent arrêté entre en vigueur le 1er janvier 1995 et cessera d'être en vigueur le 1er janvier 1997.
+
+Art. 5. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 21 décembre 1994,
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
