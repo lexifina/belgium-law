@@ -1,0 +1,5 @@
+# 28 août 1997. - Arrêté du Gouvernement de la Communauté germanophone portant réglementation des indemnités pour frais de parcours et de séjour octroyées aux membres de la Commission consultative des bibliothèques publiques (TRADUCTION)
+
+MINISTERE DE LA COMMUNAUTE GERMANOPHONE
+
+Classements Par arrêtés du Gouvernement de la Communauté germanophone du 6 juillet 1998 ont été classés comme sites : - Les « Zyklopensteine » ainsi que leurs alentours à Lichtenbusch, commune de Raeren, division 2, section A, n° 4p partiellement; - Le « Römerwall » près de Holzheim, commune de Bullange, division 8, section N, n 44e, 47a, 44c, 44d, 47b, 9c, 8b et 8a; - le tumulus appelé « Hochtumsknopf » ainsi que les alentours près de Grüfflingen, commune de Burg-Reuland, division 2, section S, n 658, 681, 680, 679, 662, 660; - la vallée du « Favrunbach » à Kettenis, commune d'Eupen, division 3, section H, n 228f, 228g, 230a, 216a, 215a, 238a partiellement, 237, 218a partiellement, 219a partiellement, 141c partiellement; - le lieu-dit « Mausheck-Kolberg » à Nidrum, commune de Butgenbach, division 5, section D, n 289a, 288a, 287c, 286b et 293.
