@@ -1,0 +1,29 @@
+# 13 MAI 2003. - Loi portant assentiment à l'Accord de Stabilisation et d'Association entre les Communautés européennes et leurs Etats membres, d'une part, et l'Ancienne République yougoslave de Macédoine, d'autre part, aux Annexes Ire, II, III, IVa, IVb, IVc, Va, Vb, VI et VII, aux Protocoles 1er, 2, 3 et 4, et à l'Acte final, faits à Luxembourg le 9 avril 2001
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. L'Accord de Stabilisation et d'Association entre les Communautés européennes et leurs Etats membres, d'une part, et l'Ancienne-République yougoslave de Macédoine, d'autre part, les Annexes Ire, II, III, IVa, IVb, IVc, Va, Vb, VI et VII, les Protocoles 1er, 2, 3 et 4, et l'Acte final, faits à Luxembourg le 9 avril 2001, sortiront leur plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau au de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 13 mai 2003.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+L. MICHEL
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+M. VERWILGHEN
+
+### ANNEXE.
+
+Article N. ACCORD DE STABILISATION ET D'ASSOCIATION ENTRE LES COMMUNAUTES EUROPEENNES ET LEURS ETATS MEMBRES, D'UNE PART, ET L'ANCIENNE REPUBLIQUE YOUGOSLAVE DE MACEDOINE, D'AUTRE PART.
+
+(Pour l'Accord, voir CN : %%2001-04-09/31%%).
