@@ -1,0 +1,12 @@
+# 24 FEVRIER 1982. - Arrêté royal réglementant, dans la Région bruxelloise, la mise d'intérimaires à la disposition d'utilisateurs par l'Office national de l'emploi.
+
+Article 1. En vue de promouvoir et d'organiser le recrutement et le placement des travailleurs, l'Office national de l'emploi peut, dans la Région bruxelloise, mettre des intérimaires qu'il a engagés, en qualité d'employeur, à la disposition d'utilisateurs en vue de l'exécution d'un travail temporaire autorisé par ou en vertu de la convention collective de travail n° 36 portant des mesures conservatoires en ce qui concerne le travail temporaire, le travail intérimaire et la mise de travailleurs à la disposition d'utilisateurs, conclue au sein du Conseil national du travail, le 27 novembre 1981.
+
+Art. 2. L'Office national de l'emploi est soumis à toutes les dispositions légales, réglementaires et conventionnelles applicables aux entreprises de travail intérimaires.
+Toutefois, il ne doit pas être en possession d'une agréation.
+
+Art. 3. Les modalités d'application des articles 1er et 2 du présent arrêté sont fixées par le Ministre ou le Secrétaire d'Etat ayant compétence régionale en matière d'emploi.
+
+Art. 4. Le présent arrêté entre en vigueur le 1er décembre 1981.
+
+Art. 5. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
