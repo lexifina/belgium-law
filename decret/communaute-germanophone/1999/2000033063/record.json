@@ -1,20 +1,24 @@
 {
   "id": "2000033063",
-  "title": "20 décembre 1999. - Décret contenant le budget général des dépenses de la Communauté germanophone pour l'année budgétaire 2000. (Traduction).",
-  "act": "NUMAC 2000033063",
+  "title": "20 DECEMBRE 1999. - Décret contenant le budget général des dépenses de la Communauté germanophone pour l'année budgétaire 2000. (Traduction).",
+  "act": "NUMAC 2000033063, dossier 1999-12-20/57",
   "made": "1999-12-20",
   "published": "2000-11-30",
-  "in_force": "2000-11-30",
-  "in_force_basis": "publication tardive au Moniteur belge le 30 novembre 2000 (acte du 20 décembre 1999); texte tel que publié au Moniteur belge le 30 novembre 2000; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2001)",
-  "kind": "enactment",
-  "text_as_of": "2000-11-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2000033063.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2001-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2001 (En vigueur :** 01-01-2001); entrée en vigueur du texte : 1 janvier 2000",
+  "kind": "consolidation",
+  "text_as_of": "2001-09-26",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1999/12/20/2000033063/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2000033063.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute germanophone",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2001-01-01"
+    "Source": "Communauté germanophone",
+    "Publication": "2000-11-30",
+    "Numéro": "2000033063",
+    "page": "40101",
+    "Dossier numéro": "1999-12-20/57",
+    "Entrée en vigueur": "1 janvier 2000",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
