@@ -1,0 +1,5 @@
+# 18 DECEMBRE 1986. _ Arrêté royal relatif à l'entrée en vigueur de la loi du 28 mars 1984 sur les brevets d'invention.
+
+Article 1. La loi du 28 mars 1984 sur les brevets d'invention entre en vigueur le 1er janvier 1987, à l'exception des articles 1, 59, 64, 65, 66, 1), 69, 70 et 76, 4° entrés en vigueur le 19 mars 1985.
+
+Art. 2. Notre Ministre des Affaires économiques, Notre Ministre de la Justice et Notre Ministre du Budget sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
