@@ -1,0 +1,9 @@
+# 9 JUIN 1987. - Arrêté ministériel portant exécution de l'arrêté royal du 18 juin 1985 portant exécution de l'article 1er, §2, de l'arrêté royal n° 123 du 30 décembre 1982 relatif à l'engagement de chômeurs affectés à certains projets d'expansion économique au bénéfice de petites et moyennes entreprises.
+
+Article 1. Pour bénéficier de l'assimilation visée à l'article 1er, de l'arrêté royal du 18 juin 1985 portant exécution de l'article 1er, §2, de l'arrêté royal n° 123 du 30 décembre 1982 relatif à l'engagement de chômeurs affectés à certains projets d'expansion économique au bénéfice de petites et moyennes entreprises, l'entreprise demanderesse doit fournir, pour chaque travailleur indépendant concerné, les attestations suivantes :1° une attestation d'affiliation délivrée par la Caisse d'Assurances sociales pour travailleurs indépendants à laquelle l'indépendant est affilié;2° une attestation d'occupation à titre principal en tant qu'indépendant délivrée par la personne qui est chargée de la gestion journalière de l'entreprise.
+
+Art. 2. Les attestations visées à l'article 1er, sont établies conformément aux annexes I et II du présent arrêté. Elles sont jointes, en trois exemplaires, au document d'introduction visé à l'article 1er, 4°, de l'arrêté royal du 20 juin 1983 portant exécution de l'arrêté royal n° 123 du 30 décembre 1982 précité.
+
+Art. N1. ANNEXE I. Attestation d'affiliation. <Non reprise; voir M.B. 27-06-1987, p. 10021>.
+
+Art. N2. ANNEXE II. Attestation d'occupation à titre principal en tant qu'indépendant. <Non reprise, voir M.B. 27-06-1987, p. 10021>.
