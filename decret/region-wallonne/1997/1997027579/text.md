@@ -1,0 +1,35 @@
+# 23 OCTOBRE 1997. - Décret portant assentiment à la Convention sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux, signée à Helsinki, le 17 mars 1992
+
+Article 1. Article1. Article unique. La Convention sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux, faite à Helsinki le 17 mars 1992, sortira son plein et entier effet en ce qui concerne la Région wallonne.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 23 octobre 1997.
+
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des PME, du Tourisme et du Patrimoine,
+
+R. COLLIGNON
+
+Le Ministre de l'Aménagement du territoire, de l'Equipement et des Transports,
+
+M. LEBRUN
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+B. ANSELME
+
+Le Ministre du Budget et des Finances, de l'Emploi et de la Formation,
+
+J.-Cl. VAN CAUWENBERGHE
+
+Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture,
+
+G. LUTGEN
+
+Le Ministre de l'Action sociale, du Logement et de la Santé,
+
+W. TAMINIAUX
+
+Le Ministre de la Recherche, du Développement technologique, du Sport et des Relations internationales,
+
+W. ANCION
