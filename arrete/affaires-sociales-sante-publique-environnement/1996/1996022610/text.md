@@ -1,0 +1,14 @@
+# 8 OCTOBRE 1996. - Arrêté royal modifiant l'arrêté royal du 6 décembre 1994 déterminant les règles suivant lesquelles certaines données statistiques doivent être communiquées au Ministre qui a la Santé publique dans ses attributions.
+
+Article 1. A l'article 1er de l'arrêté royal du 6 décembre 1994 déterminant les règles suivant lesquelles certaines données statistiques doivent être communiquées au Ministre qui a la Santé publique dans ses attributions, on ajoute "à l'exception des séjours dans un service neuropsychiatrique d'observation et de traitement (index A), dans un service neuropsychiatrique de traitement (index T) et dans un service de neuropsychiatrie infantile (index K)".
+
+Art. 2. Le présent arrêté produit ses effets le 1er juillet 1996.
+
+Art. 3. Notre Ministre des Affaires sociales et Notre Ministre de la Santé publique et des Pensions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 8 octobre 1996.
+ALBERT
+Par le Roi :
+La Ministre des Affaires sociales,
+Mme M. DE GALAN
+Le Ministre de la Santé publique et des Pensions,
+M. COLLA
