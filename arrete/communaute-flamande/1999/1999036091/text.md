@@ -1,0 +1,43 @@
+# 8 juin 1999. - Arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales (TRADUCTION).
+
+8 JUIN 1999. - Arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales
+
+Le Gouvernement flamand, Vu la loi spéciale du 8 août 1980 de réformes institutionnelles, notamment l'article 6, § 1er, IX, 2°, modifié par la loi du 8 août 1988 et par la loi spéciale du 16 janvier 1989;
+
+Vu l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales;
+
+Vu l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales, tel que modifié à ce jour;
+
+Vu l'accord du Ministre flamand qui a le budget dans ses attributions, donné le 7 juin 1999;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, modifié par les lois des 4 juillet 1989 et 4 août 1996;
+
+Vu l'urgence;
+
+Considérant qu'il y a lieu de faire concorder de façon optimale et sans délai la réglementation avec l'arrêté du Gouvernement flamand du 17 juin 1997 portant harmonisation des régimes divers de projets d'expérience du travail;
+
+Sur la proposition du Ministre flamand de l'Environnement et de l'Emploi;
+
+Après en avoir délibéré, Arrête :
+
+Article 1er.Dans l'article 1er de l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales, les 17°, 18° et 19° sont remplacés par ce qui suit : « 17° chômeurs de très longue durée : les chômeurs qui, le jour précédant leur entrée en service, sont chômeurs complets indemnisés depuis 24 mois sans interruption;18° demandeurs d'emploi de très longue durée : les demandeurs d'emploi non occupés qui, le jour précédant leur entrée en service : - sont inscrits pendant au moins 24 mois comme demandeur d'emploi au Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding (Office flamand de l'Emploi et de la Formation professionnelle); - pendant cette période, n'étaient pas chômeurs complets indemnisés; - pendant cette période, n'ont pas travaillé comme salarié, ni exercé une profession indépendante; 19° bénéficiaire de l'aide sociale financière: la personne inscrite au registre de la population, qui en raison de sa nationalité ne peut prétendre au minimum de moyens d'existence;»
+
+Art. 2. Dans l'article 7 du même arrêté, le § 3 est remplacé par ce qui suit : « § 3. Pour la mise au travail de personnes appartenant à des groupes à risque dans des projets d'expérience de travail, le montant supérieur de la prime, par mise au travail individuelle, est fixé pour une période ne dépassant pas 12 mois. Seulement lorsque le comité subrégional de l'emploi compétent l'autorise, cette mise au travail avec maintien du montant supérieur de la prime peut être prolongée pour une durée indéterminée. »
+
+Art. 3. Dans l'article 7bis du même arrêté, le § 1er est remplacé par ce qui suit : « § 1er. En application de l'article 94 de la loi et dans les limites d'un crédit budgétaire qui y est destiné, le ministre peut fixer, pour le recrutement de demandeurs d'emploi de très longue durée, de bénéficiaires du minimex qui bénéficient du minimex pendant moins d'un an, et de bénéficiaires de l'aide sociale financière depuis moins d'un an, le montant annuel de la prime à 283 000 francs pour un emploi dont 1'horaire correspond au moins au mi-temps, et à 453 000 francs au maximum pour un emploi qui correspond au moins aux quatre cinquièmes de l'horaire à plein temps et à 566 000 francs pour un emploi à plein temps sur la base d'un seul contrat de travail. »
+
+Art. 4. Dans l'article 7bis du même arrêté, le § 3 est remplacé par ce qui suit : « § 3. Le Ministre octroie aux administrations locales, pour chaque contractuel subventionné, une prime d'encadrement correspondant à 15 % de 283 000 francs au maximum sur une base annuelle lorsque l'horaire correspond au moins au mi-temps, et à 15 % de 453 000 francs au maximum sur une base annuelle pour un emploi qui correspond au moins aux quatre cinquièmes de l'horaire à plein temps et à 15 % de 566 000 francs sur une base annuelle pour un emploi à plein temps sur la base d'un seul contrat de travail. Elle ne sera acquise que dans la mesure où le plan d'accompagnement aura été réalisé.
+
+Seules sont acceptées les dépenses d'encadrement en fonction de la formation et de l'accompagnement des contractuels subventionnés justifiées et représentant un surcoût dans le chef de l'employeur.
+
+Sous peine de recouvrement, l'employeur communique chaque année calendrier les justificatifs des dépenses d'encadrement à l'Administration avant le 31 janvier de l'année civile suivante, s'il s'agit d'un contrat à durée indéterminée, et avant le dernier jour du mois suivant la cessation(fin) du projet s'il s'agit d'un contrat à durée déterminée. »
+
+Art. 5. Dans l'article 7bis du même arrêté, le § 4 est remplacé par ce qui suit : « § 4. Le Ministre peut autoriser une prime d'un montant inférieur à 283 000 francs, 453 000 francs ou 566 000 francs lorsque l'employeur peut acquérir des revenus par la mise au travail de contractuels subventionnés. »
+
+Art. 6. § 1er. Le présent arrêté entre en vigueur le 1er juillet 1999, à l'exception de l'article 7bis, § 3 de l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales, qui entre en vigueur le 1er janvier 2000. § 2. Toutefois, l'article 7bis, § 1er, deuxième alinéa de l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales reste applicable sans modification à un engagement dans les liens d'un contrat de travail prenant cours avant le 1er juillet 1999, et aux contrats de remplacement en cas du remplacement temporaire d'un titulaire engagé dans les liens d'un contrat de travail prenant cours avant le 1er juillet 1999 et tant qu'il n'est pas mis fin à ces contrats de travail. § 3. Le montant pour un emploi à temps plein, tel que visé à l'article 7bis, § 1er de l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales n'est pas applicable à un engagement dans les liens d'un contrat de travail prenant cours avant le 1er juillet 1999, ni aux contrats de remplacement en cas du remplacement temporaire d'un titulaire engagé dans les liens d'un contrat de travail prenant cours avant le 1er juillet 1999 et tant qu'il n'est pas mis fin à ces contrats de travail. § 4. Toutefois, l'article 7bis, § 3 de l'arrêté du Gouvernement flamand du 27 octobre 1993 portant exécution de l'arrêté royal n° 474 du 28 octobre 1986 portant création d'un régime de contractuels subventionnés auprès de certaines administrations locales reste applicable sans modification à un engagement dans les liens d'un contrat de travail prenant cours avant le 1er juillet 1999, et aux contrats de remplacement en cas du remplacement temporaire d'un titulaire engagé dans les liens d'un contrat de travail prenant cours avant le 1er juillet 1999 et tant qu'il n'est pas mis fin à ces contrats de travail.
+
+Art. 7. Le Ministre flamand de l'Environnement et de l'Emploi est chargé de l'exécution du présent arrêté.
+
+Bruxelles, le 8 juin 1999.
+
+Le Ministre-Président du Gouvernement flamand, L. VAN DEN BRANDE Le Ministre flamand de l'Environnement et de l'Emploi, Th. KELCHTERMANS
