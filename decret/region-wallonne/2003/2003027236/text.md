@@ -1,0 +1,45 @@
+# 10 AVRIL 2003. - Décret portant assentiment, en ce qui concerne les matières transférées par la Communauté française, à l'Accord de partenariat et de coopération établissant un partenariat entre les Communautés européennes et leurs Etats membres, d'une part, et le Turkménistan, d'autre part, et à l'Acte final, fait à Bruxelles le 25 mai 1998
+
+Article 1. Le présent décret règle, en vertu de l'article 138 de la Constitution, une matière visée aux articles 127 et 128 de celle-ci.
+
+Article 2. L'Accord de partenariat et de coopération établissant un partenariat entre les Communauté européennes et leurs Etats membres, d'une part, et le Turkménistan, d'autre part, et l'Acte final, fait à Bruxelles le 25 mai 1998, sortiront leur plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 10 avril 2003.
+
+Le Ministre-Président
+
+J.-Cl. VAN CAUWENBERGHE
+
+Le Ministre de l'Economie, des P.M.E, de la Recherche et des Technologies nouvelles,
+
+S. KUBLA
+
+Le Ministre des Transports, de la Mobilité et de l'Energie,
+
+J. DARAS
+
+Le Ministre du Budget, du Logement, de l'Equipement et des Travaux publics,
+
+M. DAERDEN
+
+Le Ministre de l'Aménagement du Territoire, de l'Urbanisme et de l'Environnement,
+
+M. FORET
+
+Le Ministre de l'Agriculture et de la Ruralité,
+
+J. HAPPART
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+Ch. MICHEL
+
+Le Ministre des Affaires sociales et de la Santé,
+
+Th. DETIENNE
+
+La Ministre de l'Emploi et de la Formation,
+
+Mme M. ARENA.
