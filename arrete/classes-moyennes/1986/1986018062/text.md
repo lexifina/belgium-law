@@ -1,0 +1,9 @@
+# 25 JUIN 1986. - Arrêté royal portant exécution de l'article 5, alinéa 2, des arrêtés royaux nos 38 du 30 mars 1982, 160 du 30 décembre 1982, 218 du 7 novembre 1983 et 290 du 31 mars 1984.
+
+Article 1. Afin de neutraliser, pour l'exercice 1986, l'incidence de l'arrêté royal du 20 août 1983 modifiant l'arrêté royal du 19 décembre 1967 portant règlement général en exécution de l'arrêté royal n° 38 du 27 juillet 1967 organisant le statut social des travailleurs indépendants, un montant de 211 millions, provenant des cotisations percues en exécution des arrêtés royaux nos 38 du 30 mars 1982, 160 du 30 décembre 1982, 218 du 7 novembre 1983 et 290 du 31 mars 1984, fixant une cotisation spéciale à charge des isolés et des familles sans enfant, est attribué aux différents régimes qui forment le statut sociale des travailleurs indépendants.
+Il est réparti de la façon suivante :
+_ régime des pensions : 114 millions;
+_ régime des prestations familiales : 45 millions;
+_ régime de l'assurance obligatoire contre la maladie et l'invalidité : 52 millions, dont 46 millions pour le secteur des soins de santé et 6 millions pour le secteur des indemnités.
+
+Art. 2. Notre Ministre des Classes moyennes et Notre Secrétaire d'Etat aux Classes moyennes sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
