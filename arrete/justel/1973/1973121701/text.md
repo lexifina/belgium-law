@@ -1,0 +1,11 @@
+# 17 DECEMBRE 1973. - Arrêté ministériel relatif à l'enregistrement obligatoire des utilisateurs de gaz de pétrole liquéfié dénommé propane.
+
+Article 1. Toute entreprise qui utilise du gaz de pétrole liquéfié dénommé propane est tenue de se faire enregistrer auprès du Ministère des Affaires économiques et de l'Energie. Est considérée comme entreprise au sens du présent arrêté, toute personne de droit privé qui emploie des travailleurs autrement qu'en exécution d'un contrat de louage de services domestiques.
+L'enregistrement est subordonné à l'envoi audit Ministère d'un formulaire conforme au modèle figurant à l'annexe I (1), dûment complété et signé.
+
+Art. 2. Ce formulaire est envoyé d'office aux entreprises qui utilisent le gaz précité.
+Celles des personnes visées par le présent arrêté, qui n'ont pas reçu le formulaire dans un délai de cinq jours après l'entrée en vigueur du présent arrêté, doivent en faire la demande auprès du Ministère des Affaires économiques et de l'Energie - Service des Approvisionnements - square de Meeûs 23, 1040 Bruxelles.
+Le formulaire, dûment complété et signé, doit être renvoyé audit Ministère dans les vingt jours de l'entrée en vigueur du présent arrêté.
+Le code d'enregistrement attribué à la personne concernée lui est notifié dans les dix jours de la réception du formulaire complété et signé.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
