@@ -1,0 +1,12 @@
+# 2 DECEMBRE 1994. - Arrêté ministériel relatif à l'intervention dans le traitement des membres de la police communale qui prennent part à des formations professionnelles légalement obligatoires, considérées comme périodes d'activité de service.
+
+Article 1. Une intervention est octroyée aux communes ayant régulièrement introduit leur demande, par membre de la police communale ayant pris part, entre le 1er septembre 1993 et le 31 août 1994, à un cycle de formation professionnelle légalement obligatoire et considéré comme période d'activité de service.
+Les montants forfaitaires de cette intervention sont fixés comme suit :
+1° 156 227 FB pour le cycle de formation de base;
+2° 62 458 FB pour le cycle de formation pour l'obtention du certificat d'inspecteur de police;
+3° 66 011 FB pour le cycle de formation pour l'obtention du brevet d'officier de police judiciaire auxiliaire du procureur du Roi;
+4° 52 808 FB pour la première ou la deuxième année du cours de formation pour l'obtention du brevet de la police communale.
+
+Art. 2. Ces montants seront imputés au budget administratif du Ministère de l'Intérieur et de la Fonction publique pour l'année budgétaire 1994, division organique 56, programme d'activité 10, allocation de base 11.08.
+Bruxelles, le 2 décembre 1994.
+J. VANDE LANOTTE
