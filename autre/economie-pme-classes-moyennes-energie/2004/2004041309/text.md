@@ -1,0 +1,5 @@
+# 20 septembre 2004. - Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis
+
+SERVICE PUBLIC FEDERAL ECONOMIE, P.M.E., CLASSES MOYENNES ET ENERGIE
+
+Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis La liste des indices de référence du mois de septembre 2004 est composée comme suit : Indice A (certificats de trésorerie 12 mois) : 2,211 Indice B (obligations linéaires 2 ans) : 2,556 Indice C (obligations linéaires 3 ans) : 2,880 Indice D (obligations linéaires 4 ans) : 3,171 Indice E (obligations linéaires 5 ans) : 3,414 Indice F (obligations linéaires 6 ans) : 3,610 Indice G (obligations linéaires 7 ans) : 3,773 Indice H (obligations linéaires 8 ans) : 3,919 Indice I (obligations linéaires 9 ans) : 4,049 Indice J (obligations linéaires 10 ans) : 4,155 Les indices périodiques correspondants sont communiqués ci-après : Pour la consultation du tableau, voir image
