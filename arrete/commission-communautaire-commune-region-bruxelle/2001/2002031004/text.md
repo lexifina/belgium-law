@@ -1,0 +1,25 @@
+# 21 décembre 2001. - Arrêté ministériel déterminant les frais de fonctionnement des centres et services de l'Aide aux personnes.
+
+COMMISSION COMMUNAUTAIRE COMMUNE DE LA REGION DE BRUXELLES-CAPITALE
+
+21 DECEMBRE 2001. - Arrêté ministériel déterminant les frais de fonctionnement des centres et services de l'Aide aux personnes
+
+Les Membres du Collège réuni compétents pour la politique de l'Aide aux personnes, Vu l'arrêté du Collège réuni du 6 décembre 2001 fixant les règles de subventionnement de centres et services de l'Aide aux personnes, notamment l'article 5;
+
+Vu l'Accord avec le non-marchand 2000-2005, conclu le 23 juin 2000 avec les partenaires sociaux et approuvé par le Gouvernement de la Région de Bruxelles-Capitale, le Collège réuni de la Commission communautaire commune, le Collège de la Commission communautaire française et le Collège de la Commission communautaire flamande;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, modifié par la loi du 4 août 1996Documents pertinents retrouvés type loi prom. 04/08/1996 pub. 24/07/1997 numac 1996015142 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de la Convention entre le Royaume de Belgique et la République Arabe d'Egypte tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée au Caire le 3 janvier 1991 type loi prom. 04/08/1996 pub. 30/06/1998 numac 1998015016 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992 type loi prom. 04/08/1996 pub. 21/10/1999 numac 1999015088 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Protocole entre le gouvernement du Royaume de Belgique et le gouvernement de la République française relatif aux allocations de naissance, signé à Bruxelles, le 26 avril 1993 type loi prom. 04/08/1996 pub. 08/06/2005 numac 2005015073 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à la Convention entre le Royaume de Belgique et la République gabonaise tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 14 janvier 1993 type loi prom. 04/08/1996 pub. 19/05/1999 numac 1999015018 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992. - Addendum fermer;
+
+Vu l'urgence;
+
+Considérant que les différentes mesures prises en vue d'améliorer les conditions de travail des travailleurs du secteur non-marchand ainsi que la qualité des services offerts à la population produisent leurs effets à la date du 1er janvier 2001, qu'en conséquence, il y a lieu d'en informer sans délai les services concernés, Arrêtent :
+
+Article 1er.Les frais de fonctionnement des centres et services de l'Aide aux personnes sont déterminés comme suit : 1. pour les centres et services pour personnes handicapées, un forfait est attribué, par place agréée, comme défini ci-après : Home : 194.554 BEF (4.822,87 EUR) Home nursing : 260.100 BEF (6.447,72 EUR) Centre de jour : 93.636 BEF (2.321,18 EUR) Centre de jour nursing : 104.040 BEF (2.579,09 EUR) Service AVJ : 100.000 BEF (2.478,94 EUR); 2. pour les maisons d'accueil : un forfait de 50.000 BEF (1.239,47 EUR) est attribué, par place agréée; 3. pour les centres d'aide aux justiciables : un forfait de 200.000 BEF (4.957,88 EUR) est attribué, par équivalent temps plein, à l'exception du centre Accueil protestant et du Service social des étrangers, qui en reçoivent la moitié; 4. a) pour les centres d'action sociale qui ne dépendent pas d'une mutualité : un forfait de 233.451 BEF (5.787,10 EUR) est attribué, par équivalent temps plein, pour les trois premiers assistants sociaux et de 167.750 BEF (4.158,42 EUR) pour les autres assistants sociaux; b) pour les centres d'action sociale qui dépendent d'une mutualité : un forfait de 131.401 BEF (3.257,35 EUR) est attribué, par équivalent temps plein, pour les trois premiers assistants sociaux et de 65.700 BEF (1.628,67 EUR) pour les autres assistants sociaux.
+
+Art. 2. Le présent arrêté produit ses effets le 1er janvier 2001.
+
+Art. 3. Le Fonctionnaire dirigeant des services du Collège réuni est chargé de l'exécution du présent arrêté.
+
+Bruxelles, 21 décembre 2001.
+
+Les Membres du Collège réuni, compétents pour la politique de l'Aide aux personnes, E. TOMAS
