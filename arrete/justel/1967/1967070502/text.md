@@ -1,0 +1,79 @@
+# 5 JUILLET 1967. - Arrêté royal portant règlement général relatif à l'agrément et au contrôle des entreprises pratiquant l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs.
+
+Article 1. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+### Section Ier. _ Conditions d'accès.
+
+Art. 2. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 3. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 4. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 5. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 6. (Abrogé) <AR 1992-02-03/37, art. 15, 1°, 002; En vigueur : 03-03-1992>
+
+Art. 7. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 8. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 9. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 10. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 11. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 12. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 13. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 14. a (abrogé) <AR 16-12-1981, art. 24, 5°>
+b (abrogé) <AR 16-12-1981, art. 24, 5°>
+c (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 15. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+### Section II. _ (abrogé) .
+
+### Section III. _ Contrats d'assurance.
+
+Art. 23. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 24. (Abrogé) <AR 1992-02-03/37, art. 15, 1°, 002; En vigueur : 03-03-1992>
+
+### Section IV. _ Contrôle.
+
+Art. 25. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 26. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 27. (Abrogé) <AR 1992-02-03/37, art. 15, 1°, 002; En vigueur : 03-03-1992>
+
+Art. 28. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+### Section V. _ Plan de redressement, retrait d'agrément, cessation des opérations.
+
+Art. 29. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 30. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 31. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 32. (Abrogé) <AR 1992-02-03/37, art. 15, 1°, 002; En vigueur : 03-03-1992>
+
+Art. 33. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+### Section VI. _ Dispositions finales.
+
+Art. 34. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 35. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 36. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 37. (abrogé) <AR 12-03-1976, art. 25, 4°>
+
+Art. 38. (Abrogé) <AR 1992-02-03/37, art. 15, 1°, 002; En vigueur : 03-03-1992>
+
+Art. 39. Notre Ministre des Affaires économiques est chargé de l'exécution du présent arrêté, qui entre en vigueur le jour de sa publication au Moniteur belge.
