@@ -1,0 +1,3 @@
+# 24 JANVIER 1970. - Loi portant approbation du Protocole n° 4 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, reconnaissant certains droits et libertés autres que ceux figurant déjà dans la Convention et dans le premier Protocole additionnel à la Convention, fait à Strasbourg le 16 septembre 1963
+
+Article 1. Article1. Article unique. Le Protocole additionnel n° 4 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, reconnaissant certains droits et libertés autres que ceux figurant déjà dans la Convention et dans le premier Protocole additionnel à la Convention, fait à Strasbourg, le 16 septembre 1963, sortira son plein et entier effet. <Voir CN : 1963-09-16/30>
