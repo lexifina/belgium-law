@@ -1,0 +1,10 @@
+# 27 NOVEMBRE 1980. - Arrêté royal modifiant l'arrêté royal du 13 avril 1965 réglant l'attribution des subsides de l'Etat en faveur des services d'assurance mutualiste libre.
+
+Article 1. <Disposition modificative>
+
+Art. 2. § 1. <Disposition abrogatoire>.
+§ 2. Conformément à la disposition de l'article 4 de l'arrêté royal du 13 avril 1965 précité, les subsides de l'Etat prévus à l'article 29 sont encore attribués sur le montant des cotisations versées par les membres et relatives à l'exercice 1979.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 4. Notre Ministre de la Prévoyance sociale est chargé de l'exécution du présent arrêté.
