@@ -1,20 +1,24 @@
 {
   "id": "2000011521",
-  "title": "7 janvier 2001. - Loi modifiant la loi du 12 juin 1991 relative au crédit à la consommation.",
-  "act": "NUMAC 2000011521",
+  "title": "7 JANVIER 2001. - Loi modifiant la loi du 12 juin 1991 relative au crédit à la consommation.",
+  "act": "NUMAC 2000011521, dossier 2001-01-07/59",
   "made": "2001-01-07",
   "published": "2001-01-25",
-  "in_force": "2001-01-25",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 25 janvier 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juin 2003)",
-  "kind": "enactment",
-  "text_as_of": "2001-01-25",
-  "source_url": "https://etaamb.openjustice.be/fr/2000011521.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2003-06-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juin 2003 (En vigueur :** 01-06-2003); entrée en vigueur du texte : 1 janvier 2002 (ART. (8))",
+  "kind": "consolidation",
+  "text_as_of": "2003-06-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2001/01/07/2000011521/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2000011521.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere des affaires economiques",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2003-06-01"
+    "Source": "Affaires économiques",
+    "Publication": "2001-01-25",
+    "Numéro": "2000011521",
+    "page": "02101",
+    "Dossier numéro": "2001-01-07/59",
+    "Entrée en vigueur": "1 janvier 2002 (ART. (8))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
