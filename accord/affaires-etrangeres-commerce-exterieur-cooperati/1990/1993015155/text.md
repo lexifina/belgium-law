@@ -1,0 +1,5 @@
+# 19 JUIN 1990. - Accord entre le Gouvernement du Royaume de Belgique et le Gouvernement de la République francaise, relatif aux articles 40 et 41 de la Convention d'application de l'Accord de Schengen du 14 juin 1985 entre les Gouvernements des Etats de l'Union économique Benelux, de la République fédérale d'Allemagne et de la République francaise relatif à la suppression graduelle des contrôles aux frontières communes.
+
+Article 1. Le Gouvernement du Royaume de Belgique et le Gouvernement de la République française conviennent d'habiliter réciproquement tous leurs agents des douanes à exercer sur leurs territoires respectifs, les droits d'observation et de poursuite transfrontalières définis aux articles 40 et 41 de la Convention susvisée, dans les conditions prévues auxdits articles, à raison de leurs attributions en matière de trafic illicite de stupéfiants et substances psychotropes, de trafic d'armes et d'explosifs, et de transport illicite de déchets toxique et nuisibles.
+
+Art. 2. Le présent Accord entrera en vigueur à la même date que la Convention susvisée et sera applicable à la même date que les articles 40 et 41 de ladite Convention.
