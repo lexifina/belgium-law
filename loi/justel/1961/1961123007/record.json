@@ -1,0 +1,23 @@
+{
+  "id": "1961123007",
+  "title": "30 DECEMBRE 1961. - Loi portant établissement du texte néerlandais du Code civil",
+  "act": "NUMAC 1961123007, dossier 1961-12-30/31",
+  "made": "1961-12-30",
+  "published": "1962-05-18",
+  "in_force": "1962-05-28",
+  "in_force_basis": "Justel: Entrée en vigueur : 28 mai 1962",
+  "kind": "enactment",
+  "text_as_of": "1962-05-28",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1961/12/30/1961123007/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1961123007.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1962-05-18",
+    "Numéro": "1961123007",
+    "page": "4267",
+    "Dossier numéro": "1961-12-30/31",
+    "Entrée en vigueur": "28 mai 1962",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
