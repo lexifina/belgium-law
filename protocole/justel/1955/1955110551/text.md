@@ -1,0 +1,5 @@
+# 5 NOVEMBRE 1955. - Protocole additionnel à la Convention générale, signée à Luxembourg le 3 décembre 1949, entre la Belgique et le grand-duché de Luxembourg, sur la Sécurité sociale, signé à Luxembourg le 5 novembre 1955.
+
+Article M. Il est résulté des échanges de vues qui ont eu lieu les 3 et 4 novembre 1955 à Luxembourg, entre les délégations dûment habilitées que l'article 1er, § 2 de la Convention, en ce qu'il établit l'égalité de traitement entre ressortissants non salariés, en matière d'assurance vieillesse ou de décès prématuré implique que toute législation belge sur la matière, spécialement la loi du 11 mars 1954, porte ses effets en faveur des ressortissants luxembourgeois en Belgique et que de même la loi du 21 mai 1951 accorde ses avantages aux ressortissants belges en territoire grand-ducal.
+En conséquence, l'opposition qui a été notifiée à la Belgique à la date du 16 août 1951, en vertu de l'article 2, § 2 cesse de porter ses effets à la date du 1er juillet 1955.
+Il est toutefois entendu que seules les périodes passées sur le territoire national sont prises en considération pour l'ouverture et la liquidation des droits.
