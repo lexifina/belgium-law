@@ -1,0 +1,15 @@
+# 26 SEPTEMBRE 1996. - Arrêté du Gouvernement wallon portant agrément de la réserve naturelle Le Cobri.
+
+Article 1. Sont constitués en réserve naturelle agréée Le Cobri les 4 ha 84 a 5 ca de terrains cadastrés comme suit :
+Commune de Rochefort, 6e division, section A, nos 991e, 1014b, 1015, 1112a, 1124a, 1128e et 1133a, et appartenant à l'asbl "Ligue royale belge pour la Protection des Oiseaux".
+
+Art. 2. Le fonctionnaire de la Division de la Nature et des Forêts chargé de la surveillance de la réserve naturelle agréée Le Cobri est le chef de cantonnement de Rochefort.
+
+Art. 3. L'agrément est accepté pour un terme de trente ans prenant cours à la date de signature du présent arrêté.
+
+Art. 4. Le Ministre ayant la conservation de la nature dans ses attributions est chargé de l'exécution du présent arrêté.
+Namur, le 26 septembre 1996.
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des PME, du Tourisme et du Patrimoine,
+R. COLLIGNON
+Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture,
+G. LUTGEN
