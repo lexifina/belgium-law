@@ -1,0 +1,25 @@
+# 24 OCTOBRE 1936. _ Convention fixant l'âge minimum d'admission des enfants au travail maritime (revisée en 1936).
+
+Article 1. Pour l'application de la présente Convention, le terme "navire" doit être entendu de tous les bateaux, navires ou bâtiments, quels qu'ils soient, de propriété publique ou privée, effectuant une navigation maritime, à l'exclusion des navires de guerre.
+
+Art. 2. 1. Les enfants de moins de quinze ans ne peuvent être employés au travail à bord des navires, autres que ceux sur lesquels sont seuls employés les membres d'une même famille.2. Toutefois, la législation nationale peut autoriser la délivrance de certificats permettant aux enfants âgés de quatorze ans au moins d'être employés dans les cas où une autorité scolaire ou une autre autorité appropriée désignée par la législation nationale s'est assurée, après avoir dûment pris en considération la santé et l'état physique de l'enfant, ainsi que les avantages futurs aussi bien qu'immédiats que l'emploi envisagé peut comporter pour lui, que cet emploi est dans l'intérêt de l'enfant.
+
+Art. 3. Les dispositions de l'article 2 ne s'appliqueront pas au travail des enfants sur les bateaux-écoles, à la condition que ce travail soit approuvé et surveillé par l'autorité publique.
+
+Art. 4. Dans le but de permettre le contrôle de l'application des dispositions de la présente Convention, tout capitaine ou patron devra tenir un registre d'inscription ou un rôle d'équipage mentionnant toutes les personnes de moins de seize ans employées à bord, avec l'indication de la date de leur naissance.
+
+Art. 5. La présente Convention n'entrera en vigueur qu'après l'adoption, par la Conférence internationale du Travail, d'un projet de Convention portant revision de la Convention fixant l'âge minimum d'admission des enfants aux travaux industriels (1919) et d'un projet de Convention portant revision de la Convention concernant l'âge d'admission des enfants aux travaux non industriels (1932).
+
+Art. 6. Les ratifications officielles de la présente Convention seront communiquées au Secrétaire général de la Société des Nations et, par lui, enregistrées.
+
+Art. 7. 1. La présente Convention ne liera que les membres de l'Organisation internationale du Travail dont la ratification aura été enregistrée par le Secrétaire général.2. Sous réserve des dispositions de l'article 5 ci-dessus, elle entrera en vigueur douze mois après que les ratifications de deux membres auront été enregistrées par le Secrétaire général.3. Par la suite, cette Convention entrera en vigueur pour chaque membre douze mois après la date où sa ratification aura été enregistrée.
+
+Art. 8. _ Aussitôt que les ratifications de deux membres de l'Organisation internationale du Travail auront été enregistrées, le Secrétaire général de la Société des Nations notifiera ce fait à tous les membres de l'Organisation internationale du Travail. Il leur notifiera également l'enregistrement des ratifications qui lui seront ultérieurement communiquées par tous autres membres de l'organisation.
+
+Art. 9. 1. Tout membre ayant ratifié la présente Convention peut la dénoncer à l'expiration d'une période de dix années après la date de la mise en vigueur initiale de la Convention, par un acte communiqué au Secrétaire général de la Société des Nations, et par lui enregistré. La dénonciation ne prendra effet qu'une année après avoir été enregistrée.2. Tout membre ayant ratifié la présente Convention, qui, dans un délai d'une année après l'expiration de la période de dix années, mentionnée au paragraphe précédent, ne fera pas usage de la faculté de dénonciation prévue par le présent article, sera lié pour une nouvelle période de dix années, et, par la suite, pourra dénoncer la présente Convention à l'expiration de chaque période de dix années, dans les conditions prévues au présent article.
+
+Art. 10. A l'expiration de chaque période de dix années, à compter de l'entrée en vigueur de la présente Convention, le conseil d'administration du Bureau international du Travail devra présenter à la Conférence générale un rapport sur l'application de la présente Convention et décidera s'il y a lieu d'inscrire à l'ordre du jour de la Conférence la question de sa revision totale ou partielle.
+
+Art. 11. 1. Au cas où la Conférence adopterait une nouvelle convention portant revision tota le ou partielle de la présente Convention, et à moins que la nouvelle Convention ne dispose autrement :a) la ratification par un membre de la nouvelle Convention portant revision entraînerait de plein droit, nonobstant l'article 9 ci-dessus, dénonciation immédiate de la présente Convention, sous réserve que la nouvelle Convention portant revision soit entrée en vigueur;b) à partir de la date de l'entrée en vigueur de la nouvelle Convention portant revision, la présente Convention cesserait d'être ouverte à la ratification des membres.2. La présente Convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les membres qui l'auraient ratifiée et qui ne ratifieraient pas la Convention portant revision.
+
+Art. 12. Les textes français et anglais de la présente Convention feront foi l'un et l'autre.
