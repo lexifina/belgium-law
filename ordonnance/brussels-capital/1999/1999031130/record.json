@@ -1,20 +1,24 @@
 {
   "id": "1999031130",
-  "title": "11 mars 1999. - Ordonnance relative à l'euro. -",
-  "act": "NUMAC 1999031130",
+  "title": "11 MARS 1999. - Ordonnance relative à l'euro. -",
+  "act": "NUMAC 1999031130, dossier 1999-03-11/43",
   "made": "1999-03-11",
   "published": "1999-07-16",
-  "in_force": "1999-07-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 juillet 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2002)",
-  "kind": "enactment",
-  "text_as_of": "1999-07-16",
-  "source_url": "https://etaamb.openjustice.be/fr/1999031130.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2002-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2002 (En vigueur :** 01-01-2002); entrée en vigueur du texte : 13 avril 2000 (ART. 3 - ART. 5(9)) indéterminée",
+  "kind": "consolidation",
+  "text_as_of": "2002-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/1999/03/11/1999031130/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999031130.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2002-01-01"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "1999-07-16",
+    "Numéro": "1999031130",
+    "page": "27380",
+    "Dossier numéro": "1999-03-11/43",
+    "Entrée en vigueur": "13 avril 2000 (ART. 3 - ART. 5(9)) indéterminée",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
