@@ -1,0 +1,3 @@
+# 25 JUILLET 1991. - Arrêté ministériel fixant la date visée à l'article 34octies, § 3, premier alinéa, de la loi du 9 août 1963 instituant et organisant un régime d'assurance obligatoire contre la maladie et l'invalidité.
+
+Article 1. Article unique. La date visée à l'article 34octies, § 3, premier alinéa, de la loi du 9 août 1963 instituant et organisant un régime d'assurance obligatoire contre la maladie et l'invalidité est fixée au 15 octobre 1991.
