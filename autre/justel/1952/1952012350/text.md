@@ -1,0 +1,8 @@
+# 23 JANVIER 1952. - Arrangement entre la Belgique et le Pakistan, concernant l'extradition, conclu par échange de notes, datées à Bruxelles, les 23 janvier et 20 février 1952.
+
+Article M1. <N° 69.500/Pak.> Le Département des Affaires étrangères a l'honneur de faire savoir à (l'Ambassade) du Pakistan à Bruxelles, comme suite à Sa note n° F42/52/2, en date du 23 janvier 1952 que le Gouvernement belge estime que la Convention en matière d'extradition conclue le 29 octobre 1901 entre la Belgique et la Grande-Bretagne ainsi que les Conventions additionnelles à la dite Convention en date des 5 mars 1907 et 3 mars 1911 peuvent être considérées comme étant applicables dans les rapports sur la matière entre la Belgique et le Pakistan, étant donné que les deux Gouvernements se montrent d'accord à ce sujet. <Err. M.B. 03-09-1952>
+La présente note et celle prérappelée de (l'Ambassade) constateront cet accord. <Err. M.B. 03-09-1952>
+
+Art. M2. L'ambassade du Pakistan présente ses compliments au Ministère des Affaires étrangères et a l'honneur d'attirer l'attention du Ministère sur le Traité d'Extradition conclu le 29 octobre 1901 entre le Royaume-Uni et la Belgique, en vue de la livraison réciproque des criminels fugitifs et auquel l'ancien Gouvernement de l'Inde était également partie.
+Depuis la division de l'Inde en 1947, l'observation du dit Traité incombe aussi au Gouvernement du Pakistan qui voudrait savoir si le Gouvernement belge considère que les dispositions du dit Traité, tel qu'il a été complété par la Convention du 5 mars 1907 et modifié par celle du 3 mars 1911, lie la Belgique et le Pakistan.
+L'Ambassade du Pakistan saisit cette occasion pour renouveler au Ministère des Affaires étrangères, l'assurance de sa plus haute considération.
