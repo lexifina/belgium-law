@@ -1,0 +1,9 @@
+# 22 MAI 1984. - Règlement pris en exécution de l'article 54ter de l'arrêté royal du 30 juillet 1964 portant les conditions dans lesquelles l'application de la loi du 9 août 1963 instituant et organisant un régime d'assurance obligatoire contre la maladie et l'invalidité est étendue aux travailleurs indépendants.
+
+Article 1. La Caisse auxiliaire d'assurance maladie-invalidité peut renoncer à poursuivre le recouvrement des créances en cotisations et majorations de cotisations dues par les travailleurs indépendants en vertu de l'arrêté royal du 30 juillet 1964 portant les conditions dans lesquelles l'application de la loi du 9 août 1963 instituant et organisant un régime d'assurance obligatoire contre la maladie et l'invalidité est étendue aux travailleurs indépendants, tel qu'il était d'application avant le 1er janvier 1968 :1° lorsque lesdites créances sont d'un montant inférieur à 5 000 francs, majorations non comprises;2° lorsque le débiteur est établi à l'étranger;3° lorsque le débiteur a été déclaré en faillite;4° lorsque le débiteur est décédé.
+
+Art. 2. La Caisse auxiliaire d'assurance maladie-invalidité peut renoncer à poursuivre l'exécution forcée à charge d'un débiteur, lorsque la valeur des biens saisissables apparaît insuffisante pour couvrir les frais inhérents à la poursuite de la procédure ou peut renoncer au recouvrement, lorsque le montant des frais administratifs et d'honoraires est supérieur au montant des cotisants à recouvrer.
+
+Art. 3. Le Règlement du 11 juin 1969 pris en exécution de l'article 54ter de l'arrêté royal du 30 juillet 1964 portant les conditions dans lesquelles l'application de la loi du 9 août 1963 instituant et organisant un régime d'assurance obligatoire contre la maladie et l'invalidité, est étendue aux travailleurs indépendants, inséré par l'article 13 de l'arrêté royal du 1er avril 1969, est abrogé.
+
+Art. 4. Le présent Règlement entre en vigueur le 1er juin 1984.
