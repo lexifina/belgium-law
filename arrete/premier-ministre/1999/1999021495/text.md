@@ -1,0 +1,17 @@
+# 1er octobre 1999. - Arrêté royal fixant la date d'entrée en vigueur de l'article 21 de la loi du 7 mai 1999 portant création du Palais des Beaux-Arts sous la forme d'une société anonyme de droit public à finalité sociale et modifiant la loi du 30 mars 1995 concernant les réseaux de distribution d'émissions de radiodiffusion et l'exercice d'émissions de radiodiffusion et l'exercice d'activités de radiodiffusion dans la Région bilingue de Bruxelles-Capitale.
+
+1er OCTOBRE 1999. - Arrêté royal fixant la date d'entrée en vigueur de l'article 21 de la loi du 7 mai 1999Documents pertinents retrouvés type loi prom. 07/05/1999 pub. 20/08/1999 numac 1999021323 source services du premier ministre Loi portant création du Palais des Beaux-Arts sous la forme d'une société anonyme de droit public à finalité sociale et modifiant la loi du 30 mars 1995 concernant les réseaux de distribution d'émissions de radiodiffusion et l'exercice d'activités de radiodiffusion dans la région bilingue de Bruxelles-Capitale fermer portant création du Palais des Beaux-Arts sous la forme d'une société anonyme de droit public à finalité sociale et modifiant la loi du 30 mars 1995 concernant les réseaux de distribution d'émissions de radiodiffusion et l'exercice d'émissions de radiodiffusion et l'exercice d'activités de radiodiffusion dans la région bilingue de Bruxelles-Capitale
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 7 mai 1999Documents pertinents retrouvés type loi prom. 07/05/1999 pub. 20/08/1999 numac 1999021323 source services du premier ministre Loi portant création du Palais des Beaux-Arts sous la forme d'une société anonyme de droit public à finalité sociale et modifiant la loi du 30 mars 1995 concernant les réseaux de distribution d'émissions de radiodiffusion et l'exercice d'activités de radiodiffusion dans la région bilingue de Bruxelles-Capitale fermer portant création du Palais des Beaux-Arts sous la forme d'une société anonyme de droit public à finalité sociale et modifiant la loi du 30 mars 1995 concernant les réseaux de distribution d'émissions de radiodiffusion et l'exercice d'activités de radiodiffusion dans la région bilingue de Bruxelles-Capitale, en particulier son article 18;
+
+Sur la proposition de Notre Ministre de la Recherche scientifique, Nous avons arrêté et arrêtons :
+
+Article 1er.L'article 21 de la loi du 7 mai 1999Documents pertinents retrouvés type loi prom. 07/05/1999 pub. 20/08/1999 numac 1999021323 source services du premier ministre Loi portant création du Palais des Beaux-Arts sous la forme d'une société anonyme de droit public à finalité sociale et modifiant la loi du 30 mars 1995 concernant les réseaux de distribution d'émissions de radiodiffusion et l'exercice d'activités de radiodiffusion dans la région bilingue de Bruxelles-Capitale fermer portant création du Palais des Beaux-Arts sous la forme d'une société anonyme de droit public à finalité sociale et modifiant la loi du 30 mars 1995 concernant les réseaux de distribution d'émissions de radiodiffusion et l'exercice d'activités de radiodiffusion dans la région bilingue de Bruxelles-Capitale entre en vigueur le jour de la publication du présent arrêté au Moniteur belge.
+
+Art. 2. Notre Ministre de la Recherche scientifique est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 1er octobre 1999.
+
+ALBERT Par le Roi : Le Ministre de la Recherche scientifique, R. DEMOTTE
