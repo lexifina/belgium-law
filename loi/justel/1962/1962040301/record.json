@@ -1,0 +1,23 @@
+{
+  "id": "1962040301",
+  "title": "3 AVRIL 1962. - Loi relative à la pension de retraite et de survie des ouvriers et des employés",
+  "act": "NUMAC 1962040301, dossier 1962-04-03/01",
+  "made": "1962-04-03",
+  "published": "1962-04-06",
+  "in_force": "1962-01-01",
+  "in_force_basis": "Justel: Entrée en vigueur : 1 janvier 1962",
+  "kind": "enactment",
+  "text_as_of": "1962-04-06",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1962/04/03/1962040301/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1962040301.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1962-04-06",
+    "Numéro": "1962040301",
+    "page": "2791",
+    "Dossier numéro": "1962-04-03/01",
+    "Entrée en vigueur": "1 janvier 1962",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
