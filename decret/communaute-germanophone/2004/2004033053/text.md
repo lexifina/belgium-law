@@ -1,0 +1,19 @@
+# 17 MAI 2004. - Décret portant assentiment à l'accord de coopération entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone la Commission communautaire commune, la Commission communautaire française, la Région flamande, la Région wallonne et la région de Bruxelles-Capitale visant à favoriser une collaboration dans les domaines de l'environnement et de la santé, conclu le 10 décembre 2003 (TRADUCTION)
+
+Article 1. Article1. Article unique. L'accord de coopération entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire commune, la Commission communautaire française, La Communauté germanophone, la Région flamande, la Région wallonne et la Région de Bruxelles-Capitale visant à favoriser une collaboration dans les domaines de l'environnement et de la santé, conclu le 10 décembre 2003 est approuvé.
+
+Promulguons le présent décret et ordonnons qu'il soit publié au Moniteur belge.
+
+Eupen, le 17 mai 2004.
+
+Le Ministre-Président du Gouvernement de la Communauté germanophone, Ministre de l'Emploi, de la Politique des Handicapés, des médias et des Sports,
+
+K.-H. LAMBERTZ
+
+Le Ministre de l'Enseignement et de la Formation, de la Culture et du Tourisme,
+
+B. GENTGES
+
+Le Ministre de la Jeunesse et de la Famille, des Monuments et Sites, de la Santé et des Affaires sociales,
+
+H. NIESSEN.
