@@ -1,0 +1,14 @@
+# 12 DECEMBRE 1991. - Arrêté de l'Exécutif régional wallon portant exécution de l'article 11, alinéa 2, de la loi du 12 juillet 1973 sur la conservation de la nature.
+
+Article 1. :
+M. Philippe Lebrun, domicilié Sentier du Biéreau 2, à 1348 Louvain-la-Neuve;
+M. Michel Baguette, domicilié boulevard Léopold II 17-37, à 1030 Bruxelles;
+M. Gabriel Nève de Mévergnies, domicilié rue Radoux 57, à 1440 Braine-le-Château;
+M. Philippe Goffart, domicilié rue du Réservoir 60, à 1330 Rixensart,
+sont autorisés, jusqu'au 31 décembre 1992, à tuer ou à piéger, à l'aide de filets, des papillons de l'espèce Proclassiana eunomia présents dans les réserves naturelles domaniales de la Région wallonne.
+
+Art. 2. L'autorisation visée à l'article 1er est personnelle.
+Elle peut être retirée à tout moment.
+Elle doit pouvoir être présentée à tout moment aux agents chargés de la surveillance des réserves naturelles domaniales de la Région wallonne.
+
+Art. 3. Le Ministre ayant la Conservation de la Nature dans ses attributions est chargé de l'exécution du présent arrêté.
