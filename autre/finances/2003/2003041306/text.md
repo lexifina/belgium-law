@@ -1,0 +1,5 @@
+# 20 juin 2003. - Fonds des Rentes. - Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis.
+
+SERVICE PUBLIC FEDERAL FINANCES
+
+Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis La liste des indices de référence du mois de juin 2003 est composée comme suit : Indice A (certificats de trésorerie 12 mois) : 2,058 Indice B (obligations linéaires 2 ans) : 2,242 Indice C (obligations linéaires 3 ans) : 2,448 Indice D (obligations linéaires 4 ans) : 2,688 Indice E (obligations linéaires 5 ans) : 2,937 Indice F (obligations linéaires 6 ans) : 3,162 Indice G (obligations linéaires 7 ans) : 3,354 Indice H (obligations linéaires 8 ans) : 3,525 Indice I (obligations linéaires 9 ans) : 3,675 Indice J (obligations linéaires 10 ans) : 3,807 Les indices périodiques correspondants sont communiqués ci-après : Pour la consultation du tableau, voir image
