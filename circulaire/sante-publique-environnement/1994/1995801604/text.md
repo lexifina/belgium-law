@@ -1,0 +1,12 @@
+# 5 OCTOBRE 1994. - Circulaire ministérielle concernant l'organisation des services de garde prévus à l'article 9 de l'arrêté royal n° 78 du 10 novembre 1967 relatif à l'exercice de l'art de guérir, de l'art infirmier, des professions paramédicales et aux commissions médicales.
+
+Article M. Il est rappelé aux pharmaciens visés à l'art. 4 de l'arrêté royal n° 78 du 10 novembre 1967 que, conformément à l'art. 9, § 1er, de ce même arrêté, leurs organisations professionnelles représentatives ou des groupements constitués à cet effet - indépendamment du fait qu'ils prennent ou non une personnalité juridique propre - ont compétence d'instituer des services de garde, sans préjudice des compétences des Commissions médicales provinciales, des gouverneurs de province et, le cas échéant, des inspecteurs de la pharmacie.
+Le but des services de garde visés à cet article est de garantir à la population la dispensation régulière et normale des soins de santé, tant en milieu hospitalier qu'à domicile. La loi ne connaît pas d'autre objectif.
+En ce qui concerne plus particulièrement les pharmaciens, il s'agit de garantir, dans le cadre de la continuité des soins, la dispensation régulière et normale des médicaments.
+Comme l'a souligné la Cour de cassation, chaque officine accessible au public est tenue de faire partie d'un service de garde et de participer, en ce qui concerne le rôle de garde, au fonctionnement d'un tel service de garde.
+La compétence d'organiser des services de garde implique que les organisations professionnelles ou groupements mentionnés ci-dessus établissent eux-mêmes les règles selon lesquelles fonctionnent leur service de garde. Dans ce cadre, une règlementation limitant outre mesure les heures d'ouvertures normales des officines ne sert pas la dispensation régulière et normale des médicaments.
+Nulle disposition légale ne s'oppose à ce que les praticiens établissent plusieurs services de garde au sein d'une même région. A cet égard, la loi ne prévoit aucune norme de représentativité.
+Dès lors, s'il existe au sein d'une même région plusieurs services de garde, chacun possédant sa réglementation propre, il est utile pour la dispensation régulière et normale des médicaments que ces services se concertent, notamment sur le plan de la publication des différents rôles de garde (tant vis-à-vis des praticiens d'autres professions médicales que vis-à-vis du public).
+Donné à Bruxelles, le 5 octobre 1994.
+Le Ministre de la Santé publique,
+J. Santkin.
