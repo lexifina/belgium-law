@@ -1,0 +1,23 @@
+{
+  "id": "1944052550",
+  "title": "25 MAI 1944. - ARRETE-LOI relatif à la force obligatoire de certaines ordonnances du Commandant en chef des armées alliées",
+  "act": "NUMAC 1944052550, dossier 1944-05-25/30",
+  "made": "1944-05-25",
+  "published": "1944-09-02",
+  "in_force": "1944-09-02",
+  "in_force_basis": "Justel: Entrée en vigueur : 2 septembre 1944",
+  "kind": "enactment",
+  "text_as_of": "1944-09-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1944/05/25/1944052550/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1944052550.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1944-09-02",
+    "Numéro": "1944052550",
+    "page": "888888",
+    "Dossier numéro": "1944-05-25/30",
+    "Entrée en vigueur": "2 septembre 1944",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
