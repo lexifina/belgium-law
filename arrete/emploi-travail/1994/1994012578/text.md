@@ -1,0 +1,15 @@
+# 15 AVRIL 1994. - Arrêté royal rendant obligatoire la convention collective de travail du 4 mai 1993, conclue au sein de la Commission paritaire de l'industrie textile de l'arrondissement administratif de Verviers, relative à l'octroi d'une indemnité complémentaire en faveur de certains travailleurs âgés en cas de licenciement.
+
+Article 1. Est rendue obligatoire la convention collective de travail du 4 mai 1993, reprise en annexe, conclue au sein de la Commission paritaire de l'industrie textile de l'arrondissement administratif de Verviers, relative à l'octroi d'une indemnité complémentaire en faveur de certains travailleurs âgés en cas de licenciement.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 15 avril 1994.
+ALBERT
+Par le Roi:
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### Annexe.
+
+Art. N. Commission paritaire de l'industrie textile de l'arrondissement administratif de Verviers. - Convention collective de travail du 4 mai 1993. - Octroi d'une indemnité complémentare en faveur de certains travailleurs âgés en cas de licenciement (Convention enregistrée le 24 mai 1993 sous le numéro 32.626/CO/123).
+(Pour la CCT, voir %%1993-05-04/32%%).
