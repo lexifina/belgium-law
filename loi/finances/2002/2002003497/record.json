@@ -1,20 +1,24 @@
 {
   "id": "2002003497",
-  "title": "24 décembre 2002. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2003.",
-  "act": "NUMAC 2002003497",
+  "title": "24 DECEMBRE 2002. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2003.",
+  "act": "NUMAC 2002003497, dossier 2002-12-24/30",
   "made": "2002-12-24",
   "published": "2002-12-28",
-  "in_force": "2002-12-28",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 28 décembre 2002; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er décembre 2003)",
-  "kind": "enactment",
-  "text_as_of": "2002-12-28",
-  "source_url": "https://etaamb.openjustice.be/fr/2002003497.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2003-12-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er décembre 2003 (En vigueur :** 01-12-2003); entrée en vigueur du texte : 1 janvier 2003",
+  "kind": "consolidation",
+  "text_as_of": "2003-12-29",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2002/12/24/2002003497/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2002003497.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere des finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2003-12-01"
+    "Source": "Finances",
+    "Publication": "2002-12-28",
+    "Numéro": "2002003497",
+    "page": "58406",
+    "Dossier numéro": "2002-12-24/30",
+    "Entrée en vigueur": "1 janvier 2003",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
