@@ -1,0 +1,20 @@
+# 18 DECEMBRE 1991. - Arrêté de l'Exécutif flamand portant coordination des décrets relatifs aux structures destinées aux personnes âgées.
+
+Article 1. Sont coordonnés conformément au texte annexé au présent arrêté :
+1° les articles 1er à 19 et 21 du décret du 5 mars 1985 portant réglementation de l'agrément et de l'octroi de subventions relatifs aux structures destinées aux personnes âgées;
+2° les articles 1er, 2 et 4, § 1er du décret du 13 avril 1988 modifiant le décret du 5 mars 1985 portant réglementation de l'agrément et de l'octroi de subventions relatifs aux structures destinées aux personnes âgées;
+3° l'article 21 du décret du 20 décembre 1989 contenant des dispositions d'exécution du budget de la Communauté flamande;
+4° l'article 110 du décret du 21 décembre 1990 contenant des dispositions budgétaires techniques ainsi que des dispositions accompagnant le budget 1991;
+5° les articles 1er à 15 du décret du 20 février 1991 modifiant le décret du 5 mars 1985 portant réglementation de l'agrément et de l'octroi de subventions relatifs aux strucrtures destinées aux personnes âgées.
+
+Art. 2. Le Ministre communautaire de l'Aide sociale et de la Famille est chargé de l'exécution du présent arrêté.
+Bruxelles, le 18 décembre 1991.
+Le Président de l'Exécutif flamand,
+G. GEENS
+Pour le Ministre communautaire de l'Aide sociale et de la Famille, absent :
+Le Ministre communautaire de la Santé publique et des Affaires bruxelloises,
+H. WECKX
+
+### ANNEXE.
+
+Art. N. Décrets relatifs aux structures destinées aux personnes âgées, coordonnés le 18 décembre 1991. <Pour les Décrets, voir CN : 1991-12-18/49>
