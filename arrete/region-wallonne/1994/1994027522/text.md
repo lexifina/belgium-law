@@ -1,0 +1,13 @@
+# 7 JUILLET 1994. - Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 13 mai 1993 concernant l'utilisation des capitaux provenant du Fonds B2 par le Fonds du Logement des Familles nombreuses de Wallonie.
+
+Article 1. L'article 9, § 2, 5°, de l'arrêté du Gouvernement wallon du 13 mai 1993 concernant l'utilisation des capitaux provenant du Fonds B2 par le Fonds du Logement des Familles nombreuses de Wallonie est modifié de la manière suivante :
+" 5° soit dans une zone d'initiative privilégiée telle que définie par l'arrêté du Gouvernement wallon du 7 juillet 1994 relatif à la fixation des zones d'initiative privilégiée telle que définie par l'arrêté du Gouvernement wallon du 7 juillet 1994 relatif à la fixation des zones d'initiative privilégiée. "
+
+Art. 2. Le présent arrêté entre en vigueur le 1er juillet 1994. Il s'applique aux demandes de prêt acceptées à partir de cette date.
+
+Art. 3. Le Ministre de l'Action sociale, du Logement et de la Santé est chargé de l'exécution du présent arrêté.
+Namur, le 7 juillet 1994.
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, des PME, des Relations extérieures et du Tourisme,
+R. COLLIGNON
+Le Ministre de l'Action sociale, du Logement et de la Santé,
+W. TAMINIAUX
