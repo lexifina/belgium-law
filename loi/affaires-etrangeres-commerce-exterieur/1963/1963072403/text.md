@@ -1,0 +1,3 @@
+# 24 JUILLET 1963. - Loi portant approbation de la Convention entre le Royaume de Belgique et la République Italienne concernant la reconnaissance et l'exécution des décisions judiciaires et d'autres titres exécutoires en matière civile et commerciale, signée à Rome, le 6 avril 1962
+
+Article 1. Article1. Article unique. La Convention entre le Royaume de Belgique et la République Italienne concernant la reconnaissance et l'exécution des décisions judiciaires et d'autres titres exécutoires en matière civile et commerciale, signée à Rome le 6 avril 1962, sortira son plein et entier effet. <Voir CN : 1962-04-06/31>
