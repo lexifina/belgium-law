@@ -1,0 +1,11 @@
+# 5 MAI 1995. - Sous-commission paritaire de l'industrie des carrières de gravier et de sable exploitées à ciel ouvert dans les provinces d'Anvers, de Flandre occidentale, de Flandre orientale et de Limbourg Convention collective de travail du 5 mai 1995 Prorogation de la convention collective de travail du 30 avril 1987 relative à la prépension conventionnelle (Convention enregistrée le 25 juillet 1995 sous le numéro 38607/CO/102.06).
+
+Article 1. La présente convention collective de travail s'applique aux employeurs et aux ouvriers et ouvrières ci-après dénommés ouvriers, des entreprises ressortissant à la Sous-commission paritaire de l'industrie des carrières de gravier et de sable exploitées à ciel ouvert dans les provinces d'Anvers, de Flandre occidentale, de Flandre orientale et de Limbourg, à l'exception des exploitations de sable blanc.
+
+Art. 2. Sans préjudice de l'application de l'arrêté royal du 7 décembre 1992 relatif à l'octroi d'allocations de chômage en cas de prépension conventionnelle, la convention collective de travail du 30 avril 1987, conclue au sein de la Sous-commission paritaire de l'industrie des carrières de gravier et de sable exploitées à ciel ouvert dans les provinces d'Anvers, de Flandre occidentale, de Flandre orientale et de Limbourg, relative à la prépension conventionnelle, rendue obligatoire par arrêté royal du 2 février 1988, publié au Moniteur belge du 20 février 1988, prorogée par la convention collective de travail du 8 décembre 1988, rendue obligatoire par arrêté royal du 14 août 1989, publié au Moniteur belge du 30 août 1989 et prorogée par la convention collective de travail du 11 février 1991, rendue obligatoire par arrêté royal du 19 septembre 1991, publié au Moniteur belge du 5 novembre 1991 et par la convention collective de travail du 8 janvier 1993, rendue obligatoire par arrêté royal du 18 novembre 1994, publié au Moniteur belge du 25 février 1995, est prorogée jusqu'au 31 décembre 1996.
+
+Art. 3. La présente convention collective de travail entre en vigueur le 1 janvier 1995 et cesse d'être en vigueur le 31 décembre 1996.
+Vu pour être annexé à l'arrêté royal du 4 août 1996.
+(Pour l'AR, voir %%1996-08-04/36%%).
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
