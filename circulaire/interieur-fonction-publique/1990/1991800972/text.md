@@ -1,0 +1,12 @@
+# 24 DECEMBRE 1990. - Circulaire n° 340. - Objet : Maintien en service du personnel et des personnes en exécution de l'article 18, § 6, de la loi du 20 février 1990 relative aux agents des administrations et de certains organismes d'intérêt public par contrat de travail.
+
+Article M. Peuvent être maintenues en service dans les liens du contrat de travail visé à l'article 18, § 6, de la loi du 20 février 1990 relative aux agents des administrations et de certains organismes d'intérêt public, dès la date de la présente et au plus tard le 1er janvier 1992, les personnes citées ci-après :
+1° les membres du personnel et les personnes désignés par le Roi en application de l'article 18, § 6, alinéa 1er, de la loi du 20 février 1990 précitée;
+2° les membres du personnel et les personnes visés à l'article 18, § 6, alinéa 2, de la loi du 20 février 1990 qui sont lauréats d'un concours de recrutement organisé par le Secrétariat permanent de recrutement. Par lauréats d'un concours de recrutement, il faut entendre les membres du personnel et les personnes qui sont ou ont été lauréats d'un concours de recrutement organisé par le Secrétariat permanent de recrutement, qui sont ou ont été lauréats d'un concours de recrutement d'agents temporaires organisé par le Secrétariat permanent de recrutement, qui sont ou ont été lauréats de l'examen de capacité organisé par le Secrétariat permanent de recrutement conformément aux dispositions de l'arrêté royal n° 275 du 31 décembre 1983 relatif à certains établissements scientifiques de l'Etat;
+3° les membres du personnel et les personnes visés à l'article 18, § 6, alinéa 2, de la loi du 20 février 1990 qui auront au plus tard au 31 décembre 1991 atteint l'âge de cinquante ans. Le contrat peut être accordé aux intéressés dès qu'ils atteignent l'âge de cinquante ans, même si l'anniversaire se situe avant le 31 décembre 1991, et prend effet le premier du mois qui suit celui de l'anniversaire.
+* * *
+Le contrat de travail dont question dans la présente est celui fixé par la circulaire n° 336 du 3 septembre 1990.
+* * *
+J'attire votre attention sur le fait qu'il est toujours loisible aux personnes visées sub 2° et 3° de s'inscrire régulièrement à un concours de recrutement afin de bénéficier des mesures transitoires fixées par la loi du 20 février 1990 en vue d'une nomination à titre définitif.
+Le Ministre de la Fonction publique,
+R. LANGENDRIES
