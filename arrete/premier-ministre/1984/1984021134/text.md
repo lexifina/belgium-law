@@ -1,0 +1,16 @@
+# 11 AVRIL 1984. - Arrêté royal instituant une Commission industrielle.
+
+Article 1. Il est créé auprès des Services du Premier Ministre une Commission industrielle qui dépend du Comité ministériel de coordination économique et sociale, dénommée ci-après la Commission.
+La mission de la Commission est d'organiser la concertation entre l'Etat, les Régions et les représentants de certains secteurs industriels.
+Cette concertation porte sur la stratégie industrielle à moyen et à long terme et dans ce cadre, sur le rôle économique de certains projets industriels publics, sur l'utilisation des divers instruments de l'initiative économique publique nationale et sur la coordination de ceux-ci avec la politique industrielle menée par les Exécutifs régionaux.
+La Commission remet des avis, sur demande ou d'initiative, au Comité ministériel de coordination économique et sociale.
+
+Art. 2. Le statut, les modalités de fonctionnement, les domaines prioritaires d'activité et la composition de la Commission sont fixés par décision du comité ministériel de coordination économique et sociale, sur proposition conjointe du Ministre des Affaires économiques et du Ministre ayant la politique scientifique dans ses attributions.
+
+Art. 3. Les membres de la Commission, choisis pour leur compétence particulière dans les domaines économique, financier ou scientifique, sont nommés par le Comité ministériel de coordination économique et sociale, sur proposition conjointe du Ministre des Affaires économiques, du Ministre ayant la politique scientifique dans ses attributions, du Ministre des Communications et du Ministre des Travaux publics.
+
+Art. 4. Le secrétariat de la Commission est assuré par les Services du Premier Ministre.
+
+Art. 5. Le présent arrêté entre en vigueur ce jour.
+
+Art. 6. Nos Ministres sont, chacun en ce qui le concerne, chargés de l'exécution du présent arrêté.
