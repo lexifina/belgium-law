@@ -1,0 +1,3 @@
+# 3 MAI 1984. _ Loi portant approbation des Actes internationaux suivants : 1) Convention entre le Royaume de Belgique et les Etats-Unis d'Amérique sur la sécurité sociale, et Protocole final, signés à Washington le 19 février 1982; 2) Protocole additionnel, signé à Bruxelles le 23 novembre 1982
+
+Article 1. Article1. Article unique. Les actes internationaux suivants sortiront leur plein et entier effet;1) Convention entre le Royaume de Belgique et les Etats-Unis d'Amérique sur la sécurité sociale, et Protocole final, signés à Washington le 19 février 1982;2) Protocole additionnel, signé à Bruxelles le 23 novembre 1982.
