@@ -1,20 +1,24 @@
 {
   "id": "1997027565",
-  "title": "18 juillet 1997. - Décret contenant le premier ajustement du budget général des dépenses de la Région wallonne pour l'année budgétaire 1997. -",
-  "act": "NUMAC 1997027565",
+  "title": "18 JUILLET 1997. - Décret contenant le premier ajustement du budget général des dépenses de la Région wallonne pour l'année budgétaire 1997. -",
+  "act": "NUMAC 1997027565, dossier 1997-07-18/53",
   "made": "1997-07-18",
   "published": "1997-12-17",
-  "in_force": "1997-12-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 décembre 1997; première version, avant le texte consolidé Justel déjà publié (en vigueur 22 avril 1998)",
-  "kind": "enactment",
-  "text_as_of": "1997-12-17",
-  "source_url": "https://etaamb.openjustice.be/fr/1997027565.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "1998-04-22",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 22 avril 1998 (En vigueur :** 22-04-1998); entrée en vigueur du texte : 17 décembre 1997",
+  "kind": "consolidation",
+  "text_as_of": "1998-04-22",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1997/07/18/1997027565/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1997027565.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 1998-04-22"
+    "Source": "Région Wallonne",
+    "Publication": "1997-12-17",
+    "Numéro": "1997027565",
+    "page": "33549",
+    "Dossier numéro": "1997-07-18/53",
+    "Entrée en vigueur": "17 décembre 1997",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
