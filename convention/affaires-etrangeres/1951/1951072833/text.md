@@ -1,0 +1,5 @@
+# 28 JUILLET 1951. - Convention internationale relative au status des réfugiés et annexes, signées à Genève, le 28 juillet 1951. - Extension à Berlin. - Adhésion de l'Islande.
+
+Article M1. Il résulte d'informations transmises par le département juridique de l'Organisation des Nations Unies, que le Gouvernement de la République fédérale d'Allemagne a décidé d'étendre l'application de cette convention à Berlin, à compter de la date à laquelle celle-ci est entrée en vigueur pour la République fédérale d'Allemagne. En outre, l'instrument d'adhésion de l'Islande à cette convention a été déposé le 30 novembre 1955.
+
+Art. M2. Communication. <Voir MB 28/04/1956, En vigueur : indéterminée > Il résulte d'informations transmises par le département juridique de l'Organisation des Nations Unies, que le représentant permanent de l'Islande auprès des Nations Unies a signifié que, aux fins des obligations du Gouvernement islandais en vertu de la dite convention les mots " événements survenus avant le 1er janvier 1951 " dans l'article 1er, section a, devront être compris dans le sens " événements survenus avant le 1er janvier 1951 en Europe ou ailleurs ".
