@@ -1,0 +1,25 @@
+# 8 SEPTEMBRE 1983. - Arrêté royal approuvant la résolution n° 24 du 6 mai 1982 de la Commission centrale pour la Navigation du Rhin.
+
+Article 1. La résolution n° 24 du 6 mai 1982 de la Commission centrale pour la Navigation du Rhin, dont le texte est repris en annexe au présent arrêté, est approuvée.
+
+Art. 2. Notre Ministre des Relations extérieures et Notre Ministre des Communications et des Postes, Télégraphes et Téléphones sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 8 septembre 1983.
+BAUDOUIN
+Par le Roi :
+Le Ministre des Relations extérieures,
+L. TINDEMANS
+Le Ministre des Communications et des Postes, Télégraphes et Téléphones,
+H. DE CROO
+
+### Annexe.
+
+Art. N. Règlement de Visite des Bateaux du Rhin. - Résolution n° 24 du 6 mai 1982 de la Commission centrale pour la Navigation du Rhin. - Article 2.09, chiffre 2. - Prolongation de la durée de validité du certificat de visite.
+La Commission centrale renouvelle les prescriptions temporaires relatives à l'article 2.09, chiffre 2, adoptées conformément à l'article 1.08 du Règlement de Visite des Bateaux du Rhin, par la résolution 1979-I-34.
+Ces prescriptions seront en vigueur du 1er octobre 1982 au 30 septembre 1985.
+Vu pour être annexé à Notre arrêté du 8 septembre 1983.
+BAUDOUIN
+Par le Roi :
+Le Ministre des Relations extérieures,
+L. TINDEMANS
+Le Ministre des Communications et des Postes, Télégraphes et Téléphones,
+H. DE CROO
