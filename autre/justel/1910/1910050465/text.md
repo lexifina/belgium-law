@@ -1,0 +1,3 @@
+# 4 MAI 1910. - ARRANGEMENT INTERNATIONAL du 4 mai 1910, relatif à la répression de la circulation des publications obscènes. - Dépôt de l'instrument des ratifications de Son Exc. le Président de la République portugaise.
+
+Article M. Il résulte d'une communication adressée par le Gouvernement de la République française au Ministre de Belgique à Paris, que le chargé d'affaires de Portugal a déposé, le 6 octobre 1911, l'instrument des ratifications de Son. Exc. le Président de la République portugaise sur l'arrangement relatif à la répression de la circulation des publications obscènes, signé à Paris le 4 mai 1910.
