@@ -1,0 +1,37 @@
+# 9 JUIN 1999. - Loi portant assentiment au Protocole signé à Manille le 11 mars 1996, amendant la Convention entre le Royaume de Belgique et la République des Philippines tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée à Manille le 2 octobre 1976
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. Le Protocole, signé à Manille le 11 mars 1996, amendant la Convention entre le Royaume de Belgique et la République des Philippines tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée à Manille le 2 octobre 1976, sortira son plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 9 juin 1999.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+E. DERYCKE
+
+Le Vice-Premier Ministre et Ministre de l'Economie et des Télécommunications, chargé du Commerce extérieur,
+
+E. DI RUPO
+
+Le Ministre des Finances,
+
+J.-J. VISEUR
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+T. VAN PARYS
+
+### ANNEXE.
+
+Article N. Protocole amendant la Convention entre le Royaume de Belgique et la République des Philippines tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée à Manille le 2 octobre 1976.
+
+(Pour le Protocole, voir %%1976-10-02/32%%).
