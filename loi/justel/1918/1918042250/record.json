@@ -1,0 +1,23 @@
+{
+  "id": "1918042250",
+  "title": "22 AVRIL 1918. - Arrêté-loi relatif à la réhabilitation militaire",
+  "act": "NUMAC 1918042250, dossier 1918-04-22/30",
+  "made": "1918-04-22",
+  "published": "1918-04-27",
+  "in_force": "1918-04-27",
+  "in_force_basis": "Justel: Entrée en vigueur : 27 avril 1918",
+  "kind": "enactment",
+  "text_as_of": "1918-04-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1918/04/22/1918042250/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1918042250.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1918-04-27",
+    "Numéro": "1918042250",
+    "page": "888888",
+    "Dossier numéro": "1918-04-22/30",
+    "Entrée en vigueur": "27 avril 1918",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
