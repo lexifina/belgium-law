@@ -1,0 +1,11 @@
+# 4 août 2001. - Incidence de la fluctuation de l'indice des prix à la consommation (indice-pivot 107,30 (base 1996 = 100) sur les prestations sociales (soins de santé et indemnités, pensions, accidents du travail et maladies professionnelles, allocations aux handicapés, minimum de moyens d'existence, prestations familiales. - Avis officiel.
+
+MINISTERE DES AFFAIRES SOCIALES, DE LA SANTE PUBLIQUE ET DE L'ENVIRONNEMENT
+
+Incidence de la fluctuation de l'indice des prix à la consommation (indice-pivot 107,30 (base 1996 = 100) sur les prestations sociales (soins de santé et indemnités, pensions, accidents du travail et maladies professionnelles, allocations aux handicapés, minimum de moyens d'existence, prestations familiales. - Avis officiel Compte tenu de la loi du 2 août 1971Documents pertinents retrouvés type loi prom. 02/08/1971 pub. 20/02/2009 numac 2009000070 source service public federal interieur Loi organisant un régime de liaison à l'indice des prix à la consommation des traitements, salaires, pensions, allocations et subventions à charge du trésor public, de certaines prestations sociales, des limites de rémunération à prendre en considération pour le calcul de certaines cotisations de sécurité sociale des travailleurs, ainsi que des obligations imposées en matière sociale aux travailleurs indépendants. - Coordination officieuse en langue allemande fermer organisant la liaison des prestations sociales à l'indice des prix à la consommation, ainsi que des autres dispositions légales et réglementaires, les prestations sociales sont fixées à partir du 1er juin 2001 aux montants suivants.
+
+Suite au dépassement de l'indice-pivot 107,30 en mai, de nouveaux montants de prestations sociales sont d'application à partir du mois de juin 2001.
+
+En effet, la loi du 2 janvier 2001Documents pertinents retrouvés type loi prom. 02/01/2001 pub. 03/01/2001 numac 2000003794 source ministere des finances Loi portant des dispositions sociales, budgétaires et diverses fermer (Moniteur belge du 13 janvier 2001) stipule que l'indexation des prestations sociales prend dorénavant immédiatement cours, ce qui veut dire à partir du mois qui suit le dépassement de l'indice-pivot.
+
+Pour la consultation du tableau, voir image
