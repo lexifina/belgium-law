@@ -1,0 +1,15 @@
+# 4 OCTOBRE 1996. - Arrêté royal rendant obligatoire la convention collective de travail des 29 mars et 23 juin 1995, conclue au sein de la Commission paritaire de l'industrie des tabacs, portant des mesures visant à promouvoir l'emploi, conclue en exécution de la convention collective de travail n° 60 et conformément à la loi du 3 avril 1995 - prépension - pause carrière.
+
+Article 1. Est rendue obligatoire la convention collective de travail des 29 mars et 23 juin 1995, reprise en annexe, conclue au sein de la Commission paritaire de l'industrie des tabacs, portant des mesures visant à promouvoir l'emploi, conclue en exécution de la convention collective de travail n° 60 et conformément à la loi du 3 avril 1995 prépension - pause carrière.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 4 octobre 1996.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Commission paritaire de l'industrie des tabacs. - Convention collective de travail des 29 mars et 23 juin 1995. - Mesures visant à promouvoir l'emploi, conclue en exécution de la convention collective de travail n° 60 et conformément à la loi du 3 avril 1995 - prépension - pause carrière (Convention enregistrée le 20 juillet 1995 sous le numéro 38559/CO/133.03).
+(pour la CCT, voir CN : %%1995-03-29/61%%).
