@@ -1,0 +1,13 @@
+# 10 AVRIL 1995. - Sous-commission paritaire de l'industrie des carrières de petit granit et de calcaire à tailler des provinces de Liège et de Namur. - Sous-commission paritaire de l'industrie des carrières de grès et de quartzite de tout le territoire du Royaume, à l'exception des carrières de quartzite du Brabant Wallon.. - Convention collective de travail du 10 avril 1995.. - Modification de la convention collective de travail du 12 mars 1990 instituant un fonds de sécurité d'existence et fixant ses statuts. (Convention enregistrée le 25 juillet 1995 sous le numéro 38597/CO/102.02 - 102.04).
+
+Article 1. La présente convention collective de travail s'applique aux employeurs et aux ouvriers et ouvrières, dénommés ci-après "ouvriers", des entreprises qui ressortissent aux Sous-commissions paritaires de l'industrie des carrières de petit granit et de calcaire à tailler des provinces de Liège et de Namur et de l'industrie des carrières de grès et de quartzite de tout le territoire du Royaume, à l'exception des carrières de quartzite du Brabant Wallon.
+
+Art. 2. L'article 8 de la convention collective de travail du 12 mars 1990, conclue au sein des Sous-commissions paritaires de l'industrie des carrières de petit granit et de calcaire à tailler des provinces de Liège et de Namur et de l'industrie des carrières de grès et de quartzite de tout le territoire du Royaume, à l'exception des carrières de quartzite du Brabant Wallon, instituant un fonds de sécurité d'existence et fixant ses statuts, rendue obligatoire par arrêté royal du 13 août 1990, publié au Moniteur belge du 7 septembre 1990, est remplacé par la disposition suivante :
+"Art. 8. Le fonds assurera la formation des travailleurs et des jeunes conformément aux conventions collectives de travail des 22 mars 1989, conclues au sein des sous-commissions paritaires visées à l'article 7, relatives à l'emploi de personnes appartenant aux groupes à risque, modifiées par les conventions collectives de travail des 2 octobre 1989, modifiées par les conventions collectives de travail des 8 mars 1991, modifiées par les conventions collectives de travail du 2 juin 1993, relatives au même objet.
+Les modalités d'application relatives à l'exécution des conventions collectives de travail conclues en la matière sont fixées par le comité de gestion visé au chapitre IV. " .
+
+Art. 3. La présente convention collective de travail entre en vigueur le 1er janvier 1995 et a la même durée de validité que la convention collective de travail qu'elle modifie.
+Vu pour être annexé à l'arrêté royal du 10 juin 1996.
+(Pour l'AR, voir %%1996-06-10/57%%).
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
