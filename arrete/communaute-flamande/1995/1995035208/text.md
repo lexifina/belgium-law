@@ -1,0 +1,194 @@
+# 18 JANVIER 1995. - Arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 27 février 1992 fixant le tableau de la structure de la carrière et du statut pécuniaire du personnel administratif et technique des universités de la Communauté flamande. (Traduction)
+
+Article 1. A l'article 2, § 6, de l'arrêté du Gouvernement flamand du 27 février 1992 fixant le tableau de la structure et du statut pécuniaire du personnel administratif et technique des universités de la Communauté flamande, modifié par les arrêtés du Gouvernement flamand du 16 février 1993 et du 26 octobre 1994, le montant " 40 347 F " est remplacé par le montant " 40 750 F " à partir du 1er novembre 1994 et par le montant " 41 158 F " à partir du 1er août 1995.
+
+Art. 2. L'article 3 du même arrêté est remplacé par la disposition suivante :
+" Article 3. Les échelles barémiques du personnel administratif et technique des universités de la Communauté flamande sont fixées comme suit :
+
+Echelle Remuneration initiale Remuneration finale Augmentations
+A partir du 1er novembre 1994
+1.1 475 943 545 523 4 x 1 : 4 970
+10 x 2 : 4 970
+1.2 484 967 589 532 4 x 1 : 6 971
+11 x 2 : 6 971
+1.3 493 988 633 526 4 x 1 : 5 366
+11 x 2 : 10 734
+1.4 503 011 677 539 4 x 1 : 6 234
+12 x 2 : 12 466
+2.1 503 011 677 539 4 x 1 : 6 234
+12 x 2 : 12 466
+2.2 525 595 745 003 4 x 1 : 6 450
+12 x 2 : 16 134
+2.3 539 804 812 476 4 x 1 : 7 220
+12 x 2 : 20 316
+2.4 554 010 879 958 4 x 1 : 7 993
+12 x 2 : 24 498
+3.1 554 010 879 949 4 x 1 : 10 653
+11 x 2 : 25 757
+3.2 578 811 908 534 4 x 1 : 10 653
+11 x 2 : 26 101
+3.3 603 612 937 152 4 x 1 : 10 653
+11 x 2 : 26 448
+3.4 628 412 965 758 4 x 1 : 10 653
+11 x 2 : 26 794
+4.1 628 412 965 768 4 x 1 : 12 749
+10 x 2 : 28 636
+4.2 660 963 1 006 605 4 x 1 : 14 523
+10 x 2 : 28 755
+4.3 693 513 1 047 445 4 x 1 : 14 523
+10 x 2 : 29 584
+5.1 726 064 1 088 276 4 x 1 : 14 523
+10 x 2 : 30 412
+5.2 755 064 1 117 276 4 x 1 : 14 523
+10 x 2 : 30 412
+5.3 784 064 1 146 276 4 x 1 : 14 523
+10 x 2 : 30 412
+6.1 813 062 1 175 270 4 x 1 : 15 677
+10 x 2 : 29 950
+6.2 841 470 1 221 848 4 x 1 : 15 677
+10 x 2 : 31 767
+7.1 841 470 1 297 775 4 x 1 : 24 857
+9 x 2 : 39 653
+7.2 882 483 1 358 543 4 x 1 : 24 857
+9 x 2 : 41 848
+8 954 396 1 448 870 4 x 1 : 24 857
+9 x 2 : 43 894
+9 1 036 773 1 531 247 4 x 1 : 24 857
+9 x 2 : 43 894
+10 1 121 999 1 707 903 4 x 1 : 26 632
+9 x 2 : 53 264
+11 1 214 323 1 960 048 4 x 1 : 33 897
+9 x 2 : 67 793
+12 1 563 503 2 149 407 4 x 1 : 26 632
+9 x 2 : 53 264
+13 1 859 417 2 445 321 4 x 1 : 26 632
+9 x 2 : 53 264
+14.1 1 036 773 1 546 340 4 x 1 : 24 857
+9 x 2 : 45 571
+14.2 1 119 869 1 607 683 4 x 1 : 24 857
+9 x 2 : 43 154
+15 1 202 957 1 669 027 4 x 1 : 21 185
+9 x 2 : 42 370
+16 1 276 463 1 782 485 4 x 1 : 23 001
+9 x 2 : 46 002
+17 1 445 137 2 031 041 4 x 1 : 26 632
+9 x 2 : 53 264
+A partir du 1er août 1995
+1.1 480 702 550 982 4 x 1 : 5 020
+10 x 2 : 5 020
+1.2 489 817 595 432 4 x 1 : 7 041
+11 x 2 : 7 041
+1.3 498 928 639 859 4 x 1 : 5 420
+11 x 2 : 10 841
+1.4 508 041 684 317 4 x 1 : 6 296
+12 x 2 : 12 591
+2.1 508 041 684 317 4 x 1 : 6 296
+12 x 2 : 12 591
+2.2 530 851 752 451 4 x 1 : 6 515
+12 x 2 : 16 295
+2.3 545 202 820 598 4 x 1 : 7 292
+12 x 2 : 20 519
+2.4 559 550 888 758 4 x 1 : 8 073
+12 x 2 : 24 743
+3.1 559 550 888 755 4 x 1 : 10 760
+12 x 2 : 26 015
+3.2 584 599 917 621 4 x 1 : 10 760
+11 x 2 : 26 362
+3.3 609 648 946 520 4 x 1 : 10 760
+11 x 2 : 26 712
+3.4 634 696 975 418 4 x 1 : 10 760
+11 x 2 : 27 062
+4.1 634 696 975 420 4 x 1 : 12 876
+10 x 2 : 28 922
+4.2 667 573 1 016 675 4 x 1 : 14 668
+10 x 2 : 29 043
+4.3 700 448 1 057 920 4 x 1 : 14 668
+10 x 2 : 29 880
+5.1 733 325 1 099 157 4 x 1 : 14 668
+10 x 2 : 30 716
+5.2 762 615 1 128 447 4 x 1 : 14 668
+10 x 2 : 30 716
+5.3 791 905 1 157 737 4 x 1 : 14 668
+10 x 2 : 30 716
+6.1 821 193 1 187 029 4 x 1 : 15 834
+10 x 2 : 30 250
+6.2 849 885 1 234 071 4 x 1 : 15 834
+10 x 2 : 32 085
+7.1 849 885 1 310 759 4 x 1 : 25 106
+9 x 2 : 40 050
+7.2 891 308 1 372 126 4 x 1 : 25 106
+9 x 2 : 42 266
+8 963 940 1 463 361 4 x 1 : 25 106
+9 x 2 : 44 333
+9 1 047 141 1 546 562 4 x 1 : 25 106
+9 x 2 : 44 333
+10 1 133 219 1 724 984 4 x 1 : 26 898
+9 x 2 : 53 797
+11 1 226 466 1 979 649 4 x 1 : 34 236
+9 x 2 : 68 471
+12 1 579 138 2 170 903 4 x 1 : 26 898
+9 x 2 : 53 797
+13 1 878 011 2 469 776 4 x 1 : 26 898
+9 x 2 : 53 797
+14.1 1 047 141 1 561 808 4 x 1 : 25 106
+9 x 2 : 46 027
+14.2 1 131 068 1 623 766 4 x 1 : 25 106
+9 x 2 : 43 586
+15 1 214 987 1 685 721 4 x 1 : 21 397
+9 x 2 : 42 794
+16 1 289 228 1 800 310 4 x 1 : 23 231
+9 x 2 : 46 462
+17 1 459 588 2 051 353 4 x 1 : 26 898
+9 x 2 : 53 797
+
+Art. 3. § 1. Les salaires visés à l'article 5, § 3, du même arrêté sont remplacés par les échelles barémiques suivantes :
+
+" a partir du 1er novembre 1994 :
+24/8 740 859 - 1 145 649 3 x 1 : 21 306
+12 x 2 : 28 406
+25/6 845 022 - 1 249 812 3 x 1 : 21 306
+12 x 2 : 28 406
+11/3 912 491 - 1 406 965 3 x 1 : 24 857
+11 x 2 : 38 173
+a partir du 1er août 1995 :
+24/8 748 268 - 1 157 105 3 x 1 : 21 519
+12 x 2 : 28 690
+25/6 853 472 - 1 262 309 3 x 1 : 21 519
+12 x 2 : 28 690
+11/3 921 616 - 1 421 039 3 x 1 : 25 106
+11 x 2 : 38 555. "
+
+§ 2. Les salaires visés à l'article 5, § 4, deuxième alinéa, du même arrêté sont remplacés par les échelles barémiques suivantes :
+
+" a partir du 1er novembre 1994 :
+22/6 640 249 - 933 202 3 x 1 : 12 427
+12 x 2 : 21 306
+23/6 721 923 - 1 014 876 3 x 1 : 12 427
+12 x 2 : 21 306
+24/6 795 307 - 1 088 260 3 x 1 : 12 427
+12 x 2 : 21 306
+a partir du 1er août 1995 :
+22/6 646 651 - 942 532 3 x 1 : 12 551
+12 x 2 : 21 519
+23/6 729 142 - 1 025 023 3 x 1 : 12 551
+12 x 2 : 21 519
+24/6 803 260 - 1 099 141 3 x 1 : 12 551
+12 x 2 : 21 519. "
+
+§ 3. L'échelle barémique visée à l'article 6, § 3, troisième alinéa, du même arrêté est remplacée par l'échelle barémique suivante :
+
+" a partir du 1er novembre 1994 :
+10/S 871 621 - 1 327 922 3 x 1 : 24 857
+10 x 2 : 38 173
+a partir du 1er août 1995 :
+10/S 880 337 - 1 341 205 3 x 1 : 25 106
+10 x 2 : 38 555. "
+
+Art. 4. Le présent arrêté produit ses effets le 1er novembre 1994.
+
+Art. 5. Le Ministre flamand ayant l'enseignement dans ses attributions est chargé de l'exécution du présent arrêté.
+Bruxelles, le 18 janvier 1995.
+Le Ministre-Président du Gouvernement flamand,
+L. VAN DEN BRANDE
+Le Ministre flamand de l'Enseignement et de la Fonction publique,
+L. VAN DEN BOSSCHE
