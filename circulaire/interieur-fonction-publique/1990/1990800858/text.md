@@ -1,0 +1,5 @@
+# 10 MAI 1990. - Circulaire. - Arrêté royal du 27 février 1990 portant des mesures en vue de la promotion de l'égalité de chances entre les hommes et les femmes dans les services publics.
+
+Article M. - Au Moniteur belge du 8 mars 1990 a été publié l'arrêté royal du 27 février 1990 mentionné sous rubrique.
+Cet arrêté royal est notamment applicable aux provinces, aux communes et à tous autres organismes provinciaux ou locaux visés aux articles 108, 108bis et 108ter de la Constitution.
+Pour information, je vous signale également que la Commission du Travail des Femmes citée à l'article 4, § 4, de l'arrêté du 27 février 1990, est installée au Ministère de l'Emploi et du Travail, rue Belliard 51-53, à 1040 Bruxelles. Le Ministre ou le membre de l'Exécutif, visé au même article, qui a l'émancipation sociale dans ses attributions est actuellement, au gouvernement national, le Secrétaire d'Etat à l'Environnement et à l'Emancipation sociale dont les locaux sont établis rue de la Loi 56, à 1040 Bruxelles.
