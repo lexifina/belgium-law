@@ -1,0 +1,13 @@
+# 1 SEPTEMBRE 1994. - Circulaire relative aux attestations de présence à des funérailles.
+
+Article M. Aux termes de l'article 30 de la loi du 3 juillet 1978 relative aux contrats de travail, modifié par la loi du 18 juillet 1985 (Moniteur belge du 31 août 1985), le travailleur a le droit de s'absenter du travail, avec maintien de sa rémunération normale, à l'occasion d'événements familiaux pour l'accomplissement d'obligations civiques ou de missions civiles et en cas de comparution en justice.
+Pour pouvoir prétendre au maintien de sa rémunération, le travailleur doit avertir préalablement l'employeur, s'il n'en a pas la possibilité, il est tenu d'aviser ce dernier dans le plus bref délai; il doit par ailleurs utiliser le congé aux fins pour lesquelles il est accordé.
+La liste de ces événements, obligations et missions ainsi que la détermination du nombre de jours pendant lesquels le travailleur peut s'absenter du travail, avec maintien de la rémunération, sont réglées par l'arrêté royal du 28 août 1983 (Moniteur belge du 11 septembre 1983).
+Si l'employeur peut exiger la preuve de l'existence de ces événements, il ne peut toutefois pas demander, en cas de décès d'un proche parent du travailleur que la preuve de la participation de celui-ci aux funérailles lui soit présentée.
+Je crois utile de rappeler que la déclaration de décès remise par l'officier de l'état civil - l'administration communale peut exiger le paiement d'une rétribution contre remise de cette pièce - doit être considérée comme une preuve suffisante pour l'employeur, bien qu'elle n'apporte pas la preuve de la présence du travailleur aux funérailles.
+La mention apposée par certaines entreprises de pompes funèbres sur la déclaration remise par l'officier de l'état civil, pour attester de la présence du travailleur aux funérailles, n'a aucune valeur en soi. Elle doit uniquement être considérée comme un témoignage écrit qui peut tout aussi bien être délivré par quelque personne que ce soit, présente à la cérémonie.
+Cette pratique est inacceptable dans la mesure où certains entrepreneurs de pompes funèbres utilisent des documents communaux dans un but lucratif en vue de faire croire aux travailleurs que la mention apposée par eux, qui n'est même pas nécessaire pour l'employeur, a une certaine valeur pour l'application des dispositions prévues par l'article 30 de la susdite loi du 3 juillet 1978, valeur qu'elle n'a pas en fin de compte.
+Je vous prie, Monsieur le Gouverneur, de bien vouloir faire mention au Mémorial administratif de la date à laquelle la présente circulaire aura été publiée au Moniteur belge.
+Bruxelles, le 1er septembre 1994.
+Le Ministre de l'Intérieur,
+L. TOBBACK
