@@ -1,0 +1,23 @@
+{
+  "id": "1960012602",
+  "title": "26 JANVIER 1960. - Loi relative aux redevances sur les appareils récepteurs de radiodiffusion",
+  "act": "NUMAC 1960012602, dossier 1960-01-26/30",
+  "made": "1960-01-26",
+  "published": "1960-02-06",
+  "in_force": "1960-01-01",
+  "in_force_basis": "Justel: Entrée en vigueur : 1 janvier 1960",
+  "kind": "enactment",
+  "text_as_of": "1960-02-06",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1960/01/26/1960012602/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1960012602.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1960-02-06",
+    "Numéro": "1960012602",
+    "page": "726",
+    "Dossier numéro": "1960-01-26/30",
+    "Entrée en vigueur": "1 janvier 1960",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
