@@ -1,0 +1,29 @@
+# 7 NOVEMBRE 2002. - Ordonnance portant assentiment à l'Accord de Coopération du 24 mai 2002 entre l'Autorité fédérale et les Régions relatif à la création d'une agence pour le commerce extérieur
+
+Article 1. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. Assentiment est donné à l'accord de coopération du 24 mai 2002 entre l'autorité fédérale et les Régions relatif à la création d'une Agence pour le Commerce extérieur.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Bruxelles, le 7 novembre 2002.
+
+Le Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, de l'Aménagement du Territoire, des Monuments et Sites, de la Rénovation urbaine et de la Recherche scientifique,
+
+F.-X. de DONNEA
+
+Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé des Travaux publics, du Transport et de la Lutte contre l'Incendie et l'Aide médicale urgente,
+
+J. CHABERT
+
+Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de l'Emploi, de l'Economie, de l'Energie et du Logement,
+
+E. TOMAS
+
+Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée des Finances, du Budget, de la Fonction publique et des Relations extérieures,
+
+G. VANHENGEL
+
+Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de l'Environnement et de la Politique de l'Eau, de la Conservation de la Nature, de la Propreté publique et du Commerce extérieur,
+
+D. GOSUIN.
