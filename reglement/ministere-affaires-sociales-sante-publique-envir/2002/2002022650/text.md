@@ -1,0 +1,5 @@
+# 26 février 2002. - Règlement CEE445/2002/CEE de la Commission du 26 février 2002 portant modalités d'application du règlement (CEE) ns 1257/1999 du Conseil concernant le soutien au développement rural par le Fonds européen d'orientation et de garantie agricole (FEOGA)
+
+MINISTERE DES AFFAIRES SOCIALES, DE LA SANTE PUBLIQUE ET DE L'ENVIRONNEMENT
+
+Institut national d'assurance maladie-invalidité. - Conseil technique intermutualiste, institué auprès du Service des indemnités. - Démission et nomination de membres Par arrêté royal du 16 juillet 2002, qui entre en vigueur le jour de la présente publication, démission honorable de ses fonctions de membre effectif du Conseil technique intermutualiste, institué auprès du Service des indemnités de l'Institut national d'assurance maladie-invalidité, est accordée à M. Michiels, M. Par le même arrêté, est nommé membre effectif dudit conseil, M. Juszczak, Ph., au titre de représentant d'un organisme assureur, en remplacement de M. Michiels, M., dont il achèvera le mandat.
