@@ -1,0 +1,8 @@
+# 14 FEVRIER 1991. - Arrêté ministériel fixant les conditions et les modalités de l'octroi du montant visé à l'article 1er, deuxième alinéa, de l'arrêté de l'Exécutif flamand du 7 novembre 1990 modifiant l'arrêté de l'Exécutif flamand du 18 juillet 1990 fixant les modalités d'agrément et de subventionnement des centres d'intégration des immigrés.
+
+Article 1. En exécution de l'article 1er, deuxième alinéa, de l'arrêté de l'Exécutif flamand du 7 novembre 1990 modifiant l'arrêté de l'Exécutif flamand du 18 juillet 1990 fixant les modalités d'agrément et de subventionnement des centres d'intégration des immigrés, les subventions des frais de personnel telles que visées à l'article 16, § 3 et à l'article 19 de l'arrêté précité du 18 juillet 1990, sont augmentées, pour l'année 1990, d'un montant de 3 000 francs par prestation à temps plein pour l'allocation d'une rémunération ou d'un avantage spécial.
+Ce montant sera diminué proportionnellement pour les prestations à temps partiel ou réduites.
+
+Art. 2. La période de référence prise en considération pour l'évaluation des prestations visées à l'article 1er, est celle située entre le 1er janvier 1990 et le 31 décembre 1990. Aucune réduction n'est appliquée pour congé de maladie, congé de maternité, congé annuel, accident du travail, congé de formation, congé d'adoption ou de tutelle, congé syndical ou politique.
+
+Art. 3. Le présent arrêté produit ses effets le 1er novembre 1990.
