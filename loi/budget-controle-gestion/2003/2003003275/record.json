@@ -1,20 +1,24 @@
 {
   "id": "2003003275",
-  "title": "11 avril 2003. - Loi contenant le premier ajustement du Budget général des dépenses de l'année budgétaire 2003, Section 19. - Régie des Bâtiments.",
-  "act": "NUMAC 2003003275",
+  "title": "11 AVRIL 2003. - Loi contenant le premier ajustement du Budget général des dépenses de l'année budgétaire 2003, Section 19. - Régie des Bâtiments",
+  "act": "NUMAC 2003003275, dossier 2003-04-11/50",
   "made": "2003-04-11",
   "published": "2003-05-26",
-  "in_force": "2003-05-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 mai 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 avril 2004)",
-  "kind": "enactment",
-  "text_as_of": "2003-05-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2003003275.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-04-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 avril 2004 (En vigueur :** 09-04-2004); entrée en vigueur du texte : 26 mai 2003",
+  "kind": "consolidation",
+  "text_as_of": "2004-04-09",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/04/11/2003003275/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003003275.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal budget et controle de la gestion",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-04-09"
+    "Source": "Budget et Contrôle de la gestion",
+    "Publication": "2003-05-26",
+    "Numéro": "2003003275",
+    "page": "28872",
+    "Dossier numéro": "2003-04-11/50",
+    "Entrée en vigueur": "26 mai 2003",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
