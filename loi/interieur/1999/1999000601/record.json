@@ -1,0 +1,24 @@
+{
+  "id": "1999000601",
+  "title": "23 JUIN 1999. - Loi modifiant l'article 23 de la loi du 4 juillet 1989 relative à la limitation et au contrôle des dépenses électorales engagées pour les élections des Chambres fédérales ainsi qu'au financement et à la comptabilité ouverte des partis politiques",
+  "act": "NUMAC 1999000601, dossier 1999-06-23/38",
+  "made": "1999-06-23",
+  "published": "1999-08-19",
+  "in_force": "1999-08-29",
+  "in_force_basis": "Justel: Entrée en vigueur : 29 août 1999",
+  "kind": "enactment",
+  "text_as_of": "1999-08-29",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1999/06/23/1999000601/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999000601.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Source": "Intérieur",
+    "Publication": "1999-08-19",
+    "Numéro": "1999000601",
+    "page": "30825",
+    "Dossier numéro": "1999-06-23/38",
+    "Entrée en vigueur": "29 août 1999",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
