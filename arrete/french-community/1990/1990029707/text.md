@@ -1,0 +1,3 @@
+# 18 MARS 1990. - Arrêté de l'Exécutif de la Communauté française fixant la date d'entrée en vigueur du décret du 22 décembre 1989 portant approbation de l'accord instituant les Comités subrégionaux de l'Emploi et de la Formation, conclu à Bruxelles le 24 novembre 1989, entre l'Exécutif de la Communauté française et l'Exécutif régional wallon.
+
+Article 1. Article unique. La date d'entrée en vigueur du décret portant approbation de l'accord instituant les Comités subrégionaux de l'Emploi et de la Formation, conclu à Bruxelles, le 24 novembre 1989, entre l'Exécutif de la Communauté française et l'Exécutif régional wallon est fixée au 1er mars 1990.
