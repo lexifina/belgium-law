@@ -1,0 +1,11 @@
+# 28 octobre 2004. - Arrêté royal autorisant l'Etat à céder des actions de [Proximus] <Intitulé modifié par L 2015-08-10/26 , art. 3, 002; En vigueur : 22-06-2015 (voir AR 2015-09-11/02 , art. 1)>
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2004014232.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2004-10-29. Justel notes no dated amendment.
+
+Made: 2004-10-28. Published: 2004-10-29.
+
+In-force basis: date de publication au Moniteur belge (29 octobre 2004); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
