@@ -1,0 +1,15 @@
+# 19 DECEMBRE 1989. - Convention collective de travail n° 17duodecies du 19 décembre 1989, exécutant la convention collective de travail n° 17 du 19 décembre 1974, instituant un régime d'indemnité complémentaire pour certains travailleurs âgés en cas de licenciement.
+
+Article 1. Conformément aux dispositions des articles 6 et 8 de la convention collective de travail du 19 décembre 1974 instituant un régime d'indemnité complémentaire pour certains travailleurs âgés en cas de licenciement, et compte tenu des conventions collectives de travail n°s 17bis du 29 janvier 1976; 17ter du 3 mars 1977; 17quater du 27 avril 1978; 17quinquies du 1er février 1979; 17sexies du 28 février 1980; 17septies du 22 décembre 1980, 17octies du 2 février 1982; 17nonies du 7 juin 1983; 17decies du 16 décembre 1987 et 17undecies du 20 décembre 1988, il convient à partir du 1er janvier 1990 :
+- d'appliquer le coefficient 1,010 au plafond de rémunération mensuelle brute prise en considération pour la fixation du salaire net de référence;
+- d'appliquer le coefficient 1,020 au montant des indemnités complémentaires allouées.
+
+Art. N*1. Commentaire.
+Les adaptations des indemnités complémentaires s'opèreront, prorata temporis, sur la base de la formule suivante :
+- lorsque l'indemnité complémentaire est calculée sur la base du salaire de référence en vigueur avant le 1er janvier 1989, le coefficient de revalorisation est fixé à 1,020;
+- lorsque l'indemnité complémentaire est calculée sur la base de la rémunération du mois de janvier, du mois de février ou du mois de mars 1989, on applique le coefficient 1,015;
+- lorsque l'indemnité est calculée sur la base de la rémunération du mois d'avril, du mois de mai ou du mois de juin 1989, on applique le coefficient 1,010;
+- lorsque l'indemnité est calculée sur la base de la rémunération du mois de juillet, du mois d'août ou du mois de septembre 1989, on applique le coefficient 1,005.
+L'indemnité qui est calculée sur la base de la rémunération du mois d'octobre, du mois de novembre ou du mois de décembre 1989 n'est pas adaptée.
+
+Art. 2. La présente convention entre en vigueur le 1er janvier 1990.
