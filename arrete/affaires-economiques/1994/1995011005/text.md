@@ -1,0 +1,15 @@
+# 22 DECEMBRE 1994. - Arrêté royal modifiant l'article 139 du Règlement général sur les Installations électriques.
+
+Article 1. L'article 139, deuxième alinéa du Règlement général sur les Installations électriques, faisant l'objet de l'arrêté royal du 10 mars 1981 rendant obligatoire le Règlement général sur les Installations électriques pour les installations domestiques et certaines lignes de transport et de distribution d'énergie électrique, modifié par les arrêtés royaux des 2 septembre 1981, 20 juin 1991 et 15 novembre 1991 est remplacé par l'alinéa suivant :
+" Le Ministre ayant l'Energie dans ses attributions peut fixer par arrêté :
+1. les dispositions à prendre pour limiter les effets directs ou indirects des champs électrique et magnétique générés par les lignes de transport et de distribution d'énergie électrique sur l'organisme de l'homme et des animaux domestiques, ainsi que sur les équipements et appareils électriques et/ou électroniques;
+2. les méthodes de mesure des champs électrique et magnétique;
+3. les conditions auxquelles doivent répondre les appareils électrique et magnétique, ainsi que leurs procédures d'étalonnage;
+4. les conditions auxquelles doivent répondre les logiciels utilisés dans le calcul préalable des valeurs des champs électrique et magnétique, ainsi que la procédure à suivre pour leur agrément. "
+
+Art. 2. Notre Ministre des Affaires économiques est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 22 décembre 1994.
+ALBERT
+Par le Roi :
+Le Ministre des Affaires économiques,
+M. WATHELET
