@@ -1,0 +1,29 @@
+# 5 DECEMBRE 1996. - Ordonnance portant assentiment à l'Accord euro-méditerranéen établissant une association entre les Communautés européennes et leurs Etats membres, d'une part, et le Royaume du Maroc, d'autre part, et aux Annexes 1, 2, 3, 4, 5, 6 et 7, aux Protocoles 1, 2, 3, 4 et 5 et à l'Acte final, faits à Bruxelles le 26 février 1996
+
+Article 1. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. L'Accord euro-méditérranéen établissant une association entre les Communautés européennes et leurs Etats membres, d'une part, et le Royaume du Maroc, d'autre part, et les Annexes 1, 2, 3, 4, 5, 6 et 7, les Protocoles 1, 2, 3, 4 et 5 et l'Acte final, faits à Bruxelles le 26 février 1996, sortiront, en ce qui concerne la Région de Bruxelles-Capitale, leur plein et entier effet.
+
+Promulguons le présent règlement, ordonnons qu'il soit publiée au Moniteur belge.
+
+Bruxelles, le 5 décembre 1996.
+
+Le Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, de l'Emploi, du Logement et des Monuments et Sites,
+
+C. PICQUE
+
+Le Ministre de l'Economie, des Finances, du Budget, de l'Energie et des Relations extérieures,
+
+J. CHABERT
+
+Le Ministre de l'Aménagement du Territoire, des Travaux publics et du Transport,
+
+H. HASQUIN
+
+Le Ministre de la Fonction publique, du Commerce extérieur, de la Recherche scientifique, de la Lutte contre l'Incendie et de l'Aide médicale urgente,
+
+R. GRIJP
+
+Le Ministre de l'Environnement et de la Politique de l'Eau, de la Rénovation, de la Conservation de la Nature et de la Propreté publique,
+
+D. GOSUIN
