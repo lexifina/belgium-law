@@ -1,0 +1,25 @@
+# 20 JUIN 1996. - Arrêté ministériel fixant le calendrier des adjudications et du règlement des fonds des emprunts dénommés " Obligations linéaires " libellés en francs belges pour le second semestre 1996.
+
+Article 1. Pour le second semestre de l'année 1996, le calendrier des adjudications et du règlement des fonds des emprunts dénommés " Obligations linéaires " libellés en francs belges est fixé comme suit :
+
+-----------------------------------------------------------------------
+Mois Date des adjudications Date des paiements
+
+-----------------------------------------------------------------------
+juillet 29 - 07 01 - 08
+
+aout 26 - 08 29 - 08
+
+septembre 23 - 09 26 - 09
+
+octobre 28 - 10 31 - 10
+
+novembre 25 - 11 28 - 11
+
+decembre 16 - 12 19 - 12
+
+-----------------------------------------------------------------------
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+Bruxelles, le 20 juin 1996.
+Ph. MAYSTADT
