@@ -1,20 +1,24 @@
 {
   "id": "1999021177",
-  "title": "19 avril 1999. - Loi modifiant le Code d'instruction criminelle, le Code rural, la loi provinciale, la nouvelle loi communale, la loi sur la fonction de police, la loi du 10 avril 1990 sur les entreprises de gardiennage, sur les entreprises de sécurité et sur les services internes de gardiennage, la loi sur la pêche fluviale, la loi sur la chasse et la loi du 7 décembre 1998 organisant un service de police intégré, structuré à deux niveaux. -",
-  "act": "NUMAC 1999021177",
+  "title": "19 AVRIL 1999. - Loi modifiant le Code d'instruction criminelle, le Code rural, la loi provinciale, la nouvelle loi communale, la loi sur la fonction de police, la loi du 10 avril 1990 sur les entreprises de gardiennage, sur les entreprises de sécurité et sur les services internes de gardiennage, la loi sur la pêche fluviale, la loi sur la chasse et la loi du 7 décembre 1998 organisant un service de police intégré, structuré à deux niveaux. -",
+  "act": "NUMAC 1999021177, dossier 1999-04-19/50",
   "made": "1999-04-19",
   "published": "1999-05-13",
-  "in_force": "1999-05-13",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 13 mai 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2001)",
-  "kind": "enactment",
-  "text_as_of": "1999-05-13",
-  "source_url": "https://etaamb.openjustice.be/fr/1999021177.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2001-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2001 (En vigueur :** 01-01-2001); entrée en vigueur du texte : indéterminée (ART. 11) (ART. 12) (ART. 13 - ART. 15) (ART. 16 - ART. 17) (ART. 2) (ART. 26 - ART. 29) (ART. 3) (ART. 4) (ART. 5) (ART. 7) (ART. 8) (ART. 9) (Art.7) A22 A23 A24 A25 A30",
+  "kind": "consolidation",
+  "text_as_of": "2001-01-06",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1999/04/19/1999021177/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999021177.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "services du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2001-01-01"
+    "Source": "Premier Ministre",
+    "Publication": "1999-05-13",
+    "Numéro": "1999021177",
+    "page": "16648",
+    "Dossier numéro": "1999-04-19/50",
+    "Entrée en vigueur": "indéterminée (ART. 11) (ART. 12) (ART. 13 - ART. 15) (ART. 16 - ART. 17) (ART. 2) (ART. 26 - ART. 29) (ART. 3) (ART. 4) (ART. 5) (ART. 7) (ART. 8) (ART. 9) (Art.7) A22 A23 A24 A25 A30",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
