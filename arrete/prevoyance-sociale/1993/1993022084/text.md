@@ -1,0 +1,7 @@
+# 29 JANVIER 1993. - Arrêté royal portant, pour l'année 1993, exécution des dispositions de l'article 34decies de la loi du 9 août 1963 instituant et organisant un régime d'assurance obligatoire contre la maladie et l'invalidité.
+
+Article 1. Le budget global des moyens financiers pour l'ensemble du Royaume pour les prestations de biologie clinique visées aux articles 3, 18, § 2, e, et 24 de l'annexe à l'arrêté royal du 14 septembre 1984 établissant la nomenclature des prestations de santé en matière d'assurance obligatoire contre la maladie et l'invalidité s'élève pour l'exercice 1993 à 26 102,3 millions de francs, à savoir 12 550,0 millions de francs pour les prestations de biologie clinique susvisées, dispensées à des bénéficiaires hospitalisés et 13 552,3 millions de francs pour les prestations de biologie clinique susvisées dispensées à des bénéficiaires non hospitalisés.
+
+Art. 2. Le présent arrêté produit ses effets le 1er janvier 1993.
+
+Art. 3. Notre Ministre des Affaires sociales est chargé de l'exécution du présent arrêté.
