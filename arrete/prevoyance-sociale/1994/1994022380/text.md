@@ -1,0 +1,16 @@
+# 15 SEPTEMBRE 1994. - Arrêté royal accordant au Ministère de la Prévoyance sociale une autorisation de recrutement au-delà de l'enveloppe de recrutement 1994.
+
+Article 1. Il est octroyé au profit du Ministère de la Prévoyance sociale une autorisation de recrutement pour les emplois suivants :
+
+Informaticien 1
+Secretaire d'administration 2
+Programmeur 1.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre des Affaires Sociales est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 15 septembre 1994.
+ALBERT
+Par le Roi :
+La Ministre des Affaires sociales,
+Mme M. DE GALAN
