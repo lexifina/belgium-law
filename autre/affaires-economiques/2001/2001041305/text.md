@@ -1,0 +1,5 @@
+# 22 mai 2001. - Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, # 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis
+
+MINISTERE DES AFFAIRES ECONOMIQUES
+
+Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis La liste des indices de référence du mois de mai 2001 est composée comme suit : Indice A (certificats de trésorerie 12 mois) : 4,511 Indice B (obligations linéaires 2 ans) : 4,576 Indice C (obligations linéaires 3 ans) : 4,658 Indice D (obligations linéaires 4 ans) : 4,767 Indice E (obligations linéaires 5 ans) : 4,876 Indice F (obligations linéaires 6 ans) : 4,971 Indice G (obligations linéaires 7 ans) : 5,053 Indice H (obligations linéaires 8 ans) : 5,125 Indice I (obligations linéaires 9 ans) : 5,191 Indice J (obligations linéaires 10 ans) : 5,255 Les indices périodiques correspondants sont communiqués ci-après : Pour la consultation du tableau, voir image
