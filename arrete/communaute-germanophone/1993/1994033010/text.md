@@ -1,0 +1,15 @@
+# 1 SEPTEMBRE 1993. - Arrêté du Ministre communautaire relatif à l'admission au stage de membres du personnel (Traduction).
+
+Article 1. Mme Danielle Kaulmann, née le 2 mai 1962, domiciliée à Born, est admise au stage à la fonction de professeur de langues germaniques (allemand-anglais) dans l'enseignement secondaire supérieur en date du 1er septembre 1993. Elle est affectée au " Königliches AthenÝum Bütgenbach ".
+
+Art. 2. M. Friedrich Kessel, né le 6 avril 1955, domicilié à Eupen , est admis au stage à la fonction de psychopédagogue pour l'enseignement supérieur en date du 1er septembre 1993. Il est affecté à la " PÝdagogische Hochschule ".
+
+Art. 3. Mme Nicole Coomans, née le 5 avril 1960, domiciliée à Raeren, est admise au stage à la fonction de surveillant-éducateur d'internat en date du 1er septembre 1993. Elle est affectée au IDGS-Eupen.
+
+Art. 4. M. Friedrich Radermacher, né le 10 mars 1952, domicilié à Eupen, est admis au stage à la fonction de surveillant-éducateur d'internat en date du 1er septembre 1993. Il est affecté au IDGS-Eupen.
+
+Art. 5. Mme Véronique Dandrifosse, née le 2 mars 1963, domiciliée à Ligneuville (Malmedy), est admise au stage à la fonction de puéricultrice en date du 1er septembre 1993. Elle est affectée au IDGS-Eupen.
+
+Art. 6. Une copie du présent arrêté est notifiée aux intéressés et à la Cour des Comptes pour information.
+Eupen, le 1er septembre 1993.
+B. GENTGES
