@@ -1,0 +1,5 @@
+# 1er AVRIL 1969. _ Loi portant approbation de la Convention complémentaire à la Convention de Varsovie, pour l'unification de certaines règles relatives au transport aérien international effectué par une personne autre que le transporteur contractuel, faite à Guadalajara le 18 septembre 1961
+
+Article 1. La Convention, complémentaire à la Convention de Varsovie, pour l'unification de certaines règles relatives au transport aérien international effectué par une personne autre que le transporteur contractuel, faite à Guadalajara le 18 septembre 1961, sortira son plein et entier effet.
+
+Article 2. Aussi longtemps que la Convention sera en vigueur à l'égard de la Belgique, les Belges comme les étrangers pourront revendiquer à leur profit l'application de ses dispositions. Elles s'appliqueront à tout transport de personnes, bagages ou marchandises effectué dans les conditions prévues par la Convention, même lorsque le point de départ et le point de destination sont situés en territoire belge.
