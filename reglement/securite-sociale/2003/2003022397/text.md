@@ -1,0 +1,23 @@
+# 7 avril 2003. - Règlement modifiant l'arrêté royal du 24 décembre 1963 portant règlement des prestations de santé en matière d'assurance obligatoire soins de santé et indemnités.
+
+7 AVRIL 2003. - Règlement modifiant l'arrêté royal du 24 décembre 1963 portant règlement des prestations de santé en matière d'assurance obligatoire soins de santé et indemnités
+
+Le Comité de l'assurance du Service des soins de santé de l'Institut national d'assurance maladie-invalidité;
+
+Vu la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, notamment l'article 22, 11°;
+
+Vu l'arrêté royal du 24 décembre 1963 portant règlement des prestations de santé en matière d'assurance obligatoire soins de santé et indemnités modifié en dernier lieu par le règlement du 28 février 2003;
+
+Vu la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, notamment le Chapitre IIIbis inséré dans le Titre III par la loi du 5 juin 2002Documents pertinents retrouvés type loi prom. 05/06/2002 pub. 04/07/2002 numac 2002022382 source ministere des affaires sociales, de la sante publique et de l'environnement Loi relative au maximum à facturer dans l'assurance soins de santé fermer;
+
+Vu l'arrêté royal du 15 juillet 2002 portant exécution du Chapitre IIIbis du Titre III de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, notamment les articles 3 et 4;
+
+Après en avoir délibéré au cours de sa réunion du 7 avril 2003, Arrête :
+
+Article 1er.Les annexes 13, 13 IMP, 13Z, 13YT, 35, 36, 37, 38, 39, 40, 73 et 74 sont remplacées par les annexes ci-jointes.
+
+Art. 2. Le présent règlement produit ses effets le 1er avril 2003. Les modèles d'attestations utilisés avant l'entrée en vigueur de ce règlement peuvent l'être par priorité et jusqu'à épuisement du stock.
+
+Bruxelles, le 7 avril 2003.
+
+Le Fonctionnaire dirigeant, F. PRAET. Le Président, D.SAUER. Pour la consultation du tableau, voir image
