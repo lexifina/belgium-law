@@ -1,0 +1,17 @@
+# 28 JANVIER 1994. - ARRETE ROYAL modifiant l'arrêté royal du 14 juillet 1989 portant fixation du nombre de membres et désignation de quatre Ministres au sein du Comité de coopération institué par la loi spéciale du 12 janvier 1989 relative aux Institutions bruxelloises, et l'arrêté royal du 16 mars 1992 portant désignation des cinq Membres du Gouvernement au sein du Comité de concertation institué par la loi ordinaire du 9 août 1980 de réformes institutionnelles
+
+Article 1. A l'article 2 de l'arrêté royal du 14 juillet 1989 portant fixation du nombre de membres et désignation de quatre Ministres au sein du Comité de coopération institué par la loi spéciale du 12 janvier 1989 relative aux Institutions bruxelloises, modifié par les arrêtés royaux des 16 mars 1992 et 17 mai 1993, les mots "Ministre de l'Intégration sociale, de la Santé publique et de l'Environnement" sont remplacés par les mots "Ministre des Affaires sociales".
+
+Art. 2. L'article 1er de l'arrêté royal du 16 mars 1992 portant désignation des cinq Membres du Gouvernement au sein du Comité de concertation institué par la loi ordinaire du 9 août 1980 de réformes institutionnelles, modifié par les arrêtés royaux des 17 mai 1993, 10 septembre 1993 et 9 décembre 1993, est modifié comme. suit :
+- M. E. Di Rupo, Vice-Premier Ministre et Ministre des Communications et des Entreprises publiques, est désigné comme membre du Comité de concertation, en remplacement de M. G. Coëme;
+- les mots "Ministre de l'Intégration sociale, de la Santé publique et de l'Environnement" sont remplacés par les mots "Ministre des Affaires sociales".
+
+Art. 3. Le présent arrêté produit ses effets le 23 janvier 1
+94.
+
+Art. 4. Notre Premier Ministre et Nos Ministres et Secrétaire d'Etat sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 28 janvier 1994.
+ALBERT
+Par le Roi :
+Le Premier Ministre,
+J.-L. DEHAENE
