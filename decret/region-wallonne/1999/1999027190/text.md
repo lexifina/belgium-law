@@ -1,0 +1,37 @@
+# 25 FEVRIER 1999. - Décret portant assentiment au Protocole additionnel à la Charte sociale européenne, et à l'Annexe, faits à Strasbourg le 5 mai 1988
+
+Article 1. Le présent décret règle une matière visée aux articles 127 et 128 de la Constitution en vertu de l'article 138 de celle-ci.
+
+Article 2. Le Protocole additionnel à la Charte sociale européenne et l'Annexe, faits à Strasbourg le 5 mai 1998, sortiront leur plein et entier effet, en ce qui concerne la Région wallonne.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 25 février 1999.
+
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des P.M.E., du Tourisme et du Patrimoine,
+
+R. COLLIGNON
+
+Le Ministre de l'Aménagement du territoire, de l'Equipement et des Transports,
+
+M. LEBRUN
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+B. ANSELME
+
+Le Ministre du Budget et des Finances, de l'Emploi et de la Formation,
+
+J.-Cl. VAN CAUWENBERGHE
+
+Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture,
+
+G. LUTGEN
+
+Le Ministre de l'Action sociale, du Logement et de la Santé,
+
+W. TAMINIAUX
+
+Le Ministre de la Recherche, du Développement technologique, du Sport et des Relations internationales,
+
+W. ANCION
