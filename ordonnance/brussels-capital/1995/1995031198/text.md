@@ -1,0 +1,29 @@
+# 27 AVRIL 1995. - Ordonnance portant assentiment de la convention cadre des Nations Unies sur les changements climatiques et annexes I et II, faites à New-York le 9 mai 1992
+
+Article 1. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. La convention cadre des Nations Unies sur les changements climatiques et annexes I et II, faites à New-York le 9 mai 1992, sortiront leur plein et entier effet en ce qui concerne la Région de Bruxelles-Capitale.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Bruxelles, le 27 avril 1995.
+
+Le Président du Gouvernement de la Région de Bruxelles-Capitale et Ministre de l'Aménagement du Territoire, des Pouvoirs locaux et de l'Emploi,
+
+Ch. PICQUE
+
+Le Ministre des Finances, du Budget, de la Fonction publique et des Relations extérieures,
+
+J. CHABERT
+
+Le Ministre du Logement, de l'Environnement, de la Conservation de la Nature et de la Politique de l'Eau,
+
+D. GOSUIN
+
+Le Ministre de l'Economie,
+
+R. GRIJP
+
+Le Ministre des Travaux publics, des Communications et de la Rénovation des Sites d'Activités économiques désaffectés,
+
+D. HARMEL
