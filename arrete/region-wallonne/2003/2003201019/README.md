@@ -1,0 +1,11 @@
+# 17 juillet 2003. - Arrêté du Gouvernement wallon concernant la commercialisation des matériels de multiplication végétative de la vigne.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2003201019.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2003-09-30. Justel notes no dated amendment.
+
+Made: 2003-07-17. Published: 2003-09-30.
+
+In-force basis: date de publication au Moniteur belge (30 septembre 2003); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
