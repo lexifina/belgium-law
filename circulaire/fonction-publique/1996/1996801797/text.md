@@ -1,0 +1,8 @@
+# 9 AOUT 1996. - Circulaire n° 440. - Application des articles 66, § 2 et 69, § 2, de l'arrêté royal du 2 octobre 1937 portant le statut des agents de l'Etat.
+
+Article M. L'arrêté royal du 31 mars 1995 a notamment modifié les articles 66, § 2 et 69, § 2, de l'arrêté royal du 2 octobre 1937 portant le statut des agents de l'Etat.
+Désormais ces articles stipulent qu'il n'y a pas d'interruption volontaire dans le chef d'un agent, pour le calcul de son ancienneté de service, lorsqu'il a fait l'objet d'une nomination à titre définitif successivement en vertu de l'arrêté royal précité du 2 octobre 1937, de l'arrêté royal du 8 janvier 1973 fixant le statut du personnel de certains organismes d'intérêt public ou de l'arrêté royal du 16 juin 1970 fixant le statut du personnel adjoint à la recherche et du personnel de gestion des établissements scientifiques de l'Etat.
+Ils s'appliquent également à l'agent qui, avant d'être nommé à titre définitif dans une de ces entités, a presté des services équivalents auprès d'un Gouvernement communautaire ou régional ou du Collège réuni de la Commission communautaire commune.
+Je tiens à préciser que ces dispositions s'appliquent à l'ensemble des agents régulièrement en fonction à la date d'entrée en vigueur de l'arrêté royal, soit le 22 avril 1995. D'autre part, si un agent, peut bénéficier par ce biais d'une bonification d'ancienneté de service, il doit être clairement entendu que le capital de congés de maladie auquel il a droit en vertu des articles 14 et 14bis, de l'arrêté royal du 1er juin 1964 relatif à certains congés accordés à des agents des administrations de l'Etat et aux absences pour convenance personnelle, doit être recalculé en sa faveur.
+Le Ministre de la Fonction publique,
+A. Flahaut.
