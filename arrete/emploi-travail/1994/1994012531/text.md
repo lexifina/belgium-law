@@ -1,0 +1,7 @@
+# 14 JUILLET 1994. - Arrêté ministériel fixant la date d'entrée en vigueur de l'article 1er de l'arrêté royal du 10 septembre 1991 modifiant les arrêtés royaux du 28 septembre 1984 portant exécution de la loi du 19 décembre 1974 organisant les relations entre les autorités publiques et les syndicats des agents relevant de ces autorités et du 26 septembre 1980 portant exécution des articles 1er, b, et 4, 2°, de la loi du 1er septembre 1980 relative à l'octroi et au paiement d'une prime syndicale à certains membres du personnel du secteur public.
+
+Article 1. Article unique. L'article 1er de l'arrêté royal du 10 septembre 1991 modifiant les arrêtés royaux du 28 septembre 1984 portant exécution de la loi du 19 décembre 1974 organisant les relations entre les autorités publiques et les syndicats des agents relevant de ces autorités et du 26 septembre 1980 portant exécution des articles 1er, b, et 4, 2°, de la loi du 1er septembre 1980 relative à l'octroi et au paiement d'une prime syndicale à certains membres du personnel du secteur public, produit ses effets :
+- pour l'Institut national de Crédit agricole et pour la Caisse nationale de Crédit professionnel le 1er novembre 1992;
+- pour l'Office central de Crédit hypothécaire et pour l'Office national du Ducroire le 30 décembre 1993.
+Bruxelles, le 14 juillet 1994.
+Mme M. SMET
