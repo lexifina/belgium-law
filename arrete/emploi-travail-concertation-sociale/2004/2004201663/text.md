@@ -1,0 +1,49 @@
+# 5 juin 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 22 mai 2003, conclue au sein de la Commission paritaire pour l'entretien du textile, concernant le revenu minimum mensuel moyen garanti (n° 67672/CO/110)
+
+5 JUIN 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 22 mai 2003, conclue au sein de la Commission paritaire pour l'entretien du textile, concernant le revenu minimum mensuel moyen garanti (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer sur les conventions collectives de travail et les commissions paritaires, notamment l'article 28;
+
+Vu la demande de la Commission paritaire pour l'entretien du textile;
+
+Sur la proposition de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Est rendue obligatoire la convention collective de travail du 22 mai 2003, reprise en annexe, conclue au sein de la Commission paritaire pour l'entretien du textile, concernant le revenu minimum mensuel moyen garanti.
+
+Art. 2. Notre Ministre de l'Emploi est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 5 juin 2004.
+
+ALBERT Par le Roi : Le Ministre de l'Emploi, F. VANDENBROUCKE _______ Note (1) Référence au Moniteur belge : Loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer, Moniteur belge du 15 janvier 1969. Annexe Commission paritaire pour l'entretien du textile Convention collective de travail du 22 mai 2003 Revenu minimum mensuel moyen garanti (Convention enregistrée le 25 septembre 2003 sous le numéro 67672/CO/110)
+
+Article 1er.La présente convention collective de travail s'applique aux employeurs, ouvriers et ouvrières des entreprises qui ressortissent à la Commission paritaire pour l'entretien du textile.
+
+Art. 2. La présente convention collective de travail a pour but de fixer les modalités d'exécution, permettant au secteur de se conformer aux dispositions légales relatives au paiement d'un revenu minimum mensuel moyen garanti, tenant compte de l'article 2 de la loi de redressement du 10 février 1981, relative à la modération des revenus.
+
+Art. 3. Annuellement, le 31 décembre, il est vérifié dans les entreprises visées à l'article 1er, s'il y a lieu de liquider un supplément salarial aux ouvriers et ouvrières visés à l'article 4.
+
+Art. 4. Les ouvriers et ouvrières pour qui la différence entre : - d'une part le salaire pour la période du 1er janvier au 31 décembre de l'année en cours, calculé sur la base du taux horaire du revenu minimum mensuel moyen garanti, diminué - d'autre part : du salaire effectivement gagné pendant la même période, se solde par un résultat positif, ont droit à un supplément salarial égal à ce solde.
+
+Art. 5. Pour la fixation du salaire annuel effectivement gagné, ne sont pas pris en considération : - la prime de fin d'année; - les éléments mentionnés dans le commentaire de l'article 4 de la convention collective de travail du 25 juillet 1975, conclue au sein du Conseil national du travail, relative à la garantie d'un revenu minimum mensuel moyen, rendue obligatoire par l'arrêté royal du 9 septembre 1975 (Moniteur belge du 8 octobre 1975), à savoir : entre autres les sursalaires pour les heures supplémentaires, les indemnités pour les frais de déplacement, les indemnités pour l'affiliation à une organisation syndicale, les indemnités pour la fourniture et l'entretien de vêtements de travail, les allocations sociales de maladie ou de chômage, les pécules de vacances.
+
+Art. 6. Pour les ouvriers et ouvrières qui, pour n'importe quelle raison, quittent l'entreprise au cours de l'année civile, la comparaison prévue à l'article 4 de la présente convention collective de travail est effectuée pour la période du 1er janvier de l'année en cours (ou une date d'entrée en service ultérieure) à la date de départ. Le paiement de ce supplément salarial doit en tout cas s'effectuer lors de la dernière paie à l'entreprise.
+
+Art. 7. Lorsqu'un ouvrier ou une ouvrière, dont le salaire horaire effectivement payé, augmenté du taux horaire de la prime de fin d'année, est inférieur aux taux horaire du revenu minimum mensuel moyen garanti, bénéficie d'une forme de revenu de remplacement prévue par la loi (allocation de chômage, indemnité de maladie, indemnité de congé pré- ou postnatal, indemnité en cas d'accidents du travail, indemnité en cas de maladie professionnelle), l'employeur mentionne comme salaire horaire de l'intéressé le taux horaire du revenu minimum mensuel garanti en vigueur à ce moment-là.
+
+Art. 8. La conversion du revenu minimum mensuel moyen garanti en taux horaire s'effectue toujours selon les dispositions prévues dans le commentaire de l'article 5 de la convention collective de travail du 25 juillet 1975, visée à l'article 5, à savoir : le montant mensuel est multiplié par 12, divisé par 52 et divisé par 38 ou en bref : le montant mensuel est multiplié par le facteur 0,00607 (régime de 38 heures) ou le montant mensuel est multiplié par 12, divisé par 52 et divisé par 37,5 ou en bref : le montant mensuel est multipliée par le facteur 0,00615 (régime 37,5 heures).
+
+Art. 9. A la fin de l'année ou au moment de son départ de l'entreprise, chaque bénéficiaire reçoit un décompte détaillé.
+
+Toutefois, chaque modification intervenant au cours de l'année dans le rapport entre le revenu minimum mensuel moyen garanti et le revenu conventionnel général est portée à la connaissance du personnel.
+
+Art. 10. La présente convention collective de travail remplace la convention collective de travail du 19 janvier 1982 et du 28 avril 1999 concernant le salaire minimum mensuel garanti (arrêté royal du 15 juin 1982 - Moniteur belge du 2 juillet 1982).
+
+La présente convention collective de travail entre en vigueur le 1er janvier 2001 et est conclue pour une durée indéterminée.
+
+Elle peut être dénoncée par une de parties moyennant un préavis de trois mois, notifié par lettre recommandée à la poste, adressée au président de la Commission paritaire pour l'entretien du textile.
+
+Vu pour être annexé à l'arrêté royal du 5 juin 2004.
+
+Le Ministre de l'Emploi, F. VANDENBROUCKE
