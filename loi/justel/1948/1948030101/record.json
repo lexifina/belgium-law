@@ -1,0 +1,23 @@
+{
+  "id": "1948030101",
+  "title": "1 MARS 1948. - LOI portant suppression du diplôme de droguiste",
+  "act": "NUMAC 1948030101, dossier 1948-03-01/30",
+  "made": "1948-03-01",
+  "published": "1948-03-20",
+  "in_force": "1948-03-30",
+  "in_force_basis": "Justel: Entrée en vigueur : 30 mars 1948",
+  "kind": "enactment",
+  "text_as_of": "1948-03-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1948/03/01/1948030101/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1948030101.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1948-03-20",
+    "Numéro": "1948030101",
+    "page": "2256",
+    "Dossier numéro": "1948-03-01/30",
+    "Entrée en vigueur": "30 mars 1948",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
