@@ -1,0 +1,41 @@
+# 18 NOVEMBRE 2002. - Décret contenant le deuxième ajustement du budget des recettes de la Communauté germanophone pour l'année budgétaire 2002 (TRADUCTION)
+
+Article 1er. A l'article 1er du décret du 3 décembre 2001 contenant le budget des recettes de la Communauté germanophone pour l'année budgétaire 2002, modifié par le décret du 24 juin 2002, le tableau est remplacé par le tableau suivant :
+
+(en milliers d'euro)
+
+- recettes generales 129.176
+
+- recettes affectees 462
+
+TOTAL 129.638
+
+Article 2. A l'article 2, alinéa 3, du même décret, modifié par le décret du 24 juin 2002, le montant " 59.000 euro " est remplacé par le montant " - 328.000 euro ".
+
+Article 3. Dans le même décret est inséré un nouvel article 2bis libellé comme suit :
+
+" Article 2bis. Le Fonds d'amortissement est autorisé à reverser le montant de 328.000 euro au compte général des recettes, où il est inscrit sous la rubrique " Dotation - recettes générales ".
+
+Article 4. Ce décret produit ses effets le 1er janvier 2002.
+
+### ANNEXE.
+
+Article N. Budget des recettes 2002. (A2)
+
+(Tableau non repris pour motifs techniques. Voir M.B. 04-06-2003, p. 30371-30373).
+
+Promulguons le présent décret et ordonnons qu'il soit publié au Moniteur belge.
+
+Eupen, le 18 novembre 2002.
+
+K.-H. LAMBERTZ,
+
+Ministre-Président du Gouvernement de la Communauté germanophone, Ministre de l'Emploi, de la Politique des Handicapés, des Médias et des Sports
+
+B. GENTGES,
+
+Ministre de l'Enseignement et de la Formation, de la Culture et du Tourisme
+
+H. NIESSEN,
+
+Ministre de la Jeunesse et de la Famille, de la Protection des Monuments, de la Santé et des Affaires sociales.
