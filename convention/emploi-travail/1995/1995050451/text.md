@@ -1,0 +1,16 @@
+# 4 MAI 1995. - Convention collective de travail du 4 mai 1995. - Commission paritaire pour les employés du commerce détail alimentaire. - Perception et utilisation de 0,15 p.c. en 1995 et de 0,20 p.c. en 1996 de la masse salariale en faveur de l'emploi (Convention enregistrée le 14 juin 1995 sous le numéro 38103/CO/202).
+
+Article 1. La présente convention collective de travail s'applique aux employeurs et aux employés des entreprises du groupe C qui ressortissent à la Commission paritaire pour les employés du commerce de détail alimentaire tels qu'ils sont définis par la convention collective de travail du 17 juin 1994 et du 5 septembre 1994, réglant l'application des conventions collectives de travail dans les entreprises ressortissant à la Commission paritaire pour les employés du commerce de détail alimentaire, rendue obligatoire par arrêté royal du 18 novembre 1994.
+Pour l'application de la présente convention collective de travail, on entend par " employés " : les employés masculins et féminins.
+
+Art. 2. Un pourcentage de 0,15 p.c. du salaire global des employés en 1995 et de 0,20 p.c. de ce salaire en 1996, visé à l'article 23 de la loi du 29 juin 1981 établissant les principes généraux de la sécurité sociale des travailleurs salariés, est affecté à des initiatives en faveur de l'emploi de groupes à risque et de l'accueil des enfants, comme prévu par les articles 15 et 16 du titre III, chapitre II de la loi du 3 avril 1995 portant des mesures visant à promouvoir l'emploi. Ces cotisations font partie des cotisations patronales mentionnées dans la convention collective de travail du 16 février 1995, conclue au sein de la Commission paritaire pour les employés du commerce de détail alimentaire, fixant des modalités de perception de la cotisation au " Fonds Social du commerce de détail en denrées alimentaires générales " (Groupe C), rendue obligatoire par arrêté royal du 7 août 1995 et sont percues suivant les mêmes modalités.
+
+Art. 3. Par groupes à risque, on entend les chômeurs indemnisés, les demandeurs d'emploi qui intègrent le marché du travail et les travailleurs à qualification réduite du secteur. Le conseil d'administration du fonds social peut imposer des conditions plus précises.
+
+Art. 4. Le " Fonds Social du commerce de détail en denrées alimentaires générales " (Groupe C), institué au sein de la Commission paritaire pour les employés du commerce de détail alimentaire par la convention collective de travail du 17 juin 1994 et du 5 septembre 1994, rendue obligatoire par arrêté royal du 18 novembre 1994, est chargé de la détermination des modalités d'exécution pour l'affectation du produit visé à l'article 2.
+
+Art. 5. La présente convention collective de travail entre en vigueur le 1er janvier 1995 et est conclue pour une durée indéterminée. Elle peut être dénoncée par une des parties, moyennant la notification d'un préavis de trois mois, par lettre recommandée à la poste, adressée au président et aux organisations représentées au sein de la Commission paritaire pour les employés du commerce de détail alimentaire.
+Vu pour être annexé à l'arrêté royal du 8 décembre 1995.
+(Pour l'AR, voir %%1995-12-08/56%%).
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
