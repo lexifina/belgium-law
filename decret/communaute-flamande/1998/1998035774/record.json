@@ -1,20 +1,24 @@
 {
   "id": "1998035774",
-  "title": "9 juin 1998. - Décret contenant des dispositions modifiant le Code des impôts sur les revenus, pour ce qui concerne le précompte immobilier (TRADUCTION). -",
-  "act": "NUMAC 1998035774",
+  "title": "9 JUIN 1998. - Décret contenant des dispositions modifiant le Code des impôts sur les revenus, pour ce qui concerne le précompte immobilier (TRADUCTION). -",
+  "act": "NUMAC 1998035774, dossier 1998-06-09/32",
   "made": "1998-06-09",
   "published": "1998-07-18",
-  "in_force": "1998-07-18",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 18 juillet 1998; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 1999)",
-  "kind": "enactment",
-  "text_as_of": "1998-07-18",
-  "source_url": "https://etaamb.openjustice.be/fr/1998035774.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "1999-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 1999 (En vigueur :** 01-01-1999); entrée en vigueur du texte : 28 juillet 1998 1 janvier 1999 (ART. 1 - ART. 7) (ART. 8 - ART. 27)",
+  "kind": "consolidation",
+  "text_as_of": "2000-08-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1998/06/09/1998035774/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1998035774.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 1999-01-01"
+    "Source": "Communauté flamande",
+    "Publication": "1998-07-18",
+    "Numéro": "1998035774",
+    "page": "23686",
+    "Dossier numéro": "1998-06-09/32",
+    "Entrée en vigueur": "28 juillet 1998 1 janvier 1999 (ART. 1 - ART. 7) (ART. 8 - ART. 27)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
