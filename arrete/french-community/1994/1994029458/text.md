@@ -1,0 +1,13 @@
+# 28 SEPTEMBRE 1994. - Arrêté du Gouvernement de la Communauté francaise modifiant les articles 44 et 46 de l'arrêté royal du 25 octobre 1971 fixant le statut des maîtres de religion, des professeurs de religion et des inspecteurs de religion des religions catholique, protestante et israélite des établissement d'enseignement primaire, spécial, moyen, technique, artistique et normal de l'Etat.
+
+Article 1. Dans l'article 44 de l'arrêté royal du 25 octobre 1971 fixant le statut des maîtres de religion, des professeurs de religion et des inspecteurs de religion des religions catholique, protestante et israélite des établissements d'enseignement primaire, spécial, moyen, technique, artistique et normal de l'Etat, remplacé par l'arrêté royal du 1er août 1984, les mots " entrant en ligne de compte pour l'établissement de la pension de retraite " sont remplacés par les mots " admissibles pour l'ouverture du droit à la pension ".
+
+Art. 2. Dans l'article 46 du même arrêté remplacé par l'arrêté royal du 1er août 1984, les mots " entrant en ligne de compte pour l'établissement de la pension de retraite " sont remplacés par les mots " admissibles pour l'ouverture du droit à la pension ".
+
+Art. 3. Le présent arrêté produit ses effets le 1er février 1992.
+
+Art. 4. Le Ministre ayant le statut des personnels de l'enseignement de la Communauté française dans ses attributions est chargé de l'exécution du présent arrêté.
+Bruxelles, le 28 septembre 1994.
+Par le Gouvernement de la Communauté française :
+Le Ministre de l'Education,
+Ph. MAHOUX
