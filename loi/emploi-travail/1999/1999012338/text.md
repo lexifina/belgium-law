@@ -1,0 +1,113 @@
+# 30 avril 1999. - Loi relative à l'occupation des travailleurs étrangers.
+
+30 AVRIL 1999. - Loi relative à l'occupation des travailleurs étrangers (1)
+
+**** ****, **** des Belges, A tous, présents et à venir, Salut.
+
+Les Chambres ont adopté et Nous sanctionnons ce qui suit : CHAPITRE ****. - Disposition générale
+
+Article 1er.La présente loi règle une matière visée à l'article 78 de la Constitution. CHAPITRE ****. - Définitions et champ d'application
+
+Art. 2. Pour l'application de la présente loi, il y a lieu d'entendre par : 1° ressortissants et travailleurs étrangers : les ressortissants et les travailleurs qui n'ont pas la nationalité belge;2° le ministre : le ministre de l'Emploi et du Travail;3° l'autorité compétente : l'autorité compétente en vertu de l'article 6, § 1er, ****, 3°, de la loi spéciale du 8 août 1980 de réformes institutionnelles.
+
+Art. 3. La présente loi s'applique aux travailleurs étrangers et aux employeurs.
+
+Pour l'application de la présente loi, sont assimilés : 1° aux travailleurs étrangers : les ressortissants étrangers qui, autrement qu'en vertu d'un contrat de travail, fournissent des prestations de travail sous l'autorité d'une autre personne;2° aux employeurs : les personnes qui occupent les personnes visées au 1°. Pour l'application de la présente loi, les artistes de spectacle sont réputés, jusqu'à preuve du contraire, être engagés dans les liens d'un contrat de travail d'employé. CHAPITRE ****. - Autorisation d'occupation et **** de travail
+
+Art. 4. § 1er. L'employeur qui souhaite occuper un travailleur étranger doit, au préalable, obtenir l'autorisation d'occupation de l'autorité compétente.
+
+L'employeur ne peut utiliser les services de ce travailleur que dans les limites fixées par cette autorisation.
+
+Le Roi peut déroger à l'alinéa 1er, dans les cas qu'Il détermine. § 2. L'autorisation d'occupation n'est pas accordée lorsque le ressortissant étranger a pénétré en **** en vue d'y être occupé avant que l'employeur ait obtenu l'autorisation d'occupation.
+
+Le Roi peut déroger à l'alinéa précédent, dans les cas qu'Il détermine. § 3. Le Roi peut déterminer à quelles conditions une autorisation collective d'occupation peut être accordée à un employeur. Cette autorisation collective d'occupation ne peut excéder trois mois.
+
+Il y a lieu d'entendre par «*****» une autorisation d'occupation qui peut être accordée à un employeur pour l'occupation de plusieurs travailleurs étrangers en même temps pour des prestations de travail de courte durée. § 4. Le Roi peut, par arrêté délibéré en Conseil des ministres, déterminer à quelles conditions une autorisation provisoire d'occupation peut être accordée à un employeur.
+
+Art. 5. Pour fournir des prestations de travail, le travailleur étranger doit préalablement avoir obtenu un permis de travail de l'autorité compétente.
+
+Il ne peut fournir ces prestations que dans les limites fixées par ce permis de travail.
+
+Art. 6. Le permis de travail visé à l'article 5 n'est pas requis lorsque l'employeur a obtenu : 1° une autorisation collective d'occupation prévue à l'article 4, § 3;2° une autorisation provisoire d'occupation prévue à l'article 4, § 4.
+
+Art. 7. Le Roi peut, par arrêté délibéré en Conseil des ministres, dispenser les catégories de travailleurs étrangers qu'Il détermine, de l'obligation d'obtenir un permis de travail.
+
+Les employeurs des travailleurs étrangers visés à l'alinéa précédent sont dispensés de l'obligation d'obtenir une autorisation d'occupation. CHAPITRE ****. - Conditions et modalités d'obtention des autorisations d'occupation et des permis de travail
+
+Art. 8. § 1er. Le Roi détermine, par un arrêté délibéré en Conseil des ministres, les catégories ainsi que les conditions d'octroi, de validité, de prorogation, de renouvellement, de refus et de retrait des autorisations d'occupation et des permis de travail.
+
+Il peut imposer un examen médical et, le cas échéant, un examen d'aptitude professionnelle, préalables à l'octroi des autorisations d'occupation et des permis de travail. § 2. Le Roi fixe les modalités d'introduction des demandes d'autorisation d'occupation et de permis de travail, de prorogation ou de renouvellement de ceux-ci.
+
+Il fixe également les modalités d'octroi, de refus et de retrait des autorisations d'occupation et des permis de travail. § 3. Le montant des frais relatifs au traitement des demandes de permis de travail et d'autorisations d'occupation ainsi que le montant des frais relatifs à leur délivrance peuvent faire l'objet d'indemnités forfaitaires à payer par le demandeur aux autorités respectivement chargées des opérations de traitement et de délivrance.
+
+Les montants de ces indemnités forfaitaires sont déterminés par le Roi sans que chacun de ces montants puisse s'élever à plus de 500 francs. CHAPITRE V. - Recours
+
+Art. 9. Le travailleur étranger qui séjourne légalement en **** et à qui le permis de travail est refusé ou retiré, de même que l'employeur auquel l'autorisation d'occupation est refusée ou retirée, peuvent introduire un recours auprès de l'autorité compétente.
+
+Art. 10. Le recours est introduit par lettre recommandée à la poste dans le mois de la notification de la lettre recommandée portant notification de la décision de refus ou de retrait.
+
+Il doit être motivé et rédigé dans l'une des trois langues nationales.
+
+Les prescriptions des alinéas précédents sont prévues à peine de nullité.
+
+Le Roi peut déterminer les autres modalités de la procédure de recours. CHAPITRE ****. - Surveillance
+
+Art. 11. Sans préjudice des devoirs incombant aux officiers de police judiciaire, les fonctionnaires désignés par le Roi et ceux désignés par les autorités compétentes surveillent l'exécution de la présente loi et de ses arrêtés d'exécution.
+
+Ces fonctionnaires exercent cette surveillance conformément aux dispositions de la loi du 16 novembre 1972Documents pertinents retrouvés type loi prom. 16/11/1972 pub. 17/08/2007 numac 2007000738 source service public federal interieur Loi concernant l'inspection du travail fermer concernant l'inspection du travail. CHAPITRE ****. - Dispositions pénales
+
+Art. 12. Sans préjudice des articles 269 à 274 du Code pénal sont punis : 1° d'un emprisonnement d'un mois à un an et d'une amende de 6 000 à 30 000 francs ou d'une de ces peines seulement : a) l'employeur, ses préposés ou mandataires qui, en violation des dispositions de la présente loi ou de ses arrêtés d'exécution, ont fait ou laissé travailler un ressortissant étranger qui n'est pas admis ou autorisé à séjourner plus de trois mois en **** ou à s'y établir;b) quiconque a fait entrer en **** un ressortissant étranger ou a favorisé l'entrée en **** de celui-ci en vue d'y être occupé, pour autant que le ressortissant étranger ne possède pas un permis de travail valable et ne se trouve pas dans l'un des cas prévus en vertu de l'article 4, § 2, alinéa 2, par le Roi;c) quiconque a promis à un ressortissant étranger, moyennant une rétribution sous forme quelconque, soit de lui chercher un emploi, soit de lui procurer un emploi, soit d'accomplir des formalités prescrites par la présente loi ou ses arrêtés d'exécution;d) quiconque a réclamé ou reçu d'un ressortissant étranger, une rétribution sous une forme quelconque, soit pour lui chercher un emploi, soit pour lui procurer un emploi, soit pour accomplir des formalités prescrites par la présente loi ou ses arrêtés d'exécution;e) quiconque a servi d'intermédiaire entre un ressortissant étranger et un employeur ou les autorités chargées de l'application des dispositions de la présente loi ou de ses arrêtés d'exécution ou encore entre un employeur et ces mêmes autorités, en accomplissant des actes susceptibles d'induire en erreur, soit ce ressortissant étranger, soit l'employeur, soit lesdites autorités;2° d'un emprisonnement de huit jours à un an et d'une amende de 1 700 à 6 000 francs ou d'une de ces peines seulement : a) l'employeur, ses préposés ou mandataires qui, en dehors du cas prévu au 1°, a), ont fait ou laissé travailler un ressortissant étranger en violation des dispositions de la présente loi ou de ses arrêtés d'exécution;b) toute personne qui a fait obstacle à la surveillance organisée en vertu de la présente loi;c) l'employeur, ses préposés ou mandataires qui ont, le cas échéant, refusé de remettre le permis de travail au travailleur étranger ou le lui ont remis moyennant paiement d'une somme ou d'une rétribution sous quelque forme que ce soit;d) l'employeur qui a omis d'informer immédiatement l'autorité compétente de la fin de l'occupation d'un travailleur étranger avant le terme prévu au contrat de travail et, en tout cas, lorsque l'occupation prend fin avant l'expiration de la durée de validité du permis de travail. Lorsque l'employeur est condamné dans le cas prévu au 1°, a), le tribunal peut ordonner la fermeture temporaire ou définitive, partielle ou totale de l'entreprise.
+
+Art. 13. Quiconque a commis une infraction visée à l'article 12, est solidairement responsable du paiement d'une indemnité forfaitaire, pour les frais de rapatriement, ainsi que d'une indemnité forfaitaire pour les frais d'hébergement, de séjour et de soins de santé des travailleurs étrangers concernés et de ceux des membres de leur famille qui séjournent illégalement en ****.
+
+Le Roi fixe annuellement ces indemnités sur la base du coût moyen tel qu'il s'établissait deux ans auparavant, adapté en fonction de l'indice des prix à la consommation.
+
+Lorsque le ministre qui a l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers dans ses attributions a payé les frais, visés à l'alinéa 1er, à la place de la personne à la charge de qui sont ces frais en vertu de l'alinéa 1er, il lui en réclame le remboursement par lettre recommandée à la poste. Si la personne reste en défaut de payer le montant des frais qu'elle doit, le ministre visé au présent alinéa confie le recouvrement de ces frais à l'administration de la Taxe sur la valeur ajoutée, de l'Enregistrement et des Domaines, qui procède conformément à l'article 3 de la loi domaniale du 22 décembre 1949.
+
+Les sommes récupérées sont versées au Trésor.
+
+Le Roi peut déterminer les modalités d'exécution des dispositions du présent article.
+
+Art. 14. En ce qui concerne les infractions prévues à l'article 12, l'amende est appliquée autant de fois qu'il y a eu de ressortissants étrangers concernés par les infractions commises.
+
+Art. 15. En cas de récidive, dans le délai de trois ans, d'une des infractions prévues au chapitre **** de la présente loi, les peines sont portées à un emprisonnement d'un mois à deux ans et à une amende de 6 000 à 30 000 francs ou à une de ces peines seulement.
+
+Art. 16. L'employeur est civilement responsable du paiement des amendes auxquelles ses préposés ou mandataires ont été condamnés.
+
+Art. 17. Toutes les dispositions du livre **** du Code pénal, le chapitre **** compris, sont applicables aux infractions prévues par la présente loi.
+
+L'article 85 du Code précité est applicable aux infractions visées par la présente loi sans que, en ce qui concerne les infractions visées à l'article 12, 1°, le montant de l'amende puisse être inférieur à 80 % du montant minimum prescrit, et, en ce qui concerne les infractions visées à l'article 12, 2°, le montant de l'amende puisse être inférieur à 40 % du montant minimum prescrit.
+
+Par dérogation à l'article 42, 1°, du Code pénal, la confiscation spéciale peut également être appliquée aux biens meubles et aux biens immeubles par incorporation ou par destination, qui forment l'objet de l'infraction ou qui ont servi ou qui étaient destinés à commettre l'infraction, même lorsque ces biens n'appartiennent pas en propriété au contrevenant.
+
+Art. 18. L'action publique résultant des infractions aux dispositions de la présente loi se prescrit par cinq ans à compter du fait qui a donné naissance à l'action.
+
+Par dérogation à l'article 21, alinéa 2, du titre préliminaire du Code d'instruction criminelle, le délai de prescription reste de cinq ans en cas de **** d'un délit. CHAPITRE ****. - Consultation
+
+Art. 19. Pour exercer les attributions qui Lui sont **** par la présente loi, le Roi, sauf le cas d'urgence, demande l'avis du Conseil consultatif pour l'occupation des travailleurs étrangers, ici dénommé «*****».
+
+Le Roi détermine les missions et la composition de ce Conseil consultatif ainsi que les règles relatives à son fonctionnement. CHAPITRE ****. - Rapport sur l'application de la loi relative à l'occupation de travailleurs étrangers
+
+Art. 20. Le gouvernement fédéral, en collaboration avec les autorités compétentes, fera chaque année rapport aux Chambres législatives sur l'application de la présente loi.
+
+Ce rapport sera communiqué au Conseil consultatif. CHAPITRE X. - Dispositions finales, transitoires et abrogatoires
+
+Art. 21. L'arrêté royal n° 34 du 20 juillet 1967 relatif à l'occupation de travailleurs de nationalité étrangère, modifié par les lois des 10 octobre 1967 et 22 juillet 1976, par la loi-programme du 2 juillet 1981 et par la loi du 1er juin 1993 et par les arrêtés royaux des 19 mai 1995 et 8 août 1997 et par les lois des 13 février 1998 et 9 février 1999, est abrogé.
+
+Art. 22. Le Roi fixe la date d'entrée en vigueur de la présente loi.
+
+Il détermine également les dispositions transitoires applicables aux demandes introduites avant cette date.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à ****, le 30 avril 1999.
+
+**** **** le Roi : La Ministre de l'Emploi et du Travail, Mme M. **** **** Ministre de l'Intérieur, L. VAN **** **** **** du sceau de l'Etat : Le Ministre de la Justice, T. VAN **** _______ Note (1) Session 1998-1999. Chambre des représentants.
+
+Documents de la Chambre des représentants. - Projet de loi, 2072, n° 1. - Amendements, 2072, n° 2.- Rapport, 2072, n° 3. - Texte adopté par la commission, 2072, n° 4. - Texte adopté en séance plénière et transmis au Sénat, 2072, n° 5.
+
+Annales de la Chambre. - 31 mars et 1er avril 1999.
+
+Sénat.
+
+Document du Sénat. - Projet transmis par la Chambre des représentants, 1-1359, n° 1. - Projet non évoqué par le Sénat, 1-1359, n° 2.
