@@ -1,20 +1,24 @@
 {
   "id": "1998000733",
-  "title": "17 novembre 1998. - Loi portant intégration de la police maritime, de la police aéronautique et de la police des chemins de fer dans la gendarmerie.",
-  "act": "NUMAC 1998000733",
+  "title": "17 NOVEMBRE 1998. - Loi portant intégration de la police maritime, de la police aéronautique et de la police des chemins de fer dans la gendarmerie.",
+  "act": "NUMAC 1998000733, dossier 1998-11-17/33",
   "made": "1998-11-17",
   "published": "1998-12-11",
-  "in_force": "1998-12-11",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 11 décembre 1998; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2005)",
-  "kind": "enactment",
-  "text_as_of": "1998-12-11",
-  "source_url": "https://etaamb.openjustice.be/fr/1998000733.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2005-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2005 (En vigueur :** 01-01-2005); entrée en vigueur du texte : 1 mars 1999 (ART. (22)) (ART. 12) (ART. 17) (ART. 18 - ART. 19) (ART. 2,1$) (ART. 2,2$) (ART. 20) (ART. 3 - ART. 4) (ART. 6 - ART. 7) (ART. 8,4$) (Art.18) 1 avril 1999 (ART. (22)) 1 juin 1999 (ART. (22)) indéterminée (ART. (22))",
+  "kind": "consolidation",
+  "text_as_of": "2005-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1998/11/17/1998000733/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1998000733.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de l'interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2005-01-01"
+    "Source": "Intérieur",
+    "Publication": "1998-12-11",
+    "Numéro": "1998000733",
+    "page": "39562",
+    "Dossier numéro": "1998-11-17/33",
+    "Entrée en vigueur": "1 mars 1999 (ART. (22)) (ART. 12) (ART. 17) (ART. 18 - ART. 19) (ART. 2,1$) (ART. 2,2$) (ART. 20) (ART. 3 - ART. 4) (ART. 6 - ART. 7) (ART. 8,4$) (Art.18) 1 avril 1999 (ART. (22)) 1 juin 1999 (ART. (22)) indéterminée (ART. (22))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
