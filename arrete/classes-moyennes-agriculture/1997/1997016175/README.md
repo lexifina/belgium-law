@@ -1,0 +1,11 @@
+# 20 juin 1997. - Arrêté royal créant le Centre d'Etude et de Recherches vétérinaires et agro-chimiques en tant qu'établissement scientifique de l'Etat
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/1997016175.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 1997-08-09. Justel notes no dated amendment.
+
+Made: 1997-06-20. Published: 1997-08-09.
+
+In-force basis: date de publication au Moniteur belge (9 août 1997); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
