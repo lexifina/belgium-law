@@ -1,0 +1,3 @@
+# 4 MAI 1910. - ARRANGEMENT INTERNATIONAL du 4 mai 1910 relatif à la répression de la circulation des publications obscènes. - Adhésion du Gouvernement de Terre-Neuve et du Gouvernement de l'Union Sud-Africaine.
+
+Article M. Il résulte d'une communication adressée par M. le Ministre de France à M. le Ministre des Affaires Etrangères, que l'Ambassadeur d'Angleterre à Paris a notifié au Gouvernement de la République l'adhésion du Gouvernement de Terre-Neuve et celle du Gouvernement de l'Union Sud-Africaine à l'arrangement international du 4 mai 1910, relatif à la répression de la circulation des publications obscènes.
