@@ -1,0 +1,23 @@
+{
+  "id": "1835041250",
+  "title": "12 AVRIL 1835. - Loi concernant les péages et les règlements de police sur les chemins de fer",
+  "act": "NUMAC 1835041250, dossier 1835-04-12/30",
+  "made": "1835-04-12",
+  "published": "1835-04-17",
+  "in_force": "1835-04-27",
+  "in_force_basis": "Justel: Entrée en vigueur : 27 avril 1835",
+  "kind": "enactment",
+  "text_as_of": "1835-04-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1835/04/12/1835041250/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1835041250.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1835-04-17",
+    "Numéro": "1835041250",
+    "page": "888888",
+    "Dossier numéro": "1835-04-12/30",
+    "Entrée en vigueur": "27 avril 1835",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
