@@ -1,0 +1,19 @@
+# 7 OCTOBRE 2002. - Décret portant assentiment au protocole additionnel à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales, fait à Strasbourg le 9 novembre 1995 (TRADUCTION)
+
+Article 1. Article1. Article unique. Le protocole additionnel à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales, fait à Strasbourg le 9 novembre 1995 sortira son plein et entier effet.
+
+Promulguons le présent décret et ordonnons, qu'il soit publié au.
+
+Eupen, le 7 octobre 2002.
+
+K.H. LAMBERTZ,
+
+Ministre-Président du Gouvernement de la Communauté germanophone, Ministre de l'Emploi, de la Politique des handicapés, des Médias et des Sports
+
+B. GENTGES,
+
+Ministre de l'Enseignement et de la Formation, de la Culture et du Tourisme
+
+H. NIESSEN,
+
+Ministre de la Jeunesse et de la Famille, de la Protection des Monuments, de la Santé et des Affaires sociales.
