@@ -1,0 +1,30 @@
+# 16 JUILLET 1969. - Convention préventive de la double imposition du 14 juillet 1969 entre la Belgique et le Portugal. - Avis.
+
+Article M. En vertu des articles 10, 11 et 12 de cette convention et sous les conditions mentionnées ci-après, le précompte mobilier es limité aux taux ci-après sur les revenus mobiliers d'origine belge recueillis par des résidents du Portugal:
+- dividendes: 15 p.c. du montant brut des dividendes, compris les revenus de capitaux investis;
+- intérêts: 15 p.c. du montant brut des intérêts, pour autant que ceux-ci soient légalement soumis au précompte mobilier;
+- redevances: 5 p.c. du montant brut des redevances.
+1. Conditions mises à la limitation du précompte mobilier.
+a) Le bénéficiaire des revenus doit être un résident du Portugal (personne physique ou morale), au sens de la convention.
+b) Il ne peut avoir en Belgique d'établissement stable auquel se rattache effectivement la participation, la créance, le dépôt, le droit ou le bien générateur des revenus.
+c) Pour les intérêts et les redevances, la limitation ne s'applique qu'au montant normal des revenus, lorsqu'il existe entre le débiteur et le créancier - ou entre eux deux et une tierce personne - des relations spéciales.
+2. Justifications à produire par le bénéficiaire des revenus.
+Le bénéficiaire des revenus (ou son représentant dûment mandaté) désirant bénéficier de la convention et réunissant les conditions prévues à cet effet, doit remplir et signer les deux exemplaires d'une demande de réduction (remplir une demande par société belge distributrice des dividendes ou par débiteur belge des intérêts ou des redevances) et transmettre ces deux exemplaires au service de taxation portugais dont il relève. Ce service remet lé premier exemplaire au requérant après y avoir apposé l'attestation prévue au cadre IV, et conserve le second exemplaire.
+La demande visée ci-avant doit être établie:
+- sur une formule modèle n° 276 Div. (Port), pour les dividendes;
+- sur une formule modèle n° 276 Int. (Port.), pour les intérêts;
+- sur une formule modèle n° 276 R (Port), pour les redevances.
+Ces formules pourront être obtenues prochainement auprès du Service de documentation des contributions directes, rue Belliard 45, 1040 Bruxelles.
+3. Modalités d'application de la limitation du précompte mobilier.
+a) Remboursement du trop percu.
+En ce qui concerne les dividendes et les intérêts et suivant la procédure normale, la société distributrice des dividendes ou le débiteur des intérêts retient et verse au Trésor le précompte mobilier suivant le droit commun; l'excédent éventuel de précompte est ensuite restitué.
+En principe, le remboursement est accordé aux conditions et suivant la procédure de dégrèvement d'office (Code des impôts sur les revenus, art. 277, § 3); à cet effet, le bénéficiaire des revenus doit envoyer au contrôleur en chef des contributions de Saint-Josse-ten-Noode 1, rue des Palais 48, 1030 Bruxelles, le plus rapidement possible - et en tout cas avant l'expiration d'un délai de trois ans à partir du 1er janvier de l'année suivant celle de la mise en paiement ou de l'échéance des revenus - le premier exemplaire de la formule n° 276 Div. (Port.) ou n° 276 Int. (Port.), suivant le cas, dûment visé par le service de taxation portugais. En toute éventualité, le requérant doit joindre à sa demande le bordereau de coupons ou toute autre pièce établissant qu'il a effectivement encaissé les revenus.
+Le dégrèvement peut aussi être accordé sur réclamation présentée suivant les dispositions et dans les délais de l'article 272 du Code des impôts sur les revenus, ou sur requête introduite par le bénéficiaire des revenus auprès de l'administration fiscale portugaise, conformément à la procédure et dans le délai spécial de deux ans prévus à l'article 25 §1, de la convention. La requête doit, dans les deux cas, être appuyée des justifications nécessaires.
+b) Limitation à la source.
+La limitation du précompte mobilier sur les redevances est normalement accordée à la source. Cependant le remboursement de l'excédent de précompte peut aussi être accordé suivant la procédure tracée sub a, ci-avant.
+En outre, la société belge distributrice des dividendes ou le débiteur beige des intérêts peut dans les cas suivants, mais sous sa propre responsabilité, limiter d'emblée à la source le précompte mobilier au taux conventionnel:
+- dividendes dont la société assure personnellement le service financier et qui se rapportent soit à des actions nominatives, soit à une participation jugée importante par la société et représentée par des actions au porteur, dont les coupons lui sont remis (p. ex. dividendes attribués par une filiale belge à une société-mère portugaise);
+- intérêts de créances, prêts, obligations et dépôts nominatifs ou intérêts d'obligations au porteur, dont le débiteur assure personnellement le service financier.
+Pour obtenir la limitation du précompte mobilier à la source, le bénéficiaire des revenus doit remettre à la société distributrice des dividendes ou au débiteur des intérêts ou des redevances, dans les dix jours de la mise en paiement ou de l'échéance des revenus, le premier exemplaire de la formule n° 276 Div. (Port.), n°276 Int. (Port.) ou n° 276 R (Port.), suivant le cas dûment visé par le service de taxation portugais, ainsi que les coupons s'il s'agit de titres au porteur.
+La société ou le débiteur belge vérifie les mentions portées à la demande et, le cas échéant, les corrige (notamment les mentions du cadre III), en cas de doute, la société ou le débiteur belge peut consulter le service de taxation compétent lequel au besoin en réfère au contrôleur en chef des contributions de Saint-Josse-ten-Noode 1, pour savoir si le bénéficiaire a ou non un établissement stable en Belgique.
+La société ou le débiteur belge remplit le cadre Vl de la demande et remet au receveur des contributions cette demande justificative du versement du précompte mobilier réduit, en même temps que la déclaration 273, 273A ou 273 B, suivant le cas.
