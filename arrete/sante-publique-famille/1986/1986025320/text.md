@@ -1,0 +1,13 @@
+# 29 SEPTEMBRE 1986. _ Arrêté ministériel modifiant l'arrêté ministériel du 12 juillet 1983 portant classification fonctionnelle et économique normalisée des recettes et des dépenses pour l'établissement du budget et des comptes des centres publics d'aide sociale, modifié par l'arrêté ministériel du 1er juillet 1985.
+
+Article 1. Les annexes à l'arrêté ministériel du 12 juillet 1983 portant classification fonctionnelle et économique normalisée des recettes et des dépenses pour l'établissement du budget et des comptes des centres publics d'aide sociale, modifié par l'arrêté ministériel du 1er juillet 1985, sont complétées comme suit: "....."
+
+Art. 2. La récupération des frais de remembrement parcellaire auprès des locataires est comptabilisée à l'article 630/560/51.
+
+Art. 3. Le paiement du coût des travaux d'amélioration effectués à l'initiative des comités de remembrement parcellaire est comptabilisé à l'article 630/730/51.
+
+Art. 4. Le montant de l'intervention du secteur de distribution de gaz et d'électricité est comptabilisé à l'article 832/380/04.
+
+Art. 5. Les subventions aux services d'aide aux familles et aux personnes âgées en provenance de l'Office national d'allocations familiales des Travailleurs salariés sont comptabilisées à l'article 8441/465/06.
+
+Art. 6. Les subventions accordées par la Loterie nationale sont comptabilisées à l'article correspondant à la formation dotée et à la sous-nature 380 et portant le n° d'ordre 05.
