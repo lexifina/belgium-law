@@ -1,0 +1,15 @@
+# 31 MAI 1994. - Arrêté royal rendant obligatoire la convention collective de travail du 21 juin 1993, conclue au sein de la Commission paritaire pour les entreprises horticoles, fixant la cotisation des employeurs au "Fonds social et de garantie pour les entreprises horticoles".
+
+Article 1. Est rendue obligatoire la convention collective de travail du 21 juin 1993, reprise en annexe, conclue au sein de la Commission paritaire pour les entreprises horticoles, fixant la cotisation des employeurs au "Fonds social et de garantie pour les entreprises horticoles".
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 31 mai 1994.
+ALBERT
+Par le Roi:
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Commission paritaire pour les entreprises horticoles. - Convention collective de travail du 21 juin 1993. - Fixation de la cotisation des employeurs au "Fonds social et de la garantie pour les entreprises horticoles" (Convention enregistrée le 21 janvier 1994 sous le n° 34.738/CO/145).
+(Pour la CCT, voir %%1993-06-21/34%%)|
