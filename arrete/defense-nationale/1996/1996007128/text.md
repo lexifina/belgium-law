@@ -1,0 +1,20 @@
+### CHAPITRE I. - Modification de l'arrêté royal du 19 février 1973 relatif à l'organisation des groupes d'emplois auxquels sont affectés les sous-officiers des forces terrestre, aérienne et navale et du service médical.
+
+Article 1. Dans l'article 1er de l'arrêté royal du 19 février 1973 relatif à l'organisation des groupes d'emplois auxquels sont affectés les sous-officiers des forces terrestre, aérienne et navale et du service médical, modifié par les arrêtés royaux du 30 mai 1974, 8 novembre 1979, 6 janvier 1985 et 22 juin 1987, les mots " 15 Artillerie de campagne " et " 16 Artillerie anti-aérienne " sont remplacés par les mots " 17 Artillerie ".
+
+### CHAPITRE II. - Modification de l'arrêté royal du 30 mai 1974 fixant le nombre maximum de sous-officiers du cadre actif des forces terrestre, aérienne et navale et du service médical ainsi que le nombre maximum de musiciens militaires de carrière.
+
+Art. 2. Dans le tableau A de l'annexe 1 de l'arrêté royal du 30 mai 1974 fixant le nombre maximum de sous-officiers du cadre actif des forces terrestre, aérienne et navale et du service médical ainsi que le nombre maximum de musiciens militaires de carrière, remplacé par l'arrêté royal du 22 juin 1987 et modifié par l'arrêté royal du 13 décembre 1995, sont apportées les modifications suivantes :
+1° dans la colonne (a), les mots " 15 Artillerie de campagne " et " 16 Artillerie anti-aérienne " sont remplacés par les mots " 17 Artillerie ";
+2° dans les colonnes (b), (c), (d) et (e), le nombre maximum de sous-officiers pour les groupes d'emplois " Artillerie de campagne " et " Artillerie anti-aérienne " est additionné afin d'obtenir pour le groupe d'emplois " Artillerie " les nombres respectifs suivants : " 84-394-6091087 ".
+
+### CHAPITRE III. - Dispositions finales.
+
+Art. 3. Le présent arrêté entre en vigueur le 1er août 1996.
+
+Art. 4. Notre Ministre de la Défense nationale est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 3 juin 1996.
+ALBERT
+Par le Roi :
+Le Ministre de la Défense nationale,
+J.-P. PONCELET
