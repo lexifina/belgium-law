@@ -1,0 +1,5 @@
+# 9 NOVEMBRE 1992. - Arrêté royal portant exécution de l'article 5, alinéa 2, des arrêtés royaux n° 38 du 30 mars 1982, n° 160 du 30 décembre 1982, n° 218 du 7 novembre 1983 et n° 290 du 31 mars 1984.
+
+Article 1. Un montant de 1 050 millions de francs, provenant des cotisations percues en exécution des arrêtés royaux n°s 38 du 30 mars 1982, 160 du 30 décembre 1982, 218 du 7 novembre 1983 et 290 du 31 mars 1984 est affecté au régime de l'assurance obligatoire contre la maladie et l'invalidité des travailleurs indépendants, secteur soins de santé.
+
+Art. 2. Notre Ministre des Petites et Moyennes Entreprises et de l'Agriculture est chargé de l'exécution du présent arrêté.
