@@ -1,0 +1,57 @@
+# 30 JUIN 1981. - Loi visant à adapter le régime d'allocations familiales pour travailleurs salariés à la réduction de la durée du travail et à l'exercice du travail à temps partiel
+
+Article 1. <Disposition modificative>.
+
+Article 2. <Disposition modificative>.
+
+Article 3. <Disposition modificative>.
+
+Article 4. <Disposition modificative>.
+
+Article 5. <Disposition modificative>.
+
+Article 6. <Disposition modificative>.
+
+Article 7. <Disposition modificative>.
+
+Article 8. <Disposition modificative>.
+
+Article 9. <Disposition modificative>.
+
+Article 10. <Disposition modificative>.
+
+Article 11. <Disposition modificative>.
+
+Article 12. <Disposition modificative>.
+
+Article 13. <Disposition modificative>.
+
+Article 14. <Disposition modificative>.
+
+Article 15. <Disposition modificative>.
+
+Article 16. <Disposition modificative>.
+
+Article 17. <Disposition modificative>.
+
+Article 18. <Disposition modificative>.
+
+Article 19. <Disposition modificative>.
+
+Article 20. <Disposition modificative>.
+
+Article 21. <Disposition modificative>.
+
+Article 22. <Disposition modificative>.
+
+Article 23. <Disposition modificative>.
+
+Article 24. <Disposition modificative>.
+
+Article 25. <Disposition modificative>.
+
+Article 26. Est réputé satisfaire aux conditions prévues aux articles 55, alinéa 4, 56, § 1er, 1°, et § 2, alinéa 1er, 4°, 56bis, § 1er, 56quater, alinéa 1er, et 57, alinéa 2, des lois coordonnées relatives aux allocations familiales pour travailleurs salariés et aux conditions déterminées à l'article 2, alinéa 2 de l'arrêté royal n° 48 du 24 octobre 1967 relatif à l'octroi des prestations familiales aux détenus (régime des travailleurs salariés), le travailleur salarié qui, au moment de l'abandon, de l'incapacité de travail, du décès, de la mise à la retraite ou de la privation de liberté, selon le cas, remplissait les conditions prévues aux articles précités, tels qu'ils existaient avant l'entrée en vigueur de la présente loi.
+
+Le présent article s'applique uniquement lorsque la circonstance visée à l'alinéa 1er, s'est présentée avant l'entrée en vigueur de la présente loi.
+
+Article 27. La présente loi entre en vigueur le premier jour du troisième mois suivant la publication au Moniteur belge à l'exception de l'article 19 qui produit ses effets à partir du 1er janvier 1979.
