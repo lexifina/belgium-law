@@ -1,0 +1,45 @@
+# 13 septembre 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 5 novembre 2003, conclue au sein de la Commission paritaire de l'industrie alimentaire, concernant le crédit-temps dans le secteur des boulangeries (n° 69046/CO/118)
+
+13 SEPTEMBRE 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 5 novembre 2003, conclue au sein de la Commission paritaire de l'industrie alimentaire, concernant le crédit-temps dans le secteur des boulangeries (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer sur les conventions collectives de travail et les commissions paritaires, notamment l'article 28;
+
+Vu la demande de la Commission paritaire de l'industrie alimentaire;
+
+Sur la proposition de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Est rendue obligatoire la convention collective de travail du 5 novembre 2003, reprise en annexe, conclue au sein de la Commission paritaire de l'industrie alimentaire, concernant le crédit-temps dans le secteur des boulangeries.
+
+Art. 2. Notre Ministre de l'Emploi est chargée de l'exécution du présent arrêté.
+
+Donné à 13 septembre 2004.
+
+ALBERT Par le Roi : La Ministre de l'Emploi, Mme F. VAN DEN BOSSCHE _______ Note (1) Référence au Moniteur belge : Loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer, Moniteur belge du 15 janvier 1969. Annexe Commission paritaire de l'industrie alimentaire Convention collective de travail du 5 novembre 2003 Crédit-temps dans le secteur des boulangeries (Convention enregistrée le 12 décembre 2003 sous le numéro 69046/CO/118) CHAPITRE Ier. - Champ d'application
+
+Article 1er.§ 1er. La présente convention collective de travail s'applique aux employeurs et aux ouvriers des boulangeries, des pâtisseries qui fabriquent des produits "frais" de consommation immédiate à très court délai de conservation et des salons de consommation annexés à une pâtisserie. § 2. Par "ouvriers" sont visés : les ouvriers masculins et féminins. CHAPITRE II. - Indemnité complémentaire en cas de réduction de carrière à mi-temps à 55 ans dans le cadre de la convention collective de travail numéro 77 bis du 19 décembre 2001
+
+Art. 2. § 1er. Les ouvriers occupés à temps plein ayant une ancienneté d'au moins douze mois et ayant atteint l'âge de 55 ans au moment du début de la réduction de carrière à mi-temps ont droit à une indemnité complémentaire de 74,37 EUR par mois à charge du "Fonds social et de garantie de la boulangerie, pâtisserie et salons de consommation annexés" s'ils réduisent leur carrière à mi-temps, dans le cadre de la convention collective de travail n° 77bis conclue au sein du Conseil national du travail, instaurant un système de crédit-temps, de diminution de carrière et de réduction des prestations de travail à mi-temps (arrêté royal du 25 janvier 2002, Moniteur belge du 5 mars 2002).
+
+A partir du 1er janvier 2004, le montant de l'indemnité complémentaire mensuelle est porté à 78 EUR. § 2. Les ouvriers exerçant ce droit le font néanmoins sans droit de retour, c'est-à-dire sans droit de réintégration dans le régime de travail initial à temps plein sauf accord de l'employeur. § 3. Lors du passage éventuel de la réduction de carrière à mi-temps telle que prévue au § 1er à la prépension conventionnelle, l'indemnité complémentaire de prépension sera calculée sur base d'une prestation à temps plein.
+
+Art. 3. § 1er. Les employeurs et les ouvriers s'engagent d'utiliser le formulaire en annexe, établi par le fonds social à cette fin, pour l'application de cette convention collective de travail. L'ouvrier envoie le formulaire de demande dûment complété au fonds social avant le début de la période de la réduction de carrière à mi-temps. § 2. Le fonds social verse mensuellement l'indemnité complémentaire sur le compte bancaire de l'ouvrier concerné. § 3. La demande est à renouveler chaque année par l'employeur et l'ouvrier en utilisant le même type de document. CHAPITRE III. - Régime subsidiaire
+
+Art. 4. Les dispositions suivantes sont en vigueur dans les entreprises qui, par application de la convention collective de travail numéro 77bis, n'ont pas fixé de modalités particulières en matière de crédit-temps : - dans les entreprises occupant plus de 10 travailleurs au 30 juin de l'année précédente, au moins un travailleur aura droit au crédit-temps. Dans les entreprises occupant moins de 20 travailleurs, l'ouvrier n'a, par contre, droit au crédit-temps que pour des raisons sociales. - la durée du droit au crédit-temps est étendue à cinq ans si celui-ci est pris sous forme d'une interruption complète ou à mi-temps, pour autant que les demandes aient trait à un minimum de trois mois et un maximum d'une année. - lorsque l'ouvrier est le seul à exercer sa fonction pour laquelle une formation d'au moins trois mois est requise, l'ouvrier n'a droit au crédit-temps que pour des raisons sociales. Dans les entreprises occupant moins de 20 travailleurs, l'employeur peut toutefois refuser le crédit-temps à un tel ouvrier. - dans les entreprises occupant plus de 10 travailleurs, les travailleurs qui ont atteint l'âge de 55 ans et qui ont une ancienneté d'au moins 10 ans dans l'entreprise ont droit sans limites au crédit-temps sous forme de prestations à mi-temps. Ils ne sont pas pris en compte pour le plafond de 5 p.c. - le plafond de 5 p.c. peut être dépassé moyennant accord de l'employeur. CHAPITRE IV. - Durée de la convention
+
+Art. 5. Les dispositions de la présente convention collective de travail entrent en vigueur le 1er juillet 2003 et viennent à échéance le 31 décembre 2005.
+
+Commentaire : L'ouvrier conserve le droit à l'indemnité complémentaire de 74,37/78 EUR qui prend cours pendant la durée de validité de la présente convention jusqu'à la fin de sa réduction de carrière à mi-temps.
+
+Ne correspondent pas à la définition "il est le seul à exercer sa fonction pour laquelle une formation d'au moins trois mois est requise" : les travailleurs à la chaîne, les caristes, les mécaniciens non spécialisés, les nettoyeurs, les manutentionnaires,...
+
+Les parties entendent par crédit-temps pour raisons sociales, le crédit-temps qui suit le congé parental et le congé demandé pour soins palliatifs ainsi que le crédit-temps demandé pour raisons familiales.
+
+Vu pour être annexé à l'arrêté royal du 13 septembre 2004.
+
+La Ministre de l'Emploi, Mme F. VAN DEN BOSSCHE
+
+Annexe à la convention collective de travail du 5 novembre 2003 Pour la consultation du tableau, voir image Vu pour être annexé à l'arrêté royal du 13 septembre 2004.
+
+La Ministre de l'Emploi, Mme F. VAN DEN BOSSCHE
