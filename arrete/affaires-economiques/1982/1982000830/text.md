@@ -1,0 +1,7 @@
+# 2 JUIN 1982. - Arrêté royal accordant l'agrément à un Fonds commun de garantie ayant pour mission de réparer les dommages causés par un véhicule automoteur dans les cas cités par l'article 50 de la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurances.
+
+Article 1. Le "Fonds commun de Garantie automobile", association d'assurance mutuelle, dont le siège est établi square de Meeûs 29, à 1040 Bruxelles, est agréé en tant que Fonds commun de Garantie ayant pour mission de réparer les dommages causés par un véhicule automoteur dans les cas cités par l'article 50 de la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurances.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre des Affaires économiques est chargé de l'exécution du présent arrêté.
