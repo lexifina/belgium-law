@@ -1,0 +1,23 @@
+{
+  "id": "1900031050",
+  "title": "10 MARS 1900. - Loi sur le contrat de travail",
+  "act": "NUMAC 1900031050, dossier 1900-03-10/01",
+  "made": "1900-03-10",
+  "published": "1900-03-14",
+  "in_force": "1900-03-24",
+  "in_force_basis": "Justel: Entrée en vigueur : 24 mars 1900",
+  "kind": "enactment",
+  "text_as_of": "1900-03-24",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1900/03/10/1900031050/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1900031050.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1900-03-14",
+    "Numéro": "1900031050",
+    "page": "1089",
+    "Dossier numéro": "1900-03-10/01",
+    "Entrée en vigueur": "24 mars 1900",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
