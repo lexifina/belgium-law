@@ -1,0 +1,5 @@
+# 20 NOVEMBRE 1992. - Nouvelle procédure concernant les agréments des appareils terminaux de télécommunications (BE/AD200) ainsi que l'accréditation d'installateurs de commutateurs téléphoniques domestiques et la déclaration de services non réservés.
+
+Article M. En attendant que l'Institut belge des services postaux et des télécommunications soit opérationnel, les agréments types de tout appareil terminal de télécommunications ainsi que l'accréditation d'installateurs de commutateurs téléphoniques domestiques seront délivrés par le Ministre des Communications et des Entreprises publiques.
+Toutes les demandes doivent être adressées au Ministère des Communications et de l'Infrastructure " Service des Agréments de Télécommunication ", 1000 Bruxelles, rue Van Orley 5, tél. 02/223 08 00, fax 02/223 11 28.
+Les déclarations de services non réservés (application de l'article 89 de la loi du 21 mars 1991 portant réforme de certaines entreprises publiques économiques) sont également à adresser au même service.
