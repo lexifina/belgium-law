@@ -1,0 +1,35 @@
+# 5 FEVRIER 1998. - Décret portant assentiment à l'Accord de partenariat et de coopération entre les Communautés européennes et leurs Etats membres, d'une part, et la Géorgie, d'autre part, aux Annexes I, II, III, IV, V, au Protocole et à l'Acte final, faits à Luxembourg le 22 avril 1996
+
+Article 1. Article1. Article unique. L'Accord de partenariat et de coopération entre les Communautés européennes et leurs Etats membres, d'une part, et la Géorgie, d'autre part, les Annexes I, II, III, IV, V, le Protocole et l'Acte final, faits à Luxembourg le 22 avril 1996, sortiront leur plein et entier effet en ce qui concerne la Région wallonne.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 5 février 1998.
+
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des P.M.E., du Tourisme et du Patrimoine,
+
+R. COLLIGNON
+
+Le Ministre de l'Aménagement du Territoire, de l'Equipement et des Transports,
+
+M. LEBRUN
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+B. ANSELME
+
+Le Ministre du Budget et des Finances, de l'Emploi et de la Formation,
+
+J.-Cl. VAN CAUWENBERGHE
+
+Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture,
+
+G. LUTGEN
+
+Le Ministre de l'Action sociale, du Logement et de la Santé,
+
+W. TAMINIAUX
+
+Le Ministre de la Recherche, du Développement technologique, du Sport et des Relations internationales,
+
+W. ANCION
