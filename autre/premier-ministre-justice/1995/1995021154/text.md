@@ -1,0 +1,49 @@
+# 12 AVRIL 1995. - Déclaration de révision de la Constitution.
+
+Article M.
+Il y a lieu à révision :
+- du titre II de la Constitution, en vue d'y insérer des dispositions nouvelles permettant d'assurer la protection des droits et libertés garantis par la Convention de sauvegarde des droits de l'homme et des libertés fondamentales ;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau relatif à un service public de radiodiffusion et télédiffusion ;
+- de l'article 8 de la Constitution ;
+- de l'article 10, alinéa 2, deuxième membre de phrase, de la Constitution ;
+- de l'article 15 de la Constitution, en vue d'y ajouter un deuxième alinéa attribuant aux communautés et aux régions la compétence de prévoir les cas dans lesquels une visite domiciliaire peut avoir lieu ;
+- de l'article 16 de la Constitution, en vue d'y ajouter un alinéa concernant le pouvoir d'expropriation des communautés et des régions ;
+- de l'article 23 de la Constitution, en vue d'y ajouter un alinéa concernant le droit du citoyen à un service minimal en matière de poste, de communications et de mobilité ;
+- de l'article 25 de la Constitution, en vue d'y ajouter un alinéa permettant d'élargir les garanties de la presse aux autres moyens d'information ;
+- de l'article 28 de la Constitution ;
+- de l'article 29 de la Constitution ;
+- du titre III de la Constitution, en vue d'y insérer des dispositions nouvelles relatives au référendum ;
+- du titre III de la Constitution. en vue d'y insérer un article nouveau relatif aux compétences exclusives du pouvoir fédéral ;
+- de l'article 41 de la Constitution ;
+- de l'article 44, alinéa 1er, de la Constitution, pour ce qui concerne les mots "le deuxième mardi d'octobre" et, dernier alinéa, en vue de permettre la convocation extraordinaire des Chambres dissoutes pour l'application de l'article 103, de sa disposition transitoire et de l'article 104 dernier alinéa ;
+- de l'article 45 de la Constitution ;
+- de l'article 57 de la Constitution ;
+- de l'article 59 de la Constitution ;
+- de l'article 64, alinéa 1er, 4°, de la Constitution ;
+- de l'article 66 de la Constitution ;
+- de l'article 69, 4°, de la Constitution ;
+- de l'article 71 de la Constitution ;
+- de l'article 73 de la Constitution ;
+- de l'article 76, alinéa 2, de la Constitution ;
+- de l'article 103 de la Constitution ;
+- de l'article 109 de la Constitution ;
+- du titre III, chapitre IV, de la Constitution, en vue d'y insérer un article 118bis relatif à l'octroi d'un libre parcours sur les voies de communication aux membres des conseils de communauté et de région ;- de l'article 120 de la Constitution ;
+- de l'article 125 de la Constitution ;
+- de l'article 130 de la Constitution, de manière à transférer à la Communauté germanophone l'emploi des langues dans l'enseignement ;
+- de l'article 148, alinéa 2, de la Constitution ;
+- de l'article 150 de la Constitution ;
+- de l'article 151 de la Constitution ;
+- de l'article 157 de la Constitution ;
+- de l'article 159 de la Constitution ;
+- du titre III, chapitre VI, de la Constitution, en vue d'y ajouter un article 159bis relatif au rapport entre les normes du droit interne et celles du droit international et supranational ;
+- de l'article 162 de la Constitution, en vue de, en application de l'article 39 de la Constitution, régionaliser la législation organique relative aux provinces et aux communes, à l'exception de ce qui est réglé par la loi du 9 août 1988 portant modification de la loi communale, de la loi électorale communale, de la loi organique des centres publics d'aide sociale, de la loi provinciale, du Code électoral, de la loi organique des élections provinciales et de la loi organisant l'élection simultanée pour les chambres législatives et les conseils provinciaux (la "loi de pacification") et dans le respect de l'unité de la politique en matière de services de police et d'incendie, ainsi que du caractère communal des services de police et d'incendie ;
+- de l'article 165 de la Constitution ;
+- de l'article 166, § 1er, de la Constitution ;
+- de l'article 170, § 4, de la Constitution ;
+- de l'article 172, alinéa 2, de la Constitution ;
+- de l'article 173 de la Constitution ;
+- du titre V de la Constitution, en vue d'y insérer un article 174bis relatif à la détermination d'un maximum absolu de la pression fiscale et parafiscale ;
+- de l'article 179 de la Constitution, en vue d'y ajouter un alinéa précisant qu'aucune pension, aucune gratification à la charge d'une communauté ou d'une région, ne peut être accordée qu'en vertu d'un décret ou d'une règle visée à l'article 134 ;
+- de l'article 180 de la Constitution ;
+- de l'article 190 de la Constitution ;
+- de l'article 192 de la Constitution ;
