@@ -1,0 +1,8 @@
+# 17 MAI 1984. - Circulaire relative à l'organisation du contrôle communal des chômeurs.
+
+Article M. En application de l'article 7, § 10, de l'arrêté-loi concernant la sécurité sociale des travailleurs et de l'article 153 de l'arrêté royal du 20 décembre 1963 relatif à l'emploi et au chômage, j'ai l'honneur de solliciter votre concours pour l'organisation du contrôle communal des chômeurs pendant les mois habituels de vacances annuelles (juillet et août).
+Sur avis du comité de gestion de l'Office national de l'emploi, j'ai décidé de mettre en vigueur, à partir de cette année, une nouvelle formule de dispense de contrôle pour les chômeurs à l'occasion des vacances.
+Une période de référence de quatre semaines consécutives est choisie, dans le ressort de chaque bureau régional du chômage de l'Office national de l'Emploi, sur avis de la commission consultative compétente. Au cours de cette période, les chômeurs pourront prendre leurs vacances, ce qui consiste à les dispenser du contrôle communal.
+Ceux qui ne prendront pas leurs vacances au cours de cette période, pourront les déplacer à tout autre moment de l'année, à la condition de se présenter au contrôle communal des chômeurs au cours de la période de référence s'appliquant aux chômeurs du bureau régional de l'Office national de l'Emploi compétent.
+A cette fin, il est indispensable que les administrations communales assurent le contrôle communal des chômeurs toute l'année, et donc également pendant la période habituelle de vacances annuelles de juillet et août.
+Par conséquent, je vous prie avec insistance de prendre les mesures nécessaires pour adapter l'horaire de votre personnel à ces nouvelles dispositions.
