@@ -1,0 +1,23 @@
+{
+  "id": "1866021050",
+  "title": "10 FEVRIER 1866. - LOI qui apporte des modifications au Code d'instruction criminelle et à la loi du 8 mai 1848 sur la garde civique",
+  "act": "NUMAC 1866021050, dossier 1866-02-10/30",
+  "made": "1866-02-10",
+  "published": "1866-02-16",
+  "in_force": "1866-02-26",
+  "in_force_basis": "Justel: Entrée en vigueur : 26 février 1866",
+  "kind": "enactment",
+  "text_as_of": "1866-02-26",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1866/02/10/1866021050/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1866021050.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1866-02-16",
+    "Numéro": "1866021050",
+    "page": "897",
+    "Dossier numéro": "1866-02-10/30",
+    "Entrée en vigueur": "26 février 1866",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
