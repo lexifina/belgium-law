@@ -1,0 +1,16 @@
+# 23 MARS 1995. - Arrêté royal désignant les agents chargés de surveiller l'application de la loi du 9 février 1994 relative à la sécurité des consommateurs ainsi que de ses arrêtés d'exécution.
+
+Article 1. (Les agents de l'Administration de l'Inspection économique, de l'Administration de la Qualité et de la Sécurité, de l'Administration de l'Energie et de l'Administration de la Politique commerciale du Ministère des Affaires économiques), les agents de l'Inspection des Denrées alimentaires du Ministère de la Santé et de l'Environnement, les agents des services d'inspection de l'Administration de la Politique agricole, de l'Administration de la Qualité des Matières premières et du Secteur végétal et de l'Administration de la Santé animale et de la Qualité des produits animaux du Ministère des Classes moyennes et de l'Agriculture, les agents de l'Administration des Douanes et Accises du Ministère des Finances, surveillent, chacun en ce qui le concerne, l'exécution des dispositions de la loi du 9 février 1994 relative à la sécurité des consommateurs ainsi que de ses arrêtés d'exécution. <AR 1995-10-12/34, art. 1, 002; En vigueur : 11-11-1995>
+
+Art. 2. Notre Vice-Premier Ministre et Ministre de la Justice et des Affaires économiques, Notre Ministre des Finances, Notre Ministre des Petites et Moyennes Entreprises et de l'Agriculture et Notre Ministre de l'Intégration sociale, de la Santé publique et de l'Environnement sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 23 mars 1995.
+ALBERT
+Par le Roi :
+Le Vice-Premier Ministre et Ministre de la Justice et des Affaires économiques,
+M. WATHELET
+Le Ministre des Finances,
+Ph. MAYSTADT
+Le Ministre des Petites et Moyennes Entreprises et de l'Agriculture,
+A. BOURGEOIS
+Le Ministre de l'Intégration sociale, de la Santé publique et de l'Environnement,
+J. SANTKIN
