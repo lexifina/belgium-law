@@ -1,0 +1,3 @@
+# 4 MAI 1910. - ARRANGEMENT INTERNATIONAL du 4 mai 1910 relatif à la répression de la circulation des publications obscènes. - Dépôt de l'instrument des ratifications de S.M. l'Empereur d'Autriche, Roi de Bohème et Roi Apostolique de Hongrie.
+
+Article M. Il résulte d'une communication adressée par le Gouvernement de la République française au Ministre de Belgique à Paris que l'Ambassadeur d'Autriche-Hongrie a déposé, le 24 avril 1912, l'instrument des ratifications de Sa Majesté l'Empereur d'Autriche, Roi de Bohême et Roi Apostolique de Hongrie, sur l'arrangement relatif à la répression de la circulation des publications obscènes, signé à Paris le 4 mai 1910.
