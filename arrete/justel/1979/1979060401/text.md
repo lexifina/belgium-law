@@ -1,0 +1,3 @@
+# 4 JUIN 1979. - Arrêté royal réglant l'application des lois relatives à l'organisation des Classes moyennes, coordonnées le 28 mai 1979.
+
+(Abrogé) <AR 2004-08-10/33, art. 38, 006, 007 ; En vigueur : 26-08-2004, à l'exception des articles 1er à 19 qui restent en vigueur pour la session 1998 - 2004 des bureaux interfédéraux jusqu'à la première réunion des commissions sectorielles en octobre 2004, et des articles 20 à 41 qui restent en vigueur pour la session 1999 - 2005 du Conseil supérieur, jusqu'à son installation pour la session suivante en janvier 2005.>
