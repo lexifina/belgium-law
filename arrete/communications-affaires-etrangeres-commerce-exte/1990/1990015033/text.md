@@ -1,0 +1,25 @@
+# 10 JANVIER 1990. - Arrêté royal approuvant la résolution n° 21 du 24 novembre 1988 de la Commission Centrale pour la Navigation du Rhin relative au Règlement de Visite des Bateaux du Rhin.
+
+Article 1. La résolution n° 21 du 24 novembre 1988 de la Commission Centrale pour la Navigation du Rhin, dont le texte est repris en annexe au présent arrêté, est approuvée.
+
+Art. 2. Notre Ministre des Communications et Notre Ministre des Affaires étrangères sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 10 janvier 1990.
+BAUDOUIN
+Par le Roi :
+Le Ministre des Communications,
+J.-L. DEHAENE
+Le Ministre des Affaires étrangères,
+M. EYSKENS
+
+### Annexe.
+
+Art. N. Règlement de Visite des Bateaux du Rhin. - Résolution n° 21 du 24 novembre 1988 de la Commission Centrale pour la Navigation du Rhin. - Renouvellement de prescriptions temporaires relatives à l'article 7.03, chiffre 5. - Installations d'extinction fixées à demeure.
+La Commission Centrale renouvelle les prescriptions temporaires relatives à l'article 7.03, chiffre 5, adoptées, conformément à l'article 1.08 du Règlement de Visite des Bateaux du Rhin, par la résolution 1985-II-29.
+Ces prescriptions seront en vigueur du 1er avril 1989 au 31 mars 1992.
+Vu pour être annexé à Notre arrêté du 10 janvier 1990.
+BAUDOUIN
+Par le Roi :
+Le Ministre des Communications,
+J.-L. DEHAENE
+Le Ministre des Affaires étrangères,
+M. EYSKENS
