@@ -1,0 +1,27 @@
+# 14 décembre 2004. - Arrêté royal modifiant l'arrêté royal du 7 mai 1999 fixant les critères d'une répartition harmonieuse entre les communes des étrangers visés par l'article 54, § 1er, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, tel que modifié par l'arrêté royal du 12 janvier 2000.
+
+14 DECEMBRE 2004. - Arrêté royal modifiant l'arrêté royal du 7 mai 1999 fixant les critères d'une répartition harmonieuse entre les communes des étrangers visés par l'article 54, § 1er, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, tel que modifié par l'arrêté royal du 12 janvier 2000
+
+**** ****, **** des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, notamment l'article 54, remplacé par la loi du 6 mai 1993 et modifié par les lois des 24 mai 1994 et 7 mai 1999;
+
+Vu l'arrêté royal du 7 mai 1999 fixant les critères d'une répartition harmonieuse entre les communes des étrangers visés par l'article 54, § 1er, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, notamment l'article 3 tel que modifié par l'arrêté royal du 12 janvier 2000;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 4 juin 2004;
+
+Vu l'accord de notre Ministre du Budget, donné le 24 juin 2004;
+
+Vu l'avis 37.546/2/V du Conseil d'Etat, donné le 5 août 2004, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de Notre Ministre de l'Intégration sociale et de l'avis de nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.A l'article 3 de l'arrêté royal modifiant l'arrêté royal du 7 mai 1999 fixant les critères d'une répartition harmonieuse entre les communes des étrangers visés par l'article 54, § 1er, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, modifié par l'arrêté royal du 12 janvier 2000, le chiffre «*****» est à chaque fois remplacé par le chiffre «*****».
+
+Art. 2. Notre Ministre qui a l'Intégration sociale dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de la répartition de la tranche des 5 000 demandeurs d'asile visés par l'article 2 de l'arrêté royal du 7 mai 1999 fixant les critères d'une répartition harmonieuse entre les communes des étrangers visés par l'article 54, § 1er, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers.
+
+Donné à ****, le 14 décembre 2004.
+
+**** **** le Roi : Le Ministre de l'Intégration sociale, C. ****
