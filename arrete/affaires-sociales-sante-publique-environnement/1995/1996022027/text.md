@@ -1,0 +1,10 @@
+# 14 DECEMBRE 1995. - Arrêté royal déterminant la quote-part de la Belgique pour 1995 au "Fonds d'affectation spéciale pour la Convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination".
+
+Article 1. Un montant en francs belges équivalant à 35.320 US ° à imputer à charge du crédit inscrit à l'allocation de base 57.1.1.34.53 (Programme 25.57.1) du budget du Ministère de la Santé Publique et de l'Environnement pour l'année budgétaire 1995, est alloué au "Fonds d'affectation spéciale pour la Convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination" (Programme des Nations Unies pour l'Environnement) à titre de contribution belge pour 1995, et sera versé au compte suivant : "Account n° 015-002756, UNEP General Trusts Funds Account, Chemical Bank, United Nations Branch, New York, NY 10017 United States of America".
+
+Art. 2. Notre Secrétaire d'Etat à l'Environnement est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 14 décembre 1995.
+ALBERT
+Par le Roi :
+Le Secretaire d'Etat à l'Environnement,
+J. PEETERS
