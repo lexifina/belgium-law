@@ -1,0 +1,14 @@
+# 21 AVRIL 1995. - Arrêté royal portant augmentation des cotisations capitatives dues dans le régime d'allocations familiales pour travailleurs salariés.
+
+Article 1. A l'article 77, alinéa 1er, des lois coordonnées relatives aux allocations familiales pour travailleurs salariés, modifié par les arrêtés royaux des 10 avril 1957, 25 octobre 1960 et 23 décembre 1993, les mots "121 francs" sont remplacés par les mots "122 francs".
+
+Art. 2. A l'article 78, alinéa 1er, des mêmes lois, modifié par l'arrêté royal du 30 juin 1981, l'arrêté royal n° 207 du 13 septembre 1983 et l'arrêté du 23 décembre 1993, les mots "2 545 francs" sont remplacés par les mots "2 564 francs".
+
+Art. 3. Le présent arrêté entre en vigueur le 1er mai 1995.
+
+Art. 4. Notre Ministre des Affaires sociales est chargée de l'exécution du présent arrêté.
+Donné à Bruxelles, le 21 avril 1995.
+ALBERT
+Par le Roi :
+La Ministre des Affaires sociales,
+Mme M. DE GALAN
