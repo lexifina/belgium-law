@@ -1,0 +1,35 @@
+# 5 FEVRIER 1998. - Décret portant assentiment à l'Accord portant modification de la quatrième Convention ACP-CE de Lomé du 15 décembre 1989, à l'Acte final et au Protocole à la quatrième Convention ACP-CE de Lomé à la suite de l'adhésion de la République d'Autriche, de la République de Finlande et du Royaume de Suède à l'Union européenne, signés à Maurice le 4 novembre 1995
+
+Article 1. Article1. Article unique. L'Accord portant modification de la quatrième Convention ACP-CE de Lomé du 15 décembre 1989, l'Acte final et le Protocole à la quatrième Convention ACP-CE de Lomé à la suite de l'adhésion de la République d'Autriche, de la République de Finlande et du Royaume de Suède à l'Union européenne, signés à Maurice le 4 novembre 1995, sortiront leur plein et entier effet, en ce qui concerne la Région wallonne.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 5 février 1998.
+
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des P.M.E., du Tourisme et du Patrimoine,
+
+R. COLLIGNON
+
+Le Ministre de l'Aménagement du Territoire, de l'Equipement et des Transports,
+
+M. LEBRUN
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+B. ANSELME
+
+Le Ministre du Budget et des Finances, de l'Emploi et de la Formation,
+
+J.-Cl. VAN CAUWENBERGHE
+
+Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture,
+
+G. LUTGEN
+
+Le Ministre de l'Action sociale, du Logement et de la Santé,
+
+W. TAMINIAUX
+
+Le Ministre de la Recherche, du Développement technologique, du Sport et des Relations internationales,
+
+W. ANCION
