@@ -1,1 +1,0 @@
-De doodstraf is afgeschaft.
