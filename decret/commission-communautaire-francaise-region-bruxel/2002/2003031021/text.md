@@ -1,0 +1,29 @@
+# 21 NOVEMBRE 2002. - Décret portant assentiment par l'Assemblée de la Commission communautaire française à l'Accord-cadre interrégional de coopération entre la Communauté européenne et ses Etats membres, d'une part, et le Marché commun du Sud et ses Etats parties, d'autre part, et au procès-verbal de signature
+
+Article 1. Le présent décret règle, en application de l'article 138 de la Constitution, une matière visée aux articles 127 et 128 de celle-ci.
+
+Article 2. L'Accord-cadre interrégional de coopération entre la Communauté européenne et ses Etats membres, d'une part, et le Marché commun du Sud et ses Etats parties, d'autre part, et le procès-verbal de signature, faits à Madrid, le 15 décembre 1995, sortiront leur plein et entier effet.
+
+Bruxelles, le 21 novembre 2002.
+
+Le Collège de la Commission communautaire française sanctionne le décret adopté par l'Assemblée de la Commission communautaire française portant assentiment à l'Accord-cadre interrégional de coopération entre la Communauté européenne et ses Etats membres, d'une part, et le Marché commun du Sud et ses Etats parties, d'autre part, et au procès-verbal de signature.
+
+E. TOMAS,
+
+Président du Collège
+
+F.-X. de DONNEA,
+
+Membre du Collège
+
+D. GOSUIN,
+
+Membre du Collège
+
+W. DRAPS,
+
+Membre du Collège
+
+A. HUTCHINSON,
+
+Membre du Collège.
