@@ -1,0 +1,35 @@
+# 18 mai 1998. - Arrêté royal fixant pour l'année 1998 le montant destiné au financement de l'encadrement administratif des agences locales pour l'emploi.
+
+18 MAI 1998. - Arrêté royal fixant pour l'année 1998 le montant destiné au financement de l'encadrement administratif des agences locales pour l'emploi (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 21 décembre 1994Documents pertinents retrouvés type loi prom. 21/12/1994 pub. 07/03/2012 numac 2012000130 source service public federal interieur Loi portant des dispositions sociales et diverses . - Traduction allemande d'extraits fermer portant des dispositions sociales et diverses, notamment l'article 89, § 2, modifié par la loi du 26 juillet 1996 portant modernisation de la sécurité sociale et assurant la viabilité des régimes légaux des pensions;
+
+Vu la loi du 25 avril 1963Documents pertinents retrouvés type loi prom. 25/04/1963 pub. 27/01/2015 numac 2015000030 source service public federal interieur Loi sur la gestion des organismes d'intérêt public de sécurité sociale et de prévoyance sociale. - Traduction allemande de dispositions modificatives type loi prom. 25/04/1963 pub. 21/02/2013 numac 2013000100 source service public federal interieur Loi sur la gestion des organismes d'intérêt public de sécurité sociale et de prévoyance sociale. - Coordination officieuse en langue allemande fermer sur la gestion des organismes d'intérêt public de sécurité sociale et de prévoyance sociale, notamment l'article 15;
+
+Vu l'urgence;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 20 mars 1998;
+
+Vu l'accord de Notre Ministre du Budget, donné le 8 avril 1998;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, modifié par la loi du 4 juillet 1989;
+
+Vu l'urgence;
+
+Considérant qu'il s'impose de fixer sans délai le montant destiné au financement de l'encadrement administratif des agences locales pour l'emploi pour l'année 1998, afin de ne pas mettre en danger la continuité du bon fonctionnement des agences locales pour l'emploi;
+
+Sur la proposition de notre Ministre de l'Emploi et du Travail et de l'avis de Nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.Le montant destiné au financement de l'encadrement administratif des agences locales pour l'emploi est fixé à 900 millions pour l'année 1998.
+
+Art. 2. Le montant est versé en douze tranches mensuelles égales à l'Office national de l'Emploi.
+
+Art. 3. Le présent arrêté produit ses effets le 1er janvier 1998.
+
+Art. 4. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 18 mai 1998.
+
+ALBERT Par le Roi : La Ministre de l'Emploi et du Travail, Mme M. SMET
