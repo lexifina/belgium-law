@@ -1,0 +1,15 @@
+# 30 JUIN 1954. - Accord entre la Belgique et l'Irlande, au sujet de la garde météorologique des avions civils belges au-dessus de l'Atlantique, conclu par échange de lettres, datées à Dublin, le 30 juin 1954.
+
+Article M1. Monsieur le Chargé d'Affaires,
+J'ai l'honneur de me référer aux discussions qui ont eu lieu au sujet de certains services que la Station Météorologiques de l'aéroport de Shannon rend aux aéronefs civils belges, qui suivent des routes aériennes directes entre Bruxelles et l'Amérique du Nord.
+Je me permets de vous informer que le Gouvernement Irlandais est disposé à autoriser, aux conditions énoncées ci-après, le Bureau Météorologique de l'aéroport du Shannon à assurer, conformément aux procédures en vigueur de la MET (Division de Météorologie) de l'O.A.C.I. (Organisation de l'Aviation Civile Internationale), la surveillance météorologique de la navigation aérienne pour les aéronefs civils volant directement, tant en direction de l'Est que de l'Ouest, entre l'Amérique du Nord et Bruxelles, qui traverseront la région océane du Shannon, et pendant le survol de la zone située entre 30° Ouest et 8° Ouest. Ces conditions, proposées par mon Gouvernement, sont les suivantes :
+1° Les autorités belges donneront des instructions pour faire envoyer en temps utiles à la station du Shannon un plan de vol et le signal de départ pour chaque aéronef faisant route en direction Ouest, ainsi qu'un double codifié (ROFOT) des prévisions établies par l'aéronef, relatif à l'itinéraire entre 8° Ouest et la destination;
+2° Pour chaque vol en direction de l'Est, les indications de vol et la ROFOT, relatives à la portion de l'itinéraire, comprise entre 30° Ouest et Bruxelles, devront être communiquées en temps utile à la station du Shannon;
+3° Pour ce service, le Ministre belge des Communications fera payer au Ministre irlandais de l'Industrie et du Commerce, à la fin de chaque trimestre, une redevance annuelle de Pond 300, payable en sterling, en francs belges, en francs suisses ou en dollars;
+4° Les présents arrangements seront réputés en vigueur avec effet rétroactif au 10 juillet 1951, et ils pourront être dénoncés à n'importe quel moment, soit par le Gouvernement Irlandais, soit par le Gouvernement Belge, moyennant un préavis de six mois.
+Je saurais gré au Gouvernement belge de m'informer s'il accepte les dits arrangements; dans l'affirmative, je propose que la présente note et sa réponse soient considérées comme constituant un accord entre nos deux Gouvernements, relatif aux questions traitées.
+
+Art. M2. Monsieur le Ministre,
+J'ai l'honneur d'accuser la réception de la lettre de Votre Excellence en date du 30 juin 1954, qui contenait le texte suivant :
+(Suit le texte anglais de la lettre du Ministre des Affaires Etrangères.)
+J'ai le plaisir de confirmer à Votre Excellence que les dispositions reprises ci-dessus ont rencontré l'agrément du Gouvernement belge et, qu'en conséquence, la lettre précitée de Votre Excellence et la mienne peuvent être considérées comme constituant un arrangement entre les deux Gouvernements, à propos des points qui y sont mentionnés.
