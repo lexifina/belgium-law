@@ -1,0 +1,791 @@
+# 24 MAI 1995. - Arrêté du Gouvernement flamand modifiant l'arrêté royal du 9 novembre 1978 fixant au 1er avril 1972 les échelles de traitement des membres du personnel directeur et enseignant et du personnel auxiliaire d'éducation des établissements d'enseignement artistique de l'Etat de plein exercice relevant du Ministre de la Culture néerlandaise et du Ministre de la Culture française, ainsi que des membres du personnel du service d'inspection chargé de la surveillance des établissements d'enseignement artistique. (Traduction)
+
+Article 1. Le tableau des échelles de traitement, annexé à l'arrêté du 9 novembre 1978 fixant au 1er avril 1972 les échelles de traitement des membres du personnel directeur et enseignant et du personnel auxiliaire d'éducation des établissements d'enseignement artistique de l'Etat de plein exercice relevant du Ministre de la Culture néerlandaise et du Ministre de la Culture française, ainsi que des membres du personnel du service d'inspection chargé de la surveillance des établissements d'enseignement artistique, est remplacé, à partir du 1er juillet 1988, par le tableau suivant :
+A. Echelles de traitement organiques et montants fixes :
+
+Echelles de traitement classe 20 ans
+020 030
+166 781 - 287 621 189 677 - 310 517
+3/1 x 4 452 3/1 x 4 452
+13/2 x 8 268 13/2 x 8 268
+Echelles de traitement classe 21 ans
+104 105 143
+192 857 - 320 057 215 753 - 338 034 188 087 - 330 720
+4/1 x 6 042 4/1 x 6 042 4/1 x 6 360
+12/2 x 8 586 10/2 x 8 586 11/2 x 10 176
+1/2 x 3 667 1/2 x 5 257
+1/2 x 8 586
+144 148 150
+189 995 - 332 628 203 987 - 346 620 210 983 - 353 616
+4/1 x 6 360 4/1 x 6 360 4/1 x 6 360
+10/2 x 10 176 9/2 x 10 176 8/2 x 10 176
+1/2 x 5 257 1/2 x 5 257 1/2 x 5 257
+1/2 x 10 176 2/2 x 10 176 3/2 x 10 176
+152
+215 753 - 358 386
+4/1 x 3 360
+8/2 x 10 176
+1/2 x 5 257
+3/2 x 10 176
+Echelles de traitement classe 22 ans
+216 245 255
+217 025 - 392 412 259 955 - 435 342 280 307 - 455 694
+3/1 x 7 950 3/1 x 7 950 3/1 x 7 950
+6/2 x 13 038 3/2 x 13 038 1/2 x 13 038
+1/2 x 8 119 1/2 x 8 119 1/2 x 8 119
+5/2 x 13 038 8/2 x 13 038 10/2 x 13 038
+265
+294 299 - 469 686
+3/1 x 7 950
+1/2 x 8 119
+11/2 x 13 038
+Echelle de traitement 23 ans
+340
+259 955 - 464 492
+4/1 x 9 222
+1/2 x 15 688
+1/2 x 10 769
+9/2 x 15 688
+Echelles de traitement 24 ans
+415 418 425
+278 299 - 505 938 306 807 - 534 346 328 176 - 560 634
+3/1 x 9 858 2/1 x 9 858 3/1 x 9 858
+1/2 x 18 444 1/1 x 4 939 11/2 x 18 444
+1/2 x 13 525 11/2 x 18 444
+9/2 x 18 444
+429 465 471
+343 122 - 575 580 353 298 - 594 660 369 198 - 610 560
+3/1 x 9 858 3/1 x 10 494 3/1 x 10 494
+11/2 x 18 444 11/2 x 19 080 11/2 x 19 080
+475 495
+400 998 - 652 360 278 399
+3/1 x 10 494 289 535 apres 4 ans de services admissibles
+11/2 x 19 080 320 159 apres 15 ans de services admissibles
+Montants fixes
+533 535
+199 068 (classe 21 ans) 216 240 (classe 23 ans)
+550 580
+273 480 (classe 24 ans) 394 108 (classe 24 ans)
+
+B. Echelles de traitement spéciales (organiques et régime transitoire) :
+
+Echelles de traitement 21 ans
+601 602
+116 990,68 - 211 066,74 142 926,76 - 211 066,74
+1/2 x 8 645,36 1/2 x 8 645,36
+1/2 x 21 354,76 1/2 x 21 354,76
+7/2 x 8 645,36 4/2 x 8 645,36
+1/2 x 3 558,42 1/2 x 3 558,42
+Echelles de traitement 23 ans
+606 607 609
+193 204,68 - 322 566,02 212 117,20 - 329 749,04 220 864,32 - 322 563,90
+1/2 x 10 373,16 1/2 x 12 103,08 1/2 x 10 169,64
+1/2 x 25 629,74 1/2 x 27 358,60 1/2 x 25 426,22
+9/2 x 10 373,16 3/2 x 12 103,08 6/2 x 10 169,64
+3/2 x 10 373,12 1/2 x 5 085,88
+1/2 x 5 454,16
+1/2 x 5 287,28
+610 614 615
+229 407,92 - 322 566,02 263 917,28 - 412 185,24 268 323,70 - 366 055,10
+1/2 x 10 373,16 1/2 x 15 128,32 1/2 x 10 170,70
+1/2 x 25 629,74 1/2 x 34 198,78 1/2 x 25 424,10
+5/2 x 10 373,16 1/2 x 10 209,32 2/2 x 10 170,70
+1/2 x 5 289,40 2/2 x 15 128,32 1/2 x 5 386,32
+4/2 x 12 965,92 3/2 x 10 374,22
+1/2 x 6 611,22 1/2 x 5 286,22
+617 620 621
+295 445,92 - 421 280,74 348 966,84 - 525 117,64 362 800,90 - 466 332,16
+1/2 x 11 864,58 1/2 x 10 374,22 1/2 x 10 373,16
+1/2 x 22 335,72 1/2 x 25 627,62 1/2 x 25 629,74
+7/2 x 12 102,02 4/2 x 10 374,22 6/2 x 10 373,16
+1/2 x 7 020,38 4/2 x 12 102,02 1/2 x 5 289,40
+3/2 x 13 831,94
+1/2 x 8 748,18
+Echelles de traitement classe 24 ans
+622 623
+495 995,20 - 700 108,80 553 050,76 - 700 108,80
+10/2 x 19 018,52 7/2 x 19 018,52
+1/2 x 13 928,40 1/2 x 13 928,40
+
+Art. 2. a) Pour chaque mois compris entre le 1er juillet 1988 et le 31 décembre 1989, le membre du personnel soumis à l'application de l'arrêté royal du 9 novembre 1978 visé à l'article 1 et dont le traitement annuel, rattaché à l'indice-pivot 114,20 est égal ou supérieur à 322 380 francs, reçoit un supplément de traitement mensuel calculé comme suit pour une fonction à prestations complètes : à partir du 1er juillet 1988 : 1824 - 2 x la différence entre le montant de la cotisation de solidarité qui serait prélevée si le pourcentage de décembre 1987 était appliqué et le montant de la cotisation de solidarité à prélever sur son traitement mensuel;
+à partir du 1er janvier 1989 : 1824 - le montant de la cotisation de solidarité qui serait prélevée si le pourcentage de décembre 1987 était appliqué.
+b) Si le membre du personnel concerné est investi d'une fonction à prestations incomplètes, le supplément de traitement est calculé au prorata de ces prestations.
+c) Pour les membres du personnel n'étant pas soumis à la cotisation de solidarité, ainsi que pour les membres du personnel qui ne seront plus soumis à la cotisation de solidarité en 1989, le supplément de traitement est calculé comme s'ils étaient ou étaient restés soumis à la cotisation de solidarité.
+Sur le supplément de traitement, rattaché à l'indice-pivot 132,65, sont prélévées les cotisations sociales, à l'exception de la cotisation de solidarité.
+
+Art. 3. A partir du 1er janvier 1990, le tableau des échelles de traitement visé à l'article 1 du présent arrêté, est remplacé par le tableau suivant :
+A. Echelles de traitement organiques et montants fixes :
+
+Echelles de traitement classe 20 ans
+020 030
+471 505 - 784 142 530 740 - 843 377
+3/1 x 11 518 3/1 x 11 518
+13/2 x 21 391 13/2 x 21 391
+Echelles de traitements 21 ans
+104 105 143
+538 967 - 868 051 598 203 - 927 287 526 627 - 908 367
+4/1 x 15 632 4/1 x 15 858 4/1 x 16 454
+12/2 x 22 213 12/1 x 22 213 12/2 x 26 327
+144 148 150
+531 563 - 913 303 567 762 - 949 502 585 862 - 967 602
+3/1 x 16 454 4/1 x 16 454 3/1 x 16 454
+12/2 x 26 327 12/1 x 26 327 12/2 x 26 327
+152
+598 203 - 979 943
+4/1 x 16 454
+12/2 x 26 327
+Echelles de traitement 22 ans
+216 245 255
+601 494 - 1 067 970 712 560 - 1 179 036 765 214 - 1 231 690
+3/1 x 20 568 3/1 x 12 568 3/1 x 20 568
+12/1 x 33 731 12/1 x 33 731 12/2 x 33 731
+265
+801 414 - 1 267 890
+3/1 x 20 568
+12/2 x 33 731
+Echelle de traitement 23 ans
+340
+712 560 - 1 254 453
+4/1 x 23 859
+11/2 x 40 587
+Echelles de traitement 24 ans
+415 418 425
+760 278 - 1 361 688 833 774 - 1 435 184 901 785 - 1 503 195
+3/1 x 25 504 3/1 x 25 504 3/1 x 25 504
+11/2 x 47 718 11/2 x 47 718 11/2 x 47 718
+429 465 471
+940 452 - 1 541 862 966 779 - 1 591 222 1 079 915 - 1 632 358
+3/1 x 25 504 3/1 x 27 150 3/1 x 27 150
+11/2 x 47 718 11/2 x 49 363 11/2 x 49 363
+475 495
+1 090 187 - 1 714 630 760 278
+3/1 x 27 150 790 689 apres 4 ans de services admissibles
+11/2 x 49 363 874 320 apres 15 ans de services admissibles
+Montants fixes
+533 535
+555 036 (classe 21 ans) 599 463 (classe 23 ans)
+550 580
+747 552 (classe 24 ans) 1 059 635 (classe 24 ans)
+
+B. Echelles de traitement spéciales (oraniques et régime transitoire) :
+
+Echelles de traitement classe 21 ans
+601 602
+342 689 - 586 079 409 790 - 586 079
+1/2 x 22 367 1/2 x 22 367
+1/2 x 55 248 1/2 x 55 248
+7/2 x 22 367 4/2 x 22 367
+1/2 x 9 206 1/2 x 9 206
+Echelles de traitement classe 23 ans
+606 607 609
+539 867 - 874 545 588 796 - 905 856 611 427 - 874 537
+1/2 x 26 837 1/2 x 31 313 1/2 x 26 310
+1/2 x 66 308 1/2 x 70 781 1/2 x 65 782
+9/2 x 26 837 3/2 x 31 313 6/2 x 26 310
+4/2 x 26 837 1/2 x 13 158
+1/2 x 13 679
+610 614 615
+633 530 - 874 545 722 811 - 1 119 129 734 211 - 999 783
+1/2 x 26 837 1/2 x 39 139 1/2 x 26 313
+1/2 x 66 308 1/2 x 88 478 1/2 x 65 776
+5/2 x 26 837 3/2 x 39 139 2/2 x 26 313
+1/2 x 13 685 4/2 x 33 545 1/2 x 26 661
+1/2 x 17 104 3/2 x 26 840
+1/2 x 13 676
+617 620 621
+804 381 - 1 142 922 955 574 - 1 411 305 991 365 - 1 259 217
+1/2 x 30 696 1/2 x 26 840 1/2 x 26 837
+1/2 x 70 512 1/2 x 66 303 1/2 x 66 308
+7/2 x 31 310 4/2 x 26 840 6/2 x 26 837
+1/2 x 18 163 4/2 x 31 310 1/2 x 13 685
+3/2 x 35 785
+1/2 x 22 633
+Echelles de traitement 24 ans
+622 623
+1 335 959 - 1 864 034 1 483 571 - 1 864 034
+10/2 x 49 204 7/2 x 49 204
+1/2 x 36 035 1/2 x 36 035
+
+Art. 4. § 1. Sans préjudice des échelles de traitement fixées à l'article 3, le traitement du membre du personnel qui se trouve dans une des situations suivantes, est fixé, à partir du 1er janvier 1990 en tenant compte des éléments suivants :
+1° membre du personnel qui exerce une fonction accessoire dans l'enseignement, au sens de l'article 5 de l'arrêté royal du 15 avril 1958 portant statut pécuniaire du personnel enseignant, scientifique et assimilé du Ministère de l'Instruction publique l'échelle de traitement fixée est diminuée de 40 016 francs;
+2° membre du personnel qui exerce ses prestations dans l'enseignement comme fonction non exclusive au sens de l'article 5 précité de l'arrêté royal du 15 avril 1958 et qui exerce également dans l'enseignement une fonction principale, au sens du même article 5 ou de l'article 2 de l'arrêté royal n° 63 du 20 juillet 1982 modifiant les dispositions des statuts pécuniaires applicables au personnel enseignant et assimilé de l'enseignement de plein exercice et de l'enseignement de promotion sociale ou à horaire réduit : la formule suivante est appliquée :
+
+(ta' x FC fonction principale + ta' x FC fonction non exclusive) + 40 016
+
+3° membre du personnel qui exerce dans l'enseignement deux ou plusieurs fonctions principales à prestations incomplètes au sens de l'article 2, § 1, de l'arrêté royal du 29 août 1985 portant harmonisation des dispositions des statuts pécuniaires applicables au personnel enseignant et assimilé de l'enseignement de plein exercice et de l'enseignement de promotion sociale ou à horaire réduit ou au sens du titre III de l'arrêté royal précité du 15 avril 1958, dont la charge totale excède l'unité et dont le traitement est fixé sur la base de l'article 42, § 2, du même arrêté : la formule suivante est appliquée :
+
+(ta' x FC1 + ta' x FC2 + ... ta' x FCx) + 40 016
+
+4° membre du personnel qui exerce une fonction dans un emploi non vacant de l'enseignement et qui est rémunéré en vertu de l'article 31, § 3, de l'arrêté royal précité du 15 avril 1958 : la formule suivante est appliquée :
+
+(ta' x jp/30) + (40 016 x jp/jc)
+
+§ 2. Sans préjudice des échelles de traitement fixées à l'article 3, la formule suivante est appliquée à partir du 1er janvier 1990, pour la fixation de la rémunération différée, visée à l'article 7, § 1, 3°, de l'arrêté royal n° 63 du 20 juillet 1982 précité, modifié par les arrêtés royaux n° 161 du 30 décembre 1982 et n° 269 du 31 décembre 1983 :
+
+[(ta' x jp/300 + 40 016 x jp/360) x FC] - (ta x jp/360) x FC
+
+§ 3. Pour l'application des formules mentionnées aux §§ 1 et 2, il faut entendre par :
+- ta : le traitement annuel à 100 %;
+- ta' : ta - 40 016 francs;
+- FC : fraction de charge, c'est-à-dire une fraction dont le numérateur est un nombre égal au nombre d'heures accomplies par le membre du personnel dans sa fonction et dont le dénominateur est un nombre égal au nombre minimum d'heures requises pour que cette même fonction soit une fonction à prestations complètes;
+- jp : nombre de jours de prestations, c'est-à-dire le nombre de jours que le membre du personnel a été en fonction pendant le mois concerné;
+- jc : nombre de jours civils du mois, c'est-à-dire le nombre de jours civils que compte le mois pendant lequel les prestations ont été accomplies.
+
+Art. 5. A partir du 1er novembre 1990, le tableau des échelles de traitement visé à l'article 1 du présent arrêté, est remplacé par le tableau suivant :
+A. Echelles de traitement organiques et montants fixes :
+
+Echelles de traitement classe 20 ans
+020 030
+505 650 - 935 622 566 662 - 1 000 877
+3/1 x 11 864 3/1 x 11 864
+2/2 x 22 033 2/2 x 22 033
+1/2 x 79 144 1/2 x 74 907
+10/2 x 27 117 10/2 x 27 965
+Echelles de traitement classe 21 ans
+104 105 143
+575 136 - 1 000 877 619 539 - 1 100 010 562 426 - 1 000 877
+4/1 x 16 101 1/1 x 12 711 4/1 x 16 948
+2/2 x 22 879 2/1 x 16 101 2/2 x 27 117
+1/1 x 35 929 1/1 x 18 642 1/1 x 36 775
+1/1 x 27 965 1/2 x 34 743 1/1 x 27 965
+9/2 x 27 965 1/2 x 28 474 9/2 x 27 965
+1/1 x 6 269
+1/1 x 34 743
+9/2 x 34 743
+144 148 150
+547 510 - 940 706 584 795 - 977 991 619 539 - 1 100 010
+4/1 x 16 948 4/1 x 16 948 1/1 x 847
+12/2 x 27 117 12/2 x 27 117 1/1 x 20 338
+2/1 x 21 185
+1/2 x 34 743
+1/2 x 27 627
+1/1 x 7 116
+1/1 x 34 743
+9/2 x 34 743
+152
+619 539 - 1 100 010
+1/1 x 13 558
+3/1 x 16 948
+1/2 x 33 896
+11/2 x 34 743
+Echelles de traitement classe 22 ans
+216 245 255
+619 539 - 1 100 010 733 937 - 1 214 408 788 170 - 1 268 641
+3/1 x 21 185 3/1 x 21 185 3/1 x 21 185
+12/2 x 34 743 12/2 x 34 743 12/2 x 34 743
+265
+825 456 - 1 305 927
+3/1 x 21 185
+12/2 x 34 743
+Echelle de traitement 23 ans
+340
+733 937 - 1 292 092
+4/1 x 24 575
+11/2 x 41 805
+Echelles de traitement 24 ans
+415 418 425
+783 086 - 1 402 543 858 1 787 - 1 478 244 928 839 - 1 548 296
+3/1 x 26 269 3/1 x 26 269 3/1 x 26 269
+11/2 x 49 150 11/2 x 49 150 11/2 x 49 150
+429 465 471
+968 666 - 1 588 123 995 782 - 1 638 961 1 038 152 - 1 681 331
+3/1 x 26 269 3/1 x 27 965 3/1 x 27 965
+11/2 x 49 150 11/2 x 50 844 11/2 x 50 844
+475 495
+1 122 893 - 1 766 072 783 086
+3/1 x 27 965 814 409 apres 4 ans de services admissibles
+11/2 x 50 844 900 549 apres 15 ans de services admissibles
+Montants fixes
+533 535
+571 687 (classe 21 ans) 617 447 (classe 23 ans)
+550 580
+769 979 (classe 24 ans) 1 091 424 (classe 24 ans)
+
+B. Echelles de traitement spéciales (orgniques et régime transitoire) :
+
+Echelles de traitement classe 21 ans
+601 602
+352 970 - 603 661 422 084 - 603 661
+1/2 x 23 038 1/2 x 23 038
+1/2 x 56 905 1/2 x 56 905
+7/2 x 23 028 4/2 x 23 038
+1/2 x 9 482 1/2 x 9 482
+Echelles de traitement classe 23 ans
+606 607 609
+556 603 - 900 780 606 460 - 933 029 629 770 - 900 771
+1/2 x 27 642 1/2 x 32 252 1/2 x 27 099
+1/2 x 68 297 1/2 x 72 904 1/2 x 67 755
+9/2 x 27 642 3/2 x 32 252 6/2 x 27 099
+4/2 x 27 642 1/2 x 13 553
+1/2 x 14 084
+610 614 615
+652 536 - 900 781 744 495 - 1 152 700 756 237 - 1 029 774
+1/2 x 27 642 1/2 x 40 313 1/2 x 27 102
+1/2 x 68 297 1/2 x 91 132 1/2 x 67 749
+5/2 x 27 642 3/2 x 40 313 2/2 x 27 102
+1/2 x 14 096 4/2 x 34 551 1/2 x 27 461
+1/2 x 17 617 3/2 x 27 645
+1/2 x 14 086
+617 620 621
+828 512 - 1 177 207 984 241 - 1 453 643 1 021 106 - 1 296 993
+1/2 x 31 617 1/2 x 27 645 1/2 x 27 642
+1/2 x 72 627 1/2 x 68 292 1/2 x 68 297
+7/2 x 32 249 4/2 x 27 645 6/2 x 27 642
+1/2 x 18 708 4/2 x 32 249 1/2 x 14 096
+3/2 x 36 859
+1/2 x 23 312
+Echelles de traitement classe 24 ans
+622 623
+1 376 038 - 1 919 954 1 528 078 - 1 919 954
+10/2 x 50 680 7/2 x 50 680
+1/2 x 37 116 1/2 x 37 116
+
+Art. 6. A partir du 1er novembre 1990, le nombre 40 016 visé à l'article 4 est porté à 41 216.
+
+Art. 7. A partir du 1er novembre 1991, le tableau des échelles de traitement visé à l'article 1 du présent arrêté, est remplacé par le tableau suivant :
+A. Echelles de traitement organiques et montants fixes :
+
+Echelles de traitement classe 20 ans
+020 030
+515 207 - 953 309 577 372 - 1 019 797
+3/1 x 12 088 3/1 x 12 088
+2/2 x 22 449 2/2 x 22 449
+1/2 x 80 640 1/2 x 76 323
+10/2 x 27 630 10/2 x 28 494
+Echelles de traitement classe 21 ans
+104 105 143
+586 006 - 1 019 796 631 248 - 1 120 802 573 056 - 1 019 798
+4/1 x 16 405 1/1 x 12 951 4/1 x 17 268
+2/2 x 23 311 2/1 x 16 405 2/2 x 27 630
+1/1 x 36 608 1/1 x 18 994 1/1 x 37 470
+1/1 x 28 494 1/2 x 35 400 1/1 x 28 494
+9/2 x 28 494 1/2 x 29 012 9/2 x 28 494
+1/1 x 6 387
+1/1 x 35 400
+9/2 x 35 400
+144 148 150
+557 858 - 958 490 595 848 - 996 480 631 248 - 1 120 802
+4/1 x 17 268 4/1 x 17 268 1/1 x 863
+12/2 x 27 630 12/1 x 27 630 1/1 x 20 722
+2/1 x 21 585
+1/2 x 35 400
+1/2 x 28 149
+1/1 x 7 250
+1/1 x 35 400
+9/2 x 35 400
+152
+631 248 - 1 120 803
+1/1 x 13 814
+3/1 x 17 268
+1/2 x 34 537
+11/2 x 35 400
+Echelles de traitement classe 22 ans
+216 245 255
+631 248 - 1 120 803 747 808 - 1 237 363 803 066 - 1 292 621
+3/1 x 21 585 3/1 x 21 585 3/1 x 21 585
+12/2 x 35 400 12/2 x 35 400 12/2 x 35 400
+265
+841 057 - 1 330 612
+3/1 x 21 585
+12/2 x 35 400
+Echelle de traitement classe 23 ans
+340
+747 808 - 1 316 509
+4/1 x 25 039
+11/2 x 42 595
+Echelles de traitement 24 ans
+415 418 425
+797 886 - 1 429 050 875 018 - 1 506 182 946 394 - 1 577 558
+3/1 x 26 765 3/1 x 26 765 3/1 x 26 765
+11/2 x 50 079 11/2 x 50 079 11/2 x 50 079
+429 465 471
+986 974 - 1 618 138 1 014 602 - 1 669 939 1 057 773 - 1 713 110
+3/1 x 26 765 3/1 x 28 494 3/1 x 28 494
+11/2 x 50 079 11/2 x 51 805 11/2 x 51 805
+475
+1 144 116 - 1 799 453
+3/1 x 28 494
+11/2 x 51 805
+Montants fixes
+533 535
+582 492 (classe 21 ans) 629 117 (classe 23 ans)
+550 580
+784 532 (classe 24 ans) 1 112 052 (classe 24 ans)
+
+B. Echelles de traitement spéciales (organiques et régime transitoire) :
+
+Echelles de traitement classe 21 ans
+601 602
+359 641 - 615 067 430 061 - 615 068
+1/2 x 23 473 1/2 x 23 473
+1/2 x 57 981 1/2 x 57 981
+7/2 x 23 473 4/2 x 23 473
+1/2 x 9 661 1/2 x 9 661
+Echelles de traitement 23 ans
+606 607 609
+566 573 - 917 801 617 922 - 950 663 641 673 - 917 795
+1/2 x 28 164 1/2 x 32 862 1/2 x 27 611
+1/2 x 69 588 1/2 x 74 282 1/2 x 69 036
+9/2 x 28 164 3/2 x 32 862 6/2 x 27 611
+4/2 x 28 164 1/2 x 13 809
+1/2 x 14 355
+610 614 615
+664 869 - 917 803 758 566 - 1 174 486 770 530 - 1 049 234
+1/2 x 28 164 1/2 x 41 075 1/2 x 27 614
+1/2 x 69 588 1/2 x 92 854 1/2 x 69 029
+5/2 x 28 164 3/2 x 41 075 2/2 x 27 614
+1/2 x 14 362 4/2 x 35 204 1/2 x 27 980
+1/2 x 17 950 3/2 x 28 167
+1/2 x 14 352
+617 620 621
+844 171 - 1 199 461 1 002 843 - 1 481 118 1 040 405 - 1 321 503
+1/2 x 32 215 1/2 x 28 161 1/2 x 28 164
+1/2 x 74 000 1/2 x 69 583 1/2 x 69 588
+7/2 x 32 859 4/2 x 28 167 6/2 x 28 164
+1/2 x 19 062 4/2 x 32 859 1/2 x 14 362
+3/2 x 37 556
+1/2 x 23 753
+Echelles de traitement classe 24 ans
+622 623
+1 402 045 - 1 956 242 1 556 959 - 1 956 242
+10/2 x 51 638 7/2 x 51 638
+1/2 x 37 817 1/2 x 37 817
+
+Art. 8. A partir du 1er novembre 1991, le nombre 40 016 visé à l'article 4 est porté à 41 995.
+
+Art. 9. A partir du 1er novembre 1992, le tableau des échelles de traitement visé à l'article 1 du présent arrêté, est remplacé par le tableau suivant :
+A. Echelles de traitement organiques et montants fixes :
+
+Echelles de traitement 20 ans
+020 030
+528 051 - 970 071 590 772 - 1 037 156
+3/1 x 12 196 3/1 x 12 196
+2/2 x 22 650 2/2 x 22 650
+1/2 x 81 362 1/2 x 77 006
+10/2 x 27 877 10/2 x 28 749
+Echelles de traitement classe 21 ans
+104 105 143
+599 484 - 1 037 158 645 131 - 1 139 069 586 418 - 1 037 159
+4/1 x 16 552 1/1 x 13 067 4/1 x 17 423
+2/2 x 23 520 2/1 x 16 552 2/2 x 27 877
+1/1 x 36 936 1/1 x 19 164 1/1 x 37 805
+1/1 x 28 749 1/2 x 35 717 1/1 x 28 749
+9/2 x 28 749 1/2 x 29 272 9/2 x 28 749
+1/1 x 6 444
+1/1 x 35 717
+9/2 x 35 717
+144 148 150
+571 084 - 975 300 609 414 - 1 013 630 645 131 - 1 139 068
+4/1 x 17 423 4/1 x 17 423 1/1 x 871
+12/2 x 27 877 12/2 x 27 877 1/1 x 20 907
+2/1 x 21 778
+1/2 x 35 717
+1/2 x 28 401
+1/1 x 7 315
+1/1 x 35 717
+9/2 x 35 717
+152
+645 131 - 1 139 071
+1/1 x 13 938
+3/1 x 17 423
+1/2 x 34 846
+11/2 x 35 717
+Echelles de traitement classe 22 ans
+216 245 255
+645 131 - 1 139 069 762 734 - 1 256 672 818 486 - 1 312 424
+3/1 x 21 778 3/1 x 21 778 3/1 x 21 778
+12/2 x 35 717 12/2 x 35 717 12/2 x 35 717
+265
+856 817 - 1 350 755
+3/1 x 21 778
+12/2 x 35 717
+Echelle de traitement classe 23 ans
+340
+762 734 - 1 336 522
+4/1 x 25 263
+11/2 x 42 976
+Echelles de traitement classe 24 ans
+415 418 425
+813 260 - 1 450 072 891 082 - 1 527 894 963 097 - 1 599 909
+3/1 x 27 005 3/1 x 27 005 3/1 x 27 005
+11/2 x 50 527 11/2 x 50 527 11/2 x 50 527
+429 465 471
+1 004 040 - 1 640 852 1 031 916 - 1 693 122 1 075 473 - 1 736 679
+3/1 x 27 005 3/1 x 28 749 3/1 x 28 749
+11/2 x 50 527 11/2 x 52 269 11/2 x 52 269
+475
+1 162 589 - 1 823 795
+3/1 x 28 749
+11/2 x 52 269
+Montants fixes
+533 535
+595 938 (classe 21 ans) 642 981 (classe 23 ans)
+550 580
+799 787 (classe 24 ans) 1 130 238 (classe 24 ans)
+
+B. Echelles de traitement spéciales (organiques et régime transitoire) :
+
+Echelles de traitement classe 21 ans
+601 602
+371 093 - 628 804 442 143 - 628 805
+1/2 x 23 683 1/2 x 23 683
+1/2 x 58 500 1/2 x 58 500
+7/2 x 23 683 4/2 x 23 683
+1/2 x 9 747 1/2 x 9 747
+Echelles de traitement classe 23 ans
+606 607 609
+579 877 - 934 248 631 685 - 967 403 655 649 - 934 242
+1/2 x 28 416 1/2 x 33 156 1/2 x 27 858
+1/2 x 70 211 1/2 x 74 947 1/2 x 69 654
+9/2 x 28 416 3/2 x 33 156 6/2 x 27 858
+4/2 x 28 416 1/2 x 13 933
+1/2 x 14 483
+610 614 615
+679 053 - 934 251 773 588 - 1 193 232 785 659 - 1 066 856
+1/2 x 28 416 1/2 x 41 443 1/2 x 27 861
+1/2 x 70 211 1/2 x 93 685 1/2 x 69 647
+5/2 x 28 416 3/2 x 41 443 2/2 x 27 861
+1/2 x 14 491 4/2 x 35 519 1/2 x 28 230
+1/2 x 18 111 3/2 x 28 419
+1/2 x 14 480
+617 620 621
+859 959 - 1 218 428 1 020 051 - 1 502 606 1 057 950 - 1 341 564
+1/2 x 32 503 1/2 x 28 419 1/2 x 28 416
+1/2 x 74 662 1/2 x 70 206 1/2 x 70 211
+7/2 x 33 153 4/2 x 28 419 6/2 x 28 416
+1/2 x 19 233 4/2 x 33 153 1/2 x 14 491
+3/2 x 37 892
+1/2 x 23 966
+Echelles de traitement classe 24 ans
+622 623
+1 422 826 - 1 981 981 1 579 127 - 1 981 982
+10/2 x 52 100 7/2 x 52 100
+1/2 x 38 155 1/2 x 38 155
+
+Art. 10. A partir du 1er novembre 1992, le nombre 40 016 visé à l'article 4 est porté à 42 746.
+
+Art. 11. A partir du 1er novembre 1993, le tableau des échelles de traitement visé à l'article 1 du présent arrêté, est remplacé par le tableau suivant :
+A. Echelles de traitement organiques et montants fixes :
+
+Echelles de traitement classe 20 ans
+020 030
+543 987 - 990 431 607 335 - 1 058 179
+3/1 x 12 318 3/1 x 12 318
+2/2 x 22 877 2/2 x 22 877
+1/2 x 82 176 1/2 x 77 776
+10/2 x 28 156 10/2 x 29 036
+Echelles de traitement classe 21 ans
+104 105 143
+616 134 - 1 058 181 662 237 - 1 161 114 602 937 - 1 058 180
+4/1 x 16 718 1/1 x 13 198 4/1 x 17 597
+2/2 x 23 755 2/1 x 16 718 2/2 x 28 156
+1/1 x 37 305 1/1 x 19 356 1/1 x 38 183
+1/1 x 29 036 1/2 x 36 074 1/1 x 29 036
+9/2 x 29 036 1/2 x 29 565 9/2 x 29 036
+1/1 x 6 508
+1/1 x 36 074
+9/2 x 36 074
+144 148 150
+587 450 - 995 710 626 163 - 1 034 423 662 237 - 1 161 112
+4/1 x 17 597 4/1 x 17 597 1/1 x 880
+12/2 x 28 156 12/2 x 28 156 1/1 x 21 116
+2/1 x 21 996
+1/2 x 36 074
+1/2 x 28 685
+1/1 x 7 388
+1/1 x 36 074
+9/2 x 36 074
+152
+662 237 - 1 161 113
+1/1 x 14 077
+3/1 x 17 597
+1/2 x 35 194
+11/2 x 36 074
+Echelles de traitement classe 22 ans
+216 245 255
+662 237 - 1 161 113 781 016 - 1 279 892 837 326 - 1 336 202
+3/1 x 21 996 3/1 x 21 996 3/1 x 21 996
+12/2 x 36 074 12/2 x 36 074 12/2 x 36 074
+265
+876 040 - 1 374 916
+3/1 x 21 996
+12/2 x 36 074
+Echelle de traitement classe 23 ans
+340
+781 016 - 1 360 546
+4/1 x 25 516
+11/2 x 43 406
+Echelles de traitement 24 ans
+415 418 425
+832 048 - 1 475 225 910 648 - 1 553 825 983 383 - 1 626 560
+3/1 x 27 275 3/1 x 27 275 3/1 x 27 275
+11/2 x 51 032 11/2 x 51 032 11/2 x 51 032
+429 465 471
+1 024 735 - 1 667 912 1 052 890 - 1 720 710 1 096 883 - 1 764 703
+3/1 x 27 275 3/1 x 29 036 3/1 x 29 036
+11/2 x 51 032 11/2 x 52 792 11/2 x 52 792
+475
+1 184 870 - 1 852 690
+3/1 x 29 036
+11/2 x 52 792
+Montants fixes
+533 535
+612 552 (classe 21 ans) 660 066 (classe 23 ans)
+550 580
+818 440 (classe 24 ans) 1 152 195 (classe 24 ans)
+
+B. Echelles de traitement spéciales (organiques et régime transitoire).
+
+Echelles de traitement classe 21 ans
+601 602
+385 459 - 645 748 457 219 - 645 748
+1/2 x 23 920 1/2 x 23 920
+1/2 x 59 085 1/2 x 59 085
+7/2 x 23 920 4/2 x 23 920
+1/2 x 9 844 1/2 x 9 844
+Echelles de traitement classe 23 ans
+606 607 609
+596 331 - 954 244 648 657 - 987 733 672 860 - 954 242
+1/2 x 28 700 1/2 x 33 488 1/2 x 28 137
+1/2 x 70 913 1/2 x 75 696 1/2 x 70 351
+9/2 x 28 700 3/2 x 33 488 6/2 x 28 137
+4/2 x 28 700 1/2 x 14 072
+1/2 x 14 628
+610 614 615
+696 499 - 954 248 791 979 - 1 215 817 804 171 - 1 088 180
+1/2 x 28 700 1/2 x 41 857 1/2 x 28 140
+1/2 x 70 913 1/2 x 94 622 1/2 x 70 343
+5/2 x 28 700 3/2 x 41 857 2/2 x 28 140
+1/2 x 14 636 4/2 x 35 874 1/2 x 28 512
+1/2 x 18 292 3/2 x 28 703
+1/2 x 14 625
+617 620 621
+879 214 - 1 241 271 1 040 907 - 1 528 289 1 079 185 - 1 365 634
+1/2 x 32 828 1/2 x 28 703 1/2 x 28 700
+1/2 x 75 409 1/2 x 70 908 1/2 x 70 913
+7/2 x 33 485 4/2 x 28 703 6/2 x 28 700
+1/2 x 19 425 4/2 x 33 485 1/2 x 14 636
+3/2 x 38 271
+1/2 x 24 206
+Echelles de traitement classe 24 ans
+622 623
+1 447 709 - 2 012 456 1 605 573 - 2 012 457
+10/2 x 52 621 7/2 x 52 621
+1/2 x 32 537 1/2 x 38 537
+
+Art. 12. A partir du 1er novembre 1993, le nombre 40 016 visé à l'article 4 est porté à 43 656.
+
+Art. 13. A partir du 1er novembre 1994, le tableau des échelles de traitement visé à l'article 1 du présent arrêté, est remplacé par le tableau suivant :
+A. Echelles de traitement organiques et montants fixes.
+
+Echelles de traitement classe 20 ans
+020 030
+554 434 - 1 000 878 617 782 - 1 068 626
+3/1 x 12 318 3/1 x 12 318
+2/2 x 22 877 2/2 x 22 877
+1/2 x 82 176 1/2 x 77 776
+10/2 x 28 156 10/2 x 29 036
+Echelles de traitement classe 21 ans
+104 105 143
+626 581 - 1 068 628 672 684 - 1 171 561 613 384 - 1 068 627
+4/1 x 16 718 1/1 x 13 198 4/1 x 17 597
+2/2 x 23 755 2/1 x 16 718 2/2 x 28 156
+1/1 x 37 305 1/1 x 19 356 1/1 x 38 183
+1/1 x 29 036 1/2 x 36 074 1/1 x 29 036
+9/2 x 29 036 1/2 x 29 565 9/2 x 29 036
+1/1 x 6 508
+1/1 x 36 074
+9/2 x 36 074
+144 148 150
+597 897 - 1 006 157 636 610 - 1 044 870 672 684 - 1 171 559
+4/1 x 17 597 4/1 x 17 597 1/1 x 880
+12/2 x 28 156 12/1 x 28 156 1/1 x 21 116
+2/1 x 21 996
+1/2 x 36 074
+1/2 x 28 685
+1/1 x 7 388
+1/1 x 36 074
+9/2 x 36 074
+152
+672 684 - 1 171 560
+1/1 x 14 077
+3/1 x 17 597
+1/2 x 35 194
+11/2 x 36 074
+Echelles de traitement classe 22 ans
+216 245 255
+672 684 - 1 171 560 791 463 - 1 290 339 847 773 - 1 346 649
+3/1 x 21 996 3/1 x 21 996 3/1 x 21 996
+12/2 x 36 074 12/2 x 36 074 12/2 x 36 074
+265
+886 487 - 1 385 363
+3/1 x 25 516
+12/2 x 43 406
+Echelles de traitement classe 24 ans
+415 418 425
+842 495 - 1 485 672 921 095 - 1 564 272 993 830 - 1 637 007
+3/1 x 27 275 3/1 x 27 275 3/1 x 27 275
+11/2 x 51 032 11/2 x 51 032 11/2 x 51 032
+429 465 471
+1 035 182 - 1 678 359 1 063 337 - 1 731 157 1 107 330 - 1 775 150
+3/1 x 27 275 3/1 x 29 036 3/1 x 29 036
+11/2 x 51 032 11/2 x 52 792 11/2 x 52 792
+475
+1 195 317 - 1 863 137
+3/1 x 29 036
+11/2 x 52 792
+Montants fixes
+533 535
+622 999 (classe 21 ans) 670 513 (classe 23 ans)
+550 580
+828 887 (classe 24 ans) 1 162 642 (classe 24 ans)
+
+B. Echelles de traitement spéciales (organiques et régime transitoire) :
+
+Echelles de traitement classe 21 ans
+601 602
+395 906 - 656 195 467 666 - 656 195
+1/2 x 23 920 1/2 x 23 920
+1/2 x 59 085 1/2 x 59 085
+7/2 x 23 920 4/2 x 23 920
+1/2 x 9 844 1/2 x 9 844
+Echelles de traitement 23 ans
+606 607 609
+606 778 - 964 691 659 104 - 998 180 683 307 - 964 689
+1/2 x 28 913 1/2 x 33 488 1/2 x 28 137
+1/2 x 70 913 1/2 x 75 696 1/2 x 70 351
+9/2 x 28 700 3/2 x 33 488 6/2 x 28 137
+4/2 x 28 700 1/2 x 14 072
+1/2 x 14 628
+610 614 615
+706 946 - 964 695 802 426 - 1 226 264 814 618 - 1 098 627
+1/2 x 28 700 1/2 x 41 857 1/2 x 28 140
+1/2 x 70 913 1/2 x 94 622 1/2 x 70 343
+5/2 x 28 700 3/2 x 41 857 2/2 x 28 140
+1/2 x 14 636 4/2 x 35 874 1/2 x 28 512
+1/2 x 18 292 3/2 x 28 703
+1/2 x 14 625
+617 620 621
+889 661 - 1 251 718 1 051 354 - 1 538 736 1 089 632 - 1 376 081
+1/2 x 32 828 1/2 x 28 703 1/2 x 28 700
+1/2 x 75 409 1/2 x 70 908 1/2 x 70 913
+7/2 x 33 485 4/2 x 28 703 6/2 x 28 700
+1/2 x 19 425 4/2 x 33 485 1/2 x 14 636
+3/2 x 38 271
+1/2 x 24 206
+Echelles de traitement classe 24 ans
+622 623
+1 458 156 - 2 022 903 1 616 020 - 2 022 904
+10/1 x 52 621 7/2 x 52 621
+1/2 x 38 537 1/2 x 38 537
+
+Art. 14. A partir du 1er novembre 1994, le nombre 40 016 visé à l'article 4 est porté à 44 110.
+
+Art. 15. (Abrogé) <AGF 1996-01-31/36, art. 3, 002; En vigueur : 30-03-1996>
+
+Art. 16. Le Ministre flamand ayant l'enseignement dans ses attributions est chargé de l'exécution du présent arrêté.
+Bruxelles, le 24 mai 1995.
+Le Ministre-Président du Gouvernement flamand,
+L. VAN DEN BRANDE
+Le Ministre-Président flamand de l'Enseignement et de la Fonction publique,
+L. VAN DEN BOSSCHE
