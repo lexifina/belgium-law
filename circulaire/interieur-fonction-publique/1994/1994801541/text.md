@@ -1,0 +1,29 @@
+# 30 JUIN 1994. - Circulaire n° 391 Banques de données de personnel dans les services publics fédéraux.
+
+Article M1. 1. La loi du 22 juillet 1993 portant certaines mesures en matière de Fonctionpublique (chapitre III, section 4) impose aux services publics fédéraux de posséder une banque de données informatisée du personnel. Les services publics qui, pour répondre à cette obligation, doivent encore procéder à l'acquisition d'un tel système de gestion, ont jusqu'au 31 décembre 1994 pour se mettre en ordre avec cette législation.
+2. Le Conseil des ministres du 29 avril 1994 a pris une série de décisions importantes en rapport avec l'obligation légale citée sous le point 1. Ces décisions concernent l'ensemble des services publics relevant du pouvoir fédéral.
+Les services qui désirent installer ou développer un nouveau système informatique de gestion de leur personnel devront choisir entre les systèmes existants suivants :
+- le système "PISA" développé par le ministère des Communications et de l'Infrastructure (sur mainframe - UNIX);
+- le système développé par le ministère de la Santé publique et de l'Environnement (tournant sur un p.c. ou sur plusieurs p.c. en réseau);
+- un système pour p.c. qui sera acquis par les services de la Fonction publique dans les prochains mois, suite à un appel d'offres, et mis à la disposition des services demandeurs.
+Si le choix est limité au système développé par le ministère de la Santé publique et de l'Environnement et celui qui sera mis à disposition par les services de la Fonction publique pour les systèmes gérés sur p.c., les services qui recourent à des architectures plus importantes (mainframes, architectures clients-serveur) pourront dans certains cas introduire une demande appuyée de tout élément utile auprès du Bureau-conseil en informatique du Service d'Administration générale, boulevard Pacheco 19, bte 2, à 1010 Bruxelles. Priorité est accordée en second choix à un autre système développé en interne dans un autre service public. En cas d'avis négatif du Bureau conseil en informatique, l'arbitrage du Conseil des ministres pourra être demandé.
+Les renseignements sur les systèmes existants peuvent être demandés auprès des services qui les ont développés ou auprès de la Fonction publique qui servira d'intermédiaire.
+3. Un arrêté royal fixe les éléments minimaux d'information qui doivent être pris dans les banques de données de personnel visées par l'arrêté royal n° 141 du 30 décembre 1982, modifié par la loi du 22 juillet 1993 précitée.
+Les éléments retenus dans cet arrêté sont volontairement limités à un strict minimum actuellement, afin de ne pas créer de difficultés trop grandes aux services qui doivent encore s'équiper dans ce domaine. Il sera ultérieurement complété, en fonction de la situation réelle des banques de données, situation qui sera suivie par les services de la Fonction publique.
+Il va de soi qu'en pratique les services auront à coeur d'assurer au sein de leur banque de données un nombre plus important de fonctionnalités et donc de rubriques utiles pour leur gestion. Les services qui assurent les paiements à leur personnel via le Service central des dépenses fixes du ministère des Finances compléteront la liste des rubriques imposées par celles utiles à ce service (SCDF).
+4. Les services qui ne pourront assurer l'aspect opérationnel de leur banque de données du personnel pour le 31 décembre 1994 ont la possibilité de retarder cette entrée en vigueur pour ce qui les concerne. La loi du 22 juillet 1993 portant certaines mesures en matière de fonction publique prévoit en effet la possibilité de fixer des entrées en vigueur retardées, par service public (article 38, par. 1er, 2°). Il appartient à l'autorité compétente pour chaque service public concerné de demander en temps utile au ministre de la Fonction publique la fixation d'une autre date déterminée.
+5. Il est souhaitable de promouvoir une harmonisation des codes utilisés au sein des banques de données. Une liste des codes utilisés par la Fonction publique sera communiquée aux services publics fédéraux. Le service d'Administration générale examine la possibilité de réaliser, en collaboration avec le service central des dépenses fixes, un catalogue de codes qui comporte également les codes utiles à ce service pour effectuer les paiements.
+
+Art. M2. L'opération qui est mise en oeuvre par la décision du Conseil des ministres du 29 avril 1994 fait suite à une enquête menée en 1993 auprès des services publics fédéraux. Cette enquête concluait à la nécessité d'une modernisation des équipements et des méthodes de nombreux services du personnel. Cet effort nécessaire ne peut être mené de manière anarchique, ce qui entraînerait des dépenses répétées pour des développements pratiquement identiques de divers services.
+La collaboration des services publics fédéraux est une nécessité pour assurer au moindre coût une modernisation de la gestion des personnels. Les services de la Fonction publique tiennent à jouer dans ce processus un rôle d'aide et de coordination, mais il est indispensable que les principales initiatives en vue de cette modernisation émanent directement des services.
+Les décisions qui font l'objet de la présente circulaire fixent des objectifs, le cadre dans lequel les services du personnel doivent agir et les orientations qui leurs sont recommandées dans certains cas, imposées dans d'autres.
+Les réalisations concrètes, les situations spécifiques et les progrès réalisés par l'exécution de ces décisions feront l'objet de rapports qui seront soumis au Conseil des ministres.
+Les contacts peuvent être pris avec les services de la Fonction publique :
+Service d'Administration générale :
+D. Debray
+- tel. 210.42.60.
+Bureau conseil en informatique :
+G. JOB
+- tel. 210.42.90.
+Le Ministre de la Fonction publique,
+L. Tobback.
