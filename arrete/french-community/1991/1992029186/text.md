@@ -1,0 +1,13 @@
+# 24 OCTOBRE 1991. - Arrêté de l'Exécutif de la Communauté française fixant les conditions particulières d'agrément des contrats d'apprentissage et des engagements d'apprentissage pour la profession de comptable dans la Formation permanente pour les Classes moyennes et les petites et moyennes entreprises.
+
+Article 1. Pour pouvoir bénéficier d'une formation de comptable en vertu d'un contrat d'apprentissage ou d'un engagement d'apprentissage dans la Formation permanente pour les Classes moyennes et les petites et moyennes entreprises, l'apprenti doit répondre aux conditions d'âge et de formation antérieure suivantes :
+1° être âgé de 16 ans accomplis;
+2° posséder le certificat d'enseignement secondaire inférieur.
+
+Art. 2. La durée de la formation en apprentissage prévue à l'article 1er est fixée à deux ans.
+
+Art. 3. <Disposition abrogatoire de l'ACF 1988-10-24/32>
+
+Art. 4. Le présent arrêté entre en vigueur le 1er janvier 1992.
+
+Art. 5. Le Ministre qui a la Formation permanente pour les Classes moyennes et les petites et moyennes entreprises dans ses attributions est chargé de l'exécution du présent arrêté.
