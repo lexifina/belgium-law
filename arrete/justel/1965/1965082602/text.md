@@ -1,0 +1,17 @@
+### CHAPITRE Ier. _ Dispositions réglementaires.
+
+Article 1. Le présent arrêté s'applique aux employeurs et aux ouvriers des entreprises qui relèvent de la Commission paritaire nationale de la préparation du lin.
+
+Art. 2. La durée du travail des ouvriers occupés à la moisson du lin et à l'enlèvement du lin moissonné, peut dépasser les limites fixées à l'article 4 de la loi du 15 juillet 1964 sur la durée du travail dans les secteurs publics et privés de l'économie nationale, à condition que, durant une période de six semaines il ne soit pas travaillé en moyenne plus de quarante-cinq heures par semaine.
+
+Art. 3. Les travaux préparatoires ou complémentaires exécutés par les (chauffeurs des routoirs et des séchoirs), peuvent être accomplis avant 6 heures et après 20 heures. <AR 08-10-1969, art. 1>Sont considérés comme travaux préparatoires ou complémentaires, les travaux qui, au cours de la période du 1er mars au 15 octobre, doivent nécessairement être exécutés en dehors du temps assigné au travail général de production.
+
+### CHAPITRE II. _ Dispositions conventionnelles rendues obligatoires.
+
+Art. 4. (...) <décision 21-04-1969; art. 13, AR 08-10-1969, art. 2>
+
+### CHAPITRE III. _ Dispositions communes.
+
+Art. 5. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.(...) <impl. AR 08-10-1969>
+
+Art. 6. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
