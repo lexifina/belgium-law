@@ -1,20 +1,24 @@
 {
   "id": "2003009371",
-  "title": "10 avril 2003. - Loi réglant la procédure devant les juridictions militaires et adaptant diverses dispositions légales suite à la suppression des juridictions militaires en temps de paix.",
-  "act": "NUMAC 2003009371",
+  "title": "10 AVRIL 2003. - Loi réglant la procédure devant les juridictions militaires et adaptant diverses dispositions légales suite à la suppression des juridictions militaires en temps de paix.",
+  "act": "NUMAC 2003009371, dossier 2003-04-10/60",
   "made": "2003-04-10",
   "published": "2003-05-07",
-  "in_force": "2003-05-07",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 7 mai 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 janvier 2004)",
-  "kind": "enactment",
-  "text_as_of": "2003-05-07",
-  "source_url": "https://etaamb.openjustice.be/fr/2003009371.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-01-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 janvier 2004 (En vigueur :** 10-01-2004); entrée en vigueur du texte : 1 janvier 2004",
+  "kind": "consolidation",
+  "text_as_of": "2004-01-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/04/10/2003009371/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003009371.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la defense et service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-01-10"
+    "Source": "Défense Nationale - Justice",
+    "Publication": "2003-05-07",
+    "Numéro": "2003009371",
+    "page": "24692",
+    "Dossier numéro": "2003-04-10/60",
+    "Entrée en vigueur": "1 janvier 2004",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
