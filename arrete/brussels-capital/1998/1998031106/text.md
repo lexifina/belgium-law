@@ -1,0 +1,5 @@
+# 29 janvier 1998. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale octroyant une prime en capital au Fonds du Logement des Familles de la Région de Bruxelles-Capitale pour l'année budgétaire 1998.
+
+MINISTERE DE LA REGION DE BRUXELLES-CAPITALE
+
+Protection du patrimoine Inscription sur la liste de sauvegarde comme monument Par arrêté du Gouvernement de la Région de Bruxelles-Capitale du 15 janvier 1998, sont inscrits sur la liste de sauvegarde comme monument, en raison de leur intérêt historique et artistique, le préau couvert ainsi que les cages d'escaliers et les couloirs le desservant, les façades et toitures (à l'exception de l'abri en briques vernissées jaunes situé sur la toiture du bâtiment donnant vers la rue Willame et de l'ancien bloc sanitaire située dans l'angle sud-est de la cour des garçons), et les murs de clôture des bâtiments de l'école communale « Centre Scolaire du Souverain », sise rue Robert Willame 25, à Auderghem, connue au cadastre d'Auderghem, 2e division, section B, 4e feuille, parcelles n°s 461 V et 461 L. Pour la consultation du tableau, voir image
