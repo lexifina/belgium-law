@@ -1,0 +1,51 @@
+# 17 JUIN 1953. _ Loi portant organisation des transports en commun de la région bruxelloise.
+
+Article 1. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 2. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 3. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 4. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 5. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 6. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 7. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 7BIS. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 7TER. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 8. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 8BIS. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 8TER. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 8QUATER. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 8QUINQUIES. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 9. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 9BIS. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 10. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 11. La "Société des Transports intercommunaux de Bruxelles" ne peut être assujettie par la province de Brabant, la ville de Bruxelles et les communes desservies à aucune redevance, impôt, taxe, même rémunératoire, du chef des concessions ou autorisations qui lui auront été octroyées.
+
+Art. 12. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 13. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 14. § 1 (abrogé implicitement) <L 22-02-1961, art. 18, § 1>§ 2 (abrogé implicitement) <AR 12-09-1957, art. 6>§ 3 (abrogé implicitement) <L 10-07-1969, art. 6>§ 4. La "Société des Transports intercommunaux de Bruxelles" est assimilée à l'Etat pour l'application des lois relatives aux taxes et impôts directs au profit de l'Etat, des provinces et des communes.
+
+Art. 15. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 16. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. 17. (abrogé) <ORD 1990-11-22/30, art. 24, 003; En vigueur : 28-11-1990>
+
+Art. N. Annexe : Statuts de la Société des Transports Intercommunaux de Bruxelles.(abrogé) <AR 08-03-1988, art. 2, En vigueur : 1988-03-01 qui introduit de nouveaux statuts; voir M.B. du 01-04-1988, p. 4564>
