@@ -1,0 +1,5 @@
+# 23 SEPTEMBRE 1959. - Arrêté ministériel approuvant le règlement fixant les règles et directives régissant l'intervention du Fonds, pris en application des articles 7 et 8 de la loi du 24 mai 1959. <NOTE : Abrogé pour la Région flamande par AEF 1993-07-22/45, art. 29, 002; En vigueur : 30-10-1993> <NOTE : abrogé pour la région de Bruxelles-Capitale par ARR 1997-06-12/37, art. 28, En vigueur : 09-08-1997>
+
+Article 1. <Voir NOTES sous TITRE> Le règlement fixant les règles et directives régissant l'intervention du Fonds, pris en application (des articles 18 et 19 de la loi du 24 août 1978 de réorientation économique) et dont le texte figure en annexe, est approuvé. <AR 1978-10-10/02, art. 2, §2> <Pour l'Annexe voir CN : 1959-09-23/31>
+
+Art. 2. <Voir NOTES sous TITRE> Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
