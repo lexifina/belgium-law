@@ -1,0 +1,35 @@
+# 14 MAI 2000. - Loi portant assentiment à la Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de la Fédération de Russie tenant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et Protocole, signés à Moscou le 16 juin 1995
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. La Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de la Fédération de Russie tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revu et sur la fortune, et le Protocole, signés à Moscou le 16 juin 1995 sortiront leur plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau au de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 14 mai 2000.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+L. MICHEL
+
+Le Ministre des Finances,
+
+D. REYNDERS
+
+Le Secrétaire d'Etat au Commerce extérieur,
+
+P. CHEVALIER
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+M. VERWILGHEN
+
+(Pour la Convention, voir %%1995-06-16/40%%.)
+
+(Pour le Protocole, voir %%1995-06-16/41%%.)
