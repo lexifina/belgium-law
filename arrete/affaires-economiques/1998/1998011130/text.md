@@ -1,0 +1,13 @@
+# 1er avril 1998. - Arrêté ministériel pris en application de l'article 12 de l'arrêté royal du 23 mars 1977 déterminant les garanties de sécurité que doivent présenter certaines machines, appareils et canalisations électriques.
+
+MINISTERE DES AFFAIRES ECONOMIQUES
+
+1er AVRIL 1998. - Arrêté ministériel pris en application de l'article 12 de l'arrêté royal du 23 mars 1977 déterminant les garanties de sécurité que doivent présenter certaines machines, appareils et canalisations électriques
+
+Le Ministre de l'Economie Vu la loi du 11 juillet 1961 relative aux garanties de sécurité et de salubrité que doivent présenter les machines, les parties de machines, le matériel, les outils, les appareils, les récipients et les équipements de protection, notamment l'article 1er, § 1er, modifié par la loi du 7 juillet 1994 et l'article 2, modifié par la loi du 22 décembre 1989;
+
+Vu l'arrêté royal du 23 mars 1977 déterminant les garanties de sécurité que doivent présenter certaines machines, appareils et canalisations électriques, notamment l'article 12, modifié par l'arrêté royal du 10 janvier 1997, Arrête : Article unique. § 1er. La date à partir de laquelle les organismes, visés à l'article 12 de l'arrêté royal du 23 mars 1977 déterminant les garanties de sécurité que doivent présenter certaines machines, appareils et canalisations électriques, doivent apporter la démonstration de leur conformité aux normes de la série NBN-EN 45000 qui leur sont applicables, est fixée au 1er janvier 1999. § 2. La preuve de la conformité aux normes de la série NBN-EN 45000 est apportée par la présentation d'une accréditation délivrée sur base de la loi du 20 juillet 1990Documents pertinents retrouvés type loi prom. 20/07/1990 pub. 02/12/2010 numac 2010000669 source service public federal interieur Loi relative à la détention préventive Coordination officieuse en langue allemande type loi prom. 20/07/1990 pub. 10/06/2010 numac 2010000325 source service public federal interieur Loi instaurant un âge flexible de la retraite pour les travailleurs salariés et adaptant les pensions des travailleurs salariés à l'évolution du bien-être général. - Coordination officieuse en langue allemande type loi prom. 20/07/1990 pub. 26/05/2011 numac 2011000307 source service public federal interieur Loi visant à promouvoir la présence équilibrée d'hommes et de femmes dans les organes possédant une compétence d'avis. - Coordination officieuse en langue allemande fermer concernant l'accréditation des organismes de certification et de contrôle ainsi que des laboratoires d'essais.
+
+Bruxelles, le 1er avril 1998.
+
+E. DI RUPO
