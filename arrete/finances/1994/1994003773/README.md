@@ -1,0 +1,13 @@
+# 21 DECEMBRE 1994. - ARRETE ROYAL modifiant, en matière de précompte professionnel, l'AR/CIR 92
+
+Official issuer: Finances.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1994003773&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Text as Justel publishes it, dated 1995-01-01. Justel notes no dated amendment.
+
+Made: 1994-12-21. Published: 1994-12-28.
+
+In-force basis: Justel: Entrée en vigueur : 1 janvier 1995
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
