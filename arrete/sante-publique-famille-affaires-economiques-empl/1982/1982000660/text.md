@@ -1,0 +1,3 @@
+# 5 AVRIL 1982. _ Arrêté ministériel fixant le mode de prélèvement des échantillons et la méthode de détermination d'indice pondéral des gaz de combustion des installations industrielles de combustion d'une puissance calorifique supérieure à 2324 kW (8371 MJ/h ou 2 000 000 kcal/h).
+
+Article 1. Article unique. Le mode de prélèvement des échantillons et la méthode de détermination de l'indice pondéral des gaz de combustion des installations industrielles d'une puissance calorique supérieure à 2324 kW (8371 MJ/h ou 2 000 000 kcal/h), sont fixés suivant les normes NBN T 95-101 "Détermination de l'indice pondéral des gaz de combustion."
