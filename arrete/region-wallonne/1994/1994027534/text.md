@@ -1,0 +1,10 @@
+# 14 JUILLET 1994. - Arrêté du Gouvernement wallon exécutant la décision prise par la Commission de l'Union européenne le 8 juin 1994 sur la délimitation des zones de développement au titre de l'article 11 de la loi du 30 décembre 1970, modifiée par le décret du 25 juin 1992.
+
+Article 1. Les arrondissements de la province de Hainaut sont considérés comme zones de développement au sens de l'article 11 de la loi du 30 décembre 1970.
+
+Art. 2. Le Ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Art. 3. Le présent arrêté produit ses effets le 1er janvier 1994.
+Namur, le 14 juillet 1994.
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, des P.M.E., des Relations extérieures et du Tourisme,
+R. COLLIGNON
