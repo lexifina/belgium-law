@@ -1,0 +1,57 @@
+### CHAPITRE I.
+
+Article 1. Pour l'année budgétaire 2002, les recettes courantes de la Région wallonne sont ajustées à 4.471.285.000 euros, conformément au Titre Ier du tableau annexé au présent décret.
+
+Article 2. Pour l'année budgétaire 2002, les recettes en capital de la Région wallonne sont ajustées à 311.185.000 euros, conformément au Titre II du tableau annexé au présent décret.
+
+Article 3. Pour l'année budgétaire 2002, le produit d'emprunts est évalué à 305.360.000 euros, conformément au Titre III du tableau annexé au présent décret.
+
+Article 4. L'article 9 du décret du 20 décembre 2001 contenant le budget des recettes de la Région wallonne pour l'année budgétaire 2002 est supprimé.
+
+Article 5. Le présent décret entre en vigueur le jour de sa publication au Moniteur belge.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 8 juillet 2002.
+
+Le Ministre-Président,
+
+J.-Cl. VAN CAUWENBERGHE
+
+Le Ministre de l'Economie, des P.M.E., de la Recherche et des Technologies nouvelles,
+
+S. KUBLA
+
+Le Ministre des Transports, de la Mobilité et de l'Energie,
+
+J. DARAS
+
+Le Ministre du Budget, du Logement, de l'Equipement et des Travaux publics,
+
+M. DAERDEN
+
+Le Ministre de l'Aménagement du Territoire, de l'Urbanisme et de l'Environnement,
+
+M. FORET
+
+Le Ministre de l'Agriculture et de la Ruralité
+
+J. HAPPART
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+Ch. MICHEL
+
+Le Ministre des Affaires sociales et de la Santé,
+
+Th. DETIENNE
+
+La Ministre de l'Emploi et de la Formation
+
+Mme M. ARENA
+
+### ANNEXE.
+
+Article N. Premier feuilleton d'ajustement du budget des recettes de la Région wallonne pour l'année budgétaire 2002.
+
+(Annexe non reprise pour motifs techniques. Voir M.B. 24-10-2002, p. 48683-48697).
