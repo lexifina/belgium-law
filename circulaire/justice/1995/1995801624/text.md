@@ -1,0 +1,18 @@
+# 7 MARS 1995. - Circulaire 3630/5/23 concernant l'arrêté royal du 19 janvier 1995 modifiant et complétant l'arrêté royal du 20 septembre 1991 relatif aux armes de panoplie.
+
+Article M. L'article 1er de cet arrêté modifie le texte de l'article 1er de l'arrêté du 20 septembre 1991 précité, qui est désormais rédigé comme suit :
+"(...) sont considérées comme armes de panoplie les armes (...) :
+1° se chargeant par la culasse, par la bouche du canon ou par l'avant du barillet, exclusivement avec de la poudre noire ou avec les cartouches à poudre noir à amorcage séparé et dont le modèle ou le brevet est antérieur à 1890 et dont la fabrication est antérieure à 1945 ; (...)".
+Par conséquent, un certain nombre d'armes ne sont plus considérées comme des armes de panoplie, à savoir les armes comme décrites ci-dessus, dont le modèle ou le brevet est postérieur à 1889 ou qui ont été fabriquées après 1944.
+En fonction de leurs caractéristiques, elles sont dorénavant, suivant les critères généraux prévus par la réglementation sur les armes, classées dans les autres catégories d'armes à feu. Ainsi, une réplique récente de révolver à poudre noire du XIXe siècle est classée parmi les armes de défense sur base du critère "arme à feu courte", tandis qu'une réplique de fusil de l'époque napoléonienne est classée parmi les armes de chasse et de sport.
+Tel que modifié par l'arrêté royal du 19 janvier 1995, l'arrêté royal du 20 septembre 1991 couvre l'ensemble des armes à poudre noire, quels que soient leur mode de tir et leur type de projectile ou de munition. Il prévoit dorénavant un régime uniforme pour la distinction entre les armes "d'origine" et leurs répliques : la référence à la date du modèle ou du brevet (1890) et la date de fabrication (1945).
+Toute personne qui, au jour de l'entrée en vigueur de cet arrêté royal (à savoir le 11 mars 1995), possède sans autorisation une arme qui désormais est considérée comme soumise à autorisation, est tenue de faire la demande de l'autorisation nécessaire auprès de la police communale avant le 30 septembre 1995. Il peut détenir provisoirement l'arme jusqu'à ce qu'il soit statué sur sa demande.
+Lorsque cette autorisation lui est refusée, l'arme doit être, dans le délai prescrit par la décision de refus, déposée chez une personne agréée ou cédée à une personne agréée ou à une personne autorisée à la détenir. Lorsque cette autorisation lui est accordée, elle est délivrée gratuitement.
+Quant aux personnes agréées qui font le commerce de ces armes, elles doivent prendre les dispositions nécessaires pour s'adapter aux règles applicables au nouveau régime de ces armes (notamment en matière de registres et de publicité).
+L'article 2 de cet arrêté ajoute les armes à feu d'épaule suivantes à la liste des armes utilisant des cartouches à poudre vive figurant en annexe n° 1 de l'arrêté du 20 septembre 1991 précité :
+- le fusil d'infanterie Mauser 98 et les carabines Mauser 98, 98a et 98b (modèles 1898 et 1898/17 & 18, calibres 7,92 x 57 J & JS) ;
+- le fusil d'infanterie et de carabine de cavalerie Lee-Enfield (modèles 1895/99 Mk I & I* et 1896 Mk I & I*, calibre .303) ;
+- le fusil court d'infanterie SMLE n° 1 (mod«*les 1*02 Mk I, I*, II& II* et 1907 Mk Ia , IIe , III, III* & IV, calibre .303).
+Une autorisation n'est dès lors plus nécessaire pour l'acquisition et la détention de ces armes. Leur port reste soumis à l'exigence d'un motif légitime. La vente et l'acquisition de munitions restent par ailleurs soumises à autorisation lorsqu'il s'agit de munitions d'armes de guerre, comme le calibre .303.
+Le Ministre de la Justice,
+M. WATHELET
