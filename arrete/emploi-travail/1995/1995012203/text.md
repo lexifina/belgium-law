@@ -1,0 +1,15 @@
+# 23 MARS 1995. - Arrêté royal modifiant l'arrêté royal du 15 février 1993 portant création du Conseil de l'égalité des chances.
+
+Article 1. A l'article 3 de l'arrêté royal du 15 février 1993 portant création du Conseil de l'égalité des chances, modifié par l'arrêté royal du 22 février 1994, sont apportées les modifications suivantes :
+1° le 4°, e est abrogé ;
+2° l'article est complété comme suit :
+"5° deux membres, choisis en raison de leur compétence ou de leur qualification dans les domaines ressortissant aux attributions du Conseil, en respectant un équilibre entre les appartenances idéologiques et sociales des personnes qui seront désignées.".
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre de l'Emploi et du Travail, chargé de la politique d'égalité des chances entre hommes et femmes, est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 23 mars 1995.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail, chargée de la Politique d'égalité des chances entre hommes et femmes,
+Mme M. SMET
