@@ -1,0 +1,5 @@
+# 3 JANVIER 1996. - Arrêté ministériel fixant pour 1996 le taux de répartition des frais de surveillance et de contrôle de la législation sur les accidents du travail et de l'élaboration de la statistique des accidents du travail.
+
+Article 1. Article unique. Les frais occasionnés en 1996 au Gouvernement pour la surveillance et le contrôle de la législation sur les accidents du travail et pour les travaux nécessaires à l'élaboration de la statistique des accidents du travail s'élèvent à F 28 300 000. Ils sont répartis entre les établissements d'assurances agréés pour la réparation des dommages résultant des accidents du travail, à concurrence de 1,116588 pour mille des sommes qu'ils ont payées en 1994 pour la réparation des dommages résultant des accidents du travail.
+Bruxelles, le 3 janvier 1996.
+Mme M. DE GALAN
