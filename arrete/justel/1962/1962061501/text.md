@@ -1,0 +1,13 @@
+# 15 JUIN 1962. - Arrêté royal instituant une commission pour la révision de la loi du 11 juin 1874 sur les assurances.
+
+Article 1. Il est institué près le Ministère de la Justice une commission pour la révision de la loi du 11 juin 1874 sur les assurances.
+
+Art. 2. Le président, les membres et secrétaires sont désignés par Notre Ministre de la Justice, pour la durée des travaux de la commission.
+
+Art. 3. La commission déposera un rapport et un avant-projet de loi sur les assurances.
+
+Art. 4. Les mandats des présidents, membres et secrétaires de la commission sont gratuits.
+Leurs frais de déplacement et de séjour, ainsi que ceux des personnes éventuellement consultées par la commission, sont remboursés sur la base de l'arrêté royal du 30 novembre 1950.
+Les frais de secrétariat sont supportés par le budget du Ministère de la Justice.
+
+Art. 5. Notre Ministre de la Justice est chargé de l'exécution du présent arrêté.
