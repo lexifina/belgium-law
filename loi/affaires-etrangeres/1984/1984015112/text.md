@@ -1,0 +1,3 @@
+# 30 MARS 1984. - Loi portant approbation du Protocole entre le Royaume de Belgique et le Grand-Duché de Luxembourg, relatif à l'association monétaire et du Protocole d'exécution, signés à Bruxelles le 9 mars 1981, et de l'Amendement, signé à Bruxelles le 6 septembre 1983
+
+Article 1. Article1. Article unique. Le Protocole entre le Royaume de Belgique et le Grand-Duché de Luxembourg, relatif à l'association monétaire et le Protocole d'exécution, signés à Bruxelles le 9 mars 1981, ainsi que l'Amendement, signé à Bruxelles le 6 septembre 1983, sortiront leur plein et entier effet. <voir Protocole cn:1981-03-09/31 et Protocole d'exécution cn:1981-03-09/32>
