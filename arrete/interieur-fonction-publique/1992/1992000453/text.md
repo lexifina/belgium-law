@@ -1,0 +1,9 @@
+# 14 AOUT 1992. - Arrêté royal désignant les fonctionnaires chargés de la perception du recouvrement ainsi que du contrôle du prélèvement dû par les détectives privés et fixant son mode de paiement.
+
+Article 1. Les fonctionnaires de la Direction générale de la Police générale du Royaume, désignés à cette fin par le Ministre de l'Intérieur, sont chargés de la perception et du recouvrement du prélèvement dû par les détectives privés, ainsi que du contrôle du respect des obligations liées au prélèvement.
+
+Art. 2. Le montant du prélèvement et, le cas échéant, de l'amende administrative, est versé par le détective privé au numéro de compte de chèques postaux du "Fonds des entreprises de gardiennage, des entreprises de sécurité, des services internes de gardiennage et des détectives privés".
+
+Art. 3. Le présent arrêté entre en vigueur le 2 octobre 1992.
+
+Art. 4. Notre Ministre de l'Intérieur est chargé de l'exécution du présent arrêté.
