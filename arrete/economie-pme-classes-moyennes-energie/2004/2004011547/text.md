@@ -1,0 +1,25 @@
+# 22 décembre 2004. - Arrêté royal rendant obligatoire la décision du 15 décembre 2004 relative à la rémunération équitable due pour la communication publique de phonogrammes dans les salles polyvalentes, les maisons de jeunes et les centres culturels, ainsi qu'à l'occasion d'activités temporaires intérieures et extérieures, prise par la commission visée à l'article 42 de la loi du 30 juin 1994 relative au droit d'auteur et aux droits voisins.
+
+22 DECEMBRE 2004. - Arrêté royal rendant obligatoire la décision du 15 décembre 2004 relative à la rémunération équitable due pour la communication publique de phonogrammes dans les salles polyvalentes, les maisons de jeunes et les centres culturels, ainsi qu'à l'occasion d'activités temporaires intérieures et extérieures, prise par la commission visée à l'article 42 de la loi du 30 juin 1994Documents pertinents retrouvés type loi prom. 30/06/1994 pub. 14/01/2009 numac 2008001061 source service public federal interieur Loi relative au droit d'auteur et aux droits voisins. - Traduction allemande de dispositions modificatives et d'exécution fermer relative au droit d'auteur et aux droits voisins
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 30 juin 1994Documents pertinents retrouvés type loi prom. 30/06/1994 pub. 14/01/2009 numac 2008001061 source service public federal interieur Loi relative au droit d'auteur et aux droits voisins. - Traduction allemande de dispositions modificatives et d'exécution fermer relative au droit d'auteur et aux droits voisins, notamment l'article 42;
+
+Sur la proposition de Notre Ministre de l'Economie, Nous avons arrêté et arrêtons :
+
+Article 1er.Est rendue obligatoire la décision du 15 décembre 2004 reprise en annexe, relative à la rémunération équitable due pour la communication publique de phonogrammes dans les salles polyvalentes, les maisons de jeunes et les centres culturels, ainsi qu'à l'occasion d'activités temporaires intérieures et extérieures, prise par la commission visée à l'article 42 de la loi du 30 juin 1994Documents pertinents retrouvés type loi prom. 30/06/1994 pub. 14/01/2009 numac 2008001061 source service public federal interieur Loi relative au droit d'auteur et aux droits voisins. - Traduction allemande de dispositions modificatives et d'exécution fermer relative au droit d'auteur et aux droits voisins.
+
+Art. 2. Le présent arrêté entre en vigueur le 1er janvier 2005 ou le jour de sa publication au Moniteur belge si celle-ci est postérieure au 1er janvier 2005.
+
+Art. 3. Notre Ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 22 décembre 2004.
+
+ALBERT Par le Roi : Le Ministre de l'Economie, M. VERWILGHEN
+
+Annexe Décision du 15 décembre 2004 relative à la rémunération équitable due pour la communication publique de phonogrammes dans les salles polyvalentes, les maisons de jeunes et les centres culturels, ainsi qu'à l'occasion d'activités temporaires intérieures et extérieures, prise par la commission visée à l'article 42 de la loi du 30 juin 1994Documents pertinents retrouvés type loi prom. 30/06/1994 pub. 14/01/2009 numac 2008001061 source service public federal interieur Loi relative au droit d'auteur et aux droits voisins. - Traduction allemande de dispositions modificatives et d'exécution fermer relative au droit d'auteur et aux droits voisins A l'article 28, alinéa 3, de la décision du 5 novembre 2001 relative à la rémunération équitable due pour la communication publique de phonogrammes dans les salles polyvalentes, les maisons de jeunes et les centres culturels, ainsi qu'à l'occasion d'activités temporaires intérieures et extérieures, prise par la commission visée à l'article 42 de la loi du 30 juin 1994Documents pertinents retrouvés type loi prom. 30/06/1994 pub. 14/01/2009 numac 2008001061 source service public federal interieur Loi relative au droit d'auteur et aux droits voisins. - Traduction allemande de dispositions modificatives et d'exécution fermer relative au droit d'auteur et aux droits voisins, les mots « Les tarifs visés aux articles 6 et 8 sont valables du 1er janvier 1999 au 31 décembre 2004 » sont remplacés par les mots « Les tarifs visés aux articles 6 et 8 sont valables du 1er janvier 1999 au 31 décembre 2006 ».
+
+Vu pour être annexé à Notre arrêté du 22 décembre 2004 rendant obligatoire la décision du 15 décembre 2004 relative à la rémunération équitable due pour la communication publique de phonogrammes dans les salles polyvalentes, les maisons de jeunes et les centres culturels, ainsi qu'à l'occasion d'activités temporaires intérieures et extérieures, prise par la commission visée à l'article 42 de la loi du 30 juin 1994Documents pertinents retrouvés type loi prom. 30/06/1994 pub. 14/01/2009 numac 2008001061 source service public federal interieur Loi relative au droit d'auteur et aux droits voisins. - Traduction allemande de dispositions modificatives et d'exécution fermer relative au droit d'auteur et aux droits voisins.
+
+ALBERT Par le Roi : Le Ministre de l'Economie, M. VERWILGHEN
