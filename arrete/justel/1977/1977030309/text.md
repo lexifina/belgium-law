@@ -1,0 +1,11 @@
+# 3 MARS 1977. - Arrêté royal modifiant, pour la région wallonne, l'arrêté royal du 11 septembre 1974 relatif aux subventions de l'Etat pour l'achat et l'équipement de constructions existantes destinées à servir d'établissements pour des handicapés.
+
+Article 1. En ce qui concerne la région wallonne, les dispositions de l'arrêté royal du 11 septembre 1974 modifié par l'arrêté royal du 3 septembre 1975, relatif aux subventions de l'Etat pour l'achat et l'équipement de constructions existantes destinées à servir d'établissements pour des handicapés restent applicables pour des bâtiments hébergeant des enfants handicapés mentaux ou physiques.
+
+Art. 2. En ce qui concerne la région wallonne, le texte de l'article 2 de l'arrêté royal du 11 septembre 1974 est abrogé, pour autant qu'il s'agisse d'achat de bâtiments pour adultes handicapés mentaux ou physiques, et remplacé par le texte suivant :.....
+
+Art. 3. Le taux prévu à l'article 2 du présent arrêté royal s'applique exclusivement en région wallonne à l'achat de bâtiments, hébergeant des handicapés mentaux ou physiques d'âge adulte.
+
+Art. 4. Le présent arrêté produit ses effets le 1er janvier 1977. Toutefois, les marchés en cours restent régis par les dispositions de l'arrêté royal du 11 septembre 1974 pour autant qu'un premier engagement de subside ait été effectué à charge du budget extraordinaire des exercices 1976 ou antérieurs.
+
+Art. 5. Notre Ministre des Pensions et des Affaires sociales wallonnes est chargé de l'exécution du présent arrêté.
