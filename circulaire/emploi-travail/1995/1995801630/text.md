@@ -1,0 +1,5 @@
+# 3 MARS 1995. - Circulaire t aux représentants des employeurs et des travailleurs concernant la journée du souvenir du 8 mai 1995.
+
+Article M. Dans le cadre des diverses cérémonies qui commémorent solennellement le 50e anniversaire de la capitulation de l'Allemagne nazie et du retour de la paix le 8 mai 1945 et afin d'encore souligner l'importance de ces manifestations, la Ministre de l'Emploi et du Travail demande aux partenaires sociaux, travailleurs et employeurs, au sein des commissions paritaires, des conseils d'entreprise, des délégations syndicales et du personnel, de fixer le jour de remplacement des jours fériés légaux, qui coïncident avec un dimanche ou un jour habituel d'inactivité (comme par exemple le 11 novembre 1995), dans la mesure du possible et à titre exceptionnel, le lundi 8 mai 1995.
+Il est demandé aux commissions paritaires d'adapter, le cas échéant, leur décision antérieure prise dans le cadre de l'article 7 de la loi du 4 janvier 1974 relative aux jours fériés et de demander sans délai que cette décision soit rendue obligatoire.
+La Ministre, Mme M. SMET.
