@@ -1,0 +1,14 @@
+# 30 MARS 1990. - Arrêté de l'Exécutif flamand portant adaptation des tarifs des droits de pilotage et indemnités de pilotage, exprimés en monnaie belge, percus sur l'Escaut en aval d'Anvers, dans les Bouches de l'Escaut et sur le Canal Gand-Terneuzen. <Traduction>
+
+Article 1. § 1. Le calcul des droits de pilotage en monnaie belge pour le pilotage de bâtiments de mer sur l'Escaut en aval d'Anvers, dans les Bouches de l'Escaut et sur le Canal Gand-Terneuzen, a lieu conformément au tarif, qui est joint en annexe au présent arrêté.
+§ 2. Les montants du tarif précité ont été obtenus en convertissant, au taux de 18,6040 francs belges pour un florin néerlandais, les montants en monnaie néerlandaise figurant au tarif fixé par échange de notes diplomatiques du 29 et 31 janvier 1990 entre les Pays-Bas et la Belgique.
+
+Art. 2. Pour obtenir l'équivalent en monnaie belge des montants des indemnités de pilotage en monnaie néerlandaise fixés par échange de notes diplomatiques le 29 et 31 janvier 1990 entre les Pays-Bas et la Belgique, il est fait application du taux de conversion défini à l'article 1er, § 2 du présent arrêté.
+
+Art. 3. L'arrêté royal du 22 décembre 1988 portant adaptation des tarifs des droits de pilotage, exprimés en monnaie belge, percus sur l'Escaut en aval d'Anvers, dans les Bouches de l'Escaut et sur le Canal Gand-Terneuzen est abrogé.
+
+Art. 4. Le présent arrêté entre en vigueur le 1er avril 1990.
+
+Art. 5. Le (Ministre flamand) des Travaux publics et des Transports est chargé de l'exécution du présent arrêté. <AGF 1994-01-19/31, art. 2, 002; En vigueur : 25-02-1994>
+
+Annexe. <Non reprise pour des raisons techniques, voir M.B. 31-03-1990, p. 6097>
