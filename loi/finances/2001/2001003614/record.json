@@ -1,20 +1,24 @@
 {
   "id": "2001003614",
-  "title": "10 décembre 2001. - Loi concernant le passage définitif à l'euro.",
-  "act": "NUMAC 2001003614",
+  "title": "10 DECEMBRE 2001. - Loi concernant le passage définitif à l'euro.",
+  "act": "NUMAC 2001003614, dossier 2001-12-10/31",
   "made": "2001-12-10",
   "published": "2001-12-20",
-  "in_force": "2001-12-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 décembre 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2005)",
-  "kind": "enactment",
-  "text_as_of": "2001-12-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2001003614.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2005-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2005 (En vigueur :** 01-01-2005); entrée en vigueur du texte : 30 décembre 2001",
+  "kind": "consolidation",
+  "text_as_of": "2005-04-29",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2001/12/10/2001003614/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001003614.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere des finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2005-01-01"
+    "Source": "Finances",
+    "Publication": "2001-12-20",
+    "Numéro": "2001003614",
+    "page": "44202",
+    "Dossier numéro": "2001-12-10/31",
+    "Entrée en vigueur": "30 décembre 2001",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
