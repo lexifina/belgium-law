@@ -1,0 +1,57 @@
+# 12 MARS 1976. _ [Arrêté royal portant règlement général relatif au contrôle des entreprises d'assurances]. <AR 1988-10-17/32, art. 1, 002; En vigueur : 01-01-1988>
+
+Article 1. Les articles 1 à 24, 26 à 28, 42, 43, 51 à 62, alinéa 6, et 62 alinéas 8 à 68 de la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurances entrent en vigueur.
+
+Art. 2. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 3. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 4. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 5. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 6. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 7. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 8. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 9. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 10. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 11. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 12. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 13. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 14. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 15. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 16. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 17. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 18. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 19. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 20. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 21. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 22. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 23. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 24. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 25. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. 26. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. N1. Annexe 1. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
+
+Art. N2. Annexe 2. (Abrogé) <AR 1991-02-22/33, art. 47, 003; En vigueur : 11-04-1991>
