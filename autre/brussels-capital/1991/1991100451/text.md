@@ -1,0 +1,50 @@
+# 4 OCTOBRE 1991. - Appendice au Protocole au Traité sur l'Antarctique, relatif à l'environnement. - Arbitrage.
+
+Article 1. 1. Le Tribunal arbitral est constitué et fonctionne conformément au Protocole, y compris le présent Appendice.
+2. Le Secrétaire auquel il est fait référence dans le présent Appendice est le Secrétaire général de la Cour permanente d'Arbitrage.
+
+Art. 2. 1. Chaque Partie a le droit de désigner trois Arbitres au plus, l'un d'eux au moins étant désigné dans un délai de trois mois à compter de l'entrée en vigueur du présent Protocole pour ladite Partie. Chaque Arbitre doit avoir l'expérience des affaires de l'Antarctique, connaître de manière approfondie le droit international et jouir de la plus haute réputation d'impartialité, de compétence et d'intégrité. Les noms des personnes ainsi désignées constituent la liste des Arbitres. Chaque Partie doit à tout moment maintenir le nom d'au moins un Arbitre sur la liste.
+2. Sous réserve du paragraphe 3 ci-après, un Arbitre désigné par une Partie reste sur la liste pendant une période de cinq ans et peut être désigné par cette Partie pour de nouvelles périodes de cinq ans.
+3. Une Partie qui a désigné un Arbitre peut retirer le nom de celui-ci de la liste. En cas de décès d'un Arbitre ou si, pour une raison quelconque, une Partie retire de la liste le nom d'un Arbitre désigné par elle, la Partie qui a désigné l'Arbitre en question en informe sans tarder le Secrétaire. Un arbitre dont le nom est retiré de la liste continue d'exercer ses fonctions au sein de tout Tribunal arbitral où il est appelé à siéger jusqu'à la conclusion de la procédure devant le Tribunal arbitral.
+4. Le Secrétaire s'assure qu'une liste des Arbitres désignés en vertu du présent article est conservée et tenue à jour.
+
+Art. 3. 1. Le Tribunal arbitral se compose de trois Arbitres qui sont nommés comme suit :
+a) La partie au différend engageant la procédure nomme un Arbitre qui peut être de ses ressortissants, choisi sur la liste visée à l'article 2. Cette nomination doit figurer dans la notification prévue à l'article 4.
+b) Dans les 40 jours suivant la réception de cette notification, l'autre partie au différend nomme le deuxième Arbitre, qui peut être de ses ressortissants, choisi sur la liste prévue à l'article 2.
+c) Dans les 60 jours suivant la nomination du deuxième Arbitre, les parties au différend nomment d'un commun accord le troisième Arbitre en le choisissant sur la liste prévue à l'article 2. Le troisième Arbitre ne peut être ni un ressortissant d'une partie au différent, ni une personne désignée pour la liste prévue à l'article 2 par une partie au différend, ni de la même nationalité que l'un ou l'autre des deux premiers Arbitres. Le troisième Arbitre préside le Tribunal arbitral.
+d) Si le deuxième Arbitre n'a pas été nommé dans le délai prévu, ou si les parties au différend ne se sont pas accordées dans le délai prévu pour la nomination du troisième Arbitre, l'Arbitre ou les Arbitres sont nommés, à la demande de l'une quelconque des parties au différend et dans un délai de 30 jours à compter de la réception de ladite demande, par le Président de la Cour internationale de Justice parmi les noms figurant sur la liste visée à l'article 2 et sous réserve des conditions énoncées aux alinéas b) et c) ci-dessus. Dans l'exercice des fonctions qui lui sont conférées par le présent alinéa, le Président de la Cour consulte les parties au différend.
+e) Si le Président de la Cour internationale de Justice se trouve dans l'incapacité d'exercer les fonctions qui lui sont conférées à l'alinéa d) ci-dessus, ou s'il a la nationalité de l'une des parties au différend, ces fonctions sont exercées par le Vice-Président de la Cour; toutefois, si le Vice-Président se trouve dans l'incapacité d'exercer ces fonctions ou s'il est de la nationalité de l'une des parties au différend, ces fonctions sont exercées par le plus ancien des membres de la Cour qui soit disponible et qui ne soit pas de la nationalité de l'une des parties au différend.
+2. Tout poste vacant est pourvu de la manière prévue pour la nomination initiale.
+3. Dans tout différend impliquant plus de deux Parties, celles qui ont le même intérêt nomment conjointement un arbitre dans le délai prévu au paragraphe 1, alinéa b), ci-dessus.
+
+Art. 4. La partie au différend qui engage une procédure la notifie par écrit à l'autre part ou aux autres parties au différend ainsi qu'au Secrétaire. Cette notification comprend un exposé de la demande et des motifs qui la fondent. La notification est transmise par le Secrétaire à toutes les autres Parties.
+
+Art. 5. 1. Sauf accord contraire des parties au différend, l'arbitrage a lieu à La Haye, où sont conservées les archives du Tribunal arbitral. Le Tribunal arbitral adopte son propre règlement. Ce règlement garantit pleinement à chaque partie au différend la possibilité d'être entendue et de présenter ses arguments; il garantit également que la procédure est menée promptement.
+2. Le Tribunal arbitral peut connaître des demandes reconventionnelles entraînées par le différend et se prononcer sur celles-ci.
+
+Art. 6. 1. Lorsqu'il se considère prima facie compétent en vertu du Protocole, le Tribunal arbitral peut :
+a) à la demande de l'une quelconque des parties à un différend, indiquer les mesures conservatoires qu'il estime nécessaires pour préserver les droits de chacune d'elles;
+b) prescrire toutes les mesures conservatoires qu'il estime appropriées, au vu des circonstances, pour prévenir un dommage sérieux à l'environnement en Antarctique ou aux écosystèmes dépendants et associés.
+2. Les parties au différend se conforment sans tarder à toute mesure conservatoire prescrite conformément à l'alinéa b) du paragraphe 1 ci-dessus, dans l'attente de la sentence prévue par l'article 10.
+3. Nonobstant la période de temps établie à l'article 20 du présent Protocole, une partie au différend peut demander, à tout moment, par une notification faite à l'autre partie ou aux autres parties au différend et au Secrétaire conformément à l'article 4, que le Tribunal arbitral soit constitué d'extrême urgence pour indiquer ou prescrire des mesures conservatoires urgentes conformément au présent article. Dans un tel cas, le Tribunal arbitral est constitué dès que possible conformément à l'article 3, à la différence que les délais prévus aux alinéas b), c) et d) du paragraphe 1 de l'article 3, sont ramenés à 14 jours dans chaque cas. Le Tribunal arbitral statue sur la demande de mesures conservatoires urgentes dans un délai de deux mois à compter de la nomination de son Président.
+4. Lorsque le Tribunal arbitral a rendu sa décision sur une demande de mesures conservatoires urgentes conformément au paragraphe 3 ci-dessus, le règlement du différend est effectué conformément aux articles 18, 19 et 20 du Protocole.
+
+Art. 7. Toute Partie qui estime avoir un intérêt juridique, soit général soit particulier, auquel la sentence d'un Tribunal arbitral pourrait porter une atteinte substantielle, peut intervenir dans la procédure, à moins que le Tribunal arbitral n'en décide autrement.
+
+Art. 8. Les parties au différend facilitent le travail du Tribunal arbitral; en particulier, conformément à leur législation et en utilisant tous les moyens dont elles disposent, elles lui fournissent tous les documents et renseignements pertinents et lui permettent, si nécessaire, de convoquer des témoins ou des experts et de recueillir leurs dépositions.
+
+Art. 9. Si l'une des parties au différend ne comparaît pas devant le Tribunal arbitral ou omet de faire valoir ses moyens, toute autre partie au différend peut demander au Tribunal arbitral de continuer la procédure et de rendre sa sentence.
+
+Art. 10. 1. Le Tribunal arbitral statue sur les différends qui lui sont soumis, sur la base des dispositions du Protocole et des autres règles et principes applicables du droit international qui ne sont pas incompatibles avec ces dispositions.
+2. Le Tribunal arbitral peut statuer ex aequo et bono sur un différend qui lui est soumis, si les parties au différend en conviennent.
+
+Art. 11. 1. Avant de rendre sa sentence, le Tribunal arbitral s'assure qu'il est compétent pour connaître du différend et que la demande ou demande reconventionnelle est fondée en fait et en droit.
+2. La sentence doit être motivée et elle est communiquée au Secrétaire qui la transmet à toutes les Parties.
+3. La sentence est définitive et obligatoire à l'égard des parties au différend et de toute Partie au Protocole qui est intervenue dans la procédure; elle est exécutée sans délai. Le Tribunal arbitral interprète la sentence à la demande de toute partie au différend ou de toute Partie qui est intervenue.
+4. La sentence n'a force obligatoire que pour l'affaire en cause.
+5. Sauf décision contraire du Tribunal arbitral, les frais du Tribunal arbitral, y compris la rémunération des arbitres, sont supportés à parts égales par les parties au différend.
+
+Art. 12. Toutes les décisions du Tribunal arbitral, y compris celles visées aux articles 5, 6 et 11, sont prises par les arbitres, qui ne peuvent s'abstenir de voter, à la majorité des voix.
+
+Art. 13. 1. Cet Appendice peut être amendé ou modifié par une mesure adoptée conformément à l'article IX, paragraphe 1, du Traité sur l'Antarctique. A moins que cette mesure n'en dispose autrement, l'amendement ou la modification est considéré comme approuvé et prend effet un an après la clôture de la Réunion consultative du Traité sur l'Antarctique au cours de laquelle il a été adopté, à moins qu'une ou plusieurs Parties consultatives au Traité sur l'Antarctique ne notifient au Dépositaire durant cette période qu'elles souhaitent une extension de cette période ou qu'elles ne peuvent approuver la mesure en cause.
+2. Tout amendement ou toute modification du présent Appendice qui prend effet conformément au paragraphe 1 ci-dessus, prend ensuite effet à l'égard de toute autre Partie à la date de réception par le Dépositaire de la notification d'approbation faite par celle-ci.
