@@ -1,0 +1,189 @@
+### TITRE Ier. _ STATUT LEGAL DES BANQUES. .
+
+### CHAPITRE Ier. _ DES BANQUES ET DES BANQUIERS.
+
+### SECTION Ière. _ Dispositions générales.
+
+Article 1. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 2. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 2BIS. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 3. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 4. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 5. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 6. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 7. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+### SECTION II. _ Du capital des banques.
+
+Art. 8. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 9. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 10. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+### SECTION III. _ Des obligations et des interdictions.
+
+Art. 11. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 12. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 13. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 14. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 15. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 16. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 17. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 18. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+### CHAPITRE II. _ DU CONTROLE.
+
+Art. 19. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 19BIS. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 20. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 21. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 22. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 23. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 24. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 25. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+### CHAPITRE III. _ DES ETABLISSEMENTS PUBLICS DE CREDIT. (Inséré par L 1991-06-17/30, art. 234; En vigueur : 01-11-1992)
+
+Article 25bis. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Article 25ter. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Article 25quater. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Article 25quinquies. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+### CHAPITRE IV. _ FEDERATIONS DE BANQUES. (Inséré par L 1991-06-17/30, art. 235; En vigueur : 01-10-1992)
+
+Article 25sexies. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+### TITRE II. _ DISPOSITIONS QUI REGISSENT LES EXPOSITIONS, OFFRES ET VENTES PUBLIQUES DE TITRES ET VALEURS.
+
+Art. 26. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 27. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 28. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 29. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 29bis. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 29ter. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 30. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 31. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 32. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 33. (Abrogé) <L 1989-03-09/31, art. 14, 002; En vigueur : 25-11-1989>
+
+Art. 34. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 34bis. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+### (TITRE III. _ DE LA COMMISSION BANCAIRE ET FINANCIERE.) L 1990-12-04/32, art. 234, 004; En vigueur : 01-01-1991> (NOTE : les articles 35, 36, 37, 38bis, 39, 40, 40bis, 41 et 66 seront renumérotés en articles 1, 2, 3, 4, 5, 6, 7, 8, 9 le jour de l'entrée en vigueur du Code des opérations financières et des marchés financiers, selon L 1993-03-22/34, art. 158, L2, 2°).
+
+Art. 35. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 36. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 37. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 38. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 38bis. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 39. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 39BIS. (...) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 40. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 40bis. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+Art. 41. (...) <L 2002-08-02/64, art. 130, § 2, 019; En vigueur : 01-11-2002>
+
+### TITRE IV. _ DISPOSITIONS PENALES. .
+
+Art. 42. Sont punis des peines prévues à l'article (204) des lois coordonnées sur les sociétés commerciales : <L 30-06-1975, art. 55, 1§>
+(les 1° à 7° sont abrogés) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+8° (...) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+9° (...) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+(Alinéa 2 abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 42bis. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+Art. 43. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 44. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 45. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 46. (Abrogé) <L 2003-04-22/49, art. 29, 020; En vigueur : 01-06-2003>
+
+### TITRE V. _ DISPOSITIONS TRANSITOIRES. .
+
+Art. 47. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 48. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 49. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 50. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 51. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 52. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 53. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 54. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 55. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 56. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 57. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 58. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 59. (abrogé) <L 30-06-1975, art. 58>
+
+Art. 60. (abrogé) <L 30-06-1975, art. 58>
+
+### TITRE VI. _ DISPOSITIONS DIVERSES.
+
+Art. 61. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 62. <disposition modificative>
+
+Art. 63. <disposition modificative>
+
+Art. 64. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 65. (abrogé) <L 1993-03-22/34, art. 153, 1°, 008; En vigueur : 1993-04-19>
+
+Art. 66. <L 1993-03-22/34, art. 120, 008; En vigueur : 1993-04-19> Nos Ministres de la Justice, des Finances et des Affaires économiques sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
