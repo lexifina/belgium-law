@@ -1,0 +1,8 @@
+# 12 MAI 1975. - Arrêté royal modifiant l'arrêté royal du 29 juin 1973 fixant les échelles de traitements des grades communs à plusieurs ministères.
+
+Article 1. L'article 10, alinéa 2, de l'arrêté royal du 29 juin 1973 fixant les échelles de traitements des grades communs à plusieurs ministères, modifié par les arrêtés royaux des 12 novembre 1973 et 4 janvier 1974, est remplacé par la disposition suivante :
+"Toutefois, pour le calcul et le paiement du traitement des agents nommés, par requalification de leur grade, aux grades figurant aux articles 27 et 28, ainsi que des agents promus en carrière plane aux grades figurant aux articles 19, 20 et 22 de l'arrêté royal du 29 juin 1973 modifiant l'arrêté royal du 19 septembre 1967 relatif aux statuts administratif et pécuniaire de certains agents des administrations de l'Etat chargés de fonctions en rapport avec l'assistance et l'hygiène, le présent arrêté est, si l'agent y a intérêt, applicable comme s'il avait été en vigueur à la date à laquelle l'intéressé remplissait déjà toutes les conditions requises pour obtenir son nouveau grade, sans que, pour autant, cette date puisse être antérieure au 1er avril 1972."
+
+Art. 2. Le présent arrêté produit ses effets le 1er août 1973.
+
+Art. 3. Nos Ministres et Nos Secrétaires d'Etat sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
