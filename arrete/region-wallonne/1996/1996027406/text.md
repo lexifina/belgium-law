@@ -1,0 +1,10 @@
+# 20 JUIN 1996. - Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 25 avril 1996 accordant des dérogations pour l'exploitation de certains parcs d'élevage d'animaux appartenant aux catégories grand et autre gibiers ainsi que pour l'achat, le transport et la vente de ces animaux d'élevage vivants.
+
+Article 1. Dans l'arrêté du Gouvernement wallon du 25 avril 1996 accordant des dérogations pour l'exploitation de certains parcs d'élevage d'animaux appartenant aux catégories grand et autre gibiers ainsi que pour l'achat, le transport et la vente de ces animaux d'élevage vivants, les formulaires A et B constituant les annexe I et II dudit arrêté sont abrogés.
+
+Art. 2. Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture est chargé de l'exécution du présent arrêté.
+Namur, le 20 juin 1996.
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des P.M.E., du Tourisme et du Patrimoine,
+R. COLLIGNON
+Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture,
+G. LUTGEN
