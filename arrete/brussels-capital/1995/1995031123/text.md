@@ -1,0 +1,20 @@
+# 9 MARS 1995. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale modifiant l'arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 4 juillet 1991 portant règlement de son fonctionnement et réglant la signature des actes de l'Exécutif.
+
+Article 1. A l'article 5, a), de l'arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 4 juillet 1991 portant règlement de son fonctionnement et réglant la signature des actes de l'Exécutif tel que modifié par l'arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 10 décembre 1992, le premier tiret est remplacé par le texte suivant :
+"- les permis d'urbanisme et d'environnement, les certificats d'urbanisme et d'environnement et les permis de lotir, à l'exception des décisions sur les recours y relatifs.".
+
+Art. 2. Les Ministres du Gouvernement sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+Bruxelles, le 9 mars 1995.
+Au nom du Gouvernement de la Région de Bruxelles-Capitale :
+Le Ministre-Président,
+Ch. PICQUE
+Le Ministre des Finances, du Budget, de la Fonction publique et des Relations extérieures,
+J. CHABERT
+Le Ministre de l'Environnement, de la Conservation de la Nature et de la Politique de l'Eau,
+D. GOSUIN
+Le Ministre de l'Economie,
+R. GRIJP
+Le Ministre des Travaux publics, des Communications et de la Rénovation des Sites d'Activités économiques desaffectés,
+D. HARMEL
