@@ -1,0 +1,18 @@
+# 19 MAI 1995. - Arrêté royal octroyant une subvention de FB 4 330 000 (quatre millions trois cent trente mille) à la Fondation Roi Baudouin.
+
+Article 1. A charge de l'allocation de base 54.62.33.20. du budget du Ministère des Affaires étrangères, du Commerce extérieur et de la Coopération au Développement pour l'année budgétaire 1995, une subvention de FB 4 330 000 (quatre millions trois cent trente mille) est allouée à la Fondation Roi Baudouin, rue Bréderode 21, à 1000 Bruxelles, pour la mise en place et la gestion d'un Centre pour le Développement, les Droits de l'Homme et la Démocratie.
+Ce Centre assistera les pouvoirs législatif et exécutif de façon opérationnelle pour la réalisation de la politique des Droits de l'Homme et de la Démocratie.
+
+Art. 2. La liquidation de cette subvention se fera par virement au c.c.p. 000-0000004-04, ouvert au nom de la Fondation Roi Baudouin.
+La subvention sera allouée en plusieurs tranches :
+- une avance de FB 3 (trois) millions lors de la signature de cet arrêté;
+- le paiement du solde après le 1er octobre 1995, à condition de fournir un décompte complet et détaillé de la tranche précédente, accompagné des pièces justificatives, certifié sincère et complet, à introduire auprès de l'Administration générale de la Coopération au Développement, rue Bréderode 6, à 1000 Bruxelles.
+
+Art. 3. La Fondation Roi Baudouin déposera au plus tard le 30 juin 1996 un rapport d'activités à l'Administration générale de la Coopération au Développement.
+
+Art. 4. Notre Ministre des Affaires étrangères et de la Coopération au Développement est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 19 mai 1995.
+ALBERT
+Par le Roi :
+Le Ministre des Affaires étrangères et de la Coopération au Développement,
+E. DERYCKE
