@@ -1,0 +1,15 @@
+# 17 OCTOBRE 1996. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale octroyant la garantie de la Région de Bruxelles-Capitale pour un emprunt d'un montant n'excédant pas 1 100 millions de francs contracté en 1996 par la Société des Transports Intercommunaux de Bruxelles.
+
+Article 1. La Région de Bruxelles-Capitale confirme l'octroi de sa garantie inconditionnelle et irrévocable aux emprunts contractés par la Société des Transports Intercommunaux de Bruxelles en vue du financement en 1996 de son programme d'investissement; le volume des prêts conclus à cette fin n'excédera pas 1.100.000.000 francs.
+
+Art. 2. La ligne de crédit évoquée sous l'article 1er ci-avant que la Société des Transports Intercommunaux de Bruxelles est autorisée à négocier et à conclure pour le financement du programme d'investissement 1996, sera consolidée pour une durée de 16 ans, avant fin 1996, par un financement bénéficiant des mêmes garanties régionales.
+
+Art. 3. Le Ministre ayant le Budget dans ses attributions et le Ministre ayant les Communications dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Bruxelles, le 17 octobre 1996.
+Par le Gouvernement de la Région de Bruxelles-Capitale :
+Le Ministre-Président,
+Ch. PICQUE
+Le Ministre du Budget,
+J. CHABERT
+Le Ministre des Communications,
+H. HASQUIN
