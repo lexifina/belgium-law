@@ -1,0 +1,35 @@
+# 24 NOVEMBRE 1994. - DECRET portant approbation de l'Accord européen établissant une association entre les Communautés européennes et leurs Etats membres, d'une part, et la République tchèque, d'autre part, des Protocoles 1, 2, 3, 4, 5, 6, 7 et 8, des Annexes I à XVII inclus, et de l'Acte final, faits à Luxembourg le 4 octobre 1993
+
+Article 1. Article unique. L'Accord européen établissant une association entre les Communautés européennes et leurs Etats membres, d'une part, et la République tchèque, d'autre part, les Protocoles 1, 2, 3, 4, 5, 6, 7 et 8, les Annexes I à XVII inclus, et l'Acte final, faits à Luxembourg le 4 octobre 1993, sortiront leur plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 24 novembre 1994.
+
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, des PME, des Relations extérieures et du Tourisme,
+
+R. COLLIGNON
+
+Le Ministre du Développement technologique, dela Recherche scientifique, et l'Emploi et de la Formation professionnelle,
+
+A. LIENARD
+
+Le Ministre des Affaires intérieures, de la Fonction publique et du Budget,
+
+B. ANSELME
+
+Le Ministre de l'Aménagement du Territoire, du Patrimoine et des Transports,
+
+A. BAUDSON
+
+Le Ministre des Travaux publics,
+
+J.-P. GRAFE
+
+Le Ministre de l'Action sociale, du Logement et de la Santé,
+
+W. TAMINIAUX
+
+Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture,
+
+G. LUTGEN
