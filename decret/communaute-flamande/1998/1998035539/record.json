@@ -1,20 +1,24 @@
 {
   "id": "1998035539",
-  "title": "28 avril 1998. - Décret modifiant certaines dispositions des décrets relatifs à la radiodiffusion et à la télévision, coordonnés le 25 janvier 1995 (TRADUCTION).",
-  "act": "NUMAC 1998035539",
+  "title": "28 AVRIL 1998. - Décret modifiant certaines dispositions des décrets relatifs à la radiodiffusion et à la télévision, coordonnés le 25 janvier 1995 (TRADUCTION).",
+  "act": "NUMAC 1998035539, dossier 1998-04-28/35",
   "made": "1998-04-28",
   "published": "1998-05-20",
-  "in_force": "1998-05-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 mai 1998; première version, avant le texte consolidé Justel déjà publié (en vigueur 19 août 2004)",
-  "kind": "enactment",
-  "text_as_of": "1998-05-20",
-  "source_url": "https://etaamb.openjustice.be/fr/1998035539.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-08-19",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 19 août 2004 (En vigueur :** 19-08-2004); entrée en vigueur du texte : 30 mai 1998",
+  "kind": "consolidation",
+  "text_as_of": "2004-08-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1998/04/28/1998035539/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1998035539.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-08-19"
+    "Source": "Communauté flamande",
+    "Publication": "1998-05-20",
+    "Numéro": "1998035539",
+    "page": "16172",
+    "Dossier numéro": "1998-04-28/35",
+    "Entrée en vigueur": "30 mai 1998",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
