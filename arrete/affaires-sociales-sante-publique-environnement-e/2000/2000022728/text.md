@@ -1,0 +1,49 @@
+# 28 septembre 2000. - Arrêté royal modifiant l'arrêté royal du 9 février 1999 pris en exécution de l'article 57quater de la loi du 8 juillet 1976 organique des centres publics d'aide sociale.
+
+28 SEPTEMBRE 2000. - Arrêté royal modifiant l'arrêté royal du 9 février 1999 pris en exécution de l'article 57quater de la loi du 8 juillet 1976Documents pertinents retrouvés type loi prom. 08/07/1976 pub. 18/04/2016 numac 2016000231 source service public federal interieur Loi organique des centres publics d'action sociale. - Coordination officieuse en langue allemande de la version applicable aux habitants de la région de langue allemande fermer organique des centres publics d'aide sociale
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 8 juillet 1976Documents pertinents retrouvés type loi prom. 08/07/1976 pub. 18/04/2016 numac 2016000231 source service public federal interieur Loi organique des centres publics d'action sociale. - Coordination officieuse en langue allemande de la version applicable aux habitants de la région de langue allemande fermer organique des centres publics d'aide sociale, notamment l'article 57quater, § 2, introduit par l'article 172 de la loi du 25 janvier 1999 portant des dispositions sociales et modifié par la loi du 12 août 2000Documents pertinents retrouvés type loi prom. 12/08/2000 pub. 31/08/2000 numac 2000003530 source services du premier ministre et ministere des finances Loi portant des dispositions sociales, budgétaires et diverses fermer;
+
+Vu la loi du 12 août 2000Documents pertinents retrouvés type loi prom. 12/08/2000 pub. 31/08/2000 numac 2000003530 source services du premier ministre et ministere des finances Loi portant des dispositions sociales, budgétaires et diverses fermer portant des dispositions sociales, budgétaires et diverses, notamment l'article 194;
+
+Vu l'arrêté royal du 9 février 1999 pris en exécution de l'article 57quater de la loi du 8 juillet 1976Documents pertinents retrouvés type loi prom. 08/07/1976 pub. 18/04/2016 numac 2016000231 source service public federal interieur Loi organique des centres publics d'action sociale. - Coordination officieuse en langue allemande de la version applicable aux habitants de la région de langue allemande fermer organique des centres publics d'aide sociale, modifié par l'arrêté royal du 7 mai 1999 et l'arrêté royal du 14 juillet 2000;
+
+Vu l'avis de l'inspecteur des finances, donné le 19 juillet 2000;
+
+Vu l'accord du Ministre du Budget, donné le 19 juillet 2000;
+
+Vu l'urgence motivée par le fait que la mesure en projet a pour but de traduire l'accord du gouvernement en ce qu'elle a pour objet de stimuler la mise au travail des personnes de nationalité étrangère, inscrites au registre de la population, qui en raison de leur nationalité ne peuvent prétendre au minimum de moyens d'existence et bénéficient de l'aide sociale financière ainsi que de ces mêmes personnes mises au travail en application de l'article 60, § 7, de la loi du 8 juillet 1976Documents pertinents retrouvés type loi prom. 08/07/1976 pub. 18/04/2016 numac 2016000231 source service public federal interieur Loi organique des centres publics d'action sociale. - Coordination officieuse en langue allemande de la version applicable aux habitants de la région de langue allemande fermer organique des centres publics d'aide sociale; qu'il y a lieu de tout mettre en oeuvre le plus rapidement possible en vue d'obtenir une baisse du nombre de ces personnes défavorisées d'une façon optimale en les réinsérant dans le marché du travail; qu'il faut instaurer un stimulant financier à l'engagement par les entreprises de travail intérimaire de cette catégorie de travailleurs plus difficile à placer en leur garantissant le droit au travail, que cette mesure est nécessaire à la mise en oeuvre rapide de cet objectif et liée à l'entrée vigueur au 1er octobre 2000 de l'article 194 de la loi du 12 août 2000Documents pertinents retrouvés type loi prom. 12/08/2000 pub. 31/08/2000 numac 2000003530 source services du premier ministre et ministere des finances Loi portant des dispositions sociales, budgétaires et diverses fermer portant des dispositions sociales, budgétaires et diverses lequel permet désormais aux entreprises de travail intérimaire, par dérogation aux dispositions du chapitre II, section 1ère de la loi du 24 juillet 1987 sur le travail temporaire, le travail intérimaire et la mise à disposition d'utilisateurs, d'engager les bénéficiaires de l'aide sociale dans les liens d'un contrat de travail à durée indéterminée et à temps plein, il s'avère dès lors urgent d'adopter le présent arrêté pour concrétiser la mise au travail des personnes précitées par les entreprises de travail intérimaire;
+
+Vu l'avis L. 30.514/1/V du Conseil d'Etat, donné le 28 juillet 2000, en application de l'article 84, alinéa 1er, 2°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de Notre Ministre de l'Emploi et de Notre Ministre de l'Intégration sociale et de l'avis de Nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.Il est inséré dans le Titre 2 de l'arrêté royal du 9 février 1999 pris en exécution de l'article 57quater de la loi du 8 juillet 1976Documents pertinents retrouvés type loi prom. 08/07/1976 pub. 18/04/2016 numac 2016000231 source service public federal interieur Loi organique des centres publics d'action sociale. - Coordination officieuse en langue allemande de la version applicable aux habitants de la région de langue allemande fermer organique des centres publics d'aide sociale, un Chapitre V, rédigé comme suit : « CHAPITRE V. - Intérim d'insertion Section première. - Conditions d'octroi et de maintien
+
+de l'aide sociale activée
+
+Art. 15quinquies. Le travailleur engagé par une entreprise de travail intérimaire qui a conclu une convention avec le Ministre ayant l'Intégration sociale dans ses attributions a droit à l'aide sociale activée lorsque les conditions suivantes sont remplies : 1° l'intéressé est, au moment de l'engagement, ou a été, dans les quarante jours qui précèdent son engagement : - soit bénéficiaire de l'aide sociale financière ; - soit occupé dans les liens d'un contrat de travail en application de l'article 60, § 7, de la loi du 8 juillet 1976Documents pertinents retrouvés type loi prom. 08/07/1976 pub. 18/04/2016 numac 2016000231 source service public federal interieur Loi organique des centres publics d'action sociale. - Coordination officieuse en langue allemande de la version applicable aux habitants de la région de langue allemande fermer organique des centres publics d'aide sociale; 2° l'intéressé est engagé dans les liens d'un contrat de travail à durée indéterminée, constaté par écrit et qui prévoit un horaire de travail à temps plein. L'entreprise de travail intérimaire précitée garantit au centre public d'aide sociale le droit au travail du bénéficiaire de l'aide sociale financière pendant une durée ininterrompue de vingt-quatre mois; la mise au travail de l'intéressé peut s'effectuer : - soit directement par l'entreprise de travail intérimaire avec ou sans mise à disposition d'un utilisateur; - soit auprès d'un autre employeur.
+
+Lorsque la mise au travail est effectuée en vertu d'un contrat de travail directement auprès d'un employeur autre que l'entreprise de travail intérimaire et que le contrat de travail vient à être rompu durant la période pour laquelle l'entreprise de travail intérimaire doit garantir la sécurité de l'emploi, cette dernière s'oblige à réengager le travailleur sous contrat de travail et au minimum pour le solde de la durée de garantie du droit au travail. Section 2. - Montant mensuel de l'aide sociale activée
+
+Art.15sexies. Le montant de l'aide sociale activée s'élève à 20.000 BEF par mois calendrier pour lequel l'intéressé est lié par un contrat de travail constaté par écrit et qui prévoit un horaire de travail à temps plein ou par plusieurs contrats de travail constatés par écrit et qui prévoient un horaire de travail équivalent au temps plein.
+
+Le montant de l'aide sociale activée visé à l'alinéa précédent, est toutefois limité au prorata du nombre de jours calendrier du mois pour lequel le travailleur est lié par le contrat de travail lorsque le mois concerné n'est pas complet.
+
+Le montant de l'aide sociale activée est versé par le centre public d'aide sociale à l'entreprise de travail intérimaire. Section 3. - Durée de la mise au travail
+
+ouvrant le droit à l'aide sociale activée
+
+Art. 15septies. Lorsque l'entreprise de travail intérimaire et le bénéficiaire de l'aide sociale financière remplissent les conditions visées à l'article 15quinquies, ce dernier a droit au montant d'aide sociale activée visé à l'article 15sexies, pour une période ininterrompue de vingt-quatre mois calendrier. »
+
+Art. 2. A l'article 16 du même arrêté, sont apportées les modifications suivantes : 1° A l'alinéa 1er, les mots "aux articles 5, §2, 6, 10 et 14" sont remplacés par les mots "aux articles 5, § 2, 6, 10, 14, 15quater et 15sexies.» 2° L'alinéa 1er est complété par l'alinéa suivant : « Le montant de l'aide sociale activée visé à l'article 15sexies ne peut être octroyé pour les périodes pour lesquelles aucun salaire n'est dû au travailleur.»
+
+Art. 3. Le présent arrêté entre en vigueur le 1er octobre 2000, excepté la disposition de l'article 2, 1°, en ce qui concerne l'insertion de la référence que l'article 16, alinéa 1er, fait à l'article 15quater laquelle produit ses effets le 1er september 2000.
+
+Art. 4. Notre Ministre de l'Emploi et Notre Ministre de l'Intégration sociale sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Ciergnon, le 28 septembre 2000.
+
+ALBERT Par le Roi : La Ministre de l'Emploi, Mme L. ONKELINX Le Ministre de l'Intégration sociale, J. VANDE LANOTTE
