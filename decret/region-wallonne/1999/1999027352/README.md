@@ -1,11 +1,13 @@
-# 1er avril 1999. - [Décret organisant la tutelle sur les communes, les provinces, les intercommunales et les zones de police unicommunales et pluricommunales de la Région wallonne] (DRW 2004-02-12/52, art. 1, 002; ED : 29-03-2004)
+# 1er AVRIL 1999. - [Décret organisant la tutelle sur les communes, les provinces, les intercommunales et les zones de police unicommunales et pluricommunales de la Région wallonne] (DRW 2004-02-12/52, art. 1, 002; En vigueur : 29-03-2004)
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/1999027352.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Région Wallonne.
 
-Text as Justel publishes it, dated 1999-05-07. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/decret/1999/04/01/1999027352/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999027352.md (CC0 copy of Justel))).
+
+Current consolidated text as Justel publishes it (updated to 2004-03-29), dated 2004-03-29, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 1999-04-01. Published: 1999-05-07.
 
-In-force basis: texte tel que publié au Moniteur belge le 7 mai 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 29 mars 2004)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 29 mars 2004 (En vigueur :** 29-03-2004); entrée en vigueur du texte : 1 janvier 1999
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
