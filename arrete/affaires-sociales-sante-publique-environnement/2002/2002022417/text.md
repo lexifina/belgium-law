@@ -1,0 +1,57 @@
+# 14 mai 2002. - Arrêté royal fixant le surcoût relatif à la partie des cotisations de sécurité sociale sur les allocations, primes et indemnités des membres du personnel des zones de police.
+
+14 MAI 2002. - Arrêté royal fixant le surcoût relatif à la partie des cotisations de sécurité sociale sur les allocations, primes et indemnités des membres du personnel des zones de police
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 6 mai 2002Documents pertinents retrouvés type loi prom. 06/05/2002 pub. 30/05/2002 numac 2002022418 source ministere des affaires sociales, de la sante publique et de l'environnement Loi portant création du Fonds des pensions de la police intégrée et portant des dispositions particulières en matière de sécurité sociale fermer portant création du Fonds des pensions de la police intégrée et portant des dispositions particulières en matière de sécurité sociale, notamment l'article 15 et l'article 16;
+
+Vu l'avis du Comité de gestion de l'Office national de Sécurité sociale des Administrations provinciales et locales;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 10 avril 2002;
+
+Vu l'accord de Notre Ministre du Budget, donné le 3 mai 2002;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, remplacé par la loi du 4 juillet 1989 et modifié par la loi du 4 août 1996;
+
+Vu l'urgence;
+
+Considérant que la compensation du surcoût doit être appliquée dès la déclaration de sécurité sociale relative au premier trimestre 2002;
+
+Sur la proposition de Notre Ministre des Affaires sociales et des Pensions et de Notre Ministre de l'Intérieur, Nous avons arrêté et arrêtons :
+
+Article 1er.Pour l'application du présent arrêté, il y a lieu d'entendre par : 1° « cotisations patronales de sécurité sociale » : les cotisations patronales, visées à l'article 38, § 3, 1°, 2°, 3°, 4°, 9°, § 3bis et § 3quinquies de la loi du 29 juin 1981Documents pertinents retrouvés type loi prom. 29/06/1981 pub. 02/09/2014 numac 2014000386 source service public federal interieur Loi établissant les principes généraux de la sécurité sociale des travailleurs salariés. - Traduction allemande de dispositions modificatives type loi prom. 29/06/1981 pub. 31/05/2011 numac 2011000295 source service public federal interieur Loi établissant les principes généraux de la sécurité sociale des travailleurs salariés. - Coordination officieuse en langue allemande type loi prom. 29/06/1981 pub. 17/11/2015 numac 2015000647 source service public federal interieur Loi établissant les principes généraux de la sécurité sociale des travailleurs salariés. - Traduction allemande de dispositions modificatives fermer établissant les principes généraux de la sécurité sociale des travailleurs salariés, ainsi que les cotisations patronales, visées aux article 18 et 18bis de l'arrêté royal du 25 octobre 1985 portant exécution du Chapitre I, section 1, de la loi du 1er août 1985 portant des dispositions sociales;2° « membres du personnel des corps de police locale » : les membres du personnel appartenant au corps opérationnel ou au corps administratif et logistique des corps de police locale, visés par la loi du 7 décembre 1998Documents pertinents retrouvés type loi prom. 07/12/1998 pub. 05/01/1999 numac 1998021488 source services du premier ministre Loi organisant un service de police intégré, structuré à deux niveaux fermer organisant un service de police intégré, structuré à deux niveaux; 3° « membres de la police communale » : les membres de la police tels que déclarés par les communes pour l'année 2000 et contrôlés par l'O.N.S.S. A.P.L.; 4° « l'O.N.S.S. A.P.L. » : l'Office national de Sécurité sociale des Administrations provinciales et locales.
+
+Art. 2. Le montant des cotisations patronales de sécurité sociale dû par les communes pour l'année 2000 sur les allocations, primes et indemnités des membres de la police communale est calculé par l'O.N.S.S. A.P.L. sur la base des déclarations de sécurité sociale concernant l'année 2000 et introduites par les communes avant le 1er avril 2002.
+
+Pour l'application de l'alinéa premier, il y a lieu d'entendre par allocations, primes et indemnités : 1° indemnité d'Officier du Ministère public;2° supplément de traitement commissaire adjoint;3° supplément de traitement garde champêtre;4° supplément de traitement accordé aux inspecteurs (principaux) de la police communale revêtu de la qualité d'officier de police judiciaire, officier auxiliaire du procureur du Roi;5° indemnités de permanence octroyées au personnel de police en vertu des arrêtés du Gouvernement wallon des 16 septembre 1993 et 14 juillet 1994 et des arrêtés ministériels des 16 décembre 1993, 19 décembre 1994, 13 décembre 1996 et 11 décembre 1997;6° supplément de traitement accordé aux officiers de la police communale participant aux permanences du corps de police;7° allocations de nuit, de samedi et de dimanche du personnel de la police communale;8° indemnité de diplôme du personnel de la police communale;9° supplément de traitement accordé aux commissaires de police adjoints effectuant un service de garde dans le cadre d'une permanence de 22 heures à 6 heures, les dimanches et les jours fériés;10° supplément de traitement pour l'exercice de fonction supérieure;11° allocation horaire pour des prestations de service supplémentaires;12° allocation de bilinguisme. Le montant visé à l'alinéa premier est divisé par quatre.
+
+Art. 3. Le montant des cotisations patronales de sécurité sociale sur les allocations, primes et indemnités des membres du personnel des corps de police locale, dû par les zones de police pour un trimestre, est calculé par l'O.N.S.S. A.P.L. sur la base de la déclaration de sécurité sociale établie pour le compte de la zone de police.
+
+Pour l'application de l'alinéa premier, il y a lieu d'entendre par allocations, primes et indemnités les allocations, primes et indemnités dues en application de l'arrêté royal du 30 mars 2001 portant la position juridique du personnel des services de police.
+
+Art. 4. Le surcoût relatif à une zone de police est calculé par trimestre en diminuant le montant visé à l'article 3 par le montant visé à l'article 2, dernier alinéa, après son indexation et son attribution à une zone de police selon la procédure décrite à l'article 5.
+
+L'indexation du montant visé à l'article 2, dernier alinéa, est effectuée sur la base de la formule suivante : A = B x I1/1,2271 Dans laquelle : A= le montant visé à l'article 2, dernier alinéa, après indexation.
+
+B= le montant visé à l'article 2, dernier alinéa.
+
+I1= la valeur moyenne des coefficients d'indexation comme fixé à l'article 4 de la loi du 1er mars 1977Documents pertinents retrouvés type loi prom. 01/03/1977 pub. 05/03/2009 numac 2009000107 source service public federal interieur Loi organisant un régime de liaison à l'indice des prix à la consommation du Royaume de certaines dépenses dans le secteur public. - Coordination officieuse en langue allemande fermer organisant un régime de liaison à l'indice des prix à la consommation du Royaume de certaines dépenses dans le secteur public des trois mois d'un trimestre pour lequel les allocations, primes et indemnités sont déclarées.
+
+Art. 5. Pour le surcoût visé dans l'article 4, à calculer pour une zone de police, il est attribué aux zones de police le montant visé dans l'article 2, dernier alinéa.
+
+Pour une zone unicommunale, le montant visé dans l'article 2, dernier alinéa, dû par la commune est attribué à cette zone de police unicommunale.
+
+Pour une zone de police pluricommunale, le total des montants visés dans l'article 2, dernier alinéa, et dus par les communes qui constituent la zone pluricommunale est attribué à la zone pluricommunale.
+
+L'évolution de la situation du personnel dans une zone de police n'a pas d'influence sur cette attribution.
+
+Art. 6. Lorsque l'O.N.S.S. A.P.L. constate l'existence d'un surcoût pour une zone de police se rapportant à un trimestre déterminé, le montant du surcoût est déduit du total des cotisations de sécurité sociale dues par la zone de police pour le trimestre en question. Le montant du surcoût pour un trimestre est recalculé au moment de chaque régularisation d'une déclaration de sécurité sociale de la zone de police concernant ce trimestre.
+
+Art. 7. Le présent arrêté entre en vigueur le 1er janvier 2002.
+
+Art. 8. Notre Ministre des Affaires sociales et des Pensions et Notre Ministre de l'Intérieur sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 14 mai 2002.
+
+ALBERT Par le Roi : Le Ministre des Affaires sociales et des Pensions, F. VANDENBROUCKE Le Ministre de l'Intérieur, A. DUQUESNE
