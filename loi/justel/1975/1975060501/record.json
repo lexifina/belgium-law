@@ -1,0 +1,23 @@
+{
+  "id": "1975060501",
+  "title": "5 JUIN 1975. - Loi portant approbation de la Convention supprimant l'exigence de la légalisation des actes publics étrangers, et de l'Annexe, faites à La Haye le 5 octobre 1961",
+  "act": "NUMAC 1975060501, dossier 1975-06-05/32",
+  "made": "1975-06-05",
+  "published": "1976-02-07",
+  "in_force": "1976-02-17",
+  "in_force_basis": "Justel: Entrée en vigueur : 17 février 1976",
+  "kind": "enactment",
+  "text_as_of": "1976-02-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1975/06/05/1975060501/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1975060501.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1976-02-07",
+    "Numéro": "1975060501",
+    "page": "1405",
+    "Dossier numéro": "1975-06-05/32",
+    "Entrée en vigueur": "17 février 1976",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
