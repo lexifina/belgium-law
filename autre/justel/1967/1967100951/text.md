@@ -1,0 +1,10 @@
+# 9 OCTOBRE 1967. - Déclarations faites le 9 octobre 1967, en vertu de l'article 50, du Traité, cité sous le n° 1.
+
+Article 1M. DECLARATIONS (BELGO-LUXEMBOURGEOISE).
+Conformément à la faculté prévue à l'article 50 du Traité d'extradition et d'entraide judiciaire en matière pénale entre le Royaume de Belgique, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Bruxelles, le 27 juin 1962, les Gouvernements belge et luxembourgeois sont convenus de maintenir en vigueur les dispositions de la Cinquième Déclaration, du 24 août 1948, additionnelle à la Convention d'extradition conclue le 23 octobre 1872, entre la Belgique et le Luxembourg.
+Ils sont également convenus que la Convention d'extradition du 23 octobre 1872, telle qu'elle a été modifiée par les Déclarations additionnelles des 21 juin 1877, 25 avril 1893 et 16 novembre 1899, continuera à produire ses effets dans la mesure requise pour l'application de ladite Déclaration additionnelle du 24 août 1948.
+
+Art. 2M. DECLARATION (BELGO-NEERLANDAISE). <Traduction>
+Le Gouvernement du Royaume de Belgique et le Gouvernement du Royaume des Pays-Bas.
+Vu l'article 50 du Traité d'extradition et d'entraide judiciaire en matière pénale entre le Royaume de Belgique, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Bruxelles le 27 juin 1962.
+Déclarent que les dispositions de la Convention signée à Bruxelles le 31 mai 1889, entre le Royaume de Belgique et le Royaume des Pays-Bas, concernant l'extradition de malfaiteurs telle que cette Convention a été étendue par la Convention additionnelle, signée à Bruxelles le 14 février 1895, aux Colonies néerlandaises et ensuite modifiée par la Convention additionnelle signée à La Haye le 25 octobre 1927, resteront respectivement applicables entre le Royaume de Belgique et Surinam ainsi que les Antilles néerlandaises jusqu'à ce que le Traité du 27 juin 1962 ait été étendu, conformément au second paragraphe de son article 48, à Surinam et/ou aux Antilles néerlandaises.
