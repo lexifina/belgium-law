@@ -1,0 +1,23 @@
+{
+  "id": "1944091450",
+  "title": "14 SEPTEMBRE 1944. - Arrêté-loi portant contrôle des transports de marchandises par véhicules routiers",
+  "act": "NUMAC 1944091450, dossier 1944-09-14/30",
+  "made": "1944-09-14",
+  "published": "1944-09-20",
+  "in_force": "1944-09-20",
+  "in_force_basis": "Justel: Entrée en vigueur : 20 septembre 1944",
+  "kind": "enactment",
+  "text_as_of": "1944-09-20",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1944/09/14/1944091450/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1944091450.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1944-09-20",
+    "Numéro": "1944091450",
+    "page": "111",
+    "Dossier numéro": "1944-09-14/30",
+    "Entrée en vigueur": "20 septembre 1944",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
