@@ -1,0 +1,29 @@
+# 23 DECEMBRE 1994. - Loi modifiant la loi du 15 décembre 1970 sur l'exercice des activités professionnelles dans les petites et moyennes entreprises du commerce et de l'artisanat
+
+Article 1. L'article 4 de la loi du 15 décembre 1970 sur l'exercice des activités professionnelles dans les petites et moyennes entreprises du commerce et de l'artisanat est remplacé par la disposition suivante :
+
+"Article 4. Le Roi peut, après consultation dû Conseil supérieur des Classes moyennes, imposer des connaissances de gestion pour l'exercice des activités professionnelles dans les petites et moyennes entreprises du commerce et de l'artisanat qu'Il détermine."
+
+Article 2. A l'article 6, a), de la même loi, modifié par la loi du 25 février 1987, sont apportées les modifications suivantes :
+
+1° le 7° est abrogé;
+
+2° le texte est complété par un alinéa rédigé comme suit :
+
+"La liste ci-dessus peut-être modifiée par le Roi." Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 23 décembre 1994.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Petites et Moyennes Entreprises et de l'Agriculture,
+
+A. BOURGEOIS
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+M. WATHELET
