@@ -1,0 +1,23 @@
+{
+  "id": "1945092012",
+  "title": "20 SEPTEMBRE 1945. - Arrêté-loi accordant amnistie pour certaines infractions",
+  "act": "NUMAC 1945092012, dossier 1945-09-20/32",
+  "made": "1945-09-20",
+  "published": "1945-10-21",
+  "in_force": "1945-10-31",
+  "in_force_basis": "Justel: Entrée en vigueur : 31 octobre 1945",
+  "kind": "enactment",
+  "text_as_of": "1945-10-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1945/09/20/1945092012/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1945092012.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1945-10-21",
+    "Numéro": "1945092012",
+    "page": "7031",
+    "Dossier numéro": "1945-09-20/32",
+    "Entrée en vigueur": "31 octobre 1945",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
