@@ -1,0 +1,24 @@
+{
+  "id": "1994010028",
+  "title": "1 DECEMBRE 1994. - LOI relative à la formation et au recrutement des magistrats",
+  "act": "NUMAC 1994010028, dossier 1994-12-01/30",
+  "made": "1994-12-01",
+  "published": "1994-12-06",
+  "in_force": "1994-12-16",
+  "in_force_basis": "Justel: Entrée en vigueur : 16 décembre 1994",
+  "kind": "enactment",
+  "text_as_of": "1994-12-16",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1994/12/01/1994010028/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1994010028.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Source": "Justice",
+    "Publication": "1994-12-06",
+    "Numéro": "1994010028",
+    "page": "30104",
+    "Dossier numéro": "1994-12-01/30",
+    "Entrée en vigueur": "16 décembre 1994",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
