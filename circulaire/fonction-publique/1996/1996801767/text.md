@@ -1,0 +1,6 @@
+# 25 JUIN 1996. - Circulaire n° 435. - Congé pour motifs impérieux d'ordre familial. - Article 12 de l'arrêté royal du 1er juin 1964 relatif à certains congés accordés à des agents des administrations de l'Etat et aux absences pour convenance personnelle.
+
+Article M. Un projet d'arrêté royal est actuellement en cours de procédure pour modifier l'article 12, alinéa 2, 2°, de l'arrêté royal du 1er juin 1964 relatif à certains congés accordés à des agents des administrations de l'Etat et aux absences pour convenance personnelle. Ce projet d'arrêté royal vise à ouvrir le droit au congé pour motifs impérieux d'ordre familial aux agents qui doivent assurer l'accueil, pendant les périodes de vacances scolaires, d'enfants n'ayant pas atteint l'âge de 15 ans, que ces agents soient isolés ou non. La mesure entre en vigueur le 1er juillet 1996.
+Eu égard à l'approche des mois de juillet et d'août, je vous saurais gré de bien vouloir communiquer la teneur de la présente circulaire aux membres de votre personnel afin que ceux-ci puissent bénéficier de la mesure en projet pour autant bien entendu que les conditions fixées à l'octroi du congé soient remplies.
+Le Ministre de la Fonction publique,
+A. Flahaut.
