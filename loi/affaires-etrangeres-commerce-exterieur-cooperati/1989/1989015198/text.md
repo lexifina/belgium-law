@@ -1,0 +1,3 @@
+# 20 AVRIL 1989. - Loi portant approbation du Protocole à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif à la réduction des émissions de soufre ou de leurs flux transfrontières d'au moins 30 %, fait à Helsinki le 8 juillet 1985
+
+Article 1. Article1. Article unique. Le Protocole à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif à la réduction des émissions de soufre ou de leurs flux transfrontières d'au moins 30 %, fait à Helsinki le 8 juillet 1985, sortira son plein et entier effet. <voir CN : 1985-07-08/31>
