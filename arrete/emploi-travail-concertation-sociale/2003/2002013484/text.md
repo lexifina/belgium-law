@@ -1,0 +1,29 @@
+# 15 janvier 2003. - Arrêté royal rendant obligatoire la convention collective de travail du 31 janvier 2002, conclue au sein de la Commission paritaire pour les entreprises de nettoyage et de désinfection, relative à la prolongation de la convention collective de travail du 20 mai 1997 relative à la prépension sectorielle, à mi-temps, à partir de l'âge de 55 ans, en vue de promouvoir l'emploi, en exécution du protocole de convention collective de travail du 29 avril 1997 sur la création d'un accord pour l'emploi en exécution du chapitre IV du titre III de la loi du 26 juillet 1996 (n° 61917/CO/121)
+
+15 JANVIER 2003. - Arrêté royal rendant obligatoire la convention collective de travail du 31 janvier 2002, conclue au sein de la Commission paritaire pour les entreprises de nettoyage et de désinfection, relative à la prolongation de la convention collective de travail du 20 mai 1997 relative à la prépension sectorielle, à mi-temps, à partir de l'âge de 55 ans, en vue de promouvoir l'emploi, en exécution du protocole de convention collective de travail du 29 avril 1997 sur la création d'un accord pour l'emploi en exécution du chapitre IV du titre III de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer sur les conventions collectives de travail et les commissions paritaires, notamment l'article 28;
+
+Vu la demande de la Commission paritaire pour les entreprises de nettoyage et de désinfection;
+
+Sur la proposition de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Est rendue obligatoire la convention collective de travail du 31 janvier 2002, reprise en annexe, conclue au sein de la Commission paritaire pour les entreprises de nettoyage et de désinfection, relative à la prolongation de la convention collective de travail du 20 mai 1997 relative à la prépension sectorielle, à mi-temps, à partir de l'âge de 55 ans, en vue de promouvoir l'emploi, en exécution du protocole de convention collective de travail du 29 avril 1997 sur la création d'un accord pour l'emploi en exécution du chapitre IV du titre III de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer.
+
+Art. 2. Notre Ministre de l'Emploi est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 15 janvier 2003.
+
+ALBERT Par le Roi : La Ministre de l'Emploi, Mme L. ONKELINX _______ Note (1) Références au Moniteur belge : Loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer, Moniteur belge du 15 janvier 1969. Loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer, Moniteur belge du 1er août 1996.
+
+Annexe Commission paritaire pour les entreprises de nettoyage et de désinfection Convention collective de travail du 31 janvier 2002 Prolongation de la convention collective de travail du 20 mai 1997 relative à la prépension sectorielle, à mi-temps, à partir de l'âge de 55 ans, en vue de promouvoir l'emploi, en exécution du protocole de convention collective de travail du 29 avril 1997 sur la création d'un accord pour l'emploi en exécution du chapitre IV du titre III de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer (Convention enregistrée le 11 mars 2002 sous le numéro 61917/CO/121)
+
+Article 1er.La convention collective de travail du 20 mai 1997, conclue au sein de la Commission paritaire pour les entreprises de nettoyage et de désinfection, relative à la prépension sectorielle, à mi-temps, à partir de l'âge de 55 ans en vue de promouvoir l'emploi, en exécution du protocole de convention collective de travail du 29 avril 1997 sur la création d'un accord pour l'emploi en exécution du chapitre IV du titre III de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer enregistrée le 15 septembre 1997 sous le numéro 44882/CO/121 est prorogée pour une période de trois ans, à partir du 1er janvier 2002 au 31 décembre 2004.
+
+Art. 2. La présente convention collective de travail produit ses effets le 1er janvier 2002 et cesse d'être en vigueur le 31 décembre 2004.
+
+Vu pour être annexé à l'arrêté royal du 15 janvier 2003.
+
+La Ministre de l'Emploi, Mme L. ONKELINX
