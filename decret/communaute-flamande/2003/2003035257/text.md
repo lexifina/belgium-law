@@ -1,0 +1,21 @@
+# 7 FEVRIER 2003. - Décret portant assentiment au Protocole facultatif à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, fait à New York le 25 mai 2000 (TRADUCTION)
+
+Article 1er. Le présent décret règle une matière communautaire.
+
+Article 2. Le Protocole facultatif à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, fait à New York le 25 mai 2000, sortira son plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 7 février 2003.
+
+Le Ministre-Président du Gouvernement flamand,
+
+P. DEWAEL
+
+La Ministre flamande de l'Aide sociale, de la Santé, de l'Egalité des chances et de la Coopération au Développement,
+
+M. VOGELS
+
+Le Ministre flamand de l'Economie, de la Politique extérieure, du Commerce extérieur et du Logement,
+
+J. GABRIELS.
