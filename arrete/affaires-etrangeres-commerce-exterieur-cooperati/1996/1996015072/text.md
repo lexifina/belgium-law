@@ -1,0 +1,12 @@
+# 29 AVRIL 1996. - Arrêté royal modifiant l'arrêté royal du 14 janvier 1954 portant règlement organique du Ministère des Affaires étrangères et du Commerce extérieur.
+
+Article 1. Article 33 A, alinéa 1er de l'arrêté royal du 14 janvier 1954 portant règlement organique du Ministère des Affaires étrangères et du Commerce extérieur, inséré par l'arrêté royal du 11 octobre 1965, est remplacé par la disposition suivante :
+" Art. 33 A. Le Roi fixe le nombre maximum des emplois relevant soit de chacune des classes administratives de la carrière du Service extérieur et de Chancellerie, soit de deux ou plusieurs classes administratives dans l'une et l'autre de ces carrières. "
+
+Art. 2. Le présent arrêté produit ses effets le 1er août 1995.
+
+Art. 3. Notre Ministre des Affaires étrangères est chargé de l'exécution du présent arrêté. Donné à Bruxelles, le 29 avril 1996.
+ALBERT
+Par le Roi :
+Le Ministre des Affaires étrangères,
+E. DERYCKE
