@@ -1,0 +1,10 @@
+# 15 FEVRIER 1954. - Circulaire ministérielle du 15 février 1954 relative à l'application des dispositions de l'article 5 de la Convention générale du 17 janvier 1948 entre la Belgique et la France sur la Sécurité sociale (approuvée par la loi du 2 juin 1949, " Moniteur belge " du 29 juillet 1949).
+
+Article M. L'article 5 de la Convention générale entre la Belgique et la France sur la Sécurité sociale, signée le 17 janvier 1948 et publiée au Moniteur belge du 29 juillet 1949, dispose que : " Les travailleurs salariés ou assimilés qui se rendent de Belgique en France ou inversément bénéficient, ainsi que leurs ayants droit résidant sous leur toit dans le pays du nouveau lieu de travail, des prestations de l'assurance maladie de ce pays, pour autant que :
+1° ils aient effectué dans ce pays un travail salarié ou assimilé;
+2° l'affection se soit déclarée postérieurement à leur entrée sur le territoire de ce pays, à moins que la législation qui leur est applicable à leur nouveau lieu de travail ne prévoit des conditions plus favorables d'ouverture des droits;
+3° ils remplissent les conditions requises pour bénéficier de ces prestations au regard de la législation du pays de leur nouveau lieu de travail ou justifient de celles exigées par la législation du pays qu'ils ont quitté. "
+Des controverses étant nées au sein de divers organismes de sécurité sociale pour l'application de l'article précité dans l'examen de certains cas particuliers, j'ai l'honneur de vous préciser, à ce sujet, l'interprétation qu'il convient de donner au dit article.
+Bien que l'article 5 ne prévoie pas explicitement la totalisation des périodes effectuées tant en Belgique qu'en France pour la couverture du risque maladie, il a été reconnu que l'esprit de la Convention comportait nécessairement la totalisation des périodes.
+Cette manière de voir a été confirmée dans un échange de lettres interprétatives de la part des autorités belges et françaises compétentes.
+Vous voudrez bien, dans l'examen des cas qui vous seront soumis, tenir compte des précisions qui vous sont ci-dessus données.
