@@ -1,0 +1,15 @@
+# 18 OCTOBRE 1994. - Arrêté royal rendant obligatoire la convention collective de travail du 13 juillet 1993, conclue au sein de la Commission paritaire de la pêche maritime, concernant l'instauration d'un régime d'indemnité complémentaire pour certains travailleurs âgés en cas de licenciement.
+
+Article 1. Est rendue obligatoire la convention collective de travail du 13 juillet 1993, reprise en annexe, conclue au sein de la Commission paritaire de la pêche maritime, concernant l'instauration d'un régime d'indemnité complémentaire pour certains travailleurs âgés en cas de licenciement.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 18 octobre 1994.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Commission paritaire de la pêche maritime. - Convention collective de travail du 13 juillet 1993. - Instauration d'un régime d'indemnité complémentaire pour certains travailleurs âgés en cas de licenciement (Convention enregistrée le 16 novembre 1993 sous le numéro 34.149/CO/143).
+(Pour la CCT, voir %%1993-07-13/41%%).
