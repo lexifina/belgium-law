@@ -1,0 +1,31 @@
+# 9 mars 2003. - Arrêté royal fixant les cadres linguistiques du Service public fédéral de Programmation Politique scientifique.
+
+9 MARS 2003. - Arrêté royal fixant les cadres linguistiques du Service public fédéral de Programmation Politique scientifique
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu les lois sur l'emploi des langues en matière administrative, coordonnées le 18 juillet 1966, notamment l'article 43ter , § 4, inséré par la loi du 12 juin 2002Documents pertinents retrouvés type loi prom. 12/06/2002 pub. 12/10/2002 numac 2002002129 source service public federal personnel et organisation Loi modifiant les lois sur l'emploi des langues en matière administrative, coordonnées le 18 juillet 1966 fermer;
+
+Vu l'arrêté royal du 7 novembre 2000 portant création et composition des organes communs à chaque service public fédéral, modifié par l'arrêté royal du 19 juillet 2001;
+
+Vu l'arrêté royal du 16 juillet 2002 déterminant, en vue de l'application de l'article 43ter des lois sur l'emploi des langues en matière administrative, coordonnées le 18 juillet 1966, les emplois des agents des services centraux des services publics fédéraux, qui constituent un même degré linguistique;
+
+Vu l'arrêté royal du 12 décembre 2002 portant création du Service public fédéral de Programmation Politique scientifique;
+
+Attendu qu'il a été satisfait aux prescriptions de l'article 54, alinéa 2, des lois précitées;
+
+Vu l'avis de la Commission permanente de contrôle linguistique, donné le 16 janvier 2003;
+
+Sur la proposition de Notre Ministre de l'Economie et de la Recherche scientifique, Nous avons arrêté et arrêtons :
+
+Article 1er.Les emplois visés à l'article 3, § 1er, 1° à 3°, de l'arrêté royal du 12 décembre 2002 portant création du Service public fédéral de Programmation Politique scientifique sont répartis en cadres linguistiques selon le tableau annexé au présent arrêté.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge .
+
+Art. 3. Notre Ministre de l'Economie et de la Recherche scientifique est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 9 mars 2003.
+
+ALBERT Par le Roi : Le Ministre de l'Economie et de la Recherche scientifique, Ch. PICQUE Pour la consultation du tableau, voir image Vu pour être annexé à Notre arrêté du 9 mars 2003 fixant les cadres linguistiques du Service public fédéral de Programmation Politique scientifique.
+
+ALBERT Par le Roi : Le Ministre de l'Economie et de la Recherche scientifique, Ch. PICQUE
