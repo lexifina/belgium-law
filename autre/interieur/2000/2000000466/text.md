@@ -1,0 +1,5 @@
+# 21 juin 2000. - Office des étrangers. - Montant minimum des moyens de subsistance dont doit disposer l'étranger qui désire faire des études en Belgique pendant l'année scolaire ou académique 2000-2001.
+
+MINISTERE DE L'INTERIEUR
+
+Office des étrangers. - Montant minimum des moyens de subsistance dont doit disposer l'étranger qui désire faire des études en **** pendant l'année scolaire ou académique 2000-2001 En exécution de l'article 2 de l'arrêté royal du 8 juin 1983, le montant mensuel minimum des moyens de subsistance dont doit disposer l'étranger qui désire faire des études en ****, pendant l'année scolaire ou académique 2000-2001, est fixé à 18.700 F. Calcul : 12.000 x 271,30 (indice mai 2000)/175,02 = 18.601,302 F à arrondir à la centaine supérieure, soit : 18.700 F Rappel :1990-1991 : 15.200 F 1991-1992 : 15.700 F 1992-1993 : 16.100 F 1993-1994 : 16.500 F 1994-1995 : 16.900 F 1995-1996 : 17.200 F 1996-1997 : 17.500 F 1997-1998 : 17.800 F 1998-1999 : 18.100 F 1999-2000 : 18.300 F
