@@ -1,0 +1,3 @@
+# 21 MARS 1952. _ Loi portant approbation de la Convention internationale (n° 89), concernant le travail de nuit des femmes occupées dans l'industrie, adoptée à San-Francisco, le 9 juillet 1948, par la Conférence générale de l'Organisation internationale du Travail, au cours de sa trente et unième session
+
+Article 1. Article1. Article unique. La Convention internationale concernant le travail de nuit des femmes occupées dans l'industrie, adoptée à San-Francisco, le 9 juillet 1948, par la Conférence générale de l'Organisation internationale du Travail, au cours de sa trente et unième session, sortira son plein et entier effet.
