@@ -1,0 +1,31 @@
+# 24 mars 2000. - Arrêté du Gouvernement de la Communauté française octroyant une subvention au Conseil des Pouvoirs organisateurs de l'Enseignement officiel neutre subventionné (CPEONS) pour assurer la mise en oeuvre de la formation en cours de carrière des membres du personnel directeur et enseignant et du personnel auxiliaire d'éducation de l'enseignement de promotion sociale (Budget 2000 - DO 56 - AB 43.08 - PA 54).
+
+MINISTERE DE LA COMMUNAUTE FRANÇAISE
+
+24 MARS 2000. - Arrêté du Gouvernement de la Communauté française octroyant une subvention au Conseil des Pouvoirs organisateurs de l'Enseignement officiel neutre subventionné (CPEONS) pour assurer la mise en oeuvre de la formation en cours de carrière des membres du personnel directeur et enseignant et du personnel auxiliaire d'éducation de l'enseignement de promotion sociale (Budget 2000 - DO 56 - AB 43.08 - PA 54)
+
+Le Gouvernement de la Communauté française, Vu le décret du 30 juin 1998 relatif à la formation en cours de carrière des membres du personnel directeur et enseignant et du personnel auxiliaire d'éducation de l'enseignement de promotion sociale, notamment l'article 9;
+
+Vu le décret du 23 décembre 1999 contenant le budget général des dépenses de la Communauté française pour l'année budgétaire 2000;
+
+Vu l'arrêté du Gouvernement de la Communauté française du 21 mai 1999 portant exécution du décret du 30 juin 1998 relatif à la formation en cours de carrière des membres du personnel directeur et enseignant et du personnel auxiliaire d'éducation de l'enseignement de promotion sociale;
+
+Vu l'arrêté du Gouvernement de la Communauté française du 29 juillet 1999 portant règlement de son fonctionnement, notamment l'article 6, § 1er;
+
+Le Ministre de la Jeunesse, de la Fonction publique et de l'enseignement de promotion sociale, Arrête :
+
+Article 1er.Une subvention globale de FB 2 858 488 (deux millions huit cent cinquante-huit mille quatre cent quatre-vingt-huit francs) à imputer à charge du crédit inscrit à l'allocation de base 43.08, programme d'activité 54, division organique 56 du budget de la Communauté française, dépenses du Ministère de l'Education, de la Recherche et de la Formation, année budgétaire 2000, est allouée au Conseil des Pouvoirs organisateurs de l'Enseignement officiel neutre subventionné (CPEONS) - n° de compte 210-0202481-94.
+
+Art. 2. La subvention visée à l'article 1er est destinée à couvrir la réalisation de projets de formation s'inscrivant dans le cadre de la formation en cours de carrière, telle que définie par le décret du 30 juin 1998 relatif à la formation en cours de carrière des membres du personnel directeur et enseignant et du personnel auxiliaire d'éducation de l'enseignement de promotion sociale.
+
+Les projets visés à l'alinéa 1er sont les suivants : Pour la consultation du tableau, voir image
+
+Art. 3. La subvention visée à l'article 1er sera liquidée, en une seule tranche dans la première moitié de la durée du projet.
+
+Le cas échéant, la subvention visée à l'alinéa 1er est diminuée des montants correspondant aux rémunérations des chargés de cours assurant la formation en cours de carrière.
+
+Art. 4. Au terme de chacun des projets visés à l'article 2, le réseau bénéficiaire doit, dans les trois mois, transmettre au Service de l'enseignement de promotion sociale de la Direction générale de l'enseignement non obligatoire, Cité administrative de l'Etat, boulevard Pachéco 19, boîte 0, bureau 4007, à 1010 Bruxelles les documents suivants : 1° le compte détaillé, en double exemplaire, des dépenses visées à l'article 2 aux rubriques « Montant »;2° les pièces justificatives relatives à toutes les dépenses visées au 1°.Ces pièces doivent être établies en double exemplaire et reprises par ordre chronologique sur un relevé récapitulatif établi également en double exemplaire.
+
+Bruxelles, le 24 mars 2000.
+
+Pour le Gouvernement de la Communauté française : Le Ministre de la Jeunesse, de la Fonction publique et de l'Enseignement de Promotion sociale, Y. YLIEFF
