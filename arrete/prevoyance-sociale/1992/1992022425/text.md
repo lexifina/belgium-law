@@ -1,0 +1,10 @@
+# 29 OCTOBRE 1992. - Arrêté royal portant exécution de l'article 39bis, § 5, de la loi du 29 juin 1981 établissant les principes généraux de la sécurité sociale des travailleurs salariés, inséré par l'article 1er de la loi du 20 juillet 1991 portant des dispositions budgétaires.
+
+Article 1. Un montant de 500 millions de francs est prélevé des soldes positifs réalisés au cours des années 1989, 1990 et 1991 par le Fonds des Accidents du Travail.
+Ce montant est affecté au Fonds pour l'Equilibre Financier de la sécurité sociale visé à l'article 39bis de la loi du 29 juin 1981 établissant les principes généraux de la sécurité sociale des travailleurs salariés.
+
+Art. 2. Le Ministre des Affaires sociales est autorisé à prélever, par tranche, le montant visé à l'article 1er selon les possibilités de trésorerie de l'organisme concerné.
+
+Art. 3. Le présent arrêté produit ses effets le 1er décembre 1991.
+
+Art. 4. Notre Ministre des Affaires sociales est chargé de l'exécution du présent arrêté.
