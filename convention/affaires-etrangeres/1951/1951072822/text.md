@@ -1,0 +1,5 @@
+# 28 JUILLET 1951. - Convention Internationale relative au statut des réfugiés et annexes, signés à Genève, le 28 juillet 1951. - Déclarations du Cameroun.
+
+Article M1. Il résulte d'une information communiquée par le Département Juridique de l'Organisation des Nations-Unies que, par une déclaration du 23 octobre 1961, le Gouvernement camerounais a notifié au Secrétaire général qu'il se considère comme lié par ces actes internationaux dont l'application avait été étendue à son territoire avant son accession à l'indépendance.
+
+Art. M2. Communication. <Voir MB 05/04/1962, En vigueur : 29-12-1961> IL résulte d'une information communiquée par le département juridique de l'Organisation des Nations-Unies que par une notification, reçue le 29 décembre 1961, le gouvernement camerounais a fait connaître au secrétaire général, conformément à la section B2 de l'article 1er de la Convention, qu'il avait étendu les obligations assumées par lui en vertu de ladite Convention, en adoptant la formule B de la section B1 dudit article à savoir " événements survenus avant le 1er janvier 1951 en Europe ou ailleurs ".
