@@ -1,0 +1,5 @@
+# 28 JUILLET 1951. - Convention internationale relative au statut des réfugiés et annexes, signées à Genève le 28 juillet 1951. - Notification de la Côte d'Ivoire.
+
+Article M1. Il résulte d'une information communiquée par le Département juridique de l'Organisation des Nations-Unies que le Gouvernement de la Côte d'Ivoire a notifié au Secrétaire général, en date du 8 décembre 1961, qu'il se considère comme lié par cet acte international dont l'application avait été étendue à son territoire avant son accession à l'indépendance.
+
+Art. M2. Communication. <Voir MB 25-02-1967, p. 1964, En vigueur : 20-12-1966> Il résulte d'une information communiquée par le secrétariat général de l'Organisation des Nations-Unies que le Gouvernement ivoirien a notifié en date du 20 décembre 1966, conformément à la section B 2) de l'article 1er de cette convention, qu'il a étendu les obligations assumées par lui en vertu de ladite convention en adoptant la formule b) de la section B1 dudit article, à savoir " événements survenus avant le 1er janvier 1951 en Europe ou ailleurs ".
