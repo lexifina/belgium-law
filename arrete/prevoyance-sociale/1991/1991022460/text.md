@@ -1,0 +1,9 @@
+# 12 AOUT 1991. - Arrêté royal fixant le montant de la rémunération forfaitaire et fictive journalière afférente à l'année 1990 à prendre en considération pour le calcul de la pension de retraite des travailleurs frontaliers et saisonniers et de la pension de survie de leur conjoint survivant.
+
+Article 1. La rémunération forfaitaire et fictive journalière à prendre en considération pour les journées d'activité et pour les journées assimilées à des journées d'activité lors du calcul de la pension de retraite des travailleurs frontaliers et saisonniers et de la pension de survie de leur conjoint survivant est fixée pour l'année 1990 à :
+2 874 F pour les hommes;
+1 928 F pour les femmes.
+
+Art. 2. Le présent arrêté produit ses effets le 1er janvier 1991.
+
+Art. 3. Notre Ministre des Pensions et Notre Secrétaire d'Etat aux Pensions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
