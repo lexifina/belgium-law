@@ -1,0 +1,4 @@
+# 4 MAI 1910. - ARRANGEMENT INTERNATIONAL du 4 mai 1910 relatif à la répression de la circulation des publications obscènes. - Adhésion du Canada et du Gouvernement de Zanzibar. - Communication de l'Allemagne.
+
+Article M. Il résulte d'une communication adressée par M. le Ministre de France à M. le Ministre des Affaires Etrangères, que l'Ambassadeur de Grande-Bretagne et d'Irlande, à Paris, a fait part au Gouvernement de la République de l'adhésion du Canada (11 septembre 1911) et du Gouvernement de Zanzibar (3 août 1911) à l'Arrangement international du 4 mai 1911, relatif à la répression de la circulation des publications obscènes.
+Il résulte de la même communication que l'Ambassadeur d'Allemagne, à Paris, a fait savoir le 24 août 1911 au Gouvernement de la République que l'Empire d'Allemagne se propose de mettre en vigueur dans toutes les colonies allemandes l'Arrangement international du 4 mai relatif à la répression de la circulation des publications obscènes.
