@@ -1,0 +1,24 @@
+{
+  "id": "1990009050",
+  "title": "19 JANVIER 1990. - Loi abaissant à dix-huit ans l'âge de la majorité civile",
+  "act": "NUMAC 1990009050, dossier 1990-01-19/30",
+  "made": "1990-01-19",
+  "published": "1990-01-30",
+  "in_force": "1990-05-01",
+  "in_force_basis": "Justel: Entrée en vigueur : 1 mai 1990",
+  "kind": "enactment",
+  "text_as_of": "1990-05-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1990/01/19/1990009050/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1990009050.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Source": "Justice",
+    "Publication": "1990-01-30",
+    "Numéro": "1990009050",
+    "page": "1239",
+    "Dossier numéro": "1990-01-19/30",
+    "Entrée en vigueur": "1 mai 1990",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
