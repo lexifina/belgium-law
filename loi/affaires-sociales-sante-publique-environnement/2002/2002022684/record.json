@@ -1,20 +1,24 @@
 {
   "id": "2002022684",
-  "title": "22 août 2002. - Loi portant des mesures en matière de soins de santé.",
-  "act": "NUMAC 2002022684",
+  "title": "22 AOUT 2002. - Loi portant des mesures en matière de soins de santé. (NOTE 1 : les mots \" Caisse des soins de santé de la Société nationale des Chemins de fer belges \" sont remplacés par les mots \" Caisse des soins de santé de la S.N.C.B. Holding \" ; voir AR 2004-10-18/32, art. 38 ; En vigueur : 01-01-2005)",
+  "act": "NUMAC 2002022684, dossier 2002-08-22/39",
   "made": "2002-08-22",
   "published": "2002-09-10",
-  "in_force": "2002-09-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 septembre 2002; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2005)",
-  "kind": "enactment",
-  "text_as_of": "2002-09-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2002022684.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2005-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2005 (En vigueur : 01-01-2005); entrée en vigueur du texte : 10 septembre 2002",
+  "kind": "consolidation",
+  "text_as_of": "2005-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2002/08/22/2002022684/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2002022684.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere des affaires sociales, de la sante publique et de l'environnement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2005-01-01"
+    "Source": "Affaires sociales - Santé Publique et Environnement",
+    "Publication": "2002-09-10",
+    "Numéro": "2002022684",
+    "page": "39922",
+    "Dossier numéro": "2002-08-22/39",
+    "Entrée en vigueur": "10 septembre 2002",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
