@@ -1,0 +1,3 @@
+# 15 MAI 1981. - Décret complétant les matières d'examens des candidats en sciences biologiques, pharmaceutiques, médicales et vétérinaires et en science dentaire par une épreuve portant sur les méthodes d'expérimentations alternatives n'utilisant pas l'animal
+
+Article 1. Article1. Article unique. <DCFF 10-07-1984> Les articles 19 IV, 19bis, 23, 24 et 25bis des lois sur la collation des grades académiques et le programme des examens universitaires, coordonnées par l'arrêté du Régent du 31 décembre 1949, seront complétées par une matière additionnelle d'examen portant sur les méthodes d'expérimentations alternatives n'utilisant pas l'animal.
