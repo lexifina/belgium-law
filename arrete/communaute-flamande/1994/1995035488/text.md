@@ -1,0 +1,11 @@
+# 21 DECEMBRE 1994. - Arrêté du Gouvernement flamand portant redistribution des allocations de base du budget de la Communauté flamande pour l'année budgétaire 1994. (TRADUCTION)
+
+Article 1. Conformément à l'article 43 du décret du 22 décembre 1993 contenant le budget général des dépenses de la Communauté flamande pour l'année budgétaire 1994, un montant de 88,5 millions de francs est transféré de l'allocation de base 11.03 du programme 99.10 à l'allocation de base 11.03.
+du programme 64.20..
+
+Art. 2. Le Ministre flamand ayant le budget dans ses attributions est chargé de l'exécution du présent arrêté.
+Bruxelles, le 21 décembre 1994.
+Le Ministre-Président du Gouvernement flamand, Ministre flamand de l'Economie, des P.M.E., de la Politique scientifique, de l'Energie et des Relations extérieures,
+L. VAN DEN BRANDE
+Le Ministre flamand des Finances et du Budget, des Etablissements de Santé, de l'Aide sociale et de la Famille,
+Mme W. DEMEESTER-DE MEYER
