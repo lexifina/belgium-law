@@ -1,0 +1,23 @@
+{
+  "id": "1939072450",
+  "title": "24 JUILLET 1939. - Loi tendant à sauvegarder les droits des citoyens rappelés sous les armes",
+  "act": "NUMAC 1939072450, dossier 1939-07-24/30",
+  "made": "1939-07-24",
+  "published": "1939-08-05",
+  "in_force": "1939-08-05",
+  "in_force_basis": "Justel: Entrée en vigueur : 5 août 1939",
+  "kind": "enactment",
+  "text_as_of": "1939-08-05",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1939/07/24/1939072450/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1939072450.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1939-08-05",
+    "Numéro": "1939072450",
+    "page": "5450",
+    "Dossier numéro": "1939-07-24/30",
+    "Entrée en vigueur": "5 août 1939",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
