@@ -1,0 +1,21 @@
+# 20 JUILLET 1994. - Arrêté du Gouvernement flamand portant l'octroi d'une subvention spéciale à la Société flamande du Logement comme intervention dans les charges financières liées à ses programmes d'investissement antérieures.
+
+Article 1. Une subvention spéciale est accordée à la Société flamande du Logement comme intervention dans les charges financières liées à l'exécution des programmes d'investissement pour les années budgétaires jusqu'à 1993 y compris. Cette subvention est répartie comme suit :
+1° 1 211,64 millions de francs belges destinés au secteur de la location;
+2° 682,08 millions de francs belges destinés au secteur des propriétés.
+Les montants précités sont inscrits aux allocations de base 41.02 respectivement 41.01 du programme 40 de la division organique 62 du budget administratif de la Communauté flamande pour l'année 1994.
+
+Art. 2. La subvention visée à l'article 1er est versée à la Société flamande du Logement en deux tranches :
+1° une première tranche de 76,8 % est immédiatement payable;
+2° une deuxième tranche de 23,2 % est liquidée en 1995 sur demande du bénéficiaire.
+
+Art. 3. Une copie du présent arrêté est transmise au Conseil flamand et à la Cour des comptes.
+
+Art. 4. Le présent arrêté entre en vigueur à partir du moment où le budget administratif modifié relatif aux allocations de base visées à l'article 1er du présent arrêté transmis au Conseil flamand peut être exécuté conformément au titre II, chapitre 1er des lois sur la comptabilité de l'Etat, coordonnées le 17 juillet 1991.
+
+Art. 5. Le Ministre flamand ayant le logement dans ses attributions est chargé de l'exécution du présent arrêté.
+Bruxelles, le 20 juillet 1994.
+Le Ministre-Président du Gouvernement flamand,
+L. VAN DEN BRANDE
+Le Ministre flamand de l'Environnement et du Logement,
+N. DE BATSELIER
