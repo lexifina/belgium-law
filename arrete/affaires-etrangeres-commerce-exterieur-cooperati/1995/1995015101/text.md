@@ -1,0 +1,20 @@
+# 12 MAI 1995. - Arrêté royal relatif à la liquidation d'un subside alloué à l'ASBL "La Croix-Rouge de Belgique".
+
+Article 1. A charge du budget administratif de la Coopération au Développement pour l'année budgétaire 1995, division 54, programme d'activité 14, allocation de base 53 40 45, un subside de 32 148 000 FB (trente-deux millions cent quarante-huit mille) est alloué à l'ASBL "La Croix-Rouge de Belgique".
+
+Art. 2. Ce subside est destiné à couvrir les dépenses relatives au projet de "Réhabilitation des structures de soins de santé primaires de la ville de SARAJEVO" en Bosnie-Herzégovine, conformément aux modalités d'exécution reprises dans la convention qui sera signée entre le Ministre des Affaires étrangères et de la Coopération au Développement et la Croix-Rouge de Belgique.
+
+Art. 3. Le subside mentionné à l'article 1er sera payé par tranches successives selon la répartition suivante :
+1re tranche : 16 000 000 FB
+2e tranche : 10 000 000 FB
+3e tranche : 6 148 000 FB
+Chacune des deuxième et troisième tranches seront payées moyennant justification des dépenses imputées à charge de la tranche précédente.
+
+Art. 4. La Croix-Rouge de Belgique justifiera l'utilisation du subside bimestriels contenant, entre autres, un état vérifié des comptes du projet, auquel seront jointes les pièces justificatives dûment visées "pour service rendu" ou "pour exécution conforme" par la personne habilitée à signer au nom de l'Association.
+
+Art. 5. Notre Ministre des Affaires étrangères et de la Coopération au Développement est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 12 mai 1995.
+ALBERT
+Par le Roi :
+Le Ministre des Affaires étrangères et de la Coopération au Développement,
+E. DERYCKE
