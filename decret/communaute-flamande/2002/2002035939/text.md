@@ -1,0 +1,17 @@
+# 28 JUIN 2002. - Décret portant assentiment au Traité de Nice, modifiant le Traité sur l'Union européenne, les Traités instituant les Communautés européennes et certains actes connexes, aux Protocoles et à l'Acte final, signés à Nice le 26 février 2001. (Traduction)
+
+Article 1. Le présent décret règle des matières communautaires et régionales.
+
+Article 2. Le Traité de Nice modifiant le Traité sur l'Union européenne, les traités instituant les Communautés européennes et certains actes connexes, les Protocoles et l'Acte final, signés à Nice le 26 février 2001, sortiront leur plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 28 juin 2002.
+
+Le Ministre-Président du Gouvernement flamand,
+
+P. DEWAEL
+
+Le Ministre flamand des Affaires intérieures, de la Fonction publique et de la Politique extérieur,
+
+P. VAN GREMBERGEN
