@@ -1,0 +1,11 @@
+# 4 juillet 2001. - Arrêté ministériel modifiant l'arrêté ministériel du 2 août 1986 fixant, pour les hôpitaux et les services hospitaliers, les conditions et règles de fixation du prix de la journée d'hospitalisation, du budget et de ses éléments constitutifs, ainsi que les règles de comparaison du coût et de la fixation du quota des journées d'hospitalisation.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2001022486.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2001-07-07. Justel notes no dated amendment.
+
+Made: 2001-07-04. Published: 2001-07-07.
+
+In-force basis: date de publication au Moniteur belge (7 juillet 2001); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
