@@ -1,0 +1,31 @@
+# 25 mai 1999. - Arrêté royal portant extension du champ d'application de la réduction de cotisations pour la redistribution du temps de travail prévue par l'arrêté royal du 24 novembre 1997 contenant des conditions plus précises relatives à l'instauration de la réduction de cotisations pour la redistribution du temps de travail en application de l'article 7, § 2, de la loi du 26 juillet 1996 relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité.
+
+25 MAI 1999. - Arrêté royal portant extension du champ d'application de la réduction de cotisations pour la redistribution du temps de travail prévue par l'arrêté royal du 24 novembre 1997 contenant des conditions plus précises relatives à l'instauration de la réduction de cotisations pour la redistribution du temps de travail en application de l'article 7, § 2, de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité
+
+**** ****, **** des Belges, A tous, présents et à venir, Salut.
+
+Vu l'arrêté royal du 24 novembre 1997 contenant des conditions plus précises relatives à l'instauration de la réduction de cotisations pour la redistribution du temps de travail en application de l'article 7, § 2, de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité, notamment l'article 1er, cinquième alinéa, inséré par l'article 30 de la loi du 26 mars 1999Documents pertinents retrouvés type loi prom. 26/03/1999 pub. 01/04/1999 numac 1999012205 source ministere de l'emploi et du travail Loi relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses fermer relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses;
+
+Vu l'avis de l'Inspection des Finances, donné le 23 avril 1999;
+
+Vu l'accord du Ministre de Budget, donné le 29 avril 1999;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, remplacé par la loi du 4 juillet 1989 et modifié par la loi du 4 août 1996;
+
+Vu l'urgence;
+
+Considérant que les employeurs et les travailleurs doivent être informés dans les plus brefs délais de l'extension du champ d'application de la réglementation relative aux réductions de cotisations pour la redistribution du travail et aux recrutements compensatoires afin de leur permettre de déposer un dossier en vue de pouvoir bénéficier de ces réductions de cotisations;
+
+Sur la proposition de Notre Ministre de l'Emploi et du Travail et de Notre Ministre des Affaires sociales et de l'avis de Nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.Le présent arrêté s'applique aux entreprises occupant moins de 50 travailleurs au 30 juin 1997 et qui sont liées par un plan d'entreprise approuvé, visé au titre **** de l'arrêté royal du 24 décembre 1993 portant exécution de la loi du 6 janvier 1989Documents pertinents retrouvés type loi prom. 06/01/1989 pub. 18/02/2008 numac 2008000108 source service public federal interieur Loi spéciale sur la Cour d'arbitrage fermer relative à la sauvegarde de la compétitivité, conclu après le 1er janvier 1996 et au plus tard le 31 décembre 1997, prévoyant une réduction collective du temps de travail conformément aux dispositions de l'arrêté royal du 24 novembre 1997 contenant des conditions plus précises relatives à l'instauration de la réduction de cotisations pour la redistribution du temps de travail en application de l'article 7, § 2, de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité, modifié par la loi du 26 mars 1999Documents pertinents retrouvés type loi prom. 26/03/1999 pub. 01/04/1999 numac 1999012205 source ministere de l'emploi et du travail Loi relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses fermer relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses. Cette réduction collective du temps de travail doit être encore d'application le 1er janvier 1999.
+
+Art. 2. Les entreprises peuvent, pour les travailleurs qui, dans le cadre du plan d'entreprise approuvé visé à l'article 1er du présent arrêté, ont procédé à une réduction du temps de travail comme prévu à l'article 2 de l'arrêté royal du 24 novembre 1997, modifié par l'article 31 de la loi du 26 mars 1999Documents pertinents retrouvés type loi prom. 26/03/1999 pub. 01/04/1999 numac 1999012205 source ministere de l'emploi et du travail Loi relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses fermer, bénéficier des réductions de cotisations prévues à l'article 3 du même arrêté, modifié par l'article 32 de la même loi, pour autant que ces entreprises répondent aux conditions et modalités déterminées par l'arrêté royal du 24 novembre 1997, modifié par la loi du 26 mars 1999Documents pertinents retrouvés type loi prom. 26/03/1999 pub. 01/04/1999 numac 1999012205 source ministere de l'emploi et du travail Loi relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses fermer.
+
+Art. 3. Le présent arrêté entre en vigueur à partir du 1er octobre 1998.
+
+Art. 4. Notre Ministre de l'Emploi et du Travail et Notre Ministre des Affaires sociales sont, chacun en ce qui le concerne, chargés de l'exécution du présent arrêté.
+
+Donné à ****, le 25 mai 1999.
+
+**** **** le Roi : La Ministre de l'Emploi et du Travail, Mme M. **** **** Ministre des Affaires sociales, Mme M. DE ****
