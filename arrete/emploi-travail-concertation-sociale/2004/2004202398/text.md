@@ -1,0 +1,95 @@
+# 16 juillet 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 24 juin 2003, conclue au sein de la Sous-commission paritaire pour la récupération de chiffons, concernant l'octroi d'une indemnité complémentaire en faveur de certains travailleurs âgés licenciés en cas de prestations de nuit (n° 68068/CO/142.02)
+
+16 JUILLET 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 24 juin 2003, conclue au sein de la Sous-commission paritaire pour la récupération de chiffons, concernant l'octroi d'une indemnité complémentaire en faveur de certains travailleurs âgés licenciés en cas de prestations de nuit (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer sur les conventions collectives de travail et les commissions paritaires, notamment l'article 28;
+
+Vu la demande de la Sous-commission paritaire pour la récupération de chiffons;
+
+Sur la proposition de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Est rendue obligatoire la convention collective de travail du 24 juin 2003, reprise en annexe, conclue au sein de la Sous-commission paritaire pour la récupération de chiffons, concernant l'octroi d'une indemnité complémentaire en faveur de certains travailleurs âgés licenciés en cas de prestations de nuit.
+
+Art. 2. Notre Ministre de l'Emploi est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 16 juillet 2004.
+
+ALBERT Par le Roi : Le Ministre de l'Emploi, F. VANDENBROUCKE _______ Note (1) Référence au Moniteur belge : Loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer, Moniteur belge du 15 janvier 1969. Annexe Sous-commission paritaire pour la récupération de chiffons Convention collective de travail du 24 juin 2003 Octroi d'une indemnité complémentaire en faveur de certains travailleurs âgés licenciés en cas de prestations de nuit (Convention enregistrée le 14 octobre 2003 sous le numéro 68068/CO/142.02) Vu la convention collective de travail du 24 juin 2003 pour les travailleurs des entreprises ressortissant à la Sous-commission paritaire pour la récupération de chiffons, conclue pour les années 2003 et 2004;
+
+Vu la loi du 7 janvier 1958Documents pertinents retrouvés type loi prom. 07/01/1958 pub. 31/03/2011 numac 2011000170 source service public federal interieur Loi concernant les Fonds de sécurité d'existence fermer concernant les fonds de sécurité d'existence;
+
+Vu la convention collective de travail n° 17 conclue le 19 décembre 1974 au sein du Conseil national du travail;
+
+Vu l'arrêté royal du 7 décembre 1992 relatif à l'octroi d'allocations de chômage en cas de prépension conventionnelle; il est convenu entre la Centrale Chrétienne des Travailleurs du Textile et du Vêtement de Belgique, la Fédération Générale du Travail de Belgique Textile, Vêtement et Diamant et la Confédération belge de la Récupération, COBEREC ce qui suit : CHAPITRE Ier. - Champ d'application de la convention
+
+Article 1er.La présente convention collective de travail est applicable à toutes les entreprises relevant de la compétence de la Sous-commission paritaire pour la récupération de chiffons et aux travailleurs qu'elles occupent. CHAPITRE II. - Portée de la convention
+
+Art. 2. La présente convention collective de travail règle l'octroi d'une indemnité complémentaire en faveur de certains travailleurs âgés en cas de licenciement et qui peuvent prouver, selon les règles établies par le Ministre de l'Emploi et du Travail, qu'au moment de la cessation du contrat de travail, ils avaient été occupés pendant 20 années minimum dans un régime de travail visé à l'article 1er de la convention collective de travail n° 46 du 23 mars 1990, rendue obligatoire par l'arrêté royal du 10 mai 1990 (Moniteur belge du 13 juin 1990).
+
+En outre, ces travailleurs doivent pouvoir justifier, au moment de la cessation du contrat de travail, d'un passé professionnel de 33 années en tant que salarié, au sens de l'article 114, § 4, de l'arrêté royal du 25 novembre 1991 relatif à la réglementation du chômage (Moniteur belge du 31 décembre 1992) et de la loi relative au plan d'action belge pour l'emploi (Moniteur belge du 1er avril 1999) et les arrêtés d'exécution.
+
+Art. 3. Conformément à la loi précitée, ce régime d'indemnité complémentaire est applicable à tous les travailleurs qui sont licenciés dans la période du 1er janvier 2003 au 31 décembre 2004 dès l'âge de 56 ans.
+
+Art. 4. En exécution des dispositions de l'article 15 des statuts, fixés par la convention collective de travail du 17 décembre 1991, conclue au sein de la Sous-commission paritaire pour la récupération de chiffons instituant un "Fonds de sécurité d'existence pour les entreprises ce chiffons" et en fixant les statuts, rendue obligatoire par l'arrêté royal, une indemnité complémentaire est accordée aux travailleurs visés à l'article 2 et 3 à charge du "Fonds social pour les entreprises de chiffons", dont le montant et les conditions d'octroi et de liquidation sont définis ci-après.
+
+De plus, les cotisations patronales spéciales imposées par les articles 268 à 271 de la loi-programme du 22 décembre 1989Documents pertinents retrouvés type loi-programme prom. 22/12/1989 pub. 14/11/2011 numac 2011000693 source service public federal interieur Loi-programme fermer (Moniteur belge du 30 décembre 1989), par l'article 141 de la loi du 29 décembre 1990 portant des dispositions sociales (Moniteur belge du 9 janvier 1991), par la loi relative au plan d'action belge pour l'emploi et par les arrêtés d'exécution, sont prises en charge par le "Fonds social pour les entreprises de chiffons". CHAPITRE III. - Bénéficiaires de l'indemnité complémentaire
+
+Art. 5. L'indemnité complémentaire visée à l'article 2 concerne l'octroi d'avantages semblables à ceux prévus par la convention collective de travail n° 17 conclue au Conseil national du travail le 19 décembre 1974 (arrêté royal du 16 janvier 1975, Moniteur belge du 31 janvier 1975), aux travailleurs visés dans les articles 2 et 3, qui ont atteint l'âge de 56 ans pendant la durée de validité de la présente convention collective de travail et au moment de la cessation du contrat de travail, c'est-à-dire soit au moment où les travailleurs terminent leurs prestations après écoulement du délai de préavis, soit, en l'absence de délai de préavis ou lorsqu'il est mis fin anticipativement au préavis notifié, au moment où les travailleurs quittent l'entreprise.
+
+Art. 6. Les travailleurs visés à l'article 5 ont, dans la mesure où ils bénéficient des allocations de chômage légales, droit à l'indemnité complémentaire jusqu'à la date à laquelle ils atteignent l'âge requis pour pouvoir bénéficier de la pension légale et dans les conditions établies par la réglementation relative aux pensions.
+
+Le régime bénéficie également aux travailleurs qui seraient sortis temporairement du régime et qui, après, demandent à nouveau de bénéficier de celui-ci, pour autant qu'ils reçoivent à nouveau des allocations de chômage légales. CHAPITRE IV. - Montant de l'indemnité complémentaire
+
+Art. 7. Le montant de l'indemnité complémentaire est égal à la moitié de la différence entre la rémunération nette de référence et l'allocation de chômage.
+
+Art. 8. La rémunération nette de référence correspond à la rémunération mensuelle brute plafonnée à 940,14 EUR (37 925 BEF) et diminuée de la cotisation personnelle à la sécurité sociale et de la retenue fiscale.
+
+La limite de 940,14 EUR (37 925 BEF) est rattachée à l'indice 134,52 (1971 = 100) et atteint donc 2.900,10 EUR au 1er janvier 2003. Elle est liée aux fluctuations de l'indice des prix à la consommation, conformément aux dispositions de la loi du 2 août 1971Documents pertinents retrouvés type loi prom. 02/08/1971 pub. 20/02/2009 numac 2009000070 source service public federal interieur Loi organisant un régime de liaison à l'indice des prix à la consommation des traitements, salaires, pensions, allocations et subventions à charge du trésor public, de certaines prestations sociales, des limites de rémunération à prendre en considération pour le calcul de certaines cotisations de sécurité sociale des travailleurs, ainsi que des obligations imposées en matière sociale aux travailleurs indépendants. - Coordination officieuse en langue allemande fermer organisant un régime de liaison à l'indice des prix à la consommation (Moniteur belge du 20 août 1971). Cette limite est en outre révisée au 1er janvier de chaque année en tenant compte de l'évolution des salaires conventionnels conformément à ce qui est décidé à ce sujet au Conseil national du travail.
+
+La rémunération nette de référence est arrondie à l'euro supérieur.
+
+Art. 9. 1. La rémunération brute comprend les primes contractuelles qui sont directement liées aux prestations fournies par les travailleurs, qui font l'objet de retenues de sécurité sociale et dont la périodicité de paiement n'est pas supérieure à un mois.
+
+Elle comprend aussi les avantages en nature qui sont soumis aux retenues de sécurité sociale.
+
+Par contre, les primes ou indemnités qui sont accordées en contrepartie de frais réels ne sont pas prises en considération. 2. Pour les travailleurs payés par mois, la rémunération brute est la rémunération obtenue par lui pour le mois de référence défini au point 6 ci-après.3. Pour les travailleurs qui ne sont pas payés par mois, la rémunération brute est calculée en fonction de la rémunération horaire normale. La rémunération horaire normale s'obtient en divisant la rémunération des prestations normales du mois de référence par le nombre d'heures normales fournies dans cette période. Le résultat ainsi obtenu est multiplié par le nombre d'heures de travail prévu par le régime de travail hebdomadaire de l'ouvrier; ce produit multiplié par 52 et divisé par 12 correspond à la rémunération mensuelle. 4. La rémunération brute des travailleurs qui n'ont pas travaillé pendant tout le mois de référence est calculée comme s'ils avaient été présents tous les jours de travail compris dans le mois considéré. Lorsqu'en raison des stipulations de leur contrat, des travailleurs ne sont tenus de travailler que pendant une partie du mois de référence et n'ont pas travaillé pendant tout ce temps, leur rémunération brute est calculée en fonction du nombre de jours de travail prévu dans leur contrat. 5. A la rémunération brute obtenue par les travailleurs, qu'ils soient payés par mois ou autrement, il est ajouté un douzième du total des primes contractuelles et de la rémunération variable dont la périodicité de paiement n'est pas supérieure à un mois, perçues distinctement par les travailleurs au cours des douze mois qui précèdent la date du licenciement.6. A l'occasion de la concertation prévue par l'article 13, il sera décidé de commun accord quel est le mois de référence à prendre en considération. Lorsqu'il n'est pas fixé de mois de référence, celui-ci sera le mois civil qui précède la date du licenciement. CHAPITRE V. - Adaptation du montant de l'indemnité complémentaire
+
+Art. 10. Le montant des indemnités complémentaires payées est lié aux fluctuations de l'indice des prix à la consommation suivant les modalités d'application en matière d'allocations de chômage, conformément aux dispositions de la loi du 2 août 1971Documents pertinents retrouvés type loi prom. 02/08/1971 pub. 20/02/2009 numac 2009000070 source service public federal interieur Loi organisant un régime de liaison à l'indice des prix à la consommation des traitements, salaires, pensions, allocations et subventions à charge du trésor public, de certaines prestations sociales, des limites de rémunération à prendre en considération pour le calcul de certaines cotisations de sécurité sociale des travailleurs, ainsi que des obligations imposées en matière sociale aux travailleurs indépendants. - Coordination officieuse en langue allemande fermer.
+
+En outre, le montant de ces indemnités est révisé au 1er janvier de chaque année en fonction de l'évolution des salaires conventionnels, conformément à ce qui est décidé à ce sujet au Conseil national du travail.
+
+Pour les travailleurs qui entrent dans le régime dans le courant de l'année, l'adaptation en vertu de l'évolution des salaires conventionnels est opérée en tenant compte du moment de l'année où a lieu l'entrée dans le régime; chaque trimestre est pris en considération pour ce calcul de l'adaptation. CHAPITRE VI. - Périodicité du paiement de l'indemnité complémentaire
+
+Art. 11. Le paiement de l'indemnité complémentaire a lieu mensuellement. CHAPITRE VII. - Concours de l'indemnité complémentaire et d'autres avantages
+
+Art. 12. L'indemnité complémentaire ne peut être cumulée avec d'autres indemnités ou allocations spéciales, résultant du licenciement, accordées en vertu de dispositions légales ou réglementaires. Dès lors, les travailleurs licenciés dans les conditions prévues par l'article 5 devront d'abord épuiser leurs droits découlant de ces dispositions, avant de pouvoir prétendre à l'indemnité complémentaire visée à l'article 2. CHAPITRE VIII. - Procédure de concertation
+
+Art. 13. Avant de licencier un ou plusieurs travailleurs visés à l'article 5, l'employeur se concertera avec les représentants du personnel au sein du conseil d'entreprise ou à défaut, avec la délégation syndicale.
+
+Sans préjudice des dispositions de la convention collective de travail n° 9 du 9 mars 1972 (arrêté royal du 12 septembre 1972, Moniteur belge du 25 septembre 1972), notamment de son article 12, cette concertation a pour but de décider de commun accord si, indépendamment des critères de licenciement en vigueur dans l'entreprise, des travailleurs, répondant au critère d'âge prévu par l'article 3 peuvent être licenciés par priorité et, dès lors, bénéficier du régime complémentaire. A défaut de conseil d'entreprise ou de délégation syndicale, cette concertation a lieu avec les représentants des organisations représentatives des travailleurs, ou à défaut, avec les travailleurs de l'entreprise.
+
+Avant de prendre une décision en matière de licenciement, l'employeur invite en outre les travailleurs concernés par lettre recommandée, à un entretien au siège de l'entreprise pendant les heures de travail.
+
+Cet entretien a pour but de permettre aux travailleurs de communiquer à l'employeur leurs objections vis-à-vis du licenciement envisagé.
+
+Conformément à la convention collective de travail du 3 mai 1972, notamment en son article 7, les travailleurs peuvent, lors de cet entretien, se faire assister par leur délégué syndical. Le licenciement peut avoir lieu au plus tôt à partir du deuxième jour de travail qui suit le jour où l'entretien a eu lieu ou était projeté.
+
+Les travailleurs licenciés ont la faculté, soit d'accepter le régime complémentaire, soit de le refuser et de faire dès lors partie de la réserve de main d'oeuvre. CHAPITRE IX. - Paiement de l'indemnité complémentaire
+
+Art. 14. Le paiement de l'indemnité complémentaire est à charge du "Fonds social pour les entreprises de chiffons".
+
+A cet effet, les employeurs sont tenus de faire usage du formulaire adéquat qui peut être obtenu au siège du fonds précité.
+
+Les directives administratives du conseil d'administration du fonds doivent être observées. CHAPITRE X. - Dispositions finales
+
+Art. 15. Les formalités administratives nécessaires à l'exécution de la présente convention sont fixées par le conseil d'administration du fonds visés à l'article 4.
+
+Art. 16. Les difficultés d'interprétation générale de la présente convention collective de travail sont réglées par le conseil d'administration du "Fonds social pour les entreprises de chiffons" par référence à et dans l'esprit de la convention collective de travail n° 17 du Conseil national du travail.
+
+Art. 17. La présente convention produit ses effets le 1er janvier 2003 jusqu'au 31 décembre 2004 inclus. Elle est conclue sous la condition suspensive que les lois et arrêtés autorisent pareil régime de prépension.
+
+Vu pour être annexé à l'arrêté royal du 16 juillet 2004.
+
+Le Ministre de l'Emploi, F. VANDENBROUCKE
