@@ -1,0 +1,69 @@
+# 18 février 2004. - Arrêté du Gouvernement de la Communauté française octroyant une allocation pour les prestations effectuées en dehors des heures normales de travail à certains membres du personnel du Ministère de la Communauté française, du Conseil supérieur de l'Audiovisuel et des Organismes d'intérêt public relevant du Secteur XVII
+
+MINISTERE DE LA COMMUNAUTE FRANÇAISE
+
+18 FEVRIER 2004. - Arrêté du Gouvernement de la Communauté française octroyant une allocation pour les prestations effectuées en dehors des heures normales de travail à certains membres du personnel du Ministère de la Communauté française, du Conseil supérieur de l'Audiovisuel et des Organismes d'intétêt public relevant du Secteur XVII
+
+Le Gouvernement de la Communauté française, Vu la loi spéciale du 8 août 1980 de réformes institutionnelles, notamment l'article 87, modifié par la loi spéciale du 8 août 1988 et par la loi spéciale du 16 juillet 1993;
+
+Vu le décret du 1er juillet 1982 portant création du Commissariat général aux Relations internationales;
+
+Vu le décret du 27 mars 2002 portant création de l'Entreprise publique des Technologies nouvelles de l'Information et de la Communication de la Communauté française (ETNIC), notamment l'article 13;
+
+Vu le décret du 17 juillet 2002 portant réforme de l'Office de la Naissance et de l'Enfance, en abrégé « O.N.E. », notamment l'article 24;
+
+Vu le décret du 27 février 2003 sur la Radiodiffusion;
+
+Vu le décret du 11 juillet 2002 relatif à la formation en cours de carrière dans l'enseignement spécial, l'enseignement secondaire ordinaire et les centres psycho-médico-sociaux et à la création d'un Institut de formation en cours de carrière, notamment l'article 30;
+
+Vu l'avis de l'Inspection des Finances, donné le 27 octobre 2003;
+
+Vu l'accord du Ministre de la Fonction publique, donné le 18 novembre 2003;
+
+Vu l'accord du Ministre du Budget, donné le 20 novembre 2003;
+
+Vu le protocole n° 304 du Comité de négociation du Secteur XVII, conclu le 19 décembre 2003;
+
+Vu les lois coordonnées sur le Conseil d'Etat et notamment l'article 84, § 1er, alinéa 1er, 2°;
+
+Vu l'urgence;
+
+Considérant qu'il est impératif de procéder sans délai à l'actualisation et à l'harmonisation de l'octroi aux membres du personnel d'une allocation pour les prestations effectuées en dehors des heures normales de travail;
+
+Considérant en effet que la mise en oeuvre immédiate du présent dispositif réglementaire dont le principe émane d'une proposition d'un groupe de travail paritaire institué aux fins d'étudier la problématique des primes et allocations diverses en vue d'aboutir à leur harmonisation et à l'objectivation de leurs conditions d'octroi, répond à une impérieuse nécessité d'équité qu'il s'agisse d'assurer un traitement égal de membres du personnel soumis à des contraintes identiques ou d'assurer un traitement particulier de membres du personnel soumis à des contraintes spécifiques;
+
+Sur la proposition du Ministre de la Fonction publique;
+
+Vu la délibération du Gouvernement du 18 février 2004, Arrête : Section 1re. - De l'allocation pour heure de travail supplémentaire
+
+Article 1er.Il est octroyé aux membres du personnel du Ministère de la Communauté française, du Conseil supérieur de l'Audiovisuel et des Organismes d'intérêt public relevant du Secteur XVII, astreints exceptionnellement à des prestations qui, bien qu'inhérentes à leur fonction, ne peuvent être considérées comme normales, pour toute heure de travail supplémentaire, une allocation de 1/1976e de la rémunération globale annuelle brute.
+
+Art. 2. Le Ministre ayant la Fonction publique dans ses attributions décide de l'opportunité d'accomplir des prestations supplémentaires rétribuées, sur avis de l'Inspecteur des Finances pour ce qui concerne les membres du personnel du Ministère de la Communauté française.
+
+Art. 3. Le Ministre ayant la Fonction publique dans ses attributions et le Ministre fonctionnellement compétent décident de l'opportunité d'accomplir des prestations supplémentaires rétribuées, sur avis de l'Inspecteur des finances ou selon le cas, du commissaire du Gouvernement pour ce qui concerne les membres du personnel du Conseil supérieur de l'Audiovisuel ou des Organismes d'intérêt public relevant du Secteur XVII. Section 2. - De l'allocation pour prestations dominicales
+
+Art. 4. § 1er. Il est octroyé aux membres du personnel visés à l'article 1er du présent arrêté, astreints à des prestations le dimanche et les jours fériés entre 0 et 24 heures, pour toute heure de travail une allocation de 1/1976ième de la rémunération globale annuelle brute, telle qu'elle est définie au même article 1er, lorsque ces prestations s'effectuent dans le cadre de l'horaire normal de travail. § 2. Lorsque ces prestations s'effectuent en dehors du cadre de l'horaire normal de travail, l'allocation visée au § 1er est octroyée et les heures prestées donnent droit à récupération. Section 3. - De l'allocation pour service de nuit
+
+Art. 5. Il est octroyé aux membres du personnel visés à l'article 1er une allocation horaire dont le montant est fixé à l'article 7, pour les prestations effectuées pendant la nuit, selon les modalités définies à l'article 6.
+
+Art. 6. Par heures de nuit, on entend les heures comprises entre 22 heures et 4 heures.
+
+Sont également assimilées à des heures de nuit, pour autant qu'elles soient incluses dans la durée normale des activités professionnelles continues : a) les heures de travail à partir de 18 heures pour autant que le travail se termine au plus tôt à 22 heures;b) les heures de travail à partir de 4 heures jusqu'à 8 heures au plus tard, pour autant que le travail commence à 4 heures au plus tard.
+
+Art. 7. Le montant de l'allocation horaire est de 2,05 euros et est rattaché à l'indice-pivot 138,01. Il est lié aux fluctuations de l'indice des prix à la consommation conformément aux modalités prévues par la loi du 1er mars 1997 organisant un régime de liaison à l'indice des prix à la consommation du Royaume de certaines dépenses dans le secteur public par application des coefficients d'adaptation en vigueur pour la liquidation des traitements. Section 4 . - Dispositions abrogatoires et finales
+
+Art. 8. Le présent arrêté n'est pas applicable aux membres du personnel titulaires d'un grade classé au niveau 1 ou rémunérés dans une échelle correspondant à un grade de niveau 1.
+
+Art. 9. L'arrêté du Régent du 30 mars 1950 réglant l'octroi d'allocations pour prestations à titre exceptionnel est abrogé.
+
+Art. 10. L'arrêté de l'Exécutif de la Communauté française du 11 septembre 1991 octroyant une allocation horaire pour service de nuit aux membres du personnel du groupe des institutions publiques de protection de la jeunesse, à régimes ouvert et fermé, de la Communauté française est abrogé.
+
+Art. 11. L'alinéa 2 de l'article 2 de l'arrêté du Gouvernement de la Communauté française du 10 septembre 1998 octroyant une allocation aux membres du personnel du Service général de l'Informatique et des Statistiques du Ministère de la Communauté française qui effectuent des prestations nocturnes est abrogé.
+
+Art. 12. Le présent arrêté entre en vigueur le 1er mars 2004.
+
+Art. 13. Le Ministre de la Fonction publique est chargé de l'exécution du présent arrêté.
+
+Bruxelles, le 18 février 2004.
+
+Pour le Gouvernement de la Communauté française : Le Ministre de la Fonction publique, Ch. DUPONT
