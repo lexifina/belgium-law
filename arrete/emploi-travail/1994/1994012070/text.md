@@ -1,0 +1,15 @@
+# 7 MARS 1994. - Arrêté royal rendant obligatoire la convention collective de travail n° 43sexies du 5 octobre 1993, conclue au sein du Conseil national du Travail, modifiant la convention collective de travail n° 43 du 2 mai 1988 portant modification et coordination des conventions collectives de travail n° 21 du 15 mai 1975 et n° 23 du 25 juillet 1975 relatives à la garantie d'un revenu minimum mensuel moyen, telle que modifiée et complétée par les conventions collectives de travail n° 43bis du 16 mai 1989, n° 43ter du 19 décembre 1989, n° 43quater du 26 mars 1991 et no 43quinquies du 13 juillet 1993.
+
+Article 1. Est rendue obligatoire la convention collective de travail n° 43sexies, reprise en annexe, conclue le 5 octobre 1993 au sein du Conseil national du Travail, modifiant la convention collective de travail n° 43 du 2 mai 1988 portant modification et coordination des conventions collectives de travail n° 21 du 15 mai 1975 et n° 23 du 25 juillet 1975 relatives à la garantie d'un revenu minimum mensuel moyen, telle que modifiée par les conventions collectives de travail n° 43bis du 16 mai 1989, n° 43ter du 19 décembre 1989, n° 43quater du 26 mars 1991 et n° 43quinquies du 13 juillet 1993.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 7 mars 1994.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Convention collective de travail n° 43sexies du 5 octobre 9 modifiant la convention collective de travail n° 43 du 2 mai 1988 portant modification et coordination des conventions collectives de travail n° 21 du 15 mai 1975 et n° 23 du 25 juillet 1975 relatives à la garantie d'un revenu minimum mensuel moyen, telle que modifiée par les conventions collectives de travail n° 43bis du 16 mai 1989, n° 43ter du 19 décembre 1989, n° 43quater du 26 mars 1991 et n° 43quinquies du 13 juillet 1993.
+(Pour la convention, voir CN : 1993-10-05/34).
