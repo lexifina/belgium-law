@@ -1,0 +1,13 @@
+# 17 DECEMBRE 2002. - Loi portant assentiment à la Convention sur l'accès à l'information, la participation du public au processus décisionnel et l'accès à la justice en matière d'environnement, et aux Annexes Ire et II, faites à Aarhus le 25 juin 1998
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. La Convention sur l'accès à l'information, la participation du public au processus décisionnel et l'accès à la justice en matière d'environnement, et aux Annexes Ire et II, faites à Aarhus le 25 juin 1998, sortiront leur plein et entier effet.
+
+Les amendements aux annexes de la Convention, qui seront adoptés en application de l'article 14 de la Convention, sans que la Belgique s'oppose à leur adoption, sortiront leur plein et entier effet.
+
+### ANNEXE.
+
+Article N. Convention sur l'accès à l'information, la participation du public au processus décisionnel et l'accès à la justice en matière d'environnement.
+
+(Pour la Convention, voir [1998-06-25/58](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=1998062558)).
