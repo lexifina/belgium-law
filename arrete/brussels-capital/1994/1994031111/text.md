@@ -1,0 +1,17 @@
+# 20 JANVIER 1994. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale concernant le transfert des compétences du " Service Energie " à l'IBGE.
+
+Article 1. L'Institut Bruxellois pour la Gestion de l'Environnement sera chargé temporairement des tâches suivantes :
+- réalisation et accompagnement d'enquêtes et d'études concernant l'utilisation rationnelle de l'énergie (URE);
+- avis concernant l'URE, fournis soit de propre initiative, soit à la demande du Gouvernement de la Région de Bruxelles-Capitale;
+- conseil et assistance aux autorités locales, notamment pour l'organisation d'audits, en accordant une attention spécifique aux projets faisant intervenir des tiers investisseurs;
+- fournir, le cas échéant et dans la mesure de ses possibilités, des avis concernant les projets d'investissement visant à une utilisation rationnelle de l'énergie dans le cadre de l'ordonnance du 1er juillet 1993;
+- fournir des avis concernant des projets de démonstration;
+- gestion de banques de données consacrées à la gestion de l'énergie;
+- examen des demandes de subventions en matière d'investissements économiseurs d'énergie dans le cadre de l'arrêté royal du 10 février 1983;
+- études des attestations fiscales à délivrer pour les investissements économiseurs d'énergie;
+- participation à et poursuite de la concertation Etat-Régions en matière d'énergie (CONCERE);
+- suivre et diffuser les programmes européens en matière d'énergie;
+- étude de l'application et de la conversion des directives de la CE en matière d'URE.
+Les avis n'ont pas de force liante pour les autorités compétentes.
+
+Art. 2. Les dossiers seront préparés par l'Institut Bruxellois pour la Gestion de l'Environnement mais l'ordonnateur du Ministère de la Région de Bruxelles-Capitale effectuera les paiements jusqu'à ce que les crédits de la division 21 soient transférés au budget de l'Institut Bruxellois pour la Gestion de l'Environnement.
