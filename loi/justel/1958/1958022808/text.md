@@ -1,0 +1,3 @@
+# 28 FEVRIER 1958. - Loi portant approbation de l'accord entre la Belgique et l'Autriche relatif aux transports aériens et de l'annexe, signés à Vienne, le 7 janvier 1955, et de l'accord de modification, conclu par échange de lettres, datées à Bruxelles, le 29 décembre 1955
+
+Article 1. Article1. Article unique. L'accord entre la Belgique et l'Autriche relatif aux transports aériens et l'annexe, signés à Vienne, le 7 janvier 1955, ainsi que l'accord de modification, conclu par échange de lettres, datées à Bruxelles le 29 décembre 1955, sortiront leur plein et entier effet. <Pour l'Accord voir CN : 1955-01-07/30>
