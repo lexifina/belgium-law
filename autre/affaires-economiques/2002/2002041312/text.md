@@ -1,0 +1,5 @@
+# 20 décembre 2002. - Fonds des Rentes. - Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis.
+
+MINISTERE DES AFFAIRES ECONOMIQUES
+
+Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis La liste des indices de référence du mois de novembre 2002 est composée comme suit : Indice A (certificats de trésorerie 12 mois) : 2,850 Indice B (obligations linéaires 2 ans) : 3,127 Indice C (obligations linéaires 3 ans) : 3,406 Indice D (obligations linéaires 4 ans) : 3,679 Indice E (obligations linéaires 5 ans) : 3,910 Indice F (obligations linéaires 6 ans) : 4,096 Indice G (obligations linéaires 7 ans) : 4,253 Indice H (obligations linéaires 8 ans) : 4,389 Indice I (obligations linéaires 9 ans) : 4,507 Indice J (obligations linéaires 10 ans) : 4,608 Les indices périodiques correspondants sont communiqués ci-après : Pour la consultation du tableau, voir image
