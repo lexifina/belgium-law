@@ -1,20 +1,24 @@
 {
   "id": "1997002051",
-  "title": "20 mai 1997. - Loi portant diverses mesures en matière de fonction publique.",
-  "act": "NUMAC 1997002051",
+  "title": "20 MAI 1997. - Loi portant diverses mesures en matière de fonction publique.",
+  "act": "NUMAC 1997002051, dossier 1997-05-20/52",
   "made": "1997-05-20",
   "published": "1997-07-08",
-  "in_force": "1997-07-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 juillet 1997; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2001)",
-  "kind": "enactment",
-  "text_as_of": "1997-07-08",
-  "source_url": "https://etaamb.openjustice.be/fr/1997002051.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2001-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2001 (En vigueur :** 01-01-2001); entrée en vigueur du texte : 18 juillet 1997",
+  "kind": "consolidation",
+  "text_as_of": "2003-02-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1997/05/20/1997002051/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1997002051.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la fonction publique",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2001-01-01"
+    "Source": "Fonction publique",
+    "Publication": "1997-07-08",
+    "Numéro": "1997002051",
+    "page": "18095",
+    "Dossier numéro": "1997-05-20/52",
+    "Entrée en vigueur": "18 juillet 1997",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
