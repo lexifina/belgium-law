@@ -1,0 +1,8 @@
+# 1 JUIN 1961. - Arrêté royal portant réglementation des dénominations "pur lin", "pur huile de lin", "zuiver lijnolie" dans le secteur du mastic de vitrier ou produits ayant le même usage.
+
+Article 1. Il n'est permis de mettre dans le commerce sous les dénominations "pur lin", "pure huile de lin", "zuiver lijnolie", leurs synonymes ou dérivés, ou leurs traductions dans une autre langue, du mastic de vitrier ou un produit ayant le même usage, que si ces produits sont composés exclusivement de craie et d'huile de lin crue avec ou sans addition de constituants de cette dernière, ces constituants intervenant pour un maximum de 5 p.c. du poids du liant.
+Il en est de même lorsque ces produits sont mis dans le commerce sous une dénomination dans laquelle interviennent les mots "lin", "lijn", "lijnolie", leurs dérivés ou synonymes ainsi que la traduction de ces mots dans une autre langue.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre des Affaires économiques et de l'Energie est chargé de l'exécution du présent arrêté.
