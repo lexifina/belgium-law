@@ -1,0 +1,14 @@
+# 26 AOUT 1996. - Arrêté ministériel portant la cessation de la pêche du maquereau dans les zones-ciem. II, III, IV.
+
+Article 1. Pour l'application du présent arrêté, on entend par :
+1. bateau de pêche : un bateau repris dans la "Liste officielle des navires de pêche belges";
+2. zones-ciem. : les zones et secteurs déterminés dans la communication de la Commission-CE dans le Journal officiel des Communautés européennes des 24 décembre 1985 et 31 décembre 1985.
+
+Art. 2. Le quota national du maquereau dans les zones-ciem. II, III, IV est réputé avoir été épuisé.
+Dans les eaux des zones-ciem. II, III, IV il est interdit pour tous les bateaux de pêche, de pêcher, de retenir à bord, de transborder et de débarquer du maquereau capturé dans ces eaux après la date d'entrée en vigueur du présent arrêté.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge et cessera d'être en vigueur le 31 décembre 1996, à 24 heures.
+Bruxelles, 26 août 1996.
+Pour le Ministre de l'Agriculture et des Petites et Moyennes Entreprises, absent :
+Le Ministre de la Fonction publique,
+A. FLAHAUT
