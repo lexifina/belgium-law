@@ -1,0 +1,23 @@
+{
+  "id": "1939090751",
+  "title": "7 SEPTEMBRE 1939. - LOI allouant une rémunération aux familles des militaires présents sous les drapeaux",
+  "act": "NUMAC 1939090751, dossier 1939-09-07/31",
+  "made": "1939-09-07",
+  "published": "1939-09-08",
+  "in_force": "1939-09-18",
+  "in_force_basis": "Justel: Entrée en vigueur : 18 septembre 1939",
+  "kind": "enactment",
+  "text_as_of": "1939-09-18",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1939/09/07/1939090751/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1939090751.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1939-09-08",
+    "Numéro": "1939090751",
+    "page": "888888",
+    "Dossier numéro": "1939-09-07/31",
+    "Entrée en vigueur": "18 septembre 1939",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
