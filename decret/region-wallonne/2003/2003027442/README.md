@@ -1,0 +1,13 @@
+# 6 JUIN 2003. - Décret portant assentiment au Protocole additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants, fait à New York le 27 novembre 2000
+
+Official issuer: Région Wallonne.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/decret/2003/06/06/2003027442/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003027442.md (CC0 copy of Justel))).
+
+Text as Justel publishes it, dated 2003-07-03. Justel notes no dated amendment.
+
+Made: 2003-06-06. Published: 2003-06-23.
+
+In-force basis: Justel: Entrée en vigueur : 3 juillet 2003
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
