@@ -1,0 +1,5 @@
+# 21 août 2001. - Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis.
+
+MINISTERE DES AFFAIRES ECONOMIQUES
+
+Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis La liste des indices de référence du mois d'août 2001 est composée comme suit : Indice A (certificats de trésorerie 12 mois) : 4,171 Indice B (obligations linéaires 2 ans) : 4,285 Indice C (obligations linéaires 3 ans) : 4,420 Indice D (obligations linéaires 4 ans) : 4,579 Indice E (obligations linéaires 5 ans) : 4,735 Indice F (obligations linéaires 6 ans) : 4,871 Indice G (obligations linéaires 7 ans) : 4,989 Indice H (obligations linéaires 8 ans) : 5,088 Indice I (obligations linéaires 9 ans) : 5,175 Indice J (obligations linéaires 10 ans) : 5,250 Les indices périodiques correspondants sont communiqués ci-après : Pour la consultation du tableau, voir image
