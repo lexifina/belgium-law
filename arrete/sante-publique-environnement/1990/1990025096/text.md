@@ -1,0 +1,3 @@
+# 16 MARS 1990. - Arrêté ministériel fixant le subside aux centres universitaires ou interuniversitaires de médecine générale pour l'année 1990.
+
+Article 1. Article unique. Le subside qui peut être accordé aux centres universitaires et interuniversitaires de médecine générale pour l'organisation de séminaires et pour l'encadrement scientifique, didactique et pédagogique des maîtres de stage et des experts, tel que prévu au § 1.9. de l'annexe de l'arrêté ministériel du 15 décembre 1982 fixant les critères pour l'agréation de maîtres de stage en médecine générale, est fixé à sept millions de francs au maximum pour l'année 1990.
