@@ -1,0 +1,7 @@
+# 12 JUIN 1967. - Règlement portant dérogation exceptionnelle aux dispositions réglementaires en matière de paiement de l'allocation pour frais funéraires.
+
+Art. 1. En cas de décès survenu au cours ou à la suite de l'incendie des Grands Magasins de l'Innovation qui s'est produit à Bruxelles le 22 mai 1967, soit des titulaires visés à l'article 21, 1° à 6°, de la loi du 9 août 1963, ne faisant pas partie du personnel de l'Innovation et remplissant à la date du décès la condition prévue à l'article 75 de la loi susvisée, soit des titulaires visés à l'article 29, 7° et 8°, de ladite loi, l'allocation pour frais funéraires visée à l'article 61 de la loi du 9 août 1963 est payée aux ayants droit sur présentation d'une déclaration du commissariat de police du domicile du titulaire attestant que celui-ci a disparu depuis le 22 mai 1967 et qu'il est présumé avoir péri dans l'incendie des Grands Magasins de l'Innovation.
+Dans ce cas, les ayants droit sont dispensés de présenter des pièces justificatives du paiement des frais funéraires.
+Le paiement de l'allocation pour frais funéraires ne peut être fait qu'à titre provisionnel. L'ayant droit doit signer une déclaration attestant ne pas avoir été indemnisé par un tiers et s'engageant à rembourser les montants touchés provisionnellement au cas ou une indemnisation lui serait versée directement.
+
+Art. 2. Le présent règlement produit ses effets le 22 mai 1967.
