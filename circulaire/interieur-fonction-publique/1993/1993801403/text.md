@@ -1,0 +1,23 @@
+# 22 FEVRIER 1993. - Circulaire POL 44 relative au service de permanence auprès de la police communale et à l'indemnité pour prestations irrégulières.
+
+Article M. <Pour des raisons techniques cet article a été subdivisé comme suit : 1M-2M>
+
+Art. 1M. La circulaire POL 34 du 3 octobre 1989 stipule que le supplément de traitement pour prestations irrégulières peut être octroyé aux commissaires adjoints dans les communes à partir de la classe 15, à condition que le corps de police assure un service de permanence de 24 heures sur 24 pendant toute l'année. Cette condition est également remplie lorsque la permanence est organisée et assurée, par plusieurs villes et communes, dans le cadre d'une coopération en vertu, soit de l'ancien article 222 de la nouvelle loi communale abrogé par la loi du 5 août 1992 sur la fonction de police, soit en vertu de l'article 45, alinéa 2, 1°, de cette loi et dont le contenu est similaire.
+Dans la circulaire complémentaire du 9 novembre 1989 à la circulaire POL 31 du 29 avril 1988 commentant les dispositions de l'article 222 de la nouvelle loi communale, le service de permanence est défini comme suit.
+Le service fonctionne de jour comme de nuit, chaque jour de l'année, avec un effectif dont l'importance dépend des circonstances locales, mais dont le minimum est :
+- un officier de police judiciaire, auxiliaire du procureur du Roi;
+- un agent de planton;
+- deux agents d'intervention, équipés d'un véhicule d'intervention et de communications radio.
+Dans le cadre des accords de coopération conclus ou à conclure entre les corps de police communale et en vue d'une application maximale du service de permanence dans les corps de police du pays, les directives susmentionnées seront adaptées comme suit :
+- le service de permanence de l'officier de police judiciaire auxiliaire du procureur du Roi peut être exercé par tout fonctionnaire ayant cette qualité;
+- dans le cadre de l'interpolice, l'agent de planton peut provenir soit d'un de ces corps de police, soit d'un autre corps de police, et ce à condition que les citoyens d'une commune puissent continuer à utiliser leur propre numéro de téléphone pour atteindre immédiatement, par le biais d'un système de transmission, l'agent de planton de service;
+- le service de permanence peut être exécuté de deux façons différentes :
+1° un service de permanence où un(des) officier(s) de police judiciaire auxiliaire(s) du procureur du Roi est(sont) présent(s) au commissariat.
+2° un service de permanence où un(des) officier(s) de police judiciaire auxiliaire(s) du procureur du Roi est(sont) présent(s) au commissariat pendant les heures normales de service et est(sont) immédiatement appelable(s) au dehors via un système d'appel. Ce type de service de permanence peut seulement être établi à condition que la commune se trouve dans l'impossibilité, et ce selon des critères objectivement établis, d'organiser une permanence au commissariat.
+
+Art. 2M. En ce qui concerne l'application de la loi du 5 août 1992 sur la fonction de police, j'attire particulièrement votre attention sur les missions et les compétences de la police administrative qui doivent être exercées sous la responsabilité d'un officier de police administrative. Tous les officiers de police judiciaire n'ont pas cette qualité particulière. L'organisation des services de permanence devra tenir compte de ce fait afin d'éviter que certaines compétences bien déterminées ne soient complètement ou partiellement mal exécutées.
+Les officiers de police communale qui participent au service de garde du corps ou des corps coopérants peuvent bénéficier du supplément de traitement pour prestations irrégulières, comme prévu dans les circulaires POL 25 du 6 décembre 1986 et POL 34 du 3 octobre 1989, à condition :
+- qu'ils assurent le service de garde au commissariat de police;
+- qu'ils assurent le service de garde, en supplément de leurs prestations normales de service de 38 heures par semaine, par le biais d'un service d'appel.
+Les conseils communaux des villes et communes sont tenus d'établir un règlement portant les modalités d'application de ce supplément de traitement, en fonction des missions et prestations. Les décisions des conseils communaux concernant cette matière sont soumises aux règles de la tutelle administrative. Elles doivent être prises en tenant compte de la réglementation en matière de statut syndical comme établie par la loi du 19 décembre 1974 organisant les relations entre l'autorité et les organisations syndicales de son personnel.
+Vous voudrez, Monsieur le Gouverneur, indiquer au Mémorial administratif la date à laquelle la présente circulaire a été publiée au Moniteur belge.
