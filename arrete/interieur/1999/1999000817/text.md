@@ -1,0 +1,39 @@
+# 22 octobre 1999. - Arrêté royal établissant la traduction officielle en langue allemande de dispositions légales modifiant la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers
+
+22 OCTOBRE 1999. - Arrêté royal établissant la traduction officielle en langue allemande de dispositions légales modifiant la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers
+
+**** ****, **** des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 31 décembre 1983Documents pertinents retrouvés type loi prom. 31/12/1983 pub. 11/12/2007 numac 2007000934 source service public federal interieur Loi de réformes institutionnelles pour la Communauté germanophone. - Coordination officieuse en langue allemande fermer de réformes institutionnelles pour la **** ****, notamment l'article 76, § 1er, 1° et § 3, remplacé par la loi du 18 juillet 1990;
+
+Vu les projets de traduction officielle en langue allemande : - de la loi du 29 avril 1999Documents pertinents retrouvés type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000502 source ministere de l'interieur Loi modifiant l'article 77, alinéa 2, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000503 source ministere de l'interieur Loi visant à réduire la durée de la détention administrative des étrangers en séjour illégal sur le territoire belge fermer visant à réduire la durée de la détention administrative des étrangers en séjour illégal sur le territoire belge, - de la loi du 29 avril 1999Documents pertinents retrouvés type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000502 source ministere de l'interieur Loi modifiant l'article 77, alinéa 2, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000503 source ministere de l'interieur Loi visant à réduire la durée de la détention administrative des étrangers en séjour illégal sur le territoire belge fermer modifiant l'article 77, alinéa 2, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, établis par le Service central de traduction allemande du Commissariat d'Arrondissement adjoint à ****;
+
+Sur la proposition de Notre Ministre de l'Intérieur, Nous avons arrêté et arrêtons :
+
+Article 1er.Les textes figurant respectivement aux annexes 1 et 2 du présent arrêté constituent la traduction officielle en langue allemande : - de la loi du 29 avril 1999Documents pertinents retrouvés type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000502 source ministere de l'interieur Loi modifiant l'article 77, alinéa 2, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000503 source ministere de l'interieur Loi visant à réduire la durée de la détention administrative des étrangers en séjour illégal sur le territoire belge fermer visant à réduire la durée de la détention administrative des étrangers en séjour illégal sur le territoire belge; - de la loi du 29 avril 1999Documents pertinents retrouvés type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000502 source ministere de l'interieur Loi modifiant l'article 77, alinéa 2, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers type loi prom. 29/04/1999 pub. 26/06/1999 numac 1999000503 source ministere de l'interieur Loi visant à réduire la durée de la détention administrative des étrangers en séjour illégal sur le territoire belge fermer modifiant l'article 77, alinéa 2, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers.
+
+Art. 2. Notre Ministre de l'Intérieur est chargé de l'exécution du présent arrêté.
+
+Donné à ****, le 22 octobre 1999.
+
+**** **** le Roi : Le Ministre de l'Intérieur, A. ****
+
+**** 1 - Annexe 1 **** DES **** 29. **** 1999 - **** **** **** der **** **** der ****, **** **** illegal **** **** **** **** **** ****., **** der ****, **** **** **** ****, **** ****! **** **** **** **** **** ****, **** **** **** es: **** 1 - **** **** **** **** in **** 78 der **** **** ****.
+
+Art. 2 - **** **** **** 15. **** 1980 **** **** **** **** ****, **** ****, **** **** **** **** **** **** ****, **** **** **** **** **** 15. **** 1996, **** **** **** ****: **** **** **** 7 **** 6, 25 **** 6, 29 **** 4, 74/5 § 3 **** 3, 74/5 § 4 ****. 3 **** 74/6 § 2 **** 3 **** **** **** «*****» **** **** **** **** «*****» ****.
+
+Art. 3 - **** **** **** **** **** ****: A) **** **** **** 7 **** 29 **** **** **** **** mit **** **** ****: «*****» B) **** **** 25 **** **** **** mit **** **** ****: «*****» C) **** **** **** 74/5 § 3 **** 74/6 § 2 **** **** **** **** mit **** **** ****: «*****» D) **** **** 74/5 § 4 ****. 3 **** **** **** «*****» **** **** **** «*****» ****.
+
+**** **** **** **** **** **** **** **** an, **** es mit **** **** **** **** **** **** **** **** **** ****.
+
+**** **** ****, **** 29. **** 1999 **** **** **** ****: **** **** des **** L. VAN **** **** **** **** **** ****: **** **** der **** T. VAN **** **** pour être annexé à Notre arrêté du 22 octobre 1999.
+
+**** **** le Roi : Le Ministre de l'Intérieur, A. ****
+
+**** 2 - Annexe 2 **** DES **** 29. **** 1999 - **** **** **** **** **** 77 **** 2 des **** **** 15.**** 1980 **** **** **** **** ****, **** ****, **** **** **** **** **** **** **** **** ****., **** der ****, **** **** **** ****, **** ****! **** **** **** **** **** ****, **** **** **** es: **** 1 - **** **** **** **** in **** 78 der **** **** ****.
+
+Art. 2 - **** 77 **** 2 des **** **** 15. **** 1980 **** **** **** **** ****, **** ****, **** **** **** **** **** **** ****, **** **** **** **** **** 15. **** 1996, **** **** **** **** ****: «*****» **** **** **** **** **** **** **** **** an, **** es mit **** **** **** **** **** **** **** **** **** ****.
+
+**** **** ****, **** 29. **** 1999 **** **** **** ****: **** **** des **** L. VAN **** **** **** **** **** ****: **** **** der **** T. VAN **** **** pour être annexé à Notre arrêté du 22 octobre 1999.
+
+**** **** le Roi : Le Ministre de l'Intérieur, A. ****
