@@ -1,0 +1,41 @@
+### CHAPITRE I. - Dispositions générales.
+
+Article 1. La présente loi règle une matière visée à l'article 74, 3°, de la Constitution.
+
+Article 2. Le budget général des dépenses pour l'année budgétaire 1998 est ajusté, en ce qui concerne les sections 19 - " Ministère de la Fonction publique " et 18 - " Ministère des Finances ", conformément aux totaux des programmes figurant dans les tableaux des crédits ajustés annexés à la présente loi.
+
+### CHAPITRE II. - Dispositions diverses.
+
+Article 3. La présente loi entre en vigueur le jour de sa publication au Moniteur belge.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 26 mai 1998.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Finances,
+
+Ph. MAYSTADT
+
+Le Vice-Premier Ministre et Ministre du Budget,
+
+H. VAN ROMPUY
+
+Le Ministre de la Fonction publique,
+
+A. FLAHAUT
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+T. VAN PARIJS
+
+### ANNEXE.
+
+Article N. TABLEAUX ANNEXES A LA LOI.
+
+(Tableaux non repris pour des raisons techniques. Voir M.B. 07-07-1998, p. 22176-22178).
