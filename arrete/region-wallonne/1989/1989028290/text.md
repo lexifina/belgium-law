@@ -1,0 +1,3 @@
+# 20 JUIN 1989. - Arrêté ministériel désignant les organismes financiers pouvant octroyer un crédit aux agriculteurs et horticulteurs dans le cadre de l'arrêté relatif à l'octroi aux agriculteurs et horticulteurs d'une prime complémentaire de première installation.
+
+Article 1. Article unique. Les organismes financiers pouvant octroyer un crédit aux agriculteurs et horticulteurs, dans le cadre de l'arrêté relatif à l'octroi aux agriculteurs et horticulteurs d'une prime complémentaire de première installation, sont les organismes financiers agréés en application de la loi du 15 février 1961 portant création du Fonds d'Investissement agricole.
