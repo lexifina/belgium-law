@@ -1,0 +1,31 @@
+# 18 MAI 2001. - Décret modifiant le décret du 21 décembre 1990 contenant les dispositions budgétaires techniques ainsi que les dispositions accompagnant le budget 1991 (TRADUCTION)
+
+Article 1. Le présent décret règle une matière régionale.
+
+Article 2. A l'article 75 du décret du 21 décembre 1990 contenant les dispositions budgétaires techniques ainsi que les dispositions accompagnant le budget 1991, modifié par le décret du 8 juillet 1997, le § 6 est remplacé par ce qui suit :
+
+" § 6. Afin d'exercer ses compétences, la personne morale visée au § 1er peut acheter le matériel nécessaire et recruter et employer le personnel nécessaire.
+
+L'actif net de l'Institut de Sylviculture et de Gestion de la Faune sauvage (IBW) ne peut pas porter des revenus en compte à charge du budget de la Communauté flamande, à l'exception de projets de recherche spécifiques ordonnés par le Ministère de la Communauté flamande et par les Institutions publiques flamandes, à l'exception de l'Institut pour la Promotion de la Recherche scientifico-technologique dans l'Industrie (IWT). ".
+
+Article 3. A l'article 76 du même décret, modifié par le décret par le décret du 8 juillet 1997, le § 6 est remplacé par ce qui suit :
+
+" § 6. Afin d'exercer ses compétences, la personne morale visée au § 1er peut acheter le matériel nécessaire et recruter et employer le personnel nécessaire.
+
+L'actif net de l'Institut pour la conservation de la Nature (IVN) ne peut pas porter des revenus en compte à charge du budget de la Communauté flamande, à l'exception de projets de recherche spécifiques ordonnés par le Ministère de la Communauté flamande et par les Institutions publiques flamandes, à l'exception de l'Institut pour la Promotion de la Recherche scientifico-technologique dans l'Industrie (IWT). ".
+
+Article 4. Le présent décret produit ses effets le 1er janvier 2001.
+
+Promulguons le présent décret et ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 18 mai 2001.
+
+Le Ministre-Président du Gouvernement flamand,
+
+Ministre flamand des Finances, du Budget, de la Politique extérieure et des Affaires européennes,
+
+P. DEWAEL
+
+La Ministre flamande de l'Environnement et de l'Agriculture,
+
+Mme V. DUA.
