@@ -1,0 +1,23 @@
+{
+  "id": "1916101150",
+  "title": "11 OCTOBRE 1916. - Arrêté-loi relatif à l'état de guerre et à l'état de siège",
+  "act": "NUMAC 1916101150, dossier 1916-10-11/30",
+  "made": "1916-10-11",
+  "published": "1916-10-15",
+  "in_force": "1916-10-15",
+  "in_force_basis": "Justel: Entrée en vigueur : 15 octobre 1916",
+  "kind": "enactment",
+  "text_as_of": "1916-10-15",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1916/10/11/1916101150/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1916101150.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1916-10-15",
+    "Numéro": "1916101150",
+    "page": "566",
+    "Dossier numéro": "1916-10-11/30",
+    "Entrée en vigueur": "15 octobre 1916",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
