@@ -1,0 +1,12 @@
+# 8 SEPTEMBRE 1995. - Arrêté ministériel portant la cessation de la pêche du cabillaud dans les zones-ciem. VII, à l'exception de la zone VIIa, VIII, IX et X.
+
+Article 1. Pour l'application du présent arrêté, on entend par :
+1. bateau de pêche : un bateau repris dans la " Liste officielle des navires de pêche belges ";
+2. zones-ciem. : les zones et secteurs déterminés dans la communication de la Commission CE dans le Journal officiel des Communautés européennes des 24 décembre 1985 et 31 décembre 1985.
+
+Art. 2. Le quota national du cabillaud dans les zones-ciem. VII, à l'exception de la zone VIIa, VIII, IX et X est réputé avoir été épuisé.
+Dans les eaux des zones-ciem. VII, à l'exception de la zone VIIa, VIII, IX et X il est interdit pour tous les bateaux de pêche, de pêcher, de retenir à bord, de transborder et de débarquer du cabillaud capturé dans ces eaux après la date d'entrée en vigueur du présent arrêté.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge et cessera d'être en vigueur le 31 décembre 1995, à 24 heures.
+Bruxelles, le 8 septembre 1995.
+K. PINXTEN
