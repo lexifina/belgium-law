@@ -1,0 +1,8 @@
+# 7 FEVRIER 1994. - Arrêté ministériel modifiant l'arrêté ministériel du 12 décembre 1986 portant création dans le ressort du comité de secteur XII (Affaires sociales), de comités de concertation de base pour les organismes d'intérêt public relevant du Ministère de la Prévoyance sociale.
+
+Article 1. L'article 1er de d'arrêté ministériel du 12 décembre 1986 portant création dans le ressort du Comité de secteur XII (Affaires sociales), de comités de concertation de base pour les organismes d'intérêt public relevant du Ministère de la Prévoyance sociale, modifié par l'arrêté ministériel du 10 septembre 1987, est complété comme suit :
+- Office de contrôle des mutualités et des unions nationales de mutualités.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+Bruxelles, le 7 février 1994.
+Mme M. DE GALAN
