@@ -1,0 +1,13 @@
+# 5 FEVRIER 1993. - Arrêté de l'Exécutif de la Communauté germanophone modifiant l'arrêté du 31 décembre 1991 fixant le statut provisoire ainsi que le cadre de l'Institut pour la formation et la formation continue dans les Classes moyennes et les PME (Institut für Aus- und Weiterbildung im Mittelstand und in kleinen und mittleren Unternehmen) et déterminant les modalités relatives à la reprise du personnel du service régional d'Eupen de l'ASBL " Institut francophone de Formation permanente des Classes moyennes ". (Traduction)
+
+Article 1. Dans le cadre de l'Institut pour la formation et la formation continue dans les Classes moyennes et les PME, tel qu'il est repris à l'annexe II de l'arrêté de l'Exécutif de la Communauté germanophone du 31 décembre 1991, la ligne " Commis-sténodactylographe ou commis-sténodactylographe principal (*) ... 1 " est remplacé par la ligne " Commis-dactylographe ou commis-dactylographe principal (*) ... 1 ".
+
+Art. 2. Le Ministre de L'Enseignement et de la Formation, de la Culture, de la Jeunesse et de la Recherche scientifique est chargé de l'exécution du présent arrêté.
+
+Art. 3. Le présent arrêté entre en vigueur le 1er janvier 1993.
+Eupen, le 5 février 1993.
+Pour l'Exécutif de la Communauté germanophone :
+Le Président de l'Exécutif, Ministre communautaire des Finances, de la Santé et de la Famille, du Sport et du Tourisme,
+J. MARAITE
+Le Ministre communautaire de l'Enseignement et de la Formation, de la Culture, de la Jeunesse et de la Recherche scientifique,
+B. GENTGES
