@@ -1,0 +1,13 @@
+# 29 AVRIL 2002. - Loi spéciale modifiant les articles 24bis et 50 de la loi spéciale du 8 août 1980 de réformes institutionnelles
+
+Official issuer: Chancellerie et Services généraux - Finances.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/loi/2002/04/29/2002021246/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2002021246.md (CC0 copy of Justel))).
+
+Text as Justel publishes it, dated 2002-06-24. Justel notes no dated amendment.
+
+Made: 2002-04-29. Published: 2002-06-14.
+
+In-force basis: Justel: Entrée en vigueur : 24 juin 2002
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
