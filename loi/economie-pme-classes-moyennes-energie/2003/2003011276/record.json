@@ -1,20 +1,24 @@
 {
   "id": "2003011276",
-  "title": "21 mai 2003. - Loi modifiant la loi du 25 juin 1992 sur le contrat d'assurance terrestre et la loi du 12 juillet 1976 relative à la réparation de certains dommages causés à des biens privés par des catastrophes naturelles.",
-  "act": "NUMAC 2003011276",
+  "title": "21 MAI 2003. - Loi modifiant la loi du 25 juin 1992 sur le contrat d'assurance terrestre et la loi du 12 juillet 1976 relative à la réparation de certains dommages causés à des biens privés par des catastrophes naturelles.",
+  "act": "NUMAC 2003011276, dossier 2003-05-21/33",
   "made": "2003-05-21",
   "published": "2003-07-15",
-  "in_force": "2003-07-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 juillet 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 juillet 2004)",
-  "kind": "enactment",
-  "text_as_of": "2003-07-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2003011276.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-07-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 juillet 2004 (En vigueur :** 25-07-2004); entrée en vigueur du texte : 15 juillet 2003 (ART. (8)) (ART. 3(8)) 1 juillet 2004 (ART. 2(71)) 1 mars 2006 (ART. (8))",
+  "kind": "consolidation",
+  "text_as_of": "2004-07-25",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/05/21/2003011276/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003011276.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-07-25"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2003-07-15",
+    "Numéro": "2003011276",
+    "page": "37970",
+    "Dossier numéro": "2003-05-21/33",
+    "Entrée en vigueur": "15 juillet 2003 (ART. (8)) (ART. 3(8)) 1 juillet 2004 (ART. 2(71)) 1 mars 2006 (ART. (8))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
