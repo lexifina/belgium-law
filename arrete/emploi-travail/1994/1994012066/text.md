@@ -1,0 +1,15 @@
+# 30 MARS 1994. - Arrêté royal rendant obligatoire la convention collective de travail du 15 juillet 1993, conclue au sein de la Commission paritaire pour employés de l'industrie chimique, fixant une cotisation patronale au Fonds pour la promotion des initiatives de formation et d'emploi des groupes à risques et des employés dans l'industrie chimique.
+
+Article 1. Est rendue obligatoire la convention collective de travail du 15 juillet 1993, reprise en annexe, conclue au sein de la Commission paritaire pour employés de l'industrie chimique, fixant une cotisation patronale au Fonds pour la promotion des initiatives de formation et d'emploi des groupes à risques et des employés dans l'industrie chimique.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 30 mars 1994.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Commission paritaire pour employés de l'industrie chimique. - Convention collective de travail du 15 juillet 1993. - Fixation d'une cotisation patronale au Fonds pour la promotion des initiatives de formation et d'emploi des groupes à risques et des employés dans l'industrie chimique (convention enregistrée le 16 novembre 1993 sous le numéro 34.106/CO/207).
+(Pour la CCT, voir %%1993-07-15/41%%)
