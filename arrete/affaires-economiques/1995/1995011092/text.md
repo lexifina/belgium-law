@@ -1,0 +1,157 @@
+# 1 MARS 1995. - Arrêté ministériel relatif à la liste des communes où une enquête par sondage sur l'effectif du cheptel porcin sera effectuée les 1er avril et 1er août 1995.
+
+Article 1. Conformément à l'article 1, § 2 de l'arrêté royal susvisé, l'annexe 1 est remplacée par l'annexe jointe au présent arrêté.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+Bruxelles, le 1er mars 1995.
+Le Ministre des Affaires économiques,
+M. WATHELET
+
+### Annexe.
+
+Art. N1. Annexe 1. Enquête sur l'effectif du cheptel porcin.
+Liste de communes pour l'enquête du 1er avril 1995.
+
+Province d'Anvers
+11009 Brecht
+11053 Wuustwezel
+13003 Balen
+13017 Kasterlee
+13035 Ravels
+Province de Brabant
+24008 Bekkevoort
+24135 Tielt-Winge
+25005 Beauvechain
+25043 Incourt
+25084 Perwez
+25122 Ramillies
+Province de Flandre occidentale
+31006 Damme
+31040 Zedelgem
+32010 Koekelare
+33021 Poperinge
+33040 Langemark-Poelkapelle
+34022 Courtrai
+34041 Wevelgem
+35011 Middelkerke
+36008 Izegem
+36015 Roulers
+37012 Ruiselede
+37017 Wielsbeke
+38014 Koksijde
+Province de Flandre orientale
+42008 Hamme
+43005 Eeklo
+44001 Aalter
+44029 Knesselare
+44048 Nazareth
+44080 Zomergem
+45057 Zingem
+46013 Kruibeke
+46024 Stekene
+Province de Hainaut
+51017 Ellezelles
+51063 Seneffe
+54007 Mouscron
+55023 Lessines
+55050 Ecaussinnes
+56085 Estinnes
+57081 Tournai
+Province de Liege
+61063 Verlaine
+62006 Awans
+62099 Soumagne
+63004 Baelen
+63035 Herve
+63049 Malmedy
+63076 Theux
+63088 Plombieres
+64023 Donceel
+64056 Oreye
+64076 Faimes
+Province de Limbourg
+71053 Saint-Trond
+72021 Maaseik
+72040 Meeuwen-Gruitrode
+73022 Heers
+Province de Luxembourg
+82032 Vielsalm
+84033 Leglise
+Province de Namur
+91015 Bievre
+91059 Hamois
+92087 Mettet
+Liste de communes pour l'enquête du 1er août 1995.
+
+Province d'Anvers
+11016 Essen
+11057 Malle
+13008 Geel
+13019 Lille
+13036 Retie
+Province de Brabant
+24054 Kortenaken
+24137 Glabbeek
+25015 Braine-le-Chateau
+25048 Jodoigne
+25107 Villers-la-Ville
+Province de Flandre occidentale
+31012 Jabbeke
+31042 Zuienkerke
+32011 Kortemark
+33029 Wervik
+33041 Vleteren
+34025 Lendelede
+35006 Ichtegem
+35014 Oudenburg
+36010 Ledegem
+36019 Staden
+37015 Tielt
+37018 Wingene
+38016 Nieuport
+Province de Flandre orientale
+42023 Waasmunster
+43007 Kaprijke
+44011 Deinze
+44034 Lochristi
+44049 Nevele
+44081 Zulte
+45061 Wortegem-Petegem
+46014 Lokeren
+46025 Tamise
+Province de Hainaut
+51004 Ath
+51065 Frasnes-lez-Anvaing
+52075 Les Bons Villers
+54010 Comines-Warneton
+55035 Le Roeulx
+56005 Beaumont
+57003 Antoing
+57094 Leuze-en-Hainaut
+Province de Liege
+61068 Villers-le-Bouillet
+62011 Bassenge
+62100 Sprimont
+63012 Bullange
+63040 La Calamine
+63057 Olne
+63080 Waimes
+63089 Thimister-Clermont
+64029 Geer
+64063 Remicourt
+Province de Limbourg
+72003 Bocholt
+72025 Neerpelt
+73001 Alken
+73032 Hoeselt
+Province de Luxembourg
+81001 Arlon
+83012 Durbuy
+84043 Neufchateau
+Province de Namur
+91030 Ciney
+91064 Havelange
+92138 Fernelmont
+Vu pour être annexé à l'arrêté ministériel du 1er mars 1995.
+Le Ministre des Affaires économiques,
+M. WATHELET
