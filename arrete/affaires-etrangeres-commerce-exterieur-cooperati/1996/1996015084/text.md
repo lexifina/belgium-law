@@ -1,0 +1,21 @@
+# 29 MAI 1996. - Arrêté ministériel portant mesure d'exécution de l'arrêté royal du 10 avril 1967 portant statut du personnel de la coopération avec les pays en voie de développement. - Coefficients.
+
+Article 1. Article unique. Le coefficient de disparité de pouvoir d'achat et le coefficient affectant l'allocation compensatoire sont fixés comme suit :
+
+Pays Date Coefficient de disparite Coefficient affectant
+du pouvoir d'achat l'allocation compensatoire
+
+--------------------------------------------------------------------------
+Burkina Faso 01.01.96 1.51 1.51
+Cote d'Ivoire 01.01.96 1.71 1.71
+Niger 01.01.96 1.60 1.60
+Chine 01.01.96 1.56 1.56
+Indonesie 01.01.96 1.48 1.49
+Maroc 01.01.96 1.43 1.41
+Rwanda 01.01.96 1.78 1.77
+Tanzanie 01.01.96 1.58 1.51
+Thailande 01.01.96 1.43 1.48
+Tunisie 01.01.96 1.44 1.43
+Zaire 01.01.96 2.42 1.80
+
+R. MOREELS
