@@ -1,20 +1,24 @@
 {
   "id": "1999029192",
-  "title": "8 février 1999. - Décret portant diverses mesures en matière d'enseignement.",
-  "act": "NUMAC 1999029192",
+  "title": "8 FEVRIER 1999. - Décret portant diverses mesures en matière d'enseignement.",
+  "act": "NUMAC 1999029192, dossier 1999-02-08/37",
   "made": "1999-02-08",
   "published": "1999-04-23",
-  "in_force": "1999-04-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 avril 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2004)",
-  "kind": "enactment",
-  "text_as_of": "1999-04-23",
-  "source_url": "https://etaamb.openjustice.be/fr/1999029192.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2004 (En vigueur :** 01-09-2004); entrée en vigueur du texte : 1 janvier 1999",
+  "kind": "consolidation",
+  "text_as_of": "2004-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1999/02/08/1999029192/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999029192.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-09-01"
+    "Source": "Communauté française",
+    "Publication": "1999-04-23",
+    "Numéro": "1999029192",
+    "page": "13529",
+    "Dossier numéro": "1999-02-08/37",
+    "Entrée en vigueur": "1 janvier 1999",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
