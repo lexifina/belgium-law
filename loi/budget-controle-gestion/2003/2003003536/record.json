@@ -1,20 +1,24 @@
 {
   "id": "2003003536",
-  "title": "22 décembre 2003. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2004.",
-  "act": "NUMAC 2003003536",
+  "title": "22 DECEMBRE 2003. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2004.",
+  "act": "NUMAC 2003003536, dossier 2003-12-22/34",
   "made": "2003-12-22",
   "published": "2003-12-29",
-  "in_force": "2003-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 20 juillet 2004)",
-  "kind": "enactment",
-  "text_as_of": "2003-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2003003536.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-07-20",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 20 juillet 2004 (En vigueur :** 20-07-2004); entrée en vigueur du texte : 1 janvier 2004",
+  "kind": "consolidation",
+  "text_as_of": "2004-07-20",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/12/22/2003003536/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003003536.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal budget et controle de la gestion",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-07-20"
+    "Source": "Budget et Contrôle de la gestion",
+    "Publication": "2003-12-29",
+    "Numéro": "2003003536",
+    "page": "61748",
+    "Dossier numéro": "2003-12-22/34",
+    "Entrée en vigueur": "1 janvier 2004",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
