@@ -1,0 +1,12 @@
+# 24 mars 93. - Commission paritaire de l'ameublement et de l'industrie transformatrice du bois. - Convention collective de travail du 24 mars 1993. - Fixation du montant de la cotisation des employeurs au "Fonds de sécurité d'existence de l'ameublement et de l'industrie transformatrice du bois" (Convention enregistrée le 8 juin 1993 sous le numéro 32.781/CO/126).
+
+Article 1. Conformément aux dispositions de l'article 4, alinéa 1er des statuts, fixés par la convention collective de travail du 19 octore 1983, modifiant la décision du 29 juillet 1964 de la Commission paritaire nationale de l'ameublement et de l'industrie transformatrice du bois instituant un fonds de sécuité d'existence et en fixant les statuts, rendue obligatoire par arrêté royal du 24 juillet 1984, modifié par la convention collective de travail du 8 octobre 1985, rendue obligatoire par arrêté royal du 11 juillet 1986, la cotisation patronale est fixée à partir du 1er juillet 1993 à 15,45 pc. des rémunérations brutes telles qu'elles sont prises en onsidération pour le calcul des cotisations à la sécurité sociale desouvriers relevant de la compétence de la Commission paritaire de l'ameublement et de l'indusrie transformatrice du bois et pour lesquelles des cotisations à l'Office national de sécurité sociale sont percues, à l'exception des apprentis pour lesquels l'applicaton de la loi du 27 juin 1969 revisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs se limite au régime des vacances annuelles des travailleurs et pour les apprentis occupés sous conrat d'apprentissage industriel en exécution de la loi du 19 juillet 1983 sur l'apprentissage de proessions exercées par des travailleurs salariés.
+
+Art. 2. La présente convention collective de travail est conclue pour une durée indéterminée.
+Elle entre en vigueur le 1er juillet 1993 et peut être dénoncée par une des parties, moyenant un préavis de six mois, par lettre recommandée adressée au président de la Commission paritaire de l'ameublement et de l'industrie transformatrice du bois.
+L'organisation qui prend l'initiative de dénonciation, s'engage à en faire connaître la raison.
+La présente convention collective de travail remplace la convention collective de travail du 7 octobre 1987, rendue obligatoire par arrêté royal du 25 avril 1988 (Moniteur belge du 31 mai 1988) qui n'est plus d'application à partir du 1er juillet 1993.
+Vu pour être annexé à l'arrêté royal du 11 juillet 1994.
+(Pour l'AR, voir %%1994-07-11/54%%).
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
