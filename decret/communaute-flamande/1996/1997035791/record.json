@@ -1,20 +1,24 @@
 {
   "id": "1997035791",
-  "title": "20 décembre 1996. - Décret contenant le budget général des dépenses de la Communauté flamande pour l'année budgétaire 1997 (TRADUCTION)",
-  "act": "NUMAC 1997035791",
+  "title": "20 DECEMBRE 1996. - Décret contenant le budget général des dépenses de la Communauté flamande pour l'année budgétaire 1997 (TRADUCTION)",
+  "act": "NUMAC 1997035791, dossier 1996-12-20/68",
   "made": "1996-12-20",
   "published": "1997-09-12",
-  "in_force": "1997-09-12",
-  "in_force_basis": "publication tardive au Moniteur belge le 12 septembre 1997 (acte du 20 décembre 1996); texte tel que publié au Moniteur belge le 12 septembre 1997; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 juillet 1998)",
-  "kind": "enactment",
-  "text_as_of": "1997-09-12",
-  "source_url": "https://etaamb.openjustice.be/fr/1997035791.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "1998-07-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 juillet 1998 (En vigueur :** 25-07-1998); entrée en vigueur du texte : 22 septembre 1997",
+  "kind": "consolidation",
+  "text_as_of": "1998-07-25",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1996/12/20/1997035791/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1997035791.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 1998-07-25"
+    "Source": "Communauté flamande",
+    "Publication": "1997-09-12",
+    "Numéro": "1997035791",
+    "page": "23622",
+    "Dossier numéro": "1996-12-20/68",
+    "Entrée en vigueur": "22 septembre 1997",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
