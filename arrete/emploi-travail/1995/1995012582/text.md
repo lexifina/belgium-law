@@ -1,0 +1,15 @@
+# 7 AOUT 1995. - Arrêté royal rendant obligatoire la convention collective de travail du 10 février 1995, conclue au sein de la Commission paritaire de l'industrie des briques, prolongeant la convention collective de travail du 28 mai 1993 modifiant et prolongeant la convention collective de travail du 25 mars 1982 concernant l'octroi d'une prépension conventionnelle sectorielle à certains ouvriers et ouvrières en cas de licenciement.
+
+Article 1. Est rendue obligatoire la convention collective de travail du 10 février 1995, reprise en annexe, conclue au sein de la Commission paritaire de l'industrie des briques, prolongeant la convention collective de travail du 28 mai 1993 modifiant et prolongeant la convention collective de travail du 25 mars 1982 concernant l'octroi d'une prépension conventionnelle sectorielle à certains ouvriers et ouvrières en cas de licenciement.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+Donné à Châteauneuf-de-Grasse, le 7 août 1995.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Commission paritaire de l'industrie des briques. - Convention collective de travail du 10 février 1995. - Prolongation de la convention collective de travail du 28 mai 1993 modifiant et prolongeant la convention collective de travail du 25 mars 1982 concernant l'octroi d'une prépension conventionnelle sectorielle à certains ouvriers et ouvrières en cas de licenciement (Convention enregistrée le 17 mars 1995, sous le numéro 37440/CO/114).
+(Pour le CCT, voir %%1995-02-10/36%%)
