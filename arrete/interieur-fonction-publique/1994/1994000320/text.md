@@ -1,0 +1,19 @@
+# 30 MAI 1994. - Arrêté royal modifiant l'arrêté royal du 21 avril 1965 fixant le statut du personnel scientifique des établissements scientifiques de l'Etat.
+
+Article 1. L'article 5 de l'arrêté royal du 21 avril 1965 fixant le statut du personnel scientifique des établissements scientifiques de l'Etat, modifié par les arrêtés royaux du 12 août 1981 et du 19 novembre 1991, est complété par l'alinéa suivant :
+" Pendant les périodes de prestations réduites justifiées pour des raisons sociales ou familiales, ou de convenance personnelle, l'ancienneté scientifique est réduite au prorata des prestations non effectuées. Elle se calcule conformément aux dispositions qui régissent l'ancienneté de service des membres du personnel autorisés à exercer leurs fonctions par prestations réduites pour convenance personnelle. "
+
+Art. 2. L'article 7, alinéa 2, 1°, du même arrêté, modifié par l'arrêté royal du 18 février 1988, est remplacé par le texte suivant :
+" 1° être Belge lorsque les fonctions à exercer comportent une participation, directe ou indirecte, à l'exercice de la puissance publique et aux fonctions qui ont pour objet la sauvegarde des intérêts généraux de l'Etat ou, dans les autres cas, être Belge ou ressortissant d'un Etat membre des Communautés européennes; "
+
+Art. 3. L'article 11, 1°, du même arrêté, remplacé par l'arrêté royal du 19 novembre 1991, est remplacé par le texte suivant :
+" 1° avoir terminé au moins son deuxième mandat conformément à l'article 10, ou avoir presté au moins 7 904 heures pour les agents qui ont obtenu un congé pour prestations réduites justifiées par des raisons sociales ou familiales ou qui ont été autorisés à s'absenter pour convenance personnelle; "
+
+Art. 4. Les membres du personnel scientifique nommés pour un mandat et qui, à la date d'entrée en vigueur du présent arrêté, ont obtenu un congé pour prestations réduites justifiées par des raisons sociales ou familiales ou ont été autorisés à s'absenter pour convenance personnelle, restent régis par les dispositions qui leur étaient applicables.
+
+Art. 5. Notre Ministre de la Fonction publique est chargé de l'exécution du présent arrêté.
+Donné à Bruxelles, le 30 mai 1994.
+ALBERT
+Par le Roi :
+Le Ministre de la Fonction publique,
+L. TOBBACK
