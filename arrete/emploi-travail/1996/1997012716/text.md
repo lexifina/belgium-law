@@ -1,0 +1,5 @@
+# 4 octobre 1996. - Arrêté royal rendant obligatoire la convention collective de travail du 27 juin 1995, conclue le 27 juin 1995 au sein de la Sous-commission paritaire des maisons d'éducation et d'hébergement de la Communauté flamande et approuvée le 27 juin 1995 au sein de la Commission paritaire des maisons d'éducation et d'hébergement, relative à l'extension du droit à l'interruption de carrière.
+
+MINISTERE DE L'EMPLOI ET DU TRAVAIL
+
+Règlement général pour la protection du travail Agrément de laboratoires (arrêté royal du 31 mars 1992) Par arrêté ministériel du 6 octobre 1997, l'agrément délivré à la S.A. Depauw & Stokoe, Haven 407, Polderdijkweg 16, à 2030 Anvers, par l'arrêté ministériel du 19 janvier 1996, est étendu à l'acte suivant pour l'entité située à 7181 Feluy, zoning industriel, zone B : Le mesurage de la pollution de l'air dans les lieux de travail/le mesurage de la concentration des fibres d'asbeste par la méthode de la membrane filtrante et microscopie optique par contraste de phase selon la NBN T96-102.
