@@ -1,0 +1,45 @@
+# 17 FEVRIER 2002. - Loi portant assentiment aux Traités suivants : 1. Convention relative à la construction et à l'exploitation d'une Installation européenne de rayonnement synchrotron, et Annexes, faits à Paris le 16 décembre 1988 2. Convention entre le Royaume de Belgique et le Royaume des Pays-Bas concernant leur participation commune à l'Installation européenne de rayonnement synchrotron ainsi que ses modalités d'exécution, et Echange de lettres, signés à Bruxelles le 12 novembre 1990 3. Protocole d'adhésion du Royaume des Pays-Bas à la Convention du 16 décembre 1988 relative à la construction et l'exploitation d'une Installation européenne de rayonnement synchrotron, et Annexe, faits à Paris le 9 décembre 1991.
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. La Convention relative à la construction et à l'exploitation d'une Installation européenne de rayonnement synchrotron, et les Annexes Ire, II, III et IV, faites à Paris le 16 décembre 1988, sortiront leur plein et entier effet.
+
+Article 3. La Convention entre le Royaume de Belgique et le Royaume des Pays-Bas concernant leur participation commune à l'Installation européenne de rayonnement synchrotron ainsi que ses modalités d'exécution, et l'Echange de lettres, signés à Bruxelles le 12 novembre 1990, sortiront leur plein et entier effet.
+
+Article 4. Le Protocole d'adhésion du Royaume des Pays-Bas à la Convention du 16 décembre 1988 relative à la construction et l'exploitation d'une Installation européenne de rayonnement synchrotron, et l'Annexe Ire, faits à Paris le 9 décembre 1991, sortiront leur plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau au de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 17 février 2002.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+L. MICHEL
+
+Le Ministre de la Recherche scientifique,
+
+Ch. PICQUE
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+M. VERWILGHEN.
+
+### ANNEXES.
+
+Article N1. Convention relative à la construction et à l'exploitation d'une Installation européenne de rayonnement synchrotron, et Annexes, faits à Paris le 16 décembre 1988.
+
+(Pour la Convention, voir CN : %%1988-12-16/38%%).
+
+Article N2. Convention entre le Royaume de Belgique et le Royaume des Pays-Bas concernant leur participation commune à l'Installation européenne de rayonnement synchrotron ainsi que ses modalités d'exécution, et Echange de lettres, signés à Bruxelles le 12 novembre 1990.
+
+(Pour la Convention, voir CN : %%1990-12-11/31%%).
+
+Article N3. Protocole d'adhésion du Royaume des Pays-Bas à la Convention du 16 décembre 1988 relative à la construction et l'exploitation d'une Installation européenne de rayonnement synchrotron, et Annexe, faits à Paris le 9 décembre 1991.
+
+(Pour le Protocole, voir CN : %%1991-12-09/36%%).
