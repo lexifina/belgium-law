@@ -1,0 +1,8 @@
+# 31 DECEMBRE 1986. - Arrêté ministériel d'exécution de l'article 17, alinéa 4, de l'arrêté royal n° 25 du 24 mars 1982 créant un programme de promotion de l'emploi dans le secteur non-marchand.
+
+Article 1. <Voir note sous TITRE> Pour l'application de l'article 17, alinéa 4 il y a lieu de considérer que la Commission interministérielle peut proposer la dispense pour des projets dont il est démontré qu'ils visent des activités d'utilité sociale répondant à un besoin impérieux.
+Sont cependant exclus les projets visant des activités administratives, informatives, touristiques, de loisirs et d'animation, d'enquêtes, de protection de l'environnement et d'amélioration de l'infrastructure ou qui présentent un quelconque caractère lucratif ou marchand.
+La Commission propose la dispense pour des projets dont il s'impose de manière évidente et certaine qu'ils s'adressent à un public particulièrement défavorisé.
+Sont considérés comme publics particulièrement défavorisés les personnes, les familles, les personnes du 3ème âge, les isolés, les handicapés, les jeunes en difficulté pour autant qu'ils connaissent à la fois des difficultés d'ordre matériel et des difficultés d'ordre social, médical, médico-social, psychologique ou éducatif.
+
+Art. 2. <Voir note sous TITRE> Le présent arrêté produit ses effets le 1er juillet 1986.
