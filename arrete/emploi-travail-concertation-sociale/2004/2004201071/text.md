@@ -1,0 +1,37 @@
+# 12 mai 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 19 juin 2003, conclue au sein de la Commission paritaire de l'imprimerie, des arts graphiques et des journaux, relative à la prépension conventionnelle dans les entreprises de la presse quotidienne (n° 68005/CO/130)
+
+12 MAI 2004. - Arrêté royal rendant obligatoire la convention collective de travail du 19 juin 2003, conclue au sein de la Commission paritaire de l'imprimerie, des arts graphiques et des journaux, relative à la prépension conventionnelle dans les entreprises de la presse quotidienne (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer sur les conventions collectives de travail et les commissions paritaires, notamment l'article 28;
+
+Vu la demande de la Commission paritaire de l'imprimerie, des arts graphiques et des journaux;
+
+Sur la proposition de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Est rendue obligatoire la convention collective de travail du 19 juin 2003, reprise en annexe, conclue au sein de la Commission paritaire de l'imprimerie, des arts graphiques et des journaux, relative à la prépension conventionnelle dans les entreprises de la presse quotidienne.
+
+Art. 2. Notre Ministre de l'Emploi est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 12 mai 2004.
+
+ALBERT Par le Roi : Le Ministre de l'Emploi, F. VANDENBROUCKE _______ Note (1) Référence au Moniteur belge : Loi du 5 décembre 1968Documents pertinents retrouvés type loi prom. 05/12/1968 pub. 22/05/2009 numac 2009000346 source service public federal interieur Loi sur les conventions collectives de travail et les commissions paritaires. - Coordination officieuse en langue allemande fermer, Moniteur belge du 15 janvier 1969. Annexe Commission paritaire de l'imprimerie, des arts graphiques et des journaux Convention collective de travail du 19 juin 2003 Prépension conventionnelle dans les entreprises de la presse quotidienne (Convention enregistrée le 14 octobre 2003, sous le numéro 68005/CO/130)
+
+Article 1er.Champ d'application La présente convention collective de travail s'applique aux entreprises et aux travailleurs tombant sous l'application de la convention collective de travail du 25 octobre 1995, conclue au sein de la Commission paritaire de l'imprimerie, des arts graphiques et des journaux, fixant les conditions de travail dans les quotidiens belges, rendue obligatoire par arrêté royal du 25 juin 1997.
+
+Art. 2. Prépension conventionnelle à 58 ans L'âge de la prépension conventionnelle, instaurée par la convention collective de travail du 4 mars 1985 concernant la promotion de l'emploi, rendue obligatoire par arrêté royal du 4 juillet 1985 et prorogée par les conventions collectives de travail du 28 avril 1987 portant exécution de l'accord interprofessionnel du 7 novembre 1986, rendue obligatoire par arrêté royal du 14 mars 1988, du 14 février 1989 portant exécution de l'accord interprofessionnel du 18 novembre 1988, rendue obligatoire par arrêté royal du 25 mai 1989, des 28 mars et 4 avril 1991 concernant la promotion de l'emploi, modifiant la convention collective de travail du 4 mars 1985 précitée, rendue obligatoire par arrêté royal du 15 septembre 1993, du 30 juin 1993 concernant la prépension sectorielle, rendue obligatoire par arrêté royal du 17 juin 1994, du 26 avril 1995 concernant la promotion de l'emploi et la prépension conventionnelle dans les entreprises de la presse quotidienne, rendue obligatoire par arrêté royal du 29 janvier 1996, du 26 juin 1997 concernant la prépension conventionnelle dans les entreprises de la presse quotidienne, rendue obligatoire par arrêté royal du 24 juin 2000, du 24 juin 1999 concernant la prépension conventionnelle dans les entreprises de la presse quotidienne, enregistrée sous le numéro 52857/CO/130 et du 21 juin 2001 relative à la prépension conventionnelle dans les entreprises de la presse quotidienne, enregistrée sous le numéro 58527/CO/130, est maintenu à 58 ans pour la période du 1er janvier 2003 au 30 juin 2005.
+
+Art. 3. Prépension conventionnelle à 56 ans Sous réserve de la prorogation des dispositions légales, les travailleurs licenciés qui, au cours de la période du 1er janvier 2003 au 31 décembre 2004 sont âgés de 56 ans ou plus, bénéficient des mesures relatives à la prépension conventionnelle, telles que prévues par l'arrêté royal du 7 décembre 1992 relatif à l'octroi d'allocations de chômage en cas de prépension conventionnelle (Moniteur belge du 11 décembre 1992), pour autant qu'ils puissent, au moment de la fin de leur contrat de travail, se prévaloir de 33 ans de passé professionnel en tant que salarié, et qu'ils aient travaillé au minimum pendant 20 ans dans un régime de travail de nuit, tel que prévu à l'article 1er de la convention collective de travail n° 46 du 23 mars 1990, conclue au Conseil national du travail, relative aux mesures d'encadrement du travail en équipes comportant des prestations de nuit ainsi que d'autres formes de travail comportant des prestations de nuit, rendue obligatoire par arrêté royal du 10 mai 1990 (Moniteur belge du 13 juin 1990).
+
+Art. 4. Prépension à mi-temps Les ouvriers âgés de 55 ans ou plus, occupés dans un régime de travail à temps plein, qui conviennent avec leur employeur de réduire leurs prestations de travail à mi-temps, bénéficient des mesures relatives à la prépension à mi-temps conformément à la convention collective de travail n° 55 du 13 juillet 1993, conclue au sein du Conseil national du travail, instituant un régime d'indemnité complémentaire pour certains travailleurs âgés, en cas de réduction des prestations de travail à mi-temps, rendue obligatoire par arrêté royal du 17 novembre 1993 (Moniteur belge du 4 décembre 1993).
+
+Art. 5. Conditions Le bénéfice des mesures susmentionnées relatives à la prépension ne sera accordé qu'après accord mutuel entre l'employeur et le travailleur.
+
+Si, en raison de l'octroi d'une ou de plusieurs prépensions, la continuité de l'organisation du travail n'est plus garantie, la date de début du préavis dans le cadre de la demande de prépension du travailleur peut être reportée de maximum 6 mois.
+
+Art. 6. Validité La présente convention collective de travail prend cours le 1er janvier 2003 et prend fin le 30 juin 2005.
+
+Vu pour être annexé à l'arrêté royal du 12 mai 2004.
+
+Le Ministre de l'Emploi, F. VANDENBROUCKE
