@@ -1,0 +1,8 @@
+# 18 JUILLET 1994. - Circulaire n° 393. - Mise en oeuvre de la Charte de l'utilisateur des Services publics (Moniteur belge du 22 janvier 1993). - Obligation de renvoi.
+
+Article M. Dans le cadre de son programme de renouveau politique et administratif, le gouvernement a approuvé la Charte de l'utilisateur des services publics; cette charte a été publiée au Moniteur belge le 22 janvier 1993. Dès à présent, je souhaiterais insister sur une mesure importante contenue dans ladite Charte (partie I, chapitre II, section 2, point 3), à savoir l'obligation de renvoi à l'administration compétente. Les services publics, saisis de demandes ou de dossiers qui leur ont été transmis erronément, doivent les transmettre sans délai à l'administration compétente et le faire savoir en même temps à l'expéditeur, de manière à éviter toute perte de temps et tout malentendu.
+Nombre de questions sont posées par téléphone. Ici aussi, il faut prendre des mesures afin de renvoyer l'utilisateur immédiatement au service compétent, en indiquant également les heures où ce service peut être joint. Des mesures possibles sont la formation des agents concernés, la rédaction d'une brochure destinée aux agents, reprenant l'inventaire des questions les plus fréquentes et les adresses et les heures d'ouverture des services compétents.
+Lorsqu'il est renvoyé souvent aux mêmes services, il faut examiner comment cela peut être évité, par exemple par une information ponctuelle.
+Je vous prie d'attirer l'attention de vos services sur cette obligation de renvoi et de faire le nécessaire afin qu'elle soit mise en application de manière systématique.
+Le Ministre de la Fonction publique,
+L. Tobback.
