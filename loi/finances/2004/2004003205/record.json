@@ -1,20 +1,24 @@
 {
   "id": "2004003205",
-  "title": "10 mai 2004. - Loi modifiant l'article 53 du Code des impôts sur les revenus 1992 en matière de frais de restaurant.",
-  "act": "NUMAC 2004003205",
+  "title": "10 MAI 2004. - Loi modifiant l'article 53 du Code des impôts sur les revenus 1992 en matière de frais de restaurant.",
+  "act": "NUMAC 2004003205, dossier 2004-05-10/31",
   "made": "2004-05-10",
   "published": "2004-05-24",
-  "in_force": "2004-05-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 mai 2004; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2005)",
-  "kind": "enactment",
-  "text_as_of": "2004-05-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2004003205.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2005-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2005 (En vigueur :** 01-01-2005); entrée en vigueur du texte : 1 janvier 2004 (ART. 2 - ART. 3) indéterminée (ART. 3B)",
+  "kind": "consolidation",
+  "text_as_of": "2005-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2004/05/10/2004003205/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2004003205.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2005-01-01"
+    "Source": "Finances",
+    "Publication": "2004-05-24",
+    "Numéro": "2004003205",
+    "page": "40127",
+    "Dossier numéro": "2004-05-10/31",
+    "Entrée en vigueur": "1 janvier 2004 (ART. 2 - ART. 3) indéterminée (ART. 3B)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
