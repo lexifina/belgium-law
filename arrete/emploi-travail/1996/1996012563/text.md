@@ -1,0 +1,15 @@
+# 4 AOUT 1996. - Arrêté royal rendant obligatoire la convention collective de travail du 12 décembre 1995, conclue au sein de la Commission paritaire des grandes entreprises de vente au détail, relative à la fixation pour 1996, du mode de financement, des bénéficiaires, du montant et des modalités d'octroi et de liquidation de la ristourne sur la cotisation syndicale et de la formation syndicale.
+
+Article 1. Est rendue obligatoire la convention collective de travail du 12 décembre 1995, reprise en annexe, conclue au sein de la Commission paritaire des grandes entreprises de vente au détail, relative à la fixation pour 1996, du mode de financement, des bénéficiaires, du montant et des modalités d'octroi et de liquidation de la ristourne sur la cotisation syndicale et de la formation syndicale.
+
+Art. 2. Notre Ministre de l'Emploi et du Travail est chargée de l'exécution du présent arrêté.
+Donné à Châteauneuf-de-Grasse, le 4 août 1996.
+ALBERT
+Par le Roi :
+La Ministre de l'Emploi et du Travail,
+Mme M. SMET
+
+### ANNEXE.
+
+Art. N. Annexe. - Commission paritaire des grandes entreprises de vente au détail. - Convention collective de travail du 12 décembre 1995. - Fixation, pour 1996, du mode de financement, des bénéficiaires, du montant et des modalités d'octroi et de liquidation de la ristourne sur la cotisation syndicale et de la formation syndicale (Convention enregistrée le 5 mars 1996 sous le numéro 40978/CO/311).
+(Pour la CCT, voir %%1995-12-12/40%%).
