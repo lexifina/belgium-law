@@ -1,0 +1,43 @@
+# 20 FEVRIER 2003. - Décret portant assentiment à l'Accord interne entre les représentants des Gouvernements des Etats membres, réunis au sein du Conseil, relatif aux mesures à prendre et aux procédures à suivre pour la mise en oeuvre de l'Accord de Partenariat A.C.P.-C.E. (Accord Cotonou), fait à Bruxelles, le 18 septembre 2000
+
+Article 1. Article1. Article unique. L'Accord interne entre les représentants des Gouvernements des Etats membres, réunis au sein du Conseil, relatif aux mesures à prendre et aux procédures à suivre pour la mise en oeuvre de l'Accord de Partenariat A.C.P.-C.E. (Accord de Cotonou), fait à Bruxelles le 18 septembre 2000, sortira son plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 20 février 2003.
+
+Le Ministre-Président,
+
+J.-Cl. VAN CAUWENBERGHE
+
+Le Ministre de l'Economie, des P.M.E, de la Recherche et des Technologies nouvelles,
+
+S. KUBLA
+
+Le Ministre des Transports, de la Mobilité et de l'Energie,
+
+J. DARAS
+
+Le Ministre du Budget, du Logement, de l'Equipement et des Travaux publics,
+
+M. DAERDEN
+
+Le Ministre de l'Aménagement du Territoire, de l'Urbanisme et de l'Environnement,
+
+M. FORET
+
+Le Ministre de l'Agriculture et de la Ruralité,
+
+J. HAPPART
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+Ch. MICHEL
+
+Le Ministre des Affaires sociales et de la Santé,
+
+Th. DETIENNE
+
+La Ministre de l'Emploi et de la Formation,
+
+Mme M. ARENA.
