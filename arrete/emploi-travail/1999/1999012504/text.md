@@ -1,0 +1,25 @@
+# 13 juin 1999. - Arrêté royal portant exécution de l'article 41, alinéa 1er, de la loi du 6 mai 1998 modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés.
+
+13 JUIN 1999. - Arrêté royal portant exécution de l'article 41, alinéa 1er, de la loi du 6 mai 1998Documents pertinents retrouvés type loi prom. 06/05/1998 pub. 29/05/1998 numac 1998012284 source ministere de l'emploi et du travail Loi modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés fermer modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 6 mai 1998Documents pertinents retrouvés type loi prom. 06/05/1998 pub. 29/05/1998 numac 1998012284 source ministere de l'emploi et du travail Loi modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés fermer modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés, notamment l'article 41, alinéa 1er, modifié par la loi du 26 mars 1999Documents pertinents retrouvés type loi prom. 26/03/1999 pub. 01/04/1999 numac 1999012205 source ministere de l'emploi et du travail Loi relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses fermer relatif au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, §1er, remplacé par la loi du 4 juillet 1989 et modifié par la loi du 4 août 1996;
+
+Vu l'urgence;
+
+Considérant que la transition facile des anciennes modalités en matière d'apprentissage de professions de salariés vers les nouvelles modalités, prévues par la loi du 6 mai 1998Documents pertinents retrouvés type loi prom. 06/05/1998 pub. 29/05/1998 numac 1998012284 source ministere de l'emploi et du travail Loi modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés fermer modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés, implique que l'abrogation de l'avantage prévu par l'article 5, §3, de l'arrêté royal n° 495 du 31 décembre 1986 instaurant un système associant le travail et la formation pour les jeunes de 18 à 25 ans et portant réduction temporaire des cotisations patronales de sécurité sociale dues dans le chef de ces jeunes soit postérieure à la mise en oeuvre effective de la loi du 6 mai 1998Documents pertinents retrouvés type loi prom. 06/05/1998 pub. 29/05/1998 numac 1998012284 source ministere de l'emploi et du travail Loi modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés fermer précitée, qu'il importe dès lors de modifier sans délai la date du 1er juillet 1999, visée à l'article 41, alinéa 1er, de la loi du 6 mai 1998Documents pertinents retrouvés type loi prom. 06/05/1998 pub. 29/05/1998 numac 1998012284 source ministere de l'emploi et du travail Loi modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés fermer précitée, vu qu'elle se situe avant la date ultime d'entrée en vigueur des nouvelles modalités susmentionnées, à savoir le 1er septembre 1999, qu'il faut en avertir sans délai les administrations et employeurs concernés afin de leur permettre de prendre les dispositions nécessaires à cet égard;
+
+Sur la proposition de Notre Ministre de l'Emploi et du Travail, Nous avons arrêté et arrêtons :
+
+Article 1er.La date du 1er juillet 1999 visée à l'article 41, alinéa 1er, de la loi du 6 mai 1998Documents pertinents retrouvés type loi prom. 06/05/1998 pub. 29/05/1998 numac 1998012284 source ministere de l'emploi et du travail Loi modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés fermer modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés est remplacée par la date du 1er juillet 2001.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 13 juin 1999.
+
+ALBERT Par le Roi : La Ministre de l'Emploi et du Travail, Mme M. SMET _______ Note (1) Références au Moniteur belge : Loi du 6 mai 1998Documents pertinents retrouvés type loi prom. 06/05/1998 pub. 29/05/1998 numac 1998012284 source ministere de l'emploi et du travail Loi modifiant la loi du 19 juillet 1983 sur l'apprentissage de professions exercées par des travailleurs salariés fermer, Moniteur belge du 29 mai 1998; Loi du 26 mars 1999Documents pertinents retrouvés type loi prom. 26/03/1999 pub. 01/04/1999 numac 1999012205 source ministere de l'emploi et du travail Loi relative au plan d'action belge pour l'emploi 1998 et portant des dispositions diverses fermer, Moniteur belge du 1er avril 1999.
