@@ -1,20 +1,24 @@
 {
   "id": "2001035304",
-  "title": "9 mars 2001. - Décret réglant l'arrêt volontaire, complet et définitif de la production de tous les effluents d'élevage provenant d'une ou plusieurs espèces animales (TRADUCTION).",
-  "act": "NUMAC 2001035304",
+  "title": "9 MARS 2001. - Décret réglant l'arrêt volontaire, complet et définitif de la production de tous les effluents d'élevage provenant d'une ou plusieurs espèces animales (TRADUCTION).",
+  "act": "NUMAC 2001035304, dossier 2001-03-09/41",
   "made": "2001-03-09",
   "published": "2001-03-30",
-  "in_force": "2001-03-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 mars 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2004)",
-  "kind": "enactment",
-  "text_as_of": "2001-03-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2001035304.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2004-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2004 (En vigueur :** 01-09-2004); entrée en vigueur du texte : 30 mars 2001",
+  "kind": "consolidation",
+  "text_as_of": "2005-12-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2001/03/09/2001035304/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001035304.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2004-09-01"
+    "Source": "Communauté flamande",
+    "Publication": "2001-03-30",
+    "Numéro": "2001035304",
+    "page": "10385",
+    "Dossier numéro": "2001-03-09/41",
+    "Entrée en vigueur": "30 mars 2001",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
