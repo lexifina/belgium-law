@@ -1,0 +1,7 @@
+# 25 JUIN 1986. - Arrêté de l'Exécutif fixant, pour l'année d'attribution 1986, le coefficient d'adaptation de la masse salariale annuelle prévue par l'arrêté de l'Exécutif de la Communauté française du 22 décembre 1983 déterminant les règles à suivre pour l'agrément, l'organisation et le fonctionnement des institutions destinées à accueillir des personnes handicapées placées à charge du Fonds de soins médico-socio-pédagogiques pour handicapés, ainsi que pour la subsidiation des frais d'hébergement, d'entretien, d'éducation et de traitement des bénéficiaires dudit Fonds.
+
+Article 1. Le coefficient d'adaptation de la masse salariale dont question à l'article 33, § 3, de l'arrêté de l'Exécutif de la Communauté française du 22 décembre 1983 précité, est fixé, pour l'année 1986, à 6,12 % sans préjudice de l'application de la circulaire ministérielle n° 238 du 9 novembre 1983 réglementant le passage de l'indexation limitée à l'indexation normale dans le secteur public.
+
+Art. 2. Le présent arrêté entre en vigueur le 1er janvier 1986.
+
+Art. 3. Le Ministre des Affaires sociales, de la Formation et du Tourisme est chargé de l'exécution du présent arrêté.
