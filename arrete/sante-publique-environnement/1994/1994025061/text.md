@@ -1,0 +1,19 @@
+# 22 FEVRIER 1994. - Arrêté royal modifiant l'arrêté royal du 12 octobre 1993 précisant les règles visées aux articles 32 et 35 de la loi sur les hôpitaux, coordonnée le 7 août 1987, relatives à la désaffectation de services hospitaliers et précisant la réduction équivalente de lits hospitaliers dans des services hospitaliers désaffectés, visée à l'article 5, § 4, alinéa 1er, de la loi du 27 juin 1978 modifiant la législation sur les hôpitaux et relative à certaines autres formes de dispensation de soins.
+
+Article 1. L'article 4 de l'arrêté royal du 12 octobre 1993 précisant les règles visées aux articles 32 et 35 de la loi sur les hôpitaux, coordonnée le 7 août 1987, relative à la désaffectation de services hospitaliers et précisant la réduction équivalente de lits hospitaliers dans des services hospitaliers désaffectés, visée à l'article 5, § 4, alinéa 1er, de la loi du 27 juin 1978 modifiant la législation sur les hôpitaux et relative à certaines autres formes de dispensation de soins, modifié par l'arrêté royal du 23 décembre 1993, est complété comme suit :
+" 5° a) 0,35 G au 1er mars 1994;
+b) 0,35 lit G au 1er janvier 1995. "
+
+Art. 2. L'article 5 du même arrêté royal est complété comme suit :
+" 6° 0,63 lit G au 1er mars 1994. "
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 4. Notre Ministre des Affaires sociales et Notre Ministre de l'Intégration sociale, de la Santé publique et de l'Environnement sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 22 février 1994.
+ALBERT
+Par le Roi :
+La Ministre des Affaires sociales,
+Mme M. DE GALAN
+Le Ministre de l'Intégration sociale, de la Santé publique et de l'Environnement,
+J. SANTKIN
