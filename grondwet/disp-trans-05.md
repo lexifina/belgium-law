@@ -15,7 +15,7 @@ f) De senatoren worden gekozen voor vier jaar.
 g) De ministers zijn in de ene of de andere Kamer alleen stemgerechtigd indien zij er lid van zijn.
 Zij hebben zitting in elke Kamer en het woord moet hun worden verleend wanneer zij het vragen.
 De Kamers kunnen de aanwezigheid van de ministers vorderen.
-h) De Koning kan aan een door het Hof van Cassatie veroordeeld minister of lid van een Gemeenschaps- of Gewestregering geen genade verlenen dan op verzoek van een van beide Kamers of de betrokken Raad.
+h) De Koning kan aan een door het Hof van Cassatie veroordeeld minister of lid van een Gemeenschaps- of Gewestregering geen genade verlenen dan op verzoek van een van beide Kamers of (het betrokken Parlement).
 i) De raadsheren in het Hof van Cassatie worden door de Koning benoemd uit twee lijsten van twee kandidaten, de ene door de Senaat, de andere door het Hof van Cassatie voorgelegd.
 j) Elk jaar wordt door de Kamers de eindrekening vastgesteld en de begroting goedgekeurd.
 k) Het Rekenhof legt de algemene staatsrekening, met zijn opmerkingen, voor aan de Kamer van volksvertegenwoordigers en de Senaat.
