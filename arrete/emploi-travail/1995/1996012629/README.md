@@ -1,0 +1,13 @@
+# 22 SEPTEMBRE 1995. - Arrêté royal rendant obligatoire la convention collective de travail du 16 mars 1995, conclue au sein de la Commission paritaire des blanchisseries et des entreprises de teinturerie et dégraissage, octroyant une prime de fin d'année.
+
+Official issuer: Emploi et Travail.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1996012629&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Text as Justel publishes it, dated 1995-01-01. Justel notes no dated amendment.
+
+Made: 1995-09-22. Published: 1996-01-03.
+
+In-force basis: Justel: Entrée en vigueur : 1 janvier 1995
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
