@@ -1,0 +1,3 @@
+# 3 AOUT 1954. - Arrangement entre la Belgique et l'Union indienne, concernant l'extradition réciproque des criminels fugitifs, conclu par échange de notes, datées à New-Delhi les 3 août et 6 novembre 1954.
+
+Article M. Par échange de notes intervenu à New-Delhi les 3 août et 6 novembre 1954, les Gouvernements belge et indien se sont mis d'accord pour considérer que leurs rapports en matière d'extradition étaient régis par les dispositions du Traité entre la Belgique et le Royaume-Uni de Grande-Bretagne et d'Irlande pour l'extradition réciproque des criminels fugitifs, signé à Bruxelles le 29 octobre 1901 ainsi que par les conventions additionnelles, signées à Londres les 5 mars 1907 et 3 mars 1911.
