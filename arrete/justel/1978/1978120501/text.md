@@ -1,0 +1,11 @@
+# 5 DECEMBRE 1978. _ Arrêté royal définissant les compétences en matière de contrôle du bon fonctionnement et de l'utilisation correcte des instruments de mesure et de pesage.
+
+Article 1. Seuls les agents qualifiés appartenant au Service de la Métrologie de l'Administration du Commerce du Ministère des Affaires économiques et désignés par le directeur général de l'Administration du Commerce du Ministère des Affaires économiques sont compétents pour contrôler le bon fonctionnement et l'utilisation correcte des instruments de mesure et de pesage et ont qualité pour rechercher et constater les infractions à la loi du 16 juin 1970 sur les unités, étalons et instruments de mesure.
+
+Art. 2. L'arrêté royal du 27 septembre 1973 désignant certains agents chargés de rechercher et de constater les infractions à la loi du 16 juin 1970 sur les unités, étalons et instruments de mesure et aux arrêtés pris en exécution de celle-ci est abrogé.
+
+Art. 3. <disposition abrogatoire>
+
+Art. 4. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 5. Notre Ministre des Affaires économiques est chargé de l'exécution du présent arrêté.
