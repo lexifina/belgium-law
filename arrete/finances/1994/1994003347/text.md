@@ -1,0 +1,27 @@
+# 22 AVRIL 1994. - Arrêté royal portant adaptation de la liste des organismes financiers soumis à la loi du 11 janvier 1993 relative à la prévention de l'utilisation du système financier aux fins du blanchiment de capitaux.
+
+Article 1. L'article 2, alinéa 1er, de la loi du 11 janvier 1993 relative à la prévention de l'utilisation du système financier aux fins du blanchiment de capitaux est remplacé par la disposition suivante :
+" Les dispositions de la présente loi sont applicables aux organismes financiers et aux personnes mentionnés ci-après :
+1° la Banque nationale de Belgique;
+2° les établissements de crédit inscrits à la liste visée à l'article 13 de la loi du 22 mars 1993 relative au statut et au contrôle des établissements de crédit, et les succursales en Belgique d'établissements de crédit relevant du droit d'un autre Etat membre de la Communauté européenne, enregistrées conformément à l'article 65 de la loi précitée;
+3° les sociétés de bourse;
+4° les entreprises d'assurances établies en Belgique et habilitées à exercer l'activité d'assurance vie en application de la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurances;
+5° la Poste;
+6° les sociétés de courtage en change et en dépôts;
+7° la Caisse des Dépôts et Consignations;
+8° les sociétés de gestion de fortune;
+9° les sociétés de conseil en placements;
+10° toutes les personnes physiques ou les autres personnes morales qui se livrent, à titre professionnel, aux opérations d'achat ou de vente au comptant de devises sous forme d'espèces ou de chèques libellés en devises ou par l'utilisation d'une carte de crédit ou de paiement. "
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre des Entreprises publiques, Notre Ministre de la Justice et Notre Ministre des Finances sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 22 avril 1994.
+ALBERT
+Par le Roi :
+Le Ministre des Entreprises publiques,
+E. DI RUPO
+Le Ministre de la Justice,
+M. WATHELET
+Le Ministre des Finances,
+Ph. MAYSTADT
