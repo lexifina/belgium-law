@@ -1,0 +1,23 @@
+{
+  "id": "1851121651",
+  "title": "16 DECEMBRE 1851. - Loi sur la révision du régime hypothécaire",
+  "act": "NUMAC 1851121651, dossier 1851-12-16/30",
+  "made": "1851-12-16",
+  "published": "1851-12-22",
+  "in_force": "1852-01-02",
+  "in_force_basis": "Justel: Entrée en vigueur : 2 janvier 1852",
+  "kind": "enactment",
+  "text_as_of": "1852-01-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1851/12/16/1851121651/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1851121651.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1851-12-22",
+    "Numéro": "1851121651",
+    "page": "3555",
+    "Dossier numéro": "1851-12-16/30",
+    "Entrée en vigueur": "2 janvier 1852",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
