@@ -1,0 +1,23 @@
+{
+  "id": "1944091250",
+  "title": "12 SEPTEMBRE 1944. - ARRETE-LOI modifiant la loi du 3 janvier 1933 relative à la fabrication, au commerce et au port des armes et au commerce des munitions",
+  "act": "NUMAC 1944091250, dossier 1944-09-12/30",
+  "made": "1944-09-12",
+  "published": "1944-09-15",
+  "in_force": "1944-09-15",
+  "in_force_basis": "Justel: Entrée en vigueur : 15 septembre 1944",
+  "kind": "enactment",
+  "text_as_of": "1944-09-15",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1944/09/12/1944091250/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1944091250.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1944-09-15",
+    "Numéro": "1944091250",
+    "page": "888888",
+    "Dossier numéro": "1944-09-12/30",
+    "Entrée en vigueur": "15 septembre 1944",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
