@@ -1,0 +1,37 @@
+# 8 décembre 1998. - Arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 12 octobre 1988 relatif à l'agrément des services de santé mentale et à l'octroi de subventions en leur faveur. (Traduction)
+
+8 DECEMBRE 1998. - Arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 12 octobre 1988 relatif à l'agrément des services de santé mentale et à l'octroi de subventions en leur faveur
+
+Le Gouvernement flamand, Vu la loi spéciale du 8 août 1980 de réformes institutionnelles, notamment l'article 5, § 1er, I, 1°;
+
+Vu l'arrêté du Gouvernement flamand du 12 octobre 1988 relatif à l'agrément des services de santé mentale et à l'octroi de subventions en leur faveur, modifié par les arrêtés du Gouvernement flamand des 28 mars 1990, 12 juillet 1990, 21 novembre 1990, 4 décembre 1991, 16 mars 1994, 12 octobre 1994, et 19 décembre 1996;
+
+Vu l'accord du Ministre flamand ayant le budget dans ses attributions, donné le 23 novembre 1998;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, modifié par les lois du 4 juillet 1989 et du 4 août 1996;
+
+Vu l'urgence;
+
+Sur la proposition du Ministre flamand des Finances, du Budget et de la Politique de Santé;
+
+Après en avoir délibéré, Arrête :
+
+Article 1er.L'annexe à l'arrêté du Gouvernement flamand du 12 octobre 1988 relatif à l'agrément des services de santé mentale et à l'octroi de subventions en leur faveur, inséré par l'arrêté du Gouvernement flamand du 16 mars 1994, est remplacé par l'annexe au présent arrêté.
+
+Art. 2. Le présent arrêté produit ses effets le 1er janvier 1998.
+
+Art. 3. Le Ministre flamand ayant la politique de santé dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Bruxelles, le 8 décembre 1998.
+
+Le Ministre-Président du Gouvernement flamand, L. VAN DEN BRANDE Le Ministre flamand des Finances, du Budget, et de la Politique de Santé, Mme W. DEMEESTER-DE MEYER Annexe Annexe à l'arrêté du Gouvernement flamand du 12 octobre 1988 relatif à l'agrément des centres de santé mentale et à l'octroi de subventions en leur faveur.
+
+Tableau des échelles de traitement à prendre en considération lors du calcul des subventions-traitements du personnel des centres de santé mentale
+
+Pour la consultation du tableau, voir image
+
+Vu pour être annexé à l'arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 12 octobre 1988 relatif à l'agrément des services de santé mentale et à l'octroi de subventions en leur faveur.
+
+Bruxelles, le 8 décembre 1998.
+
+Le Ministre-Président du Gouvernement flamand, L. VAN DEN BRANDE Le Ministre flamand des Finances, du Budget, et de la Politique de Santé, Mme W. DEMEESTER-DE MEYER
