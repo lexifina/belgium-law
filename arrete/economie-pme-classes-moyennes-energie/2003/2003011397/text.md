@@ -1,0 +1,15 @@
+# 30 septembre 2003. - Arrêté ministériel désignant les agents chargés du contrôle et de la surveillance des guichets d'entreprises et de rechercher et de constater les infractions à la loi du 16 janvier 2003 portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions
+
+30 SEPTEMBRE 2003. - Arrêté ministériel désignant les agents chargés du contrôle et de la surveillance des guichets d'entreprises et de rechercher et de constater les infractions à la loi du 16 janvier 2003Documents pertinents retrouvés type loi prom. 16/01/2003 pub. 05/02/2003 numac 2003011027 source service public federal economie, p.m.e., classes moyennes et energie Loi portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions fermer portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions
+
+La Ministre de l'Economie et la Ministre des Classes moyennes, Vu la loi du du 16 janvier 2003 portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions, notamment les articles 58 et 59, Arrêtent :
+
+Article 1er.Les agents de la Direction générale du Contrôle et de la Médiation du Service public fédéral Economie, P.M.E., Classes moyennes et Energie, sont chargés du contrôle et de la surveillance des guichets d'entreprises agréés comme prévu aux articles 58, 59, 60, 61 de la loi du 16 janvier 2003Documents pertinents retrouvés type loi prom. 16/01/2003 pub. 05/02/2003 numac 2003011027 source service public federal economie, p.m.e., classes moyennes et energie Loi portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions fermer portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions.
+
+Art. 2. Les agents de la Direction générale du Contrôle et de la Médiation du Service public fédéral Economie, P.M.E., Classes moyennes et Energie sont compétents pour rechercher et constater les infractions prévues à l'article 62 de la loi du 16 janvier 2003Documents pertinents retrouvés type loi prom. 16/01/2003 pub. 05/02/2003 numac 2003011027 source service public federal economie, p.m.e., classes moyennes et energie Loi portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions fermer portant création d'une Banque-Carrefour des Entreprises, modernisation du registre de commerce, création de guichets-entreprises agréés et portant diverses dispositions.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge .
+
+Bruxelles, le 30 septembre 2003.
+
+Mme F. MOERMAN Mme S. LARUELLE
