@@ -1,0 +1,15 @@
+# 6 MAI 1996. - Arrêté royal modifiant l'arrêté royal du 2 octobre 1937 portant le statut des agents de l'Etat.
+
+Article 1. Le chapitre II de l'annexe 1 de l'arrêté royal du 2 octobre 1937 portant le statut des agents de l'Etat, remplacé par l'arrêté royal du 26 septembre 1994, dont le texte actuel constituera le § 1er, est complété par un § 2 qui s'énonce comme suit :
+" § 2. Par dérogation au § 1er, les dispositions de la directive 89/48/CEE du Conseil du 21 décembre 1988 relative à un système général de reconnaissance des diplômes d'enseignement supérieur qui sanctionnent des formations professionnelles d'une durée minimale de trois ans et de la directive 92/51/CEE du Conseil du 18 juin 1992 relative à un deuxième système général de reconnaissance des formations professionnelles, sont prises en considération pour l'admission dans les administrations de l'Etat.
+Le Secrétaire permanent au recrutement est chargé, dans le cadre d'un concours de recrutement déterminé, de recevoir les candidatures de porteurs de titres visés à l'article 3, points a et b de la directive précitée du 21 décembre 1988 et aux articles 3, 5, 6, 8 et 9 de la directive précitée du 18 juin 1992. Pour connaître la valeur des titres présentés, le Secrétaire permanent au recrutement soumet, pour avis, ces titres aux autorités compétentes en matière d'enseignement.
+Il prend alors les décisions prévues à l'article 8, § 2, de la directive précitée du 21 décembre 1988, en ce compris l'application éventuelle des dispositions de compensation prévues en son article 4 ou celles qui sont prévues à l'article 12, § 2, de la directive précitée du 18 juin 1992, en ce compris l'application éventuelle des dispositions de compensation prévues en ses articles 4, 5 et 7. "
+
+Art. 2. Le présent arrêté entre en vigueur le premier jour du mois qui suit celui au cours duquel il aura été publié au Moniteur belge.
+
+Art. 3. Nos Ministres et Nos Secrétaires d'Etat sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+Donné à Bruxelles, le 6 mai 1996.
+ALBERT
+Par le Roi :
+Le Ministre de la Fonction publique,
+A. FLAHAUT
