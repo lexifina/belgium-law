@@ -1,0 +1,16 @@
+# 18 MAI 1995. - Arrêté du Gouvernement wallon fixant le budget de la Commission régionale d'Aménagement du Territoire pour l'année 1995.
+
+Article 1. Le budget de fonctionnement de la Commission régionale d'aménagement du Territoire s'élève à 2 297 500 FB pour l'année 1995.
+
+Art. 2. Le montant prévu à l'article 1er couvre l'ensemble des dépenses de fonctionnement de la Commission régionale d'Aménagement du Territoire, en ce compris les dépenses de ses différentes sections et de tous groupes de travail qu'elle crée.
+
+Art. 3. Les dépenses de la Commission régionale d'Aménagement du Territoire sont liquidées par le Ministère de la Région wallonne sur l'article 12.02.01 de la section 15, programme 15.01, titre I, du budget régional des dépenses.
+
+Art. 4. Le présent arrêté entre en vigueur le 1er janvier 1995.
+
+Art. 5. Le Ministre de l'Aménagement du Territoire est chargé de l'exécution du présent arrêté.
+Namur, le 18 mai 1995.
+Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, des P.M.E., des Relations extérieures et du Tourisme,
+R. COLLIGNON
+Le Ministre de l'Aménagement du Territoire, du Patrimoine et des Transports,
+A. BAUDSON
