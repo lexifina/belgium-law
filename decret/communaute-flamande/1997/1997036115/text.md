@@ -1,0 +1,47 @@
+# 15 JUILLET 1997. - Décret portant approbation de l'acte international suivant : Accord concernant l'encouragement et la protection réciproques des investissements entre l'Union économique belgo-luxembourgeoise et la République chilienne, et le Protocole, signés à Bruxelles le 15 juillet 1992 (TRADUCTION)
+
+Article 1. Le présent décret règle une matière régionale.
+
+Article 2. L'acte international suivant sortira son plein et entier effet, en ce qui concerne la Région flamande :
+
+L'Accord concernant l'encouragement et la protection réciproques des investissements entre l'Union économique belgo-luxembourgeoise et la République chilienne, et le Protocole, signés à Bruxelles le 15 juillet 1992.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 15 juillet 1997.
+
+Le Ministre-Président du Gouvernement flamand, Ministre flamand de la Politique extérieure, des Affaires européennes, de la Science et de la Technologie,
+
+L. VAN DEN BRANDE
+
+Le Ministre flamand de l'Enseignement et de la Fonction publique,
+
+L. VAN DEN BOSSCHE
+
+Le Ministre flamand de l'Environnement et de l'Emploi,
+
+Th. KELCHTERMANS
+
+Le Ministre flamand des Finances, du Budget, et de la Politique de santé,
+
+W. DEMEESTER-DE MEYER
+
+Le Ministre flamand des Affaires intérieures, de la Politique urbaine et du Logement,
+
+L. PEETERS
+
+Le Ministre flamand des Travaux publics, des Transports et de l'Aménagement du Territoire,
+
+E. BALDEWIJNS
+
+Le Ministre flamand de la Culture, de la Famille et de l'Aide sociale,
+
+L. MARTENS
+
+Le Ministre flamand de l'Economie, des P.M.E., de l'Agriculture et des Médias,
+
+E. VAN ROMPUY
+
+Le Ministre flamand des Affaires bruxelloises et de l'Egalité des chances,
+
+A. VAN ASBROECK
