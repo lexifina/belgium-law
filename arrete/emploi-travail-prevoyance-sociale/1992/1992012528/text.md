@@ -1,0 +1,7 @@
+# 19 JUIN 1992. - Arrêté royal prorogeant le Fonds budgétaire interdépartemental de promotion de l'emploi.
+
+Article 1. Le Fonds budgétaire interdépartemental institué par l'article 5 de l'arrêté royal n° 25 du 24 mars 1982 créant un programme de promotion de l'emploi dans le secteur non-marchand, modifié par la loi de redressement du 31 juillet 1984, par la loi spéciale du 6 juillet 1989, par l'arrêté royal n° 493 du 31 décembre 1986 et l'arrêté royal du 17 avril 1991, est prorogé jusqu'au 30 juin 1993.
+
+Art. 2. Le présent arrêté entre en vigueur le 1er juillet 1992.
+
+Art. 3. Notre Ministre de l'Emploi et du Travail et Notre Ministre des Affaires sociales sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
