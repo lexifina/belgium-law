@@ -1,0 +1,24 @@
+{
+  "id": "1995009445",
+  "title": "13 AVRIL 1995. - Loi modifiant les articles 455 et 455bis du Code judiciaire",
+  "act": "NUMAC 1995009445, dossier 1995-04-13/41",
+  "made": "1995-04-13",
+  "published": "1995-06-02",
+  "in_force": "1995-06-02",
+  "in_force_basis": "date de publication au Moniteur belge (2 juin 1995); Justel: Entrée en vigueur : indéterminée",
+  "kind": "enactment",
+  "text_as_of": "1995-06-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1995/04/13/1995009445/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1995009445.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Source": "Justice",
+    "Publication": "1995-06-02",
+    "Numéro": "1995009445",
+    "page": "15627",
+    "Dossier numéro": "1995-04-13/41",
+    "Entrée en vigueur": "indéterminée",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
