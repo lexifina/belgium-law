@@ -1,20 +1,24 @@
 {
   "id": "2001027749",
-  "title": "20 décembre 2001. - Décret contenant le budget des recettes de la Région wallonne pour l'année budgétaire 2002.",
-  "act": "NUMAC 2001027749",
+  "title": "20 DECEMBRE 2001. - Décret contenant le budget des recettes de la Région wallonne pour l'année budgétaire 2002.",
+  "act": "NUMAC 2001027749, dossier 2001-12-20/31",
   "made": "2001-12-20",
   "published": "2001-12-28",
-  "in_force": "2001-12-28",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 28 décembre 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 24 octobre 2002)",
-  "kind": "enactment",
-  "text_as_of": "2001-12-28",
-  "source_url": "https://etaamb.openjustice.be/fr/2001027749.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2002-10-24",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 24 octobre 2002 (En vigueur :** 24-10-2002); entrée en vigueur du texte : 1 janvier 2002",
+  "kind": "consolidation",
+  "text_as_of": "2002-10-24",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2001/12/20/2001027749/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001027749.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2002-10-24"
+    "Source": "Région Wallonne",
+    "Publication": "2001-12-28",
+    "Numéro": "2001027749",
+    "page": "45234",
+    "Dossier numéro": "2001-12-20/31",
+    "Entrée en vigueur": "1 janvier 2002",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
