@@ -1,0 +1,23 @@
+{
+  "id": "1925123001",
+  "title": "30 DECEMBRE 1925. - Loi portant modification des lois relatives aux brevets d'invention, aux marques de fabrique et de commerce, aux dessins et modèles industriels et à la propriété industrielle en général",
+  "act": "NUMAC 1925123001, dossier 1925-12-30/30",
+  "made": "1925-12-30",
+  "published": "1926-01-02",
+  "in_force": "1926-01-02",
+  "in_force_basis": "date de publication au Moniteur belge (2 janvier 1926); Justel: Entrée en vigueur : indéterminée",
+  "kind": "enactment",
+  "text_as_of": "1926-01-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1925/12/30/1925123001/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1925123001.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1926-01-02",
+    "Numéro": "1925123001",
+    "page": "76",
+    "Dossier numéro": "1925-12-30/30",
+    "Entrée en vigueur": "indéterminée",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
