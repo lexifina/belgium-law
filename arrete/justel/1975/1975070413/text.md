@@ -1,0 +1,7 @@
+# 4 JUILLET 1975. _ Arrêté royal désignant les fonctionnaires et agents chargés de surveiller l'exécution de la loi du 12 avril 1960 portant création d'un Fonds social pour les ouvriers diamantaires et de ses arrêtés d'exécution.
+
+Article 1. Sans préjudice des pouvoirs incombant aux officiers de police judiciaire, les inspecteurs et les inspecteurs adjoints de l'Administration de la réglementation et des relations du travail sont désignés comme fonctionnaires et agents chargés de surveiller l'exécution de la loi du 12 avril 1960 portant création d'un Fonds social pour les ouvriers diamantaires et de ses arrêtés d'exécution.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre de l'Emploi et du travail est chargé de l'exécution du présent arrêté.
