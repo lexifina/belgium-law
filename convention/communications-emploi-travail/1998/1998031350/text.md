@@ -1,0 +1,9 @@
+# 13 mars 1998. - Convention instaurant un plan d'entreprise de redistribution du travail à La Poste et portant modification de l'arrêté royal du 7 avril 1995 relatif à l'octroi d'allocations d'interruption aux membres du personnel statutaire des entreprises publiques
+
+COMMISSION COMMUNAUTAIRE COMMUNE DE BRUXELLES-CAPITALE
+
+Aide aux personnes Fonds de soins médico-socio-pédagogique. - Agréments Par arrêté ministériel du 7 mai 1998 le « Home Jean Veldemans », avenue J. Bordet 132A, à 1140 Bruxelles, est agréée du 1er janvier 1998 au 31 août 2003 pour accueillir à charge du Fonds de soins médico-socio-pédagogiques pour handicapés : - en régime de Centre de Jour : 10 personnes adultes, hommes et femmes, atteintes de déficiences mentales et incapables de s'intégrer de leur propre force dans la vie sociale; - en régime de Home occupationnel : 15 personnes adultes handicapées mentales des deux sexes, incapables de s'intégrer de leur propre force dans la vie sociale; - en régime de Home d'accueil : 5 travailleurs(ses) souffrant d'un retard mental.
+
+Par arrêté ministériel du 1er juillet 1998 le Centre de jour de l'A.S.B.L. "Thuis" rue Zeyp 35, à 1081 Bruxelles (Ganshoren), est agréée du 1er janvier 1998 au 31 décembre 2002 pour accueillir à charge du Fonds de soins médico-socio-pédagogiques pour handicapés, 2 personnes majeures supplémentaires, atteintes de troubles psychiques chroniques et qui ne peuvent s'intégrer de leur propre force dans la vie sociale.
+
+Par arrêté ministériel du 25 septembre 1998 le centre de jour du "Home Jean Veldemans" de l'asbl "Ma Maison", avenue J. Bordet 132A, à 1140 Bruxelles, est agréé du 1er janvier 1998 au 31 août 2003 pour accueillir à charge du Fonds de soins médico-socio-pédagogiques pour personnes handicapées 5 personnes majeures supplémentaires atteintes de déficiences mentales et qui ne peuvent s'intégrer de leur propre force dans la vie sociale.
