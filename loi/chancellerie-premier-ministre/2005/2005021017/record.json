@@ -1,20 +1,24 @@
 {
   "id": "2005021017",
-  "title": "13 février 2005. - Loi relative à la simplification administrative.",
-  "act": "NUMAC 2005021017",
+  "title": "13 FEVRIER 2005. - Loi relative à la simplification administrative",
+  "act": "NUMAC 2005021017, dossier 2005-02-13/31",
   "made": "2005-02-13",
   "published": "2005-02-23",
-  "in_force": "2005-02-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 février 2005; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 mai 2005)",
-  "kind": "enactment",
-  "text_as_of": "2005-02-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2005021017.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2005-05-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 mai 2005 (En vigueur :** 30-05-2005); entrée en vigueur du texte : 5 mars 2005 (Art.4) (Art.5) (Art.6) (Art.7) A3",
+  "kind": "consolidation",
+  "text_as_of": "2005-05-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2005/02/13/2005021017/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2005021017.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2005-05-30"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "2005-02-23",
+    "Numéro": "2005021017",
+    "page": "06964",
+    "Dossier numéro": "2005-02-13/31",
+    "Entrée en vigueur": "5 mars 2005 (Art.4) (Art.5) (Art.6) (Art.7) A3",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
