@@ -1,0 +1,45 @@
+# 3 juillet 2005. - Arrêté royal relatif au repos du dimanche et à la durée du travail de certains ouvriers occupés par les entreprises ressortissant à la Commission paritaire des constructions métallique, mécanique et électrique (C.P. 111).
+
+3 JUILLET 2005. - Arrêté royal relatif au repos du dimanche et à la durée du travail de certains ouvriers occupés par les entreprises ressortissant à la Commission paritaire des constructions métallique, mécanique et électrique (C.P. 111) (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 16 mars 1971Documents pertinents retrouvés type loi prom. 16/03/1971 pub. 28/10/1998 numac 1998000346 source ministere de l'interieur Loi sur le travail - Traduction allemande fermer sur le travail, notamment l'article 16 et l'article 26bis, y inséré par l'arrêté royal n° 225 du 7 décembre 1983 et modifié par les lois des 22 janvier 1985, 10 juin 1993, 21 décembre 1994, 26 juillet 1996 et 4 décembre 1998;
+
+Vu l'avis de la Commission paritaire des constructions métallique, mécanique et électrique donné le 21 avril 2005;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, remplacé par la loi du 4 juillet 1989 et modifié par la loi du 4 août 1996;
+
+Vu l'urgence;
+
+Considérant que les nécessités d'organisation du travail dans le secteur des constructions métallique, mécanique et électrique impliquent que les entreprises puissent d'urgence bénéficier de dérogations pour l'octroi des repos compensatoires en matière de travail du dimanche et de durée du travail, Nous avons arrêté et arrêtons :
+
+Article 1er.Le présent arrêté s'applique aux ouvriers occupés par les entreprises relevant de la Commission paritaire des constructions métallique, mécanique et électrique, et à leurs employeurs.
+
+Art. 2. Le repos compensatoire auquel ont droit les ouvriers occupés le dimanche est octroyé dans les treize semaines qui suivent le dimanche au cours duquel ils ont été occupés.
+
+Art. 3. En cas d'application des articles 25 et 26, § 1er, 3°, de la loi du 16 mars 1971Documents pertinents retrouvés type loi prom. 16/03/1971 pub. 28/10/1998 numac 1998000346 source ministere de l'interieur Loi sur le travail - Traduction allemande fermer sur le travail, la durée de la période d'un trimestre fixée à l'article 26bis, § 1er, de la même loi est portée à six mois.
+
+En cas d'application de l'article 25 de la même loi, la durée de la période de trois mois fixée à l'article 26bis, § 3, de la même loi est également portée à six mois.
+
+Art. 4. En cas d'application de l'article 25 de la même loi, la limite de soixante-cinq heures fixée à l'article 26bis, § 3, alinéa 1er, de la même loi est portée à cent trente heures.
+
+En conséquence, la limite de soixante-cinq heures fixée à l'article 26bis, § 1er, alinéa 8, de la même loi est portée également à cent trente heures.
+
+Art. 5. Le présent arrêté produit ses effets le 1er avril 2005 et cesse d'être en vigueur le 17 mai 2005.
+
+Art. 6. Notre Ministre de l'Emploi est chargée de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 3 juillet 2005.
+
+ALBERT Par le Roi : La Ministre de l'Emploi, Mme F. VAN DEN BOSSCHE _______ Notes (1) Références au Moniteur belge : Loi du 16 mars 1971Documents pertinents retrouvés type loi prom. 16/03/1971 pub. 28/10/1998 numac 1998000346 source ministere de l'interieur Loi sur le travail - Traduction allemande fermer, Moniteur belge du 30 mars 1971. Loi du 22 janvier 1985Documents pertinents retrouvés type loi prom. 22/01/1985 pub. 12/08/2013 numac 2013000511 source service public federal interieur Loi de redressement contenant des dispositions sociales. - Coordination officieuse en langue allemande fermer, Moniteur belge du 24 janvier 1985.
+
+Loi du 10 juin 1993Documents pertinents retrouvés type loi prom. 10/06/1993 pub. 22/04/2010 numac 2010000211 source service public federal interieur Loi transposant certaines dispositions de l'accord interprofessionnel du 9 décembre 1992. - Coordination officieuse en langue allemande fermer, Moniteur belge du 30 juin 1993.
+
+Loi du 21 décembre 1994Documents pertinents retrouvés type loi prom. 21/12/1994 pub. 07/03/2012 numac 2012000130 source service public federal interieur Loi portant des dispositions sociales et diverses . - Traduction allemande d'extraits fermer, Moniteur belge du 23 décembre 1994.
+
+Loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer, Moniteur belge du 1er août 1996.
+
+Loi du 4 décembre 1998Documents pertinents retrouvés type loi prom. 04/12/1998 pub. 29/03/2000 numac 1999015075 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Deuxième Protocole facultatif se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort, fait à New York le 15 décembre 1989 fermer, Moniteur belge du 17 décembre 1998.
+
+Arrêté royal n° 225 du 7 décembre 1983, Moniteur belge du 15 décembre 1983.
