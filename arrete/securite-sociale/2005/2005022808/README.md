@@ -1,0 +1,11 @@
+# 23 septembre 2005. - Arrêté royal portant modification de l'arrêté royal du 12 août 1994 portant exécution de l'article 51ter de la loi du 10 avril 1971 sur les accidents du travail.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2005022808.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2005-09-30. Justel notes no dated amendment.
+
+Made: 2005-09-23. Published: 2005-09-30.
+
+In-force basis: date de publication au Moniteur belge (30 septembre 2005); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
