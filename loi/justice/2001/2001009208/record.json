@@ -1,20 +1,24 @@
 {
   "id": "2001009208",
-  "title": "19 février 2001. - Loi relative à la médiation en matière familiale dans le cadre d'une procédure judiciaire.",
-  "act": "NUMAC 2001009208",
+  "title": "19 FEVRIER 2001. - Loi relative à la médiation en matière familiale dans le cadre d'une procédure judiciaire.",
+  "act": "NUMAC 2001009208, dossier 2001-02-19/39",
   "made": "2001-02-19",
   "published": "2001-04-03",
-  "in_force": "2001-04-03",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 3 avril 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 septembre 2005)",
-  "kind": "enactment",
-  "text_as_of": "2001-04-03",
-  "source_url": "https://etaamb.openjustice.be/fr/2001009208.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2005-09-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 septembre 2005 (En vigueur :** 30-09-2005); entrée en vigueur du texte : 1 octobre 2001",
+  "kind": "consolidation",
+  "text_as_of": "2005-09-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2001/02/19/2001009208/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001009208.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2005-09-30"
+    "Source": "Justice",
+    "Publication": "2001-04-03",
+    "Numéro": "2001009208",
+    "page": "11218",
+    "Dossier numéro": "2001-02-19/39",
+    "Entrée en vigueur": "1 octobre 2001",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
