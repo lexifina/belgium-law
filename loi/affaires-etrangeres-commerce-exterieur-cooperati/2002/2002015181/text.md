@@ -1,0 +1,33 @@
+# 6 MARS 2002. - Loi portant assentiment à l'Annexe V et à l'Appendice 3 à la Convention pour la protection du milieu marin de l'Atlantique du Nord-Est (Paris, 1992), faits à Sintra le 23 juillet 1998
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. L'Annexe V et à l'Appendice 3 de la Convention de Paris du 22 septembre 1992 pour la protection du milieu marin de l'Atlantique du Nord-Est, adoptés à Sintra le 23 juillet 1998, sortiront leur plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau au de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 6 mars 2002.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+L. MICHEL
+
+La Ministre de la Santé publique et de l'Environnement,
+
+Mme M. AELVOET
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+M. VERWILGHEN
+
+### ANNEXE.
+
+Article N. Annexe V et Appendice 3 à la Convention pour la protection du milieu marin de l'Atlantique du Nord-Est (Paris, 1992) - La protection et la conservation des écosystèmes et de la diversité biologique de la zone maritime, faits à Sintra le 23 juillet 1998.
+
+(Pour l'Annexe et Appendice, voir CN : [1998-07-23/47](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=1998072347)).
