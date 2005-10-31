@@ -1,0 +1,11 @@
+# 14 octobre 2005. - Arrêté royal créant des zones de protection spéciale et des zones de conservation spéciales dans les espaces marins sous juridiction de la Belgique.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2005022906.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2005-10-31. Justel notes no dated amendment.
+
+Made: 2005-10-14. Published: 2005-10-31.
+
+In-force basis: date de publication au Moniteur belge (31 octobre 2005); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
