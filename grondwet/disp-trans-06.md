@@ -1,6 +1,6 @@
-§ 1. In afwijking van artikel 5, eerste lid, zijn tot 31 december 1994 de provincies: Antwerpen, Brabant, Henegouwen, Limburg, Luik, Luxemburg, Namen, Oost-Vlaanderen en West-Vlaanderen.
-§ 2. De eerstvolgende verkiezing voor de provincieraden vindt plaats, samen met de eerstvolgende gemeenteraadsverkiezingen, op de tweede zondag van oktober 1994. Voor zover de in § 3, eerste lid, bedoelde wet in werking is getreden worden de kiezers voor de verkiezing van de provincieraden van Vlaams-Brabant en Waals-Brabant diezelfde zondag opgeroepen.
+§ 1. (...)
+§ 2. (...)
 § 3. De personeelsleden en het patrimonium van de provincie Brabant worden verdeeld tussen de provincie Vlaams-Brabant, de provincie Waals-Brabant, het Brusselse Hoofdstedelijke Gewest, de in de artikelen 135 en 136 bedoelde overheden en instellingen, evenals de federale overheid, op de wijze bepaald door een wet aangenomen met de in artikel 4, laatste lid, bepaalde meerderheid.
 Na de eerstvolgende vernieuwing van de provincieraden en tot op het tijdstip van hun verdeling worden het gemeenschappelijk gebleven personeel en patrimonium gezamenlijk beheerd door de provincie Vlaams-Brabant, de provincie Waals-Brabant en de in het tweetalige gebied Brussel-Hoofdstad bevoegde overheden.
-§ 4. In afwijking van artikel 151, tweede lid, worden tot 31 december 1994 de raadsheren in de hoven van beroep en de voorzitters en ondervoorzitters der rechtbanken van eerste aanleg binnen hun rechtsgebied door de Koning benoemd uit twee lijsten van twee kandidaten, de ene door die hoven, de andere door de provincieraden voorgelegd.
-§ 5. In afwijking van artikel 156, 1°, omvat het rechtsgebied van het Hof van Beroep van Brussel tot 31 december 1994 de provincie Brabant.
+§ 4. (...)
+§ 5. (...)
