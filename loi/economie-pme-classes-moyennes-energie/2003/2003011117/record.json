@@ -1,20 +1,24 @@
 {
   "id": "2003011117",
-  "title": "24 mars 2003. - Loi modifiant la loi du 12 juin 1991 relative au crédit à la consommation.",
-  "act": "NUMAC 2003011117",
+  "title": "24 MARS 2003. - Loi modifiant la loi du 12 juin 1991 relative au crédit à la consommation.",
+  "act": "NUMAC 2003011117, dossier 2003-03-24/40",
   "made": "2003-03-24",
   "published": "2003-05-02",
-  "in_force": "2003-05-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 mai 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2006)",
-  "kind": "enactment",
-  "text_as_of": "2003-05-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2003011117.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2006-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2006 (En vigueur :** 01-01-2006); entrée en vigueur du texte : 1 janvier 2004",
+  "kind": "consolidation",
+  "text_as_of": "2006-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/03/24/2003011117/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003011117.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2006-01-01"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2003-05-02",
+    "Numéro": "2003011117",
+    "page": "23749",
+    "Dossier numéro": "2003-03-24/40",
+    "Entrée en vigueur": "1 janvier 2004",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
