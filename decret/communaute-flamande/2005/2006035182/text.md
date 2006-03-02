@@ -1,0 +1,17 @@
+# 23 DECEMBRE 2005. - Décret portant assentiment à l'Accord de coopération entre la Région wallonne, la Région flamande et la Région de Bruxelles-Capitale relatif à l'introduction de la notion de " camionnette " dans le Titre II du Code des taxes assimilées aux impôts sur les revenus compte tenu de la neutralité fiscale et en vue de prévenir la concurrence entre les Régions au niveau de l'immatriculation des véhicules, tel qu'il a été établi à Bruxelles, le 18 novembre 2005 (TRADUCTION)
+
+Article 1. Le présent décret règle une matière régionale.
+
+Article 2. L'Accord de coopération entre la Région wallonne, la Région flamande et la Région de Bruxelles-Capitale relatif à l'introduction de la notion de " camionnette " dans le Titre II du Code des taxes assimilées aux impôts sur les revenus compte tenu de la neutralité fiscale et en vue de prévenir la concurrence entre les Régions au niveau de l'immatriculation des véhicules, tel qu'il a été établi à Bruxelles, le 18 novembre 2005, est approuvé.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 23 décembre 2005.
+
+Le Ministre-Président du Gouvernement flamand,
+
+Y. LETERME
+
+Le Ministre flamand des Finances et du Budget et de l'Aménagement du Territoire,
+
+D. VAN MECHELEN.
