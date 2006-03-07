@@ -1,20 +1,24 @@
 {
   "id": "1999027092",
-  "title": "4 février 1999. - Décret modifiant le décret du 10 mars 1994 relatif à la création de la Société wallonne de financement complémentaire des infrastructures.",
-  "act": "NUMAC 1999027092",
+  "title": "4 FEVRIER 1999. - Décret modifiant le décret du 10 mars 1994 relatif à la création de la Société wallonne de financement complémentaire des infrastructures.",
+  "act": "NUMAC 1999027092, dossier 1999-02-04/32",
   "made": "1999-02-04",
   "published": "1999-02-16",
-  "in_force": "1999-02-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 février 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 mars 2006)",
-  "kind": "enactment",
-  "text_as_of": "1999-02-16",
-  "source_url": "https://etaamb.openjustice.be/fr/1999027092.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2006-03-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 mars 2006 (En vigueur :** 07-03-2006); entrée en vigueur du texte : 1 janvier 1999",
+  "kind": "consolidation",
+  "text_as_of": "2006-03-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1999/02/04/1999027092/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999027092.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere wallon de l'equipement et des transports",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2006-03-07"
+    "Source": "Région Wallonne",
+    "Publication": "1999-02-16",
+    "Numéro": "1999027092",
+    "page": "4507",
+    "Dossier numéro": "1999-02-04/32",
+    "Entrée en vigueur": "1 janvier 1999",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
