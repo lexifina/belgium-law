@@ -1,0 +1,25 @@
+# 27 JANVIER 2006. - Décret sanctionnant le règlement de l'Organisation d'accréditation néerlandaise-flamande fixant les principes d'administration s'appliquant à la prise de décision relative à l'accréditation et à l'évaluation nouvelle formation pour ce qui est des formations dans l'enseignement supérieur en Communauté flamande (TRADUCTION)
+
+Article 1. Le présent décret règle une matière communautaire.
+
+Article 2. Le règlement de l'Organisation d'accréditation néerlandaise-flamande (NVAO) fixant les principes d'administration s'appliquant à la prise de décision relative à l'accréditation et à l'évaluation nouvelle formation pour ce qui est des formations dans l'enseignement supérieur en Communauté flamande, telle qu'adopté le 19 février 2005 et amendé le 13 décembre 2005, étant annexé au présent décret, est sanctionné.
+
+Article 3. Le présent décret produit ses effets le 1er février 2005.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 27 janvier 2006.
+
+Le Ministre-Président du Gouvernement flamand,
+
+Y. LETERME
+
+Le Ministre flamand de l'Emploi, de l'Enseignement et de la Formation,
+
+F. VANDENBROUCKE
+
+### ANNEXE.
+
+Article N. Règlement de l'Organisation d'accréditation néerlandaise-flamande fixant les principes d'administration s'appliquant à la prise de décision relative a l'accréditation et a l'évaluation nouvelle formation pour ce qui est des formations dans l'enseignement supérieur en Communauté flamande.
+
+(Pour le Règlement, voir [2005-02-19/30](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2005021930)).
