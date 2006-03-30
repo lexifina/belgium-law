@@ -1,0 +1,21 @@
+# 17 février 2006. - Arrêté ministériel portant approbation de la convention de secours de la zone de secours visée à l'article 2, 6°, de l'arrêté ministériel du 4 mai 2000 fixant l'étendue géographique des zones de secours de la province de Flandre occidentale
+
+17 FEVRIER 2006. - Arrêté ministériel portant approbation de la convention de secours de la zone de secours visée à l'article 2, 6°, de l'arrêté ministériel du 4 mai 2000 fixant l'étendue géographique des zones de secours de la province de Flandre occidentale
+
+Le Ministre de l'Intérieur, Vu la loi du 31 décembre 1963 sur la protection civile, notamment l'article 10bis, inséré par la loi du 28 février 1999;
+
+Vu l'arrêté royal du 11 avril 1999 fixant les modalités de création et de fonctionnement des zones de secours, notamment les articles 8 à 11;
+
+Vu l'arrêté ministériel du 14 avril 1999 fixant le contenu minimal des conventions de secours établies au sein des zones de secours;
+
+Vu l'arrêté ministériel du 4 mai 2000 fixant l'étendue géographique des zones de secours de la Province de Flandre occidentale;
+
+Vu la convention de secours soumise par le Gouverneur de la province de Flandre occidentale, Arrête :
+
+Article 1er.La convention de secours relative à la zone de secours visée à l'article 2, 6°, de l'arrêté ministériel du 4 mai 2000 fixant l'étendue géographique des zones de secours de la Province de Flandre occidentale, soumise par le Gouverneur de la Province de Flandre occidentale, est approuvée pour trois ans à dater de l'entrée en vigueur du présent arrêté.
+
+Art. 2. L'Inspection des services d'incendie est chargée de contrôler l'exécution de la convention de secours visée à l'article 1er.
+
+Bruxelles, 17 février 2006.
+
+P. DEWAEL
