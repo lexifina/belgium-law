@@ -1,0 +1,35 @@
+# 20 JANVIER 2006. - Loi portant assentiment à l'Accord entre le Gouvernement du Canada, les Gouvernements d'Etats membres de l'Agence spatiale européenne, le Gouvernement du Japon, le Gouvernement de la Fédération de Russie et le Gouvernement des Etats-Unis d'Amérique sur la coopération relative à la Station spatiale internationale civile, fait à Washington D.C. le 29 janvier 1998
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. L'Accord entre le Gouvernement du Canada, les Gouvernements d'Etats membres de l'Agence spatiale européenne, le Gouvernement du Japon, le Gouvernement de la Fédération de Russie et le Gouvernement des Etats-Unis d'Amérique sur la coopération relative à la Station spatiale internationale civile, fait à Washington D.C. le 29 janvier 1998, sortira son plein et entier effet.
+
+Les modifications apportées exclusivement à l'Annexe à l'Accord entre le Gouvernement du Canada, les Gouvernements d'Etats membres de l'Agence spatiale européenne, le Gouvernement du Japon, le Gouvernement de la Fédération de Russie et le Gouvernement des Etats-Unis d'Amérique sur la coopération relative à la Station spatiale internationale civile, fait à Washington D.C. le 29 janvier 1998, qui seront adoptées en application de l'article 27 de l'Accord, sortiront leur plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 20 janvier 2006.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+K. DE GUCHT
+
+Le Ministre de la Politique scientifique,
+
+M. VERWILGHEN
+
+Scellé du sceau de l'Etat :
+
+La Ministre de la Justice,
+
+Mme L. ONKELINX
+
+### ANNEXE.
+
+Article N. Accord entre le Gouvernement du Canada, les Gouvernements d'Etats membres de l'Agence spatiale européenne, le Gouvernement du Japon, le Gouvernement de la Fédération de Russie et le Gouvernement des Etats-Unis d'Amérique sur la coopération relative à la Station spatiale internationale civile, fait à Washington D.C. le 29 janvier 1998.
+
+(Pour l'Accord, voir [1998-01-29/43](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=1998012943)).
