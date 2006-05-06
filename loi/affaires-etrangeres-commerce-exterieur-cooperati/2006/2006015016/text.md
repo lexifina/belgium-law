@@ -1,0 +1,33 @@
+# 10 JANVIER 2006. - Loi portant assentiment à l'Accord conclu par échange de lettres entre les Gouvernements du Royaume de Belgique, du Royaume des Pays-Bas et du grand-duché de Luxembourg, d'une part, et le Gouvernement du Pérou, d'autre part, relatif à la suppression de l'obligation de visa concernant les passeports diplomatiques et spéciaux ou de service, signé à Lima les 12 et 23 février 2001
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. L'Accord conclu par Echange de lettres entre les Gouvernements du Royaume de Belgique, du Royaume des Pays-Bas et du grand-duché de Luxembourg, d'une part, et le Gouvernement du Pérou, d'autre part, relatif à la suppression de l'obligation de visa concernant les passeports diplomatiques et spéciaux ou de service, signé à Lima les 12 et 23 février 2001, sortira son plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 10 janvier 2006.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+K. DE GUCHT
+
+Le Ministre de l'Intérieur,
+
+P. DEWAEL
+
+Scellé du sceau de l'Etat :
+
+La Ministre de la Justice,
+
+Mme L. ONKELINX
+
+### ANNEXE.
+
+Article N. Accord conclu par échange de lettres entre les Gouvernements du Royaume de Belgique, du Royaume des Pays-Bas et du grand-duché de Luxembourg, d'une part, et le Gouvernement du Pérou, d'autre part, relatif à la suppression de l'obligation de visa concernant les passeports diplomatiques et spéciaux ou de service, signé à Lima les 12 et 23 février 2001.
+
+(Pour l'Accord, voir CN : [2001-02-12/42](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2001021242)).
