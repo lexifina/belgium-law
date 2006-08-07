@@ -1,20 +1,24 @@
 {
   "id": "1997009518",
-  "title": "20 mai 1997. - Loi sur la coopération internationale en ce qui concerne l'exécution de saisies et de confiscations.",
-  "act": "NUMAC 1997009518",
+  "title": "20 MAI 1997. - Loi sur la coopération internationale en ce qui concerne l'exécution de saisies et de confiscations.",
+  "act": "NUMAC 1997009518, dossier 1997-05-20/50",
   "made": "1997-05-20",
   "published": "1997-07-03",
-  "in_force": "1997-07-03",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 3 juillet 1997; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 août 2006)",
-  "kind": "enactment",
-  "text_as_of": "1997-07-03",
-  "source_url": "https://etaamb.openjustice.be/fr/1997009518.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2006-08-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 août 2006 (En vigueur :** 07-08-2006); entrée en vigueur du texte : 13 juillet 1997 A15",
+  "kind": "consolidation",
+  "text_as_of": "2006-08-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1997/05/20/1997009518/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1997009518.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2006-08-07"
+    "Source": "Justice",
+    "Publication": "1997-07-03",
+    "Numéro": "1997009518",
+    "page": "17727",
+    "Dossier numéro": "1997-05-20/50",
+    "Entrée en vigueur": "13 juillet 1997 A15",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
