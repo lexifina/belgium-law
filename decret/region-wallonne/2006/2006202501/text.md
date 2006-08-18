@@ -1,0 +1,47 @@
+# 19 JUILLET 2006. - Décret portant assentiment à l'accord de coopération conclu le 14 juillet 2005 entre le Gouvernement fédéral et les Gouvernements régionaux relatif à l'utilisation des systèmes de vote automatisé lors des élections provinciales et communales 2006 et lors des élections des chambres législatives fédérales 2007
+
+Article 1. Article1. Article unique. Assentiment est donné à l'accord de coopération conclu le 14 juillet 2005 entre le Gouvernement fédéral et les Gouvernements régionaux relatif à l'utilisation des systèmes de vote automatisé lors des élections provinciales et communales 2006 et lors des élections des chambres législatives fédérales 2007.
+
+L'accord de coopération est annexé au présent décret.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 19 juillet 2006.
+
+Le Ministre-Président,
+
+E. DI RUPO
+
+Le Ministre du Logement, des Transports et du Développement territorial,
+
+A. ANTOINE
+
+Le Ministre du Budget, des Finances, de l'Equipement et du Patrimoine,
+
+M. DAERDEN
+
+La Ministre de la Formation,
+
+Mme M. ARENA
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+Ph. COURARD
+
+La Ministre de la Recherche, des Technologies nouvelles et des Relations extérieures,
+
+Mme M.-D. SIMONET
+
+Le Ministre de l'Economie, de l'Emploi et du Commerce extérieur,
+
+J.-C. MARCOURT
+
+La Ministre de la Santé, de l'Action sociale et de l'Egalité des Chances,
+
+Mme Ch. VIENNE
+
+Le Ministre de l'Agriculture, de la Ruralité, de l'Environnement et du Tourisme,
+
+B. LUTGEN
+
+L'accord de coopération du 14 juillet 2005 sera publié par le Gouvernement fédéral.
