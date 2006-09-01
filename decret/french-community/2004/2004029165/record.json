@@ -1,20 +1,24 @@
 {
   "id": "2004029165",
-  "title": "31 mars 2004. - Décret adaptant la réglementation de l'enseignement supérieur artistique en vue de son intégration à l'espace européen.",
-  "act": "NUMAC 2004029165",
+  "title": "31 MARS 2004. - Décret adaptant la réglementation de l'enseignement supérieur artistique en vue de son intégration à l'espace européen.",
+  "act": "NUMAC 2004029165, dossier 2004-03-31/52",
   "made": "2004-03-31",
   "published": "2004-06-08",
-  "in_force": "2004-06-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 juin 2004; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2006)",
-  "kind": "enactment",
-  "text_as_of": "2004-06-08",
-  "source_url": "https://etaamb.openjustice.be/fr/2004029165.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2006-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2006 (En vigueur :** 01-09-2006); entrée en vigueur du texte : 15 septembre 2004 (ART. (14))",
+  "kind": "consolidation",
+  "text_as_of": "2006-09-04",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2004/03/31/2004029165/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2004029165.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2006-09-01"
+    "Source": "Communauté française",
+    "Publication": "2004-06-08",
+    "Numéro": "2004029165",
+    "page": "43457",
+    "Dossier numéro": "2004-03-31/52",
+    "Entrée en vigueur": "15 septembre 2004 (ART. (14))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
