@@ -1,0 +1,11 @@
+# 13 juillet 2006. - Loi portant des dispositions diverses en matière de maladies professionnelles et d'accidents du travail et en matière de réinsertion professionnelle.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2006022848.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2006-09-01. Justel notes no dated amendment.
+
+Made: 2006-07-13. Published: 2006-09-01.
+
+In-force basis: date de publication au Moniteur belge (1er septembre 2006); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
