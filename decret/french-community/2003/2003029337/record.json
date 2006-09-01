@@ -1,20 +1,24 @@
 {
   "id": "2003029337",
-  "title": "8 mai 2003. - Décret modifiant les dispositions applicables en matière de congés et organisant la protection de la maternité.",
-  "act": "NUMAC 2003029337",
+  "title": "8 MAI 2003. - Décret modifiant les dispositions applicables en matière de congés et organisant la protection de la maternité.",
+  "act": "NUMAC 2003029337, dossier 2003-05-08/49",
   "made": "2003-05-08",
   "published": "2003-06-26",
-  "in_force": "2003-06-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 juin 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2006)",
-  "kind": "enactment",
-  "text_as_of": "2003-06-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2003029337.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2006-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2006 (En vigueur :** 01-09-2006); entrée en vigueur du texte : 1 septembre 2003",
+  "kind": "consolidation",
+  "text_as_of": "2006-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2003/05/08/2003029337/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003029337.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2006-09-01"
+    "Source": "Communauté française",
+    "Publication": "2003-06-26",
+    "Numéro": "2003029337",
+    "page": "34465",
+    "Dossier numéro": "2003-05-08/49",
+    "Entrée en vigueur": "1 septembre 2003",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
