@@ -1,0 +1,35 @@
+# 22 juin 2006. - Arrêté royal établissant la traduction officielle en langue allemande de dispositions légales modifiant les lois relatives à la réparation des dommages résultant des maladies professionnelles, coordonnées le 3 juin 1970
+
+22 JUIN 2006. - Arrêté royal établissant la traduction officielle en langue allemande de dispositions légales modifiant les lois relatives à la réparation des dommages résultant des maladies professionnelles, coordonnées le 3 juin 1970
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 31 décembre 1983Documents pertinents retrouvés type loi prom. 31/12/1983 pub. 11/12/2007 numac 2007000934 source service public federal interieur Loi de réformes institutionnelles pour la Communauté germanophone. - Coordination officieuse en langue allemande fermer de réformes institutionnelles pour la Communauté germanophone, notamment l'article 76, § 1er, 1°, et § 3, remplacé par la loi du 18 juillet 1990;
+
+Vu les projets de traduction officielle en langue allemande - de l'article 39 de la loi du 3 juillet 2005Documents pertinents retrouvés type loi prom. 03/07/2005 pub. 19/07/2005 numac 2005012166 source service public federal emploi, travail et concertation sociale Loi portant des dispositions diverses relatives à la concertation sociale fermer portant des dispositions diverses relatives à la concertation sociale, - des articles 125 à 127 de la loi du 27 décembre 2005Documents pertinents retrouvés type loi prom. 27/12/2005 pub. 30/12/2005 numac 2005021183 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses fermer portant des dispositions diverses, établis par le Service central de traduction allemande auprès du Commissariat d'arrondissement adjoint à Malmedy;
+
+Sur la proposition de Notre Ministre de l'Intérieur, Nous avons arrêté et arrêtons :
+
+Article 1er.Les textes figurant respectivement aux annexes 1 et 2 du présent arrêté constituent la traduction officielle en langue allemande : - de l'article 39 de la loi du 3 juillet 2005Documents pertinents retrouvés type loi prom. 03/07/2005 pub. 19/07/2005 numac 2005012166 source service public federal emploi, travail et concertation sociale Loi portant des dispositions diverses relatives à la concertation sociale fermer portant des dispositions diverses relatives à la concertation sociale; - des articles 125 à 127 de la loi du 27 décembre 2005Documents pertinents retrouvés type loi prom. 27/12/2005 pub. 30/12/2005 numac 2005021183 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses fermer portant des dispositions diverses.
+
+Art. 2. Notre Ministre de l'Intérieur est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 22 juin 2006.
+
+ALBERT Par le Roi : Le Ministre de l'Intérieur, P. DEWAEL
+
+Annexe 1re FÖDERALER ÖFFENTLICHER DIENST BESCHÄFTIGUNG, ARBEIT UND SOZIALE KONZERTIERUNG 3. JULI 2005 - Gesetz zur Festlegung verschiedener Bestimmungen in Bezug auf die soziale Konzertierung ALBERT II., König der Belgier, Allen Gegenwärtigen und Zukünftigen, Unser Gruss! Die Kammern haben das Folgende angenommen und Wir sanktionieren es: (...) KAPITEL X - Soziale Bestimmungen Abschnitt I - Verjährungsfristen (...) Artikel 39 - In Artikel 59 Absatz 4 und 5 der am 3. Juni 1970 koordinierten Gesetze über die Entschädigung für Berufskrankheiten, abgeändert durch das Gesetz vom 29. April 1996, werden die Wörter « fünf Jahren » durch die Wörter « drei Jahren » ersetzt. (...) Wir fertigen das vorliegende Gesetz aus und ordnen an, dass es mit dem Staatssiegel versehen und durch das Belgische Staatsblatt veröffentlicht wird.
+
+Gegeben zu Brüssel, den 3. Juli 2005 ALBERT Von Königs wegen: Der Vizepremierminister und Minister der Finanzen D. REYNDERS Der Minister der Sozialen Angelegenheiten R. DEMOTTE Die Ministerin der Beschäftigung Frau F. VAN DEN BOSSCHE Mit dem Staatssiegel versehen: Die Ministerin der Justiz Frau L. ONKELINX Vu pour être annexé à Notre arrêté du 22 juin 2006.
+
+ALBERT Par le Roi : Le Ministre de l'Intérieur, P. DEWAEL
+
+Annexe 2 FÖDERALER ÖFFENTLICHER DIENST KANZLEI DES PREMIERMINISTERS 27. DEZEMBER 2005 - Gesetz zur Festlegung verschiedener Bestimmungen ALBERT II., König der Belgier, Allen Gegenwärtigen und Zukünftigen, Unser Gruss! Die Kammern haben das Folgende angenommen und Wir sanktionieren es: (...) TITEL XIII - Beschäftigung KAPITEL I - Berufskrankheiten Artikel 125 - Artikel 6 der am 3. Juni 1970 koordinierten Gesetze über die Entschädigung für Berufskrankheiten, abgeändert durch das Gesetz vom 1. August 1985, die Königlichen Erlasse Nr. 476 vom 19. November 1986 und Nr. 529 vom 31. März 1987 und die Gesetze vom 30. Dezember 1988, 26. Juni 1992 und 22. Februar 1998, wird wie folgt ergänzt: « 8. sich an den Kosten für die im Königlichen Erlass vom 21.
+
+September 2004 über den Schutz der Praktikanten erwähnte Gesundheitsüberwachung der Praktikanten zu beteiligen. Der König bestimmt, welche Kosten in Betracht kommen können, und legt die Bedingungen und Modalitäten der Beteiligung fest. » Art. 126 - In dieselben Gesetze wird ein Artikel 41ter mit folgendem Wortlaut eingefügt: « Art. 41ter - Das Opfer hat Anrecht auf Erstattung der Fahrtkosten, die durch die Behandlung seiner Berufskrankheit bedingt sind, gemäss den vom König festgelegten Bedingungen und Modalitäten. » Art. 127 - Artikel 125 wird wirksam mit 1. September 2005.
+
+Artikel 126 tritt am 1. Januar 2006 in Kraft. (...) Wir fertigen das vorliegende Gesetz aus und ordnen an, dass es mit dem Staatssiegel versehen und durch das Belgische Staatsblatt veröffentlicht wird.
+
+Gegeben zu Châteauneuf-de-Grasse, den 27. Dezember 2005 ALBERT Von Königs wegen: Für den Premierminister, abwesend: Die Vizepremierministerin und Ministerin der Justiz Frau L. ONKELINX Die Ministerin der Justiz Frau L. ONKELINX Der Minister der Finanzen D. REYNDERS Die Ministerin des Haushalts und des Verbraucherschutzes Frau F. VAN DEN BOSSCHE Für den Minister der Wirtschaft und der Energie, abwesend: Die Ministerin des Mittelstands und der Landwirtschaft Frau S. LARUELLE Der Minister der Sozialen Angelegenheiten und der Volksgesundheit R. DEMOTTE Die Ministerin des Mittelstands und der Landwirtschaft Frau S. LARUELLE Der Minister der Sozialen Eingliederung C. DUPONT Der Minister der Mobilität R. LANDUYT Der Minister der Umwelt und Minister der Pensionen B. TOBBACK Der Minister der Beschäftigung P. VANVELTHOVEN Der Staatssekretär für die Modernisierung der Finanzen und die Bekämpfung der Steuerhinterziehung H. JAMAR Für den Staatssekretär für Administrative Vereinfachung, abwesend: Die Vizepremierministerin und Ministerin der Justiz Frau L. ONKELINX Die Staatssekretärin für die Nachhaltige Entwicklung Frau E. VAN WEERT Der Staatssekretär für Öffentliche Unternehmen B. TUYBENS Mit dem Staatssiegel versehen: Die Ministerin der Justiz Frau L. ONKELINX Vu pour être annexé à Notre arrêté du 22 juin 2006.
+
+ALBERT Par le Roi : Le Ministre de l'Intérieur, P. DEWAEL
