@@ -1,0 +1,27 @@
+# 15 septembre 2006. - Arrêté royal modifiant l'article 37bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994.
+
+15 SEPTEMBRE 2006. - Arrêté royal modifiant l'article 37bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, notamment l'article 37bis, § 1er, inséré par la loi du 21 décembre 1994Documents pertinents retrouvés type loi prom. 21/12/1994 pub. 07/03/2012 numac 2012000130 source service public federal interieur Loi portant des dispositions sociales et diverses . - Traduction allemande d'extraits fermer et modifié par les arrêtés royaux des 7 août 1995, 16 avril 1997, 30 juin 1999, 8 juin 2000, 11 décembre 2001, 16 juillet 2002, 3 décembre 2002, 28 septembre 2003, 22 décembre 2003, 18 février 2004 et 25 avril 2004 et l'article 37ter, inséré par la loi du 21 décembre 1994Documents pertinents retrouvés type loi prom. 21/12/1994 pub. 07/03/2012 numac 2012000130 source service public federal interieur Loi portant des dispositions sociales et diverses . - Traduction allemande d'extraits fermer;
+
+Vu l'avis du Comité de l'assurance soins de santé, donné le 23 janvier 2006;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 1er mars 2006;
+
+Vu l'accord de Notre Ministre du Budget, donné le 26 avril 2006;
+
+Vu l'avis n° 40.563/1 du Conseil d'Etat, donné le 13 juin 2006, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de Notre Ministre des Affaires sociales et de la Santé publique, et de l'avis de Nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.A l'article 37bis, § 1er, C, de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, inséré par la loi du 21 décembre 1994Documents pertinents retrouvés type loi prom. 21/12/1994 pub. 07/03/2012 numac 2012000130 source service public federal interieur Loi portant des dispositions sociales et diverses . - Traduction allemande d'extraits fermer, les prestations 102815 et 102830 sont insérées entre les prestations 102756 et 103014.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre des Affaires sociales et de la Santé publique est chargé de l'exécution du présent arrêté.
+
+Donné à Châteauneuf-de-Grasse, le 15 septembre 2006.
+
+ALBERT Par le Roi : Le Ministre des Affaires sociales et de la Santé publique, R. DEMOTTE
