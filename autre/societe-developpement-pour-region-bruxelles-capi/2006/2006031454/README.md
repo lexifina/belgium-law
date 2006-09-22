@@ -1,0 +1,11 @@
+# 14 juillet 2006. - Décision du conseil d'administration de la Société de Développement pour la Région de Bruxelles-Capitale créant un cadre d'extinction et adaptant le cadre organique de la SDRB tel qu'approuvé par le conseil d'administration du 30 avril 2004
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2006031454.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2006-09-22. Justel notes no dated amendment.
+
+Made: 2006-07-14. Published: 2006-09-22.
+
+In-force basis: date de publication au Moniteur belge (22 septembre 2006); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
