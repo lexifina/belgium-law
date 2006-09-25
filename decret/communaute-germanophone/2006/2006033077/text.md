@@ -1,0 +1,23 @@
+# 26 JUIN 2006. - Décret portant assentiment à l'Accord de coopération entre l'Etat, la Communauté flamande, la Région flamande, la Communauté française, la Région wallonne, la Communauté germanophone, la Région de Bruxelles-Capitale, la Commission communautaire commune et la Commission communautaire française portant création d'une Commission nationale pour les droits de l'enfant, signé le 16 septembre 2005 à Bruxelles (TRADUCTION)
+
+Article 1. Article1. Article unique. L'accord de coopération entre l'Etat, la Communauté flamande, la Région flamande, la Communauté française, la Région wallonne, la Communauté germanophone, la Région de Bruxelles-Capitale, la Commission communautaire commune et la Commission communautaire française portant création d'une Commission nationale pour les droits de l'enfant, signé le 16 septembre 2005 à Bruxelles, sortira son plein et entier effet.
+
+Promulguons le présent décret et ordonnons qu'il soit publié au Moniteur belge.
+
+Eupen, le 26 juin 2006.
+
+K.-H. LAMBERTZ,
+
+Ministre-Président du Gouvernement de la Communauté germanophone, Ministre des Pouvoirs locaux
+
+B. GENTGES,
+
+Vice-Ministre-Président du Gouvernement de la Communauté germanophone, Ministre de la Formation et de l'Emploi, des Affaires Sociales et du Tourisme
+
+O. PAASCH,
+
+Ministre de l'Enseignement et de la Recherche scientifique
+
+I. WEYKMANS,
+
+Ministre de la Culture et des Médias, de la Protection des Monuments, de la Jeunesse et des Sports.
