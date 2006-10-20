@@ -1,0 +1,31 @@
+# 27 septembre 2006. - Arrêté royal modifiant l'arrêté royal du 30 mars 2000 d'exécution des articles 26, 27, alinéa 1er, 2°, 30, 39, § 1er, et § 4, alinéa 2, 40, alinéa 2, 40bis, alinéa 2, 41, 43, alinéa 2, et 47, § 1er, alinéa 5, de la loi du 24 décembre 1999 en vue de la promotion de l'emploi.
+
+27 SEPTEMBRE 2006. - Arrêté royal modifiant l'arrêté royal du 30 mars 2000 d'exécution des articles 26, 27, alinéa 1er, 2°, 30, 39, § 1er, et § 4, alinéa 2, 40, alinéa 2, 40bis, alinéa 2, 41, 43, alinéa 2, et 47, § 1er, alinéa 5, de la loi du 24 décembre 1999Documents pertinents retrouvés type loi prom. 24/12/1999 pub. 27/01/2000 numac 2000012029 source ministere de l'emploi et du travail Loi en vue de la promotion de l'emploi type loi prom. 24/12/1999 pub. 29/12/1999 numac 1999003644 source ministere des finances Loi contenant le budget des Voies et Moyens de l'année budgétaire 2000 fermer en vue de la promotion de l'emploi (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 24 décembre 1999Documents pertinents retrouvés type loi prom. 24/12/1999 pub. 27/01/2000 numac 2000012029 source ministere de l'emploi et du travail Loi en vue de la promotion de l'emploi type loi prom. 24/12/1999 pub. 29/12/1999 numac 1999003644 source ministere des finances Loi contenant le budget des Voies et Moyens de l'année budgétaire 2000 fermer en vue de la promotion de l'emploi, notamment l'article 26, modifié par la loi du 22 décembre 2003, et l'article 39, remplacé par la loi du 2 janvier 2001 et modifié par les lois des 8 avril 2003, 9 juillet 2004 et 23 décembre 2005;
+
+Vu l'arrêté royal du 30 mars 2000 d'exécution des articles 26, 27, alinéa 1er, 2°, 30, 39, § 1er, et § 4, alinéa 2, 40, alinéa 2, 40bis, alinéa 2, 41, 43, alinéa 2, et 47, § 1er, alinéa 5, de la loi du 24 décembre 1999Documents pertinents retrouvés type loi prom. 24/12/1999 pub. 27/01/2000 numac 2000012029 source ministere de l'emploi et du travail Loi en vue de la promotion de l'emploi type loi prom. 24/12/1999 pub. 29/12/1999 numac 1999003644 source ministere des finances Loi contenant le budget des Voies et Moyens de l'année budgétaire 2000 fermer en vue de la promotion de l'emploi, notamment l'article 2, remplacé par l'arrêté royal du 21 janvier 2004, et l'article 4, § 1er, modifié par l'arrêté royal du 23 mars 2001;
+
+Vu l'avis n° 1538 du Conseil national du Travail du 13 décembre 2005;
+
+Vu l'avis de l'Inspection des Finances, donné le 20 décembre 2005;
+
+Vu l'accord de Notre Ministre du Budget, donné le 23 décembre 2005;
+
+Vu l'avis 39.824/1 du Conseil d'Etat, donné le 23 février 2006 en application de l'article 84, § 1er, alinéa 1er, 1°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de Notre Ministre des Affaires sociales, de Notre Ministre de la Fonction publique et de Notre Ministre de l'Emploi et de l'avis de Nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.A l'article 2 de l'arrêté royal du 30 mars 2000 d'exécution des articles 26, 27, alinéa 1er, 2°, 30, 39, § 1er, et § 4, alinéa 2, 40, alinéa 2, 40bis, alinéa 2, 41, 43, alinéa 2, et 47, § 1er, alinéa 5, de la loi du 24 décembre 1999Documents pertinents retrouvés type loi prom. 24/12/1999 pub. 27/01/2000 numac 2000012029 source ministere de l'emploi et du travail Loi en vue de la promotion de l'emploi type loi prom. 24/12/1999 pub. 29/12/1999 numac 1999003644 source ministere des finances Loi contenant le budget des Voies et Moyens de l'année budgétaire 2000 fermer en vue de la promotion de l'emploi, remplacé par l'arrêté royal du 21 janvier 2004, les mots « de droit privé » sont supprimés au 4°.
+
+Art. 2. Dans l'article 4, § 1er, du même arrêté du 30 mars 2000, remplacé par l'arrêté royal du 23 mars 2001, les mots « 2000 nouveaux travailleurs » sont modifiés par les mots « un nombre de nouveaux travailleurs à concurrence de 3 % de l'effectif du personnel, calculé en équivalents temps plein, du deuxième trimestre de l'année précédente et ce dans chaque service public. Pour y parvenir, les services publics de l'Etat fédéral et les établissements publics qui en dépendent, prévoiront, dès 2006, l'engagement de nouveaux travailleurs à concurrence de 10 % des recrutements prévus chaque année ».
+
+Art. 3. Le présent arrêté produit ses effets le 1er janvier 2006.
+
+Art. 4. Notre Ministre des Affaires sociales, Notre Ministre de la Fonction publique et Notre Ministre de l'Emploi sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 27 septembre 2006.
+
+ALBERT Par le Roi : Le Ministre des Affaires sociales, R. DEMOTTE Le Ministre de la Fonction publique, C. DUPONT Le Ministre de l'Emploi, P. VANVELTHOVEN _______ Note (1) Références au Moniteur belge : - loi du 24 décembre 1999Documents pertinents retrouvés type loi prom. 24/12/1999 pub. 27/01/2000 numac 2000012029 source ministere de l'emploi et du travail Loi en vue de la promotion de l'emploi type loi prom. 24/12/1999 pub. 29/12/1999 numac 1999003644 source ministere des finances Loi contenant le budget des Voies et Moyens de l'année budgétaire 2000 fermer : Moniteur belge du 27 janvier 2000; - loi-programme du 22 décembre 2003Documents pertinents retrouvés type loi-programme prom. 22/12/2003 pub. 31/12/2003 numac 2003021248 source service public federal chancellerie du premier ministre Loi-programme fermer : Moniteur belge du 31 décembre 2003; - loi-programme du 9 juillet 2004Documents pertinents retrouvés type loi-programme prom. 09/07/2004 pub. 15/07/2004 numac 2004021091 source service public federal chancellerie du premier ministre Loi-programme fermer : Moniteur belge du 15 juillet 2004; - loi du 23 décembre 2005Documents pertinents retrouvés type loi prom. 23/12/2005 pub. 30/12/2005 numac 2005021175 source service public federal chancellerie du premier ministre Loi relative au pacte de solidarité entre les générations type loi prom. 23/12/2005 pub. 30/12/2005 numac 2005021170 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses fermer : Moniteur belge du 30 décembre 2005; - arrêté royal du 30 mars 2000 : Moniteur belge du 31 mars 2000; errata 4 mai 2000; - arrêté royal du 23 mars 2001 : Moniteur belge du 15 mai 2001; - arrêté royal du 21 janvier 2004 : Moniteur belge du 3 février 2004.
