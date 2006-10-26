@@ -1,61 +1,93 @@
-# 23 décembre 2005. - Décret contenant le budget des Voies et Moyens de la Communauté flamande pour l'année budgétaire 2006 (TRADUCTION).
+# 23 DECEMBRE 2005. - Décret contenant le budget des Voies et Moyens de la Communauté flamande pour l'année budgétaire 2006 (TRADUCTION).
 
-23 DECEMBRE 2005. - Décret contenant le budget des Voies et Moyens de la Communauté flamande pour l'année budgétaire 2006 (1)
+Article 1. Pour l'année budgétaire 2006, les recettes non affectées des organes et des services de la Communauté flamande sont estimées à :
 
-Le Parlement flamand a adopté et Nous, Gouvernement, sanctionnons ce qui suit : décret contenant le budget des Voies et Moyens de la Communauté flamande pour l'année budgétaire 2006.
+54.829 (en mille euros).
 
-Article 1er.Pour l'année budgétaire 2006, les recettes non affectées des organes et des services de la Communauté flamande sont estimées à : Pour la consultation du tableau, voir image Ces recettes sont énumérées à la colonne « Recettes générales » du tableau ci-après et sont indiquées par le code 01.
+Ces recettes sont énumérées à la colonne " Recettes générales " du tableau ci-après et sont indiquées par le code 01.
 
-Art. 2. Pour l'année budgétaire 2006, les recettes non affectées de la Communauté flamande relatives aux matières visées aux articles 127 à 129 de la Constitution sont estimées à : Pour la consultation du tableau, voir image Ces recettes sont énumérées à la colonne « Recettes générales » du tableau ci-après et sont indiquées par le code 02.
+Article 2. Pour l'année budgétaire 2006, les recettes non affectées de la Communauté flamande relatives aux matières visées aux articles 127 à 129 de la Constitution sont estimées à :
 
-Art. 3. Pour l'année budgétaire 2006, les recettes non affectées de la Communauté flamande relatives aux matières visées à l'article 39 de la Constitution sont estimées à : Pour la consultation du tableau, voir image Ces recettes sont énumérées à la colonne « Recettes générales » du tableau ci-après et sont indiquées par le code 03.
+10.729.210 (en mille euros).
 
-Art. 4. Pour l'année budgétaire 2006, les recettes affectées des organes et des services de la Communauté flamande sont estimées à : Pour la consultation du tableau, voir image Ces recettes sont énumérées à la colonne « Recettes affectées » du tableau ci-après et sont indiquées par le code 01.
+Ces recettes sont énumérées à la colonne " Recettes générales " du tableau ci-après et sont indiquées par le code 02.
 
-Art. 5. Pour l'année budgétaire 2006, les recettes affectées de la Communauté flamande relatives aux matières visées aux articles 127 à 129 de la Constitution sont estimées à : Pour la consultation du tableau, voir image Ces recettes sont énumérées à la colonne « Recettes affectées » du tableau ci-après et sont indiquées par le code 02.
+Article 3. Pour l'année budgétaire 2006, les recettes non affectées de la Communauté flamande relatives aux matières visées à l'article 39 de la Constitution sont estimées à :
 
-Art. 6. Pour l'année budgétaire 2006, les recettes affectées de la Communauté flamande relatives aux matières visées à l'article 39 de la Constitution sont estimées à : Pour la consultation du tableau, voir image Ces recettes sont énumérées à la colonne « Recettes affectées » du tableau ci-après et sont indiquées par le code 03.
+9.017.467 (en mille euros).
 
-Art. 7. Pour l'année budgétaire 2006, les prêts dont question au Titre III du présent décret sont estimés à : Pour la consultation du tableau, voir image
+Ces recettes sont énumérées à la colonne " Recettes générales " du tableau ci-après et sont indiquées par le code 03.
 
-Art. 8. Le Gouvernement flamand est autorisé à couvrir par des emprunts l'excédent des dépenses sur les recettes du budget de la Communauté flamande pour les années budgétaires 1980 à 2006 incluse.
+Article 4. Pour l'année budgétaire 2006, les recettes affectées des organes et des services de la Communauté flamande sont estimées à :
 
-Le Ministre flamand qui a les finances et le budget dans ses attributions est autorisé : 1° à créer des moyens de financement productifs d'intérêts, y compris les billets de trésorerie tels que visés à la loi du 22 juillet 1991 relative aux billets de trésorerie et aux certificats de dépôt, à concurrence du montant de l'autorisation visée à l'alinéa 1er;2° à fixer ou adapter les conditions et les délais de remboursement des emprunts à contracter éventuellement dans le même cadre, aussi bien en Belgique qu'à l'étranger et en euros ou devises étrangères, ou, en général, à conclure des conventions de gestion en la matière avec les bailleurs de fonds;3° à effectuer, dans l'intérêt général de la Trésorerie, toute opération de gestion financière, y compris l'octroi de la garantie de la Communauté flamande ou de la Région flamande, selon le cas, à de telles opérations effectuées par des tiers, et y compris le placement des recettes et des excédents de la Communauté flamande et de la Région flamande et l'ouverture à cet effet de comptes de placement à terme.
+4.269 (en mille euros).
 
-Art. 9. Conformément à l'article 1er, § 3, de la loi spéciale du 16 janvier 1989 relative au financement des Communautés et des Régions, le Gouvernement flamand est autorisé à utiliser les moyens relatifs aux matières visées tant à l'article 39 qu'aux articles 127 à 129 de la Constitution pour le financement du budget des dépenses de la Communauté flamande.
+Ces recettes sont énumérées à la colonne " Recettes affectées " du tableau ci-après et sont indiquées par le code 01.
 
-Art. 10. Les impôts directs et indirects établis le 31 décembre 2005, en principal et en décimes additionnels, sont perçus pendant l'année 2006, conformément aux lois, décrets, arrêtés et tarifs applicables, y compris ceux qui n'ont qu'un caractère temporaire ou provisoire.
+Article 5. Pour l'année budgétaire 2006, les recettes affectées de la Communauté flamande relatives aux matières visées aux articles 127 à 129 de la Constitution sont estimées à :
 
-Art. 11. Le Ministre flamand compétent est autorisé à percevoir le produit des taxes des plaques d'immatriculation des barques, des bateaux de plaisance et de pêche ainsi que le produit du péage pour la commande des ouvrages d'art sur les voies navigables à l'usage de la navigation de plaisance les dimanches et jours fériés (vignette de navigation).
+69.365 (en mille euros).
 
-Art. 12. Le Ministre flamand qui a les finances et le budget dans ses attributions est autorisé à couvrir par des emprunts, l'amortissement des obligations non remboursées et venant à échéance d'emprunts de la dette directe (division organique 24, programme 40).
+Ces recettes sont énumérées à la colonne " Recettes affectées " du tableau ci-après et sont indiquées par le code 02.
 
-Art. 13. L'Administration des Voies hydrauliques et de la Marine est autorisée à percevoir les recettes relatives à l'exploitation des voies navigables et de leurs dépendances par la voie de paiements effectués au moyen de cartes bancaires. Les frais y relatifs seront imputés aux recettes.
+Article 6. Pour l'année budgétaire 2006, les recettes affectées de la Communauté flamande relatives aux matières visées à l'article 39 de la Constitution sont estimées à :
 
-Art. 14. Par dérogation à l'article 28 de l'arrêté royal du 17 juillet 1991 portant coordination des lois sur la comptabilité de l'Etat, un montant de 29.000,00 euros est déduit pour l'année 2005 du montant à recouvrer du prêt sans intérêts consenti par la Communauté flamande à l'a.s.b.l. « De Warande » en application de la convention du 22 décembre 1986, modifiée par les conventions des 17 juin 1988 et 21 janvier 1997. Ce montant équivaut aux cotisations dues pour l'année 2005 pour les membres désignés par la Communauté flamande. Par conséquent, le solde du prêt sans intérêts restant à recouvrer au 31 décembre 2005 s'élève à 395.199,63 euros.
+13.978 (en mille euros).
 
-Art. 15. Par dérogation à toute disposition contraire, le produit résultant d'opérations de rachat concernant les revenus de concessions accordées par la Communauté flamande, la Région flamande ou les organisme flamands d'intérêt public relatives à leurs immeubles domaniaux, est attribué aux ressources générales.
+Ces recettes sont énumérées à la colonne " Recettes affectées " du tableau ci-après et sont indiquées par le code 03.
 
-Art. 16. Par dérogation à l'article 93 du décret du 22 décembre 1993 contenant diverses mesures d'accompagnement du budget 1994, modifié par le décret du 22 novembre 1995, le produit de l'aliénation et de la gestion des biens immeubles mentionnés ci-après est attribué intégralement aux ressources générales de la Communauté flamande : Wingene (Ruiselede) : 1re division, section D, nos 115H/2, 116M, 117L, 120B/2, 126R et 121D (biens de la « Gemeenschapsinstelling Bijzondere Jeugdzorg » (Institution communautaire d'Assistance spéciale à la Jeunesse)).
+Article 7. Pour l'année budgétaire 2006, les prêts dont question au Titre III du présent décret sont estimés à :
 
-Art. 17. Par dérogation à l'article 93 du décret du 22 décembre 1993 contenant diverses mesures d'accompagnement du budget 1994, modifié par le décret du 22 novembre 1995, le produit de l'aliénation et la gestion des biens immeubles appartenant au centre Bloso « De Wolfputten » à Dilbeek est entièrement attribué au « Vlaams Commissariaat-generaal voor de Bevordering van de Lichamelijke Ontwikkeling, de Sport en de Openluchtrecreatie » (Commissariat général flamand de Promotion de la Culture physique, du Sport et de la Récréation en plein air). Le « Vlaams Commissariaat-generaal voor de Bevordering van de Lichamelijke Ontwikkeling, de Sport en de Openluchtrecreatie » est censé utiliser ces produits pour la modernisation de l'infrastructure sportive qu'il gère.
+141.023 (en mille euros).
 
-Art. 18. Par dérogation à l'article 31 du décret du 19 décembre 1998 contenant diverses mesures d'accompagnement du budget 1999, le produit de l'aliénation et la gestion des biens immeubles situés Blancefloerlaan à Anvers (cadastrés Anvers, 13e division, section N, nos 302/A, 174/L, 204/B, 205/C, 314/D, 315/D, 311/D, 316/H) est attribué intégralement aux ressources générales de la Communauté flamande.
+Article 8. Le Gouvernement flamand est autorisé à couvrir par des emprunts l'excédent des dépenses sur les recettes du budget de la Communauté flamande pour les années budgétaires 1980 à 2006 incluse.
 
-Art. 19. Le Gouvernement flamand est autorisé à effectuer par arrêté au cours de l'année 2006, des réévaluations entre des articles de recette, aussi bien des articles actuels que des articles à inscrire, et tant des articles généraux que des articles affectés, au travers des programmes dans le cadre de l'entrée en vigueur des départements et agences, conformément au décret politique administrative du 18 juillet 2003 et ceci dans les limites des estimations des recettes pour les différents programmes.
+Le Ministre flamand qui a les finances et le budget dans ses attributions est autorisé :
 
-Art. 20. Le présent décret produit ses effets le 1er janvier 2006.
+1° à créer des moyens de financement productifs d'intérêts, y compris les billets de trésorerie tels que visés à la loi du 22 juillet 1991 relative aux billets de trésorerie et aux certificats de dépôt, à concurrence du montant de l'autorisation visée à l'alinéa 1er;
+
+2° à fixer ou adapter les conditions et les délais de remboursement des emprunts à contracter éventuellement dans le même cadre, aussi bien en Belgique qu'à l'étranger et en euros ou devises étrangères, ou, en général, à conclure des conventions de gestion en la matière avec les bailleurs de fonds;
+
+3° à effectuer, dans l'intérêt général de la Trésorerie, toute opération de gestion financière, y compris l'octroi de la garantie de la Communauté flamande ou de la Région flamande, selon le cas, à de telles opérations effectuées par des tiers, et y compris le placement des recettes et des excédents de la Communauté flamande et de la Région flamande et l'ouverture à cet effet de comptes de placement à terme.
+
+Article 9. Conformément à l'article 1er, § 3, de la loi spéciale du 16 janvier 1989 relative au financement des Communautés et des Régions, le Gouvernement flamand est autorisé à utiliser les moyens relatifs aux matières visées tant à l'article 39 qu'aux articles 127 à 129 de la Constitution pour le financement du budget des dépenses de la Communauté flamande.
+
+Article 10. Les impôts directs et indirects établis le 31 décembre 2005, en principal et en décimes additionnels, sont perçus pendant l'année 2006, conformément aux lois, décrets, arrêtés et tarifs applicables, y compris ceux qui n'ont qu'un caractère temporaire ou provisoire.
+
+Article 11. Le Ministre flamand compétent est autorisé à percevoir le produit des taxes des plaques d'immatriculation des barques, des bateaux de plaisance et de pêche ainsi que le produit du péage pour la commande des ouvrages d'art sur les voies navigables à l'usage de la navigation de plaisance les dimanches et jours fériés (vignette de navigation).
+
+Article 12. Le Ministre flamand qui a les finances et le budget dans ses attributions est autorisé à couvrir par des emprunts, l'amortissement des obligations non remboursées et venant à échéance d'emprunts de la dette directe (division organique 24, programme 40).
+
+Article 13. L'Administration des Voies hydrauliques et de la Marine est autorisée à percevoir les recettes relatives à l'exploitation des voies navigables et de leurs dépendances par la voie de paiements effectués au moyen de cartes bancaires. Les frais y relatifs seront imputés aux recettes.
+
+Article 14. Par dérogation à l'article 28 de l'arrêté royal du 17 juillet 1991 portant coordination des lois sur la comptabilité de l'Etat, un montant de 29.000,00 euros est déduit pour l'année 2005 du montant à recouvrer du prêt sans intérêts consenti par la Communauté flamande à l'a.s.b.l. " De Warande " en application de la convention du 22 décembre 1986, modifiée par les conventions des 17 juin 1988 et 21 janvier 1997. Ce montant équivaut aux cotisations dues pour l'année 2005 pour les membres désignés par la Communauté flamande. Par conséquent, le solde du prêt sans intérêts restant à recouvrer au 31 décembre 2005 s'élève à 395.199,63 euros.
+
+Article 15. Par dérogation à toute disposition contraire, le produit résultant d'opérations de rachat concernant les revenus de concessions accordées par la Communauté flamande, la Région flamande ou les organisme flamands d'intérêt public relatives à leurs immeubles domaniaux, est attribué aux ressources générales.
+
+Article 16. Par dérogation à l'article 93 du décret du 22 décembre 1993 contenant diverses mesures d'accompagnement du budget 1994, modifié par le décret du 22 novembre 1995, le produit de l'aliénation et de la gestion des biens immeubles mentionnés ci-après est attribué intégralement aux ressources générales de la Communauté flamande : Wingene (Ruiselede) : 1re division, section D, nos 115H/2, 116M, 117L, 120B/2, 126R et 121D (biens de la " Gemeenschapsinstelling Bijzondere Jeugdzorg " (Institution communautaire d'Assistance spéciale à la Jeunesse)).
+
+Article 17. Par dérogation à l'article 93 du décret du 22 décembre 1993 contenant diverses mesures d'accompagnement du budget 1994, modifié par le décret du 22 novembre 1995, le produit de l'aliénation et la gestion des biens immeubles appartenant au centre Bloso " De Wolfputten " à Dilbeek est entièrement attribué au " Vlaams Commissariaat-Generaal voor de Bevordering van de Lichamelijke Ontwikkeling, de Sport en de Openluchtrecreatie " (Commissariat général flamand de Promotion de la Culture physique, du Sport et de la Récréation en plein air). Le " Vlaams Commissariaat-generaal voor de Bevordering van de Lichamelijke Ontwikkeling, de Sport en de Openluchtrecreatie " est censé utiliser ces produits pour la modernisation de l'infrastructure sportive qu'il gère.
+
+Article 18. Par dérogation à l'article 31 du décret du 19 décembre 1998 contenant diverses mesures d'accompagnement du budget 1999, le produit de l'aliénation et la gestion des biens immeubles situés Blancefloerlaan à Anvers (cadastrés Anvers, 13e division, section N, nos 302/A, 174/L, 204/B, 205/C, 314/D, 315/D, 311/D, 316/H) est attribué intégralement aux ressources générales de la Communauté flamande.
+
+Article 19. Le Gouvernement flamand est autorisé à effectuer par arrêté au cours de l'année 2006, des réévaluations entre des articles de recette, aussi bien des articles actuels que des articles à inscrire, et tant des articles généraux que des articles affectés, au travers des programmes dans le cadre de l'entrée en vigueur des départements et agences, conformément au décret politique administrative du 18 juillet 2003 (...). <DCFL [2006-06-30/59](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006063059), art. 11, 002; **En vigueur :** 26-10-2006>
+
+Article 20. Le présent décret produit ses effets le 1er janvier 2006.
 
 Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
 
 Bruxelles, le 23 décembre 2005.
 
-Le Ministre-Président du Gouvernement flamand, Y. LETERME Le Ministre flamand des Finances et du Budget et de l'Aménagement du Territoire, D. VAN MECHELEN _______ Notes (1) Session 2004-2005. Documents parlementaires. - Avis du Conseil socio-économique de la Flandre : n° 12-A/1.
+Le Ministre-Président du Gouvernement flamand,
 
-Session 2005-2006.
+Y. LETERME
 
-Documents parlementaires. - Projet de décret, n° 14/1. - Amendements, n° 14/2.- Rapport, n° 14/3. - Texte adopté en séance plénière, n° 14/4. - Commentaire général, n° 13-1/A. - Commentaire par programme + Erratum, n°13-1/B. - Rapport de la Cour des comptes, n° 16/1.
+Le Ministre flamand des Finances et du Budget et de l'Aménagement du Territoire,
 
-Annales parlementaires. - Discussion et adoption : séances des 20 et 21 décembre 2005.
+D. VAN MECHELEN
 
-Pour la consultation du tableau, voir image Légende Code :01 = matières communes 02 = matières communautaires 03 = matières régionales SEC 95: code régime SEC 95 COFOG: classification fonctionelle suivant la « Classification of the Functions of Government 1998 » DO: Division organique PR: Programme ART Article
+### ANNEXE.
+
+Article N. Tableaux budgétaires.
+
+(Tableaux non repris pour motifs techniques. Voir M.B. 30-12-2005, p. 57567-57598).
