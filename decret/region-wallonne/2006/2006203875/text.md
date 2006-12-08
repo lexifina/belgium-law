@@ -1,0 +1,43 @@
+# 10 NOVEMBRE 2006. - Décret portant assentiment au Traité international sur les ressources phytogénétiques pour l'alimentation et l'agriculture, adopté à Rome le 3 novembre 2001 et signé par la Belgique le 6 juin 2002
+
+Article 1. Article1. Article unique. Le Traité international sur les ressources phytogénétiques pour l'alimentation et l'agriculture, adopté à Rome le 3 novembre 2001 et signé par la Belgique le 6 juin 2002, sortira son plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 10 novembre 2006.
+
+Le Ministre-Président,
+
+E. DI RUPO
+
+Le Ministre du Logement, des Transports et du Développement territorial,
+
+A. ANTOINE
+
+Le Ministre du Budget, des Finances, de l'Equipement et du Patrimoine,
+
+M. DAERDEN
+
+La Ministre de la Formation,
+
+Mme M. ARENA
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+Ph. COURARD
+
+La Ministre de la Recherche, des Technologies nouvelles et des Relations extérieures,
+
+Mme M.-D. SIMONET
+
+Le Ministre de l'Economie, de l'Emploi et du Commerce extérieur,
+
+J.-C. MARCOURT
+
+La Ministre de la Santé, de l'Action sociale et de l'Egalité des chances,
+
+Mme Ch. VIENNE
+
+Le Ministre de l'Agriculture, de la Ruralité, de l'Environnement et du Tourisme,
+
+B. LUTGEN.
