@@ -1,0 +1,11 @@
+# 24 septembre 2006. - Arrêté royal établissant la traduction officielle en langue allemande de l'arrêté royal du 19 mai 2006 modifiant l'arrêté royal du 6 juillet 1987 relatif à l'allocation de remplacement de revenus et à l'allocation d'intégration
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2006000657.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2006-12-13. Justel notes no dated amendment.
+
+Made: 2006-09-24. Published: 2006-12-13.
+
+In-force basis: date de publication au Moniteur belge (13 décembre 2006); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
