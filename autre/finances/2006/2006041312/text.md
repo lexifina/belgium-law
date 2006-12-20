@@ -1,0 +1,5 @@
+# 20 décembre 2006. - Fonds des Rentes. - Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis.
+
+SERVICE PUBLIC FEDERAL FINANCES
+
+Fonds des Rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis La liste des indices de référence du mois de décembre 2006 est composée comme suit : Indice A (certificats de trésorerie 12 mois) : 3,708 Indice B (obligations linéaires 2 ans) : 3,663 Indice C (obligations linéaires 3 ans) : 3,640 Indice D (obligations linéaires 4 ans) : 3,643 Indice E (obligations linéaires 5 ans) : 3,659 Indice F (obligations linéaires 6 ans) : 3,675 Indice G (obligations linéaires 7 ans) : 3,692 Indice H (obligations linéaires 8 ans) : 3,710 Indice I (obligations linéaires 9 ans) : 3,726 Indice J (obligations linéaires 10 ans) : 3,742 Les indices périodiques correspondants sont communiqués ci-après : Pour la consultation du tableau, voir image
