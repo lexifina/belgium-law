@@ -1,0 +1,3 @@
+# 11 MARS 1999. - Ordonnance établissant des mesures de prévention des coupures de fourniture de gaz à usage domestique
+
+(Abrogé) <ORD [2006-12-14/45](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006121445), art. 103, 002; **En vigueur :** 01-01-2007 ; toutefois, les dispositions restent applicables aux procédures qu'elle prévoit et qui sont en cours au 1er janvier 2007, à moins que les clients qui en bénéficient obtiennent le statut de client protégé conformément aux dispositions de l'ORD [2006-12-14/45](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006121445)>
