@@ -1,20 +1,24 @@
 {
   "id": "2006029101",
-  "title": "30 juin 2006. - Décret modernisant le fonctionnement et le financement des hautes écoles.",
-  "act": "NUMAC 2006029101",
+  "title": "30 JUIN 2006. - Décret modernisant le fonctionnement et le financement des hautes écoles.",
+  "act": "NUMAC 2006029101, dossier 2006-06-30/38",
   "made": "2006-06-30",
   "published": "2006-08-14",
-  "in_force": "2006-08-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 août 2006; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2007)",
-  "kind": "enactment",
-  "text_as_of": "2006-08-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2006029101.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2007-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2007 (En vigueur :** 01-01-2007); entrée en vigueur du texte : 24 août 2006",
+  "kind": "consolidation",
+  "text_as_of": "2007-02-22",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2006/06/30/2006029101/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2006029101.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2007-01-01"
+    "Source": "Communauté française",
+    "Publication": "2006-08-14",
+    "Numéro": "2006029101",
+    "page": "40729",
+    "Dossier numéro": "2006-06-30/38",
+    "Entrée en vigueur": "24 août 2006",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
