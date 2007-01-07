@@ -1,20 +1,24 @@
 {
   "id": "2005021099",
-  "title": "20 juillet 2005. - Loi portant des dispositions diverses.",
-  "act": "NUMAC 2005021099",
+  "title": "20 JUILLET 2005. - Loi portant des dispositions diverses.",
+  "act": "NUMAC 2005021099, dossier 2005-07-20/31",
   "made": "2005-07-20",
   "published": "2005-07-28",
-  "in_force": "2005-07-28",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 28 juillet 2005; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 janvier 2007)",
-  "kind": "enactment",
-  "text_as_of": "2005-07-28",
-  "source_url": "https://etaamb.openjustice.be/fr/2005021099.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2007-01-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 janvier 2007 (En vigueur :** 07-01-2007); entrée en vigueur du texte : 1 juillet 2005 (ART. 7) 1 août 2005 (ART. 2 - ART. 3) (ART. 9) 7 août 2005 1 octobre 2005 (ART. 5(6))",
+  "kind": "consolidation",
+  "text_as_of": "2007-01-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2005/07/20/2005021099/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2005021099.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2007-01-07"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "2005-07-28",
+    "Numéro": "2005021099",
+    "page": "33409",
+    "Dossier numéro": "2005-07-20/31",
+    "Entrée en vigueur": "1 juillet 2005 (ART. 7) 1 août 2005 (ART. 2 - ART. 3) (ART. 9) 7 août 2005 1 octobre 2005 (ART. 5(6))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
