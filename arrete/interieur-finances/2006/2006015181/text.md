@@ -1,0 +1,27 @@
+# 19 décembre 2006. - Arrêté royal modifiant l'arrêté royal du 14 janvier 1993 déterminant les modalités du remboursement des frais visés à l'article 74/4, alinéa 2, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers.
+
+19 DECEMBRE 2006. - Arrêté royal modifiant l'arrêté royal du 14 janvier 1993 déterminant les modalités du remboursement des frais visés à l'article 74/4, alinéa 2, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers
+
+**** ****, **** des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, notamment l'article 74/4, § 3, alinéa 2, et § 4, alinéa 2, inséré par la loi du 14 juillet 1987 et remplacé par la loi du 22 décembre 2004;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 9 janvier 2006;
+
+Vu l'accord de Notre Ministre du Budget, donné le 30 octobre 2006;
+
+Vu l'avis n° 41.605/4 du Conseil d'Etat, donné le 24 novembre 2006, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de Notre Ministre de l'Intérieur et de Notre Ministre des Finances, Nous avons arrêté et arrêtons :
+
+Article 1er.Dans l'intitulé de l'arrêté royal du 14 janvier 1993 déterminant les modalités du remboursement des frais visés à l'article 74/4, alinéa 2, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, les mots «*****» sont remplacés par les mots « frais d'hébergement, de séjour et de soins de santé visés à l'article 74/4, §§ 3 et 4 ».
+
+Art. 2. Dans l'article 1er du même arrêté, sont apportées les modifications suivantes : 1° les mots «*****» sont remplacés par les mots « Lorsque les frais d'hébergement, de séjour et de soins de santé visés à l'article 74/4, §§ 3 et 4 » et les mots «*****» sont insérés entre les mots «*****» et «*****»;2° l'article est complété par l'alinéas suivant : « Les frais d'hébergement, de séjour et de soins de santé de l'étranger, visé à l'article 74/4, § 4, de la loi du 15 décembre 1980Documents pertinents retrouvés type loi prom. 15/12/1980 pub. 20/12/2007 numac 2007000992 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives type loi prom. 15/12/1980 pub. 12/04/2012 numac 2012000231 source service public federal interieur Loi sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers. - Traduction allemande de dispositions modificatives fermer sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers, pour lesquels le transporteur public ou privé est tenu pour seul responsable sont comptabilisés à partir du quinzième jour calendrier après le jour de l'envoi de la deuxième mise en demeure par lettre recommandée à la poste du Ministre ou de son délégué, visée à l'article 74/4, § 4, de la même loi, afin d'exécuter l'obligation de reconduite, jusqu'au jour où le refoulement est effectivement exécuté par le transporteur public ou privé ou par le Ministre ou son délégué, ou, le cas échéant, le jour où l'étranger est autorisé à entrer dans le Royaume, conformément à l'article 74/5, § 4, de la même loi.».
+
+Art. 3. Dans l'article 3 du même arrêté, les mots «*****» sont remplacés par les mots «*****».
+
+Art. 4. Notre ministre qui a l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers dans ses attributions et Notre ministre qui a les Finances dans ses attributions, sont chargés, chacun pour ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à ****, le 19 décembre 2006.
+
+**** **** le Roi : Le Vice-premier Ministre et Ministre de l'Intérieur, P. **** **** Vice-premier Ministre et Ministre des Finances et des Réformes Institutionnelles D. ****
