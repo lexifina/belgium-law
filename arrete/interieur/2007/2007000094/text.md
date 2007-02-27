@@ -1,0 +1,37 @@
+# 26 janvier 2007. - Arrêté royal établissant la traduction officielle en langue allemande de la loi du 3 décembre 2005 modifiant les articles 64 et 1476 du Code civil et l'article 59/1 du Code des droits de timbre en vue de simplifier les formalités du mariage et de la cohabitation légale
+
+26 JANVIER 2007. - Arrêté royal établissant la traduction officielle en langue allemande de la loi du 3 décembre 2005Documents pertinents retrouvés type loi prom. 03/12/2005 pub. 23/12/2005 numac 2005021172 source service public federal justice Loi modifiant les articles 64 et 1476 du Code civil et l'article 59/1 du Code des droits de timbre en vue de simplifier les formalités du mariage et de la cohabitation légale fermer modifiant les articles 64 et 1476 du Code civil et l'article 59/1 du Code des droits de timbre en vue de simplifier les formalités du mariage et de la cohabitation légale
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 31 décembre 1983Documents pertinents retrouvés type loi prom. 31/12/1983 pub. 11/12/2007 numac 2007000934 source service public federal interieur Loi de réformes institutionnelles pour la Communauté germanophone. - Coordination officieuse en langue allemande fermer de réformes institutionnelles pour la Communauté germanophone, notamment l'article 76, § 1er, 1°, et § 3, remplacé par la loi du 18 juillet 1990;
+
+Vu le projet de traduction officielle en langue allemande de la loi du 3 décembre 2005Documents pertinents retrouvés type loi prom. 03/12/2005 pub. 23/12/2005 numac 2005021172 source service public federal justice Loi modifiant les articles 64 et 1476 du Code civil et l'article 59/1 du Code des droits de timbre en vue de simplifier les formalités du mariage et de la cohabitation légale fermer modifiant les articles 64 et 1476 du Code civil et l'article 59/1 du Code des droits de timbre en vue de simplifier les formalités du mariage et de la cohabitation légale, établi par le Service central de traduction allemande auprès du Commissariat d'arrondissement adjoint à Malmedy;
+
+Sur la proposition de Notre Ministre de l'Intérieur, Nous avons arrêté et arrêtons :
+
+Article 1er.Le texte annexé au présent arrêté constitue la traduction officielle en langue allemande de la loi du 3 décembre 2005Documents pertinents retrouvés type loi prom. 03/12/2005 pub. 23/12/2005 numac 2005021172 source service public federal justice Loi modifiant les articles 64 et 1476 du Code civil et l'article 59/1 du Code des droits de timbre en vue de simplifier les formalités du mariage et de la cohabitation légale fermer modifiant les articles 64 et 1476 du Code civil et l'article 59/1 du Code des droits de timbre en vue de simplifier les formalités du mariage et de la cohabitation légale.
+
+Art. 2. Notre Ministre de l'Intérieur est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 26 janvier 2007.
+
+ALBERT Par le Roi : Le Ministre de l'Intérieur, P. DEWAEL
+
+Annexe FÖDERALER ÖFFENTLICHER DIENST JUSTIZ 3. DEZEMBER 2005 - Gesetz zur Abänderung der Artikel 64 und 1476 des Zivilgesetzbuches und von Artikel 59/1 des Stempelsteuergesetzbuches im Hinblick auf die Vereinfachung der Formalitäten für die Eheschliessung und das gesetzliche Zusammenwohnen ALBERT II., König der Belgier, Allen Gegenwärtigen und Zukünftigen, Unser Gruss! Die Kammern haben das Folgende angenommen und Wir sanktionieren es: Artikel 1 - Vorliegendes Gesetz regelt eine in Artikel 78 der Verfassung erwähnte Angelegenheit.
+
+Art. 2 - Artikel 64 des Zivilgesetzbuches, wieder aufgenommen durch das Gesetz vom 4. Mai 1999, wird wie folgt abgeändert: 1. Paragraph 1 Nr.4 wird durch folgende Bestimmung ersetzt: « 4. ein Nachweis des Ledigenstandes oder ein Nachweis der Auflösung beziehungsweise der Erklärung der Nichtigkeit der letzten vor einem belgischen Standesbeamten geschlossenen Ehe und gegebenenfalls ein Nachweis der Auflösung beziehungsweise der Erklärung der Nichtigkeit der vor einer ausländischen Behörde geschlossenen Ehen, es sei denn, diese sind vor einer vor einem belgischen Standesbeamten geschlossenen Ehe erfolgt, ». 2. Der Artikel wird durch folgende Paragraphen ergänzt: « § 3 - Wenn der zukünftige Ehepartner in Belgien geboren ist und sofern die Ehe in Belgien geschlossen wird, fordert der Standesbeamte die beglaubigte Abschrift der Geburtsurkunde beim Verwahrer des Registers an. Das Gleiche gilt, wenn die Geburtsurkunde in Belgien übertragen worden ist und der Standesbeamte den Ort der Übertragung kennt.
+
+Die gleiche Regel gilt unter denselben Bedingungen für die anderen Personenstandsurkunden, die in Belgien ausgefertigt oder übertragen worden sind und gegebenenfalls vorgelegt werden müssen.
+
+Der zukünftige Ehepartner kann jedoch aus persönlichen Gründen entscheiden, die beglaubigte Abschrift der Geburtsurkunde selbst vorzulegen. § 4 - Ist der zukünftige Ehepartner am Tag des Antrags auf Erstellung der Ankündigungsurkunde im Bevölkerungsregister oder im Fremdenregister eingetragen und wird die Ehe in Belgien geschlossen, ist er ausserdem davon befreit, den Staatsangehörigkeitsnachweis, den Nachweis des Ledigenstandes und den Nachweis der Eintragung im Bevölkerungsregister oder im Fremdenregister vorzulegen. Der Standesbeamte fügt der Akte einen Auszug aus dem Nationalregister bei.
+
+Nichtsdestoweniger kann der Standesbeamte, wenn er der Ansicht ist, nicht ausreichend informiert zu sein, den Betreffenden ersuchen, jeglichen anderen Nachweis zur Untermauerung dieser Daten vorzulegen. » Art. 3 - Artikel 1476 § 1 desselben Gesetzbuches, eingefügt durch das Gesetz vom 23. November 1998, wird durch folgenden Absatz ergänzt: « Artikel 64 § 3 und 4 ist entsprechend anwendbar auf die Personenstandsurkunden und Nachweise, die gegebenenfalls angefordert werden als Nachweis dafür, dass die gesetzlichen Bedingungen erfüllt sind. » Art. 4 - In Artikel 59/1 des Stempelsteuergesetzbuches wird eine Nr. 6ter mit folgendem Wortlaut eingefügt: « 6ter. die Auszüge aus den Personenstandsregistern und aus den Registern, die von Standesbeamten geführt werden, die von Standesbeamten, von Bürgermeistern oder von ihren Beauftragten ausgestellten Bescheinigungen zur Bestätigung von Fakten, die aus besagten Registern hervorgehen, die von Bürgermeistern oder ihren Beauftragten ausgestellten Bescheinigungen, wenn diese Bestandteil der Akte zur Erstellung einer Urkunde über die Ankündigung der Eheschliessung oder zur Abgabe einer Erklärung über das gesetzliche Zusammenwohnen sind. » Art. 5 - Vorliegendes Gesetz ist anwendbar auf Anträge auf Erstellung einer Urkunde über die Ankündigung der Eheschliessung oder auf Anträge auf Abgabe einer Erklärung über das gesetzliche Zusammenwohnen, die nach In-Kraft-Treten des Gesetzes gestellt werden.
+
+Art. 6 - Vorliegendes Gesetz tritt am ersten Tag des zweiten Monats nach dem Monat seiner Veröffentlichung im Belgischen Staatsblatt in Kraft.
+
+Wir fertigen das vorliegende Gesetz aus und ordnen an, dass es mit dem Staatssiegel versehen und durch das Belgische Staatsblatt veröffentlicht wird.
+
+Gegeben zu Nizza, den 3. Dezember 2005 ALBERT Von Königs wegen: Der Premierminister G. VERHOFSTADT Die Ministerin der Justiz Frau L. ONKELINX Der Minister der Finanzen D. REYNDERS Der Staatssekretär für Administrative Vereinfachung V. VAN QUICKENBORNE Mit dem Staatssiegel versehen: Die Ministerin der Justiz Frau L. ONKELINX Vu pour être annexé à Notre arrêté du 26 janvier 2007.
+
+ALBERT Par le Roi : Le Ministre de l'Intérieur, P. DEWAEL
