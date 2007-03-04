@@ -1,0 +1,47 @@
+# 15 FEVRIER 2007. - Décret modifiant le décret du 23 mars 1995 portant création d'un centre régional d'aide aux communes chargé d'assurer le suivi et le contrôle des plans de gestion des communes et des provinces et d'apporter son concours au maintien de l'équilibre financier des communes et des provinces de la Région
+
+Article 1. Le présent décret règle, en vertu de l'article 138 de la Constitution, une matière visée à l'article 127 de la Constitution.
+
+Article 2. Dans l'article 5, § 3, du décret du 23 mars 1995 portant création d'un Centre régional d'aide aux communes chargé d'assurer le suivi et le contrôle des plans de gestion des communes et des provinces et d'apporter son concours au maintien de l'équilibre financier des communes et des provinces de la Région wallonne, les mots ", une régie communale ou provinciale autonome" sont insérés entre les mots "une province" et les mots "ou une association de communes".
+
+Article 3. Conformément à l'article 56 de la loi spéciale du 8 août 1980 de réformes institutionnelles, le présent décret entre en vigueur le dixième jour qui suit sa publication au Moniteur belge.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 15 février 2007.
+
+Le Ministre-Président,
+
+E. DI RUPO
+
+Le Ministre du Logement, des Transports et du Développement territorial,
+
+A. ANTOINE
+
+Le Ministre du Budget, des Finances, de l'Equipement et du Patrimoine,
+
+M. DAERDEN
+
+La Ministre de la Formation,
+
+Mme M. ARENA
+
+Le Ministre des Affaires intérieures et de la Fonction publique,
+
+Ph. COURARD
+
+La Ministre de la Recherche, des Technologies nouvelles et des Relations extérieures,
+
+Mme M.-D. SIMONET
+
+Le Ministre de l'Economie, de l'Emploi et du Commerce extérieur,
+
+J.-C. MARCOURT
+
+La Ministre de la Santé, de l'Action sociale et de l'Egalité des Chances,
+
+Mme Ch. VIENNE
+
+Le Ministre de l'Agriculture, de la Ruralité, de l'Environnement et du Tourisme,
+
+B. LUTGEN.
