@@ -1,0 +1,17 @@
+# 22 DECEMBRE 2006. - Décret portant assentiment à l'accord de dialogue politique et de coopération entre la Communauté européenne et ses Etats membres, d'une part, et les Républiques du Costa Rica, d'El Salvador, du Guatemala, du Honduras, du Nicaragua et du Panama, d'autre part, faits à Rome le 15 décembre 2003 (TRADUCTION)
+
+Article 1. Le présent décret règle des matières communautaires et régionales.
+
+Article 2. L'accord de dialogue politique et de coopération entre la Communauté européenne et ses Etats membres, d'une part, et les Républiques du Costa Rica, d'El Salvador, du Guatemala, du Honduras, du Nicaragua et du Panama, d'autre part, faits à Rome le 15 décembre 2003, sortira son plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 22 décembre 2006.
+
+Le Ministre-Président du Gouvernement flamand,
+
+Y. LETERME
+
+Le Ministre flamand des Affaires administratives, de la Politique extérieure, des Médias et du Tourisme,
+
+G. BOURGEOIS.
