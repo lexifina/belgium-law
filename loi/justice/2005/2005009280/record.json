@@ -1,20 +1,24 @@
 {
   "id": "2005009280",
-  "title": "7 avril 2005. - Loi relative à la protection des sources journalistes",
-  "act": "NUMAC 2005009280",
+  "title": "7 AVRIL 2005. - Loi relative à la protection des sources journalistes",
+  "act": "NUMAC 2005009280, dossier 2005-04-07/47",
   "made": "2005-04-07",
   "published": "2005-04-27",
-  "in_force": "2005-04-27",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 27 avril 2005; première version, avant le texte consolidé Justel déjà publié (en vigueur 17 mars 2007)",
-  "kind": "enactment",
-  "text_as_of": "2005-04-27",
-  "source_url": "https://etaamb.openjustice.be/fr/2005009280.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2007-03-17",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 17 mars 2007 (En vigueur :** 17-03-2007); entrée en vigueur du texte : 7 mai 2005",
+  "kind": "consolidation",
+  "text_as_of": "2007-03-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2005/04/07/2005009280/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2005009280.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2007-03-17"
+    "Source": "Justice",
+    "Publication": "2005-04-27",
+    "Numéro": "2005009280",
+    "page": "19522",
+    "Dossier numéro": "2005-04-07/47",
+    "Entrée en vigueur": "7 mai 2005",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
