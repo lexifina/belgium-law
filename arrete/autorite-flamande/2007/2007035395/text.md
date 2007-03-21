@@ -1,0 +1,37 @@
+# Besluit van de Vlaamse Regering van 9 februari 2007 houdende de vaststelling van de verplichte bijdrage van de reders van Belgische vissersvaartuigen om het Fonds voor Scheepsjongens in 2006 te spijzen
+
+De Vlaamse Regering,
+
+Gelet op de wet van 23 september 1931 op de aanwerving van personeel ter zeevisserij, inzonderheid op artikel 3, vervangen bij de wet van 13 augustus 1990 en gewijzigd bij de wet van 13 februari 1998;
+
+Gelet op het advies van de Raad van het Fonds voor Scheepsjongens, gegeven op 16 juni 2006;
+
+Gelet op het akkoord van de Vlaamse minister, bevoegd voor de begroting, gegeven op 9 november 2006;
+
+Gelet op het advies 41.817/3 van de Raad van State, gegeven op 18 december 2006, met toepassing van artikel 84, § 3, eerste lid, 1°, van de gecoördineerde wetten op de Raad van State;
+
+Op voorstel van de Vlaamse minister van Institutionele Hervormingen, Landbouw, Zeevisserij en Plattelandsbeleid;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+De verplichte bijdrage voor rekening van de reders van Belgische vissersvaartuigen, vermeld in artikel 1 van de wet van 23 september 1931 betreffende de aanwerving van personeel ter zeevisserij, en vastgesteld in artikel 3 van bovengenoemde wet, wordt voor het werkingsjaar 2006 vastgesteld op 0,20 % van de brutobesomming van de vangsten in 2006, verkocht in Belgische en in buitenlandse havens.
+
+### Artikel 2.
+
+Voor de omzetting in euro's van de brutobesommingen van de vangsten die in het Verenigd Koninkrijk en in Denemarken werden verkocht, wordt de officiële middenkoers, die geldt op de respectieve verkoopdata, op de gereglementeerde wisselmarkt als basis genomen.
+
+### Artikel 3.
+
+De bijdragen, vermeld in artikel 1, moeten gestort of overgeschreven worden op postrekening nr. 679-1749118-14 van het Fonds voor Scheepsjongens, Vrijhavenstraat 5, 8400 Oostende.
+
+### Artikel 4.
+
+Dit besluit heeft uitwerking met ingang van 1 januari 2006.
+
+### Artikel 5.
+
+De Vlaamse minister, bevoegd voor het landbouwbeleid en de zeevisserij, is belast met de uitvoering van dit besluit.
