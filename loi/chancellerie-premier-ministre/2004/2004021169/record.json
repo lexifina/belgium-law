@@ -1,20 +1,24 @@
 {
   "id": "2004021169",
-  "title": "27 décembre 2004. - Loi portant des dispositions diverses.",
-  "act": "NUMAC 2004021169",
+  "title": "27 DECEMBRE 2004. - Loi portant des dispositions diverses.",
+  "act": "NUMAC 2004021169, dossier 2004-12-27/31",
   "made": "2004-12-27",
   "published": "2004-12-31",
-  "in_force": "2004-12-31",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 31 décembre 2004; première version, avant le texte consolidé Justel déjà publié (en vigueur 24 mars 2007)",
-  "kind": "enactment",
-  "text_as_of": "2004-12-31",
-  "source_url": "https://etaamb.openjustice.be/fr/2004021169.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2007-03-24",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 24 mars 2007 (En vigueur :** 24-03-2007); entrée en vigueur du texte : 1 janvier 2003 (ART. 10) 2 juin 2003 (ART. 4 - ART. 6) 1 septembre 2004 (ART. 3) 10 janvier 2005 (ART. 1 - ART. 2) (ART. 11 - ART. 14) (ART. 20 - ART. 23) (ART. 7 - ART. 9) indéterminée (ART. 15 - ART. 16)",
+  "kind": "consolidation",
+  "text_as_of": "2007-03-24",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2004/12/27/2004021169/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2004021169.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2007-03-24"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "2004-12-31",
+    "Numéro": "2004021169",
+    "page": "87118",
+    "Dossier numéro": "2004-12-27/31",
+    "Entrée en vigueur": "1 janvier 2003 (ART. 10) 2 juin 2003 (ART. 4 - ART. 6) 1 septembre 2004 (ART. 3) 10 janvier 2005 (ART. 1 - ART. 2) (ART. 11 - ART. 14) (ART. 20 - ART. 23) (ART. 7 - ART. 9) indéterminée (ART. 15 - ART. 16)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
