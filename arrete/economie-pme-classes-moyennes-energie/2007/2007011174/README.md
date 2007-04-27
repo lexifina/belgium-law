@@ -1,0 +1,11 @@
+# 21 avril 2007. - Arrêté royal portant transposition de dispositions de la Directive 2006/43/CE du Parlement européen et du Conseil du 17 mai 2006 concernant les contrôles légaux des comptes annuels et des comptes consolidés, modifiant les Directives 78/660/CEE et 83/349/CEE du Conseil et abrogeant la Directive 84/253/CEE du Conseil.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2007011174.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2007-04-27. Justel notes no dated amendment.
+
+Made: 2007-04-21. Published: 2007-04-27.
+
+In-force basis: date de publication au Moniteur belge (27 avril 2007); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
