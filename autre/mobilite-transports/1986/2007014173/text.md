@@ -1,0 +1,5 @@
+# 25 novembre 1986. - Annexe 1re à l'Accord relatif à la fourniture et à l'exploitation d'installations et des services de la circulation aérienne par Eurocontrol au centre de contrôle régional de Maastricht, signé à Bruxelles le 25 novembre 1986 ( Moniteur belge 14 mars 1990).
+
+SERVICE PUBLIC FEDERAL MOBILITE ET TRANSPORTS
+
+Annexe 1re à l'Accord relatif à la fourniture et à l'exploitation d'installations et des services de la circulation aérienne par Eurocontrol au centre de contrôle régional de Maastricht, signé à Bruxelles le 25 novembre 1986 ( Moniteur belge 14 mars 1990) (1) Configuration de l'espace aérien pour lequel l'Organisation fournit les installations et exploite les services de circulation aérienne de route La configuration de l'espace aérien pour lequel les Parties contractantes nationales chargent l'Organisation de fournir les installations et d'exploiter les services de circulation aérienne de route est déterminée de la manière suivante : Pour la consultation du tableau, voir image
