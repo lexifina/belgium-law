@@ -1,0 +1,27 @@
+# 7 MAI 2007. - Loi modifiant l'article 190 du Code des droits et taxes divers en ce qui concerne le montant de la taxe d'affichage ainsi que le paiement de celle-ci
+
+Article 1. La présente loi règle une matière visée à l'article 78 de la Constitution.
+
+Article 2. L'article 190 du Code des droits et taxes divers, remplacé par la loi du 19 décembre 2006, est complété par un deuxième alinéa, rédigé comme suit :
+
+" Toutefois, le montant de la taxe perçu sur les affiches sur papier ordinaire collées sur panneaux d'affichage sans protection d'aucune nature, n'excédera pas 5 euros. "
+
+Article 3. L'article 2 entre en vigueur le 1er juin 2007.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 7 mai 2007.
+
+ALBERT
+
+Par le Roi :
+
+Le Vice-Premier Ministre et Ministre des Finances,
+
+D. REYNDERS
+
+Scellé du sceau de l'Etat :
+
+La Vice-Première Ministre et Ministre de la Justice,
+
+Mme L. ONKELINX.
