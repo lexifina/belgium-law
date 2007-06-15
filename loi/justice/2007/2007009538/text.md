@@ -1,0 +1,31 @@
+# 26 AVRIL 2007. - Loi portant des dispositions en matière de baux à loyer
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. Dans le Code civil, livre III, titre VIII, chapitre II, section 2, insérée par la loi du 20 février 1991, il est inséré un article 1erbis, rédigé comme suit :
+
+" Art. 1erbis. Tout bail tombant sous la présente section affectant la résidence principale du preneur doit être établi dans un écrit qui devra contenir indépendamment de toutes autres modalités : l'identité de toutes les parties contractantes, la date de prise en cours, la désignation de tous les locaux et parties d'immeuble couvrant l'objet locatif et le montant du loyer.
+
+La partie contractante la plus diligente pourra, faute d'exécution dans les huit jours d'une mise en demeure signifiée par lettre recommandée à la poste ou par exploit d'huissier, contraindre l'autre partie par voie procédurale s'il échet à dresser, compléter ou signer une convention écrite selon l'alinéa 1er et requérir si besoin que le jugement vaudra bail écrit.
+
+La compétence du juge est limitée par l'existence préalable d'un contrat oral entre les parties.
+
+Sans préjudice des alinéas 2 et 3, les baux oraux conclus avant l'entrée en vigueur du présent article restent soumis à la présente section. "
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 26 avril 2007.
+
+ALBERT
+
+Par le Roi :
+
+La Ministre de la Justice,
+
+Mme L. ONKELINX
+
+Scellé du sceau de l'Etat :
+
+La Ministre de la Justice,
+
+Mme L. ONKELINX.
