@@ -1,0 +1,25 @@
+# 21 AVRIL 2007. - Loi modifiant la loi du 8 août 1981 portant création de l'Institut national des invalides de guerre, anciens combattants et victimes de guerre ainsi que du Conseil supérieur des invalides de guerre, anciens combattants et victimes de guerre
+
+Article 1. La présente loi règle une matière visée à l'article 78 de la Constitution.
+
+Article 2. Dans l'article 3 de la loi du 8 août 1981 portant création de l'Institut national des invalides de guerre, anciens combattants et victimes de guerre ainsi que du Conseil supérieur des invalides de guerre, anciens combattants et victimes de guerre, modifié par les lois du 22 février 1998 et du 18 mai 1998, l'alinéa suivant est inséré entre l'alinéa 3 et l'alinéa 4 :
+
+" L'Institut national est chargé de prendre des initiatives en vue de commémorer l'holocauste et combattre l'antisémitisme, le racisme, la xénophobie et l'intolérance. A cet effet, il créera en son sein une cellule distincte visant à promouvoir la tolérance, la citoyenneté, la démocratie et le respect entre toutes les personnes. "
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du Sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 21 avril 2007.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre de la Défense,
+
+A. FLAHAUT
+
+Scellé du sceau de l'Etat :
+
+La Ministre de la Justice,
+
+Mme L. ONKELINX.
