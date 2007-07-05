@@ -1,0 +1,23 @@
+# Ministerieel besluit van 29 maart 2004 betreffende de kenmerken waartoe het onderzoek van bepaalde rassen van landbouw- en groentegewassen zich tenminste moeten uitstrekken, en de minimumeisen voor dat onderzoek
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+### Artikel 3.
+
+...
+
+### Artikel 4.
+
+...
+
+...
+
+...
+
+...
