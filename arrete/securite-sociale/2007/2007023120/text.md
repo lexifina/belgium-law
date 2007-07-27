@@ -1,0 +1,37 @@
+# 13 juillet 2007. - Arrêté royal modifiant l'article 19 de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969 révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs.
+
+13 JUILLET 2007. - Arrêté royal modifiant l'article 19 de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 29 juin 1981Documents pertinents retrouvés type loi prom. 29/06/1981 pub. 31/05/2011 numac 2011000295 source service public federal interieur Loi établissant les principes généraux de la sécurité sociale des travailleurs salariés. - Coordination officieuse en langue allemande type loi prom. 29/06/1981 pub. 02/09/2014 numac 2014000386 source service public federal interieur Loi établissant les principes généraux de la sécurité sociale des travailleurs salariés. - Traduction allemande de dispositions modificatives type loi prom. 29/06/1981 pub. 17/11/2015 numac 2015000647 source service public federal interieur Loi établissant les principes généraux de la sécurité sociale des travailleurs salariés. - Traduction allemande de dispositions modificatives fermer établissant les principes généraux de la sécurité sociale des travailleurs salariés, notamment l'article 23, alinéa 2;
+
+Vu l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs, notamment l'article 19, § 2, 1°, modifié par l'arrêté royal du 27 avril 2007;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 29 mai 2007;
+
+Vu l'accord de Notre Ministre du Budget, donné le 28 juin 2007;
+
+Vu l'avis du Comité de gestion de l'Office national de Sécurité sociale, donné le 25 mai 2007;
+
+Vu les lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, notamment l'article 3, § 1er, remplacé par la loi du 4 juillet 1989 et modifié par la loi du 4 août 1996;
+
+Vu l'urgence, Considérant que l'arrêté royal du 27 avril 2007 modifiant l'article 19 de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs se réfère à la loi du 28 juin 1966 relative à l'indemnisation des travailleurs licenciés en cas de fermeture d'entreprises, qui a été abrogée et remplacée par la loi du 26 juin 2002Documents pertinents retrouvés type loi prom. 26/06/2002 pub. 09/08/2002 numac 2002012847 source ministere de l'emploi et du travail Loi relative aux fermetures d'entreprises fermer relative aux fermetures d'entreprises.
+
+Considérant qu'il convient dès lors pour déterminer le montant de l'indemnité de fermeture d'entreprise qui peut être exclu de la notion de rémunération en matière de sécurité sociale des travailleurs salariés de se référer à l'article 23 de la loi du 26 juin 2002Documents pertinents retrouvés type loi prom. 26/06/2002 pub. 09/08/2002 numac 2002012847 source ministere de l'emploi et du travail Loi relative aux fermetures d'entreprises fermer relative aux fermetures d'entreprise.
+
+Considérant que la sécurité juridique doit être garantie et qu'il y a dès lors lieu de rapporter et de remplacer le plus rapidement possible l'arrêté royal du 27 avril 2007 précité.
+
+Sur la proposition de Notre Ministre des Affaires sociales et de Notre Ministre de l'Emploi et de l'avis de Nos Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.L'article 19, § 2, 1°, de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs, modifié par l'arrêté royal du 27 avril 2007, est remplacé par la disposition suivante : « 1° l'indemnité de fermeture à concurrence du montant par année d'ancienneté du travailleur dans l'entreprise et du montant total visés à l'article 23 de la loi du 26 juin 2002Documents pertinents retrouvés type loi prom. 26/06/2002 pub. 09/08/2002 numac 2002012847 source ministere de l'emploi et du travail Loi relative aux fermetures d'entreprises fermer relative aux fermetures d'entreprises, qui est versée aux travailleurs en cas de fermeture de l'entreprise qui les occupe dans les conditions visées à l'article 3, de la loi du 26 juin 2002Documents pertinents retrouvés type loi prom. 26/06/2002 pub. 09/08/2002 numac 2002012847 source ministere de l'emploi et du travail Loi relative aux fermetures d'entreprises fermer précitée et l'indemnité de fermeture octroyée aux travailleurs en cas de cessation des activités de la personne physique ou de l'association qui les occupe, dans la mesure où la personne physique ou l'association remplit les conditions visées à l'article 3 de la loi du 26 juin 2002Documents pertinents retrouvés type loi prom. 26/06/2002 pub. 09/08/2002 numac 2002012847 source ministere de l'emploi et du travail Loi relative aux fermetures d'entreprises fermer précitée, à concurrence des mêmes montants que ceux visés à l'article 23 de la loi du 26 juin 2002Documents pertinents retrouvés type loi prom. 26/06/2002 pub. 09/08/2002 numac 2002012847 source ministere de l'emploi et du travail Loi relative aux fermetures d'entreprises fermer susvisée; ».
+
+Art. 2. L'arrêté royal du 27 avril 2007 modifiant l'article 19 de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs, est rapporté.
+
+Art. 3. Le présent arrêté produit ses effets le 1er juillet 2007.
+
+Art. 4. Notre Ministre compétent pour les Affaires sociales et Notre Ministre compétent pour l'Emploi, le Travail et la Concertation sociale, sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 13 juillet 2007.
+
+ALBERT Par le Roi : Le Ministre des Affaires sociales, R. DEMOTTE. Le Ministre de l'Emploi P. VANVELTHOVEN
