@@ -1,0 +1,47 @@
+# 26 juillet 2007. - Arrêté royal portant modification de diverses dispositions relatives à la structure organisationnelle interne de l'Agence fédérale de Contrôle nucléaire.
+
+26 JUILLET 2007. - Arrêté royal portant modification de diverses dispositions relatives à la structure organisationnelle interne de l'Agence fédérale de Contrôle nucléaire
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la Constitution, notamment l'article 108;
+
+Vu la loi du 20 juillet 1978 établissant des dispositions propres à permettre à l'Agence internationale de l'Energie atomique d'effectuer des activités d'inspection et de vérification sur le territoire belge, en exécution de l'Accord international du 5 avril 1973 pris en application des §§ 1er et 4 de l'article III du Traité du 1er juillet 1968 sur la non-prolifération des armes nucléaires, notamment l'article 10, deuxième alinéa, introduit par la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande fermer;
+
+Vu la loi du 8 août 1983 organisant un registre national des personnes physiques, notamment l'article 5, premier alinéa, modifié par la loi du 30 mars 1995;
+
+Vu la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande fermer relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire, notamment les articles 3, 8, 9 et 37;
+
+Vu la loi du 11 avril 2003Documents pertinents retrouvés type loi prom. 11/04/2003 pub. 15/07/2003 numac 2003011326 source service public federal economie, p.m.e., classes moyennes et energie Loi sur les provisions constituées pour le démantèlement des centrales nucléaires et pour la gestion des matières fissiles irradiées dans ces centrales fermer sur les provisions constituées pour le démantèlement des centrales nucléaires et pour la gestion des matières fissiles irradiées dans ces centrales, notamment l'article 4;
+
+Vu l'arrêté royal du 20 juillet 2001 portant sur les attributions et la désignation des membres du Département contrôle et surveillance de l'Agence fédérale de Contrôle nucléaire chargés de veiller à l'application de la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande fermer relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire, notamment l'article 2;
+
+Vu l'arrêté royal du 18 décembre 2002 déterminant la composition et les compétences du Conseil scientifique des Rayonnements ionisants établi auprès de l'Agence fédérale de Contrôle nucléaire, notamment l'article 3, § 3;
+
+Vu l'arrêté royal du 29 juin 2003 autorisant l'Agence fédérale de Contrôle nucléaire à accéder aux informations du Registre national des personnes physiques, notamment l'article 1er;
+
+Vu l'arrêté royal du 5 juillet 2006 concernant la désignation ainsi que la qualification professionnelle de conseillers à la sécurité pour le transport par route, par rail ou par voie navigable de marchandises dangereuses, notamment l'article 2, 12°;
+
+Vu l'avis de l'Inspection des Finances, donné le 14 décembre 2006;
+
+Vu l'avis 43.092/3 du Conseil d'Etat, donné le 5 juin 2007, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de Notre Ministre de l'Intérieur, de Notre Ministre de l'Energie et de notre Ministre de la Mobilité et sur avis de Nos Ministres réunis en Conseil;
+
+Nous avons arrêté et arrêtons :
+
+Article 1er.L' intitulé de l'arrêté royal du 20 juillet 2001 portant sur les attributions et la désignation des membres du Département contrôle et surveillance de l'Agence fédérale de Contrôle nucléaire chargés de veiller à l'application de la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande fermer relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire est remplacé comme suit : « arrêté royal portant sur les attributions et la désignation des membres du service de contrôle de l'Agence fédérale de Contrôle nucléaire chargés de veiller à l'application de la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande fermer relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire ».
+
+Art. 2. Dans l'article 2 du même arrêté, les mots « Le Directeur général et les membres du département Surveillance et Contrôle » sont remplacés par les mots : « Les membres du service de contrôle ».
+
+Art. 3. Dans l'article 3, § 3, de l'arrêté royal du 18 décembre 2002 déterminant la composition et les compétences du Conseil scientifique des Rayonnements ionisants établi auprès de l'Agence fédérale de Contrôle nucléaire, les mots « le chef de département de l'Agence chargé des autorisations et le chef de département de l'Agence chargé du contrôle » sont remplacés par les mots « ainsi que les chefs de département des services chargés de la préparation des autorisations visées à l'article 1er, du contrôle ou de la politique à suivre ».
+
+Art. 4. Dans l'article 1er de l'arrêté royal du 29 juin 2003 autorisant l'Agence fédérale de Contrôle nucléaire à accéder aux informations du Registre national des personnes physiques, les mots « l'arrêté royal du 20 juillet 2001 portant sur les attributions et la désignation des membres du Département contrôle et surveillance de l'Agence fédérale de Contrôle nucléaire chargés de veiller à l'application de la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande fermer relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de contrôle nucléaire et ses arrêtés d'exécution » sont remplacés par les mots « l'arrêté royal du 20 juillet 2001 portant sur les attributions et la désignation des membres du service de contrôle de l'Agence fédérale de Contrôle nucléaire chargés de veiller à l'application de la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande fermer relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire ».
+
+Art. 5. Dans l'article 2, 12° de l'arrêté royal du 5 juillet 2006 concernant la désignation ainsi que la qualification professionnelle de conseillers à la sécurité pour le transport par route, par rail ou par voie navigable de marchandises dangereuses, les mots « le chef de département réglementation et autorisations de l'Agence fédérale de Contrôle nucléaire » sont remplacés par les mots « le Directeur général de l'Agence fédérale de Contrôle nucléaire ou son délégué ».
+
+Art. 6. Notre Ministre de l'Intérieur, Notre Ministre de l'Economie et Notre Ministre de la Mobilité sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 26 juillet 2007.
+
+ALBERT Par le Roi : Le Ministre de l'Intérieur, P. DEWAEL Le Ministre de l'Economie, de l'Energie, du Commerce extérieur et de la Politique scientifique, M. VERWILGHEN Le Ministre de la Mobilité, R. LANDUYT
