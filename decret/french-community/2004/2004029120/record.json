@@ -1,20 +1,24 @@
 {
   "id": "2004029120",
-  "title": "3 mars 2004. - Décret portant diverses mesures urgentes en matière d'enseignement non obligatoire.",
-  "act": "NUMAC 2004029120",
+  "title": "3 MARS 2004. - Décret portant diverses mesures urgentes en matière d'enseignement non obligatoire.",
+  "act": "NUMAC 2004029120, dossier 2004-03-03/44",
   "made": "2004-03-03",
   "published": "2004-04-19",
-  "in_force": "2004-04-19",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 19 avril 2004; première version, avant le texte consolidé Justel déjà publié (en vigueur 24 août 2007)",
-  "kind": "enactment",
-  "text_as_of": "2004-04-19",
-  "source_url": "https://etaamb.openjustice.be/fr/2004029120.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2007-08-24",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 24 août 2007 (En vigueur : 24-08-2007); entrée en vigueur du texte : 1 janvier 1999 (ART. 18,3$) A18,3$ 1 septembre 2002 (ART. 20 - ART. 27) (ART. 29) (ART. 41 - ART. 73) A41 A42 A43 A44 A45 A46 A47 A48 A49 A50 A52 A53 A54 A56 A57 A58 A59 A60 A62 A64 A65 A66 A68 A70 A71 A72 A73 1 janvier 2003 (ART. 28) (ART. 76 - ART. 77) 1 septembre 2003 (Art.11) A1 A12 A13 A14 A15 A16 A18 A19 A2 A3 A30 A31 A32 A33 A34 A35 A36 A37 A38 A39 A4 A40 A5",
+  "kind": "consolidation",
+  "text_as_of": "2007-08-24",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2004/03/03/2004029120/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2004029120.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2007-08-24"
+    "Source": "Communauté française",
+    "Publication": "2004-04-19",
+    "Numéro": "2004029120",
+    "page": "22530",
+    "Dossier numéro": "2004-03-03/44",
+    "Entrée en vigueur": "1 janvier 1999 (ART. 18,3$) A18,3$ 1 septembre 2002 (ART. 20 - ART. 27) (ART. 29) (ART. 41 - ART. 73) A41 A42 A43 A44 A45 A46 A47 A48 A49 A50 A52 A53 A54 A56 A57 A58 A59 A60 A62 A64 A65 A66 A68 A70 A71 A72 A73 1 janvier 2003 (ART. 28) (ART. 76 - ART. 77) 1 septembre 2003 (Art.11) A1 A12 A13 A14 A15 A16 A18 A19 A2 A3 A30 A31 A32 A33 A34 A35 A36 A37 A38 A39 A4 A40 A5",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
