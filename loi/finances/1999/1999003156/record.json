@@ -1,20 +1,24 @@
 {
   "id": "1999003156",
-  "title": "9 mars 1999. - Loi tendant à assurer la transposition de la Directive 95/26/CE du Parlement européen et du Conseil du 29 juin 1995 relative aux institutions financières.",
-  "act": "NUMAC 1999003156",
+  "title": "9 MARS 1999. - Loi tendant à assurer la transposition de la Directive 95/26/CE du Parlement européen et du Conseil du 29 juin 1995 relative aux institutions financières.",
+  "act": "NUMAC 1999003156, dossier 1999-03-09/32",
   "made": "1999-03-09",
   "published": "1999-04-02",
-  "in_force": "1999-04-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 avril 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 août 2007)",
-  "kind": "enactment",
-  "text_as_of": "1999-04-02",
-  "source_url": "https://etaamb.openjustice.be/fr/1999003156.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2007-08-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 août 2007 (En vigueur :** 31-08-2007); entrée en vigueur du texte : 2 avril 1999",
+  "kind": "consolidation",
+  "text_as_of": "2007-08-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1999/03/09/1999003156/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999003156.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere des finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2007-08-31"
+    "Source": "Finances",
+    "Publication": "1999-04-02",
+    "Numéro": "1999003156",
+    "page": "11052",
+    "Dossier numéro": "1999-03-09/32",
+    "Entrée en vigueur": "2 avril 1999",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
