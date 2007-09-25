@@ -1,0 +1,13 @@
+# Ministerieel besluit van 12 juni 2006 tot bepaling van de standaard voor de titel van begeleider buitenschoolse kinderopvang
+
+...
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+...
