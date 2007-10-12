@@ -1,0 +1,21 @@
+# 23 février 2005. - Arrêté royal modifiant l'arrêté royal du 16 juillet 1997 en exécution de l'article 115 de la loi sur les hôpitaux, coordonnée le 7 août 1987.
+
+23 FEVRIER 2005. - Arrêté royal modifiant l'arrêté royal du 16 juillet 1997 en exécution de l'article 115 de la loi sur les hôpitaux, coordonnée le 7 août 1987
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi sur les hôpitaux, coordonnée le 7 août 1987, notamment l'article 115, modifié par la loi du 29 avril 1996;
+
+Vu l'arrêté royal du 16 juillet 1997 en exécution de l'article 115 de la loi sur les hôpitaux, coordonnée le 7 août 1987, modifié par l'arrêté royal du 19 novembre 1997, par l'arrêté royal du 23 avril 1998, par l'arrêté royal du 16 mars 1999, par l'arrêté royal du 2 juillet 1999, par l'arrêté royal du 31 août 1999, par l'arrêté royal du 16 mars 2001, par l'arrêté royal du 10 août 2001, par l'arrêté royal du 13 novembre 2001, par l'arrêté royal du 19 juin 2002, par l'arrêté royal du 4 décembre 2002 et par l'arrêté royal du 25 mars 2003;
+
+Sur la proposition de Notre Ministre de la Santé publique, Nous avons arrêté et arrêtons :
+
+Article 1er.A l'article 1er de l'arrêté royal du 16 juillet 1997 en exécution de l'article 115 de la loi sur les hôpitaux, coordonnée le 7 août 1987, modifié par l'arrêté royal du 19 novembre 1997, par l'arrêté royal du 23 avril 1998, par l'arrêté royal du 16 mars 1999, par l'arrêté royal du 2 juillet 1999, par l'arrêté royal du 31 août 1999, par l'arrêté royal du 16 mars 2001, par l'arrêté royal du 10 août 2001, par l'arrêté royal du 13 novembre 2001, par l'arrêté royal du 19 juin 2002, par l'arrêté royal du 4 décembre 2002 et par l'arrêté royal du 25 mars 2003 la modification suivante est apportée : Sous la rubrique d'infirmier, la mention « Edmond Terryn, Malines » est ajoutée.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre de la Santé publique est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 23 février 2005.
+
+ALBERT Par le Roi : Le Ministre de la Santé publique, R. DEMOTTE
