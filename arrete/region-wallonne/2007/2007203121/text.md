@@ -1,0 +1,71 @@
+# 20 juillet 2007. - Arrêté ministériel portant transfert de crédits entre le programme 06 de la division organique 30 et le programme 02 de la division organique 16 du budget général des dépenses de la Région wallonne pour l'année budgétaire 2007.
+
+20 JUILLET 2007. - Arrêté ministériel portant transfert de crédits entre le programme 06 de la division organique 30 et le programme 02 de la division organique 16 du budget général des dépenses de la Région wallonne pour l'année budgétaire 2007
+
+La Ministre de la Recherche, des Technologies nouvelles et des Relations extérieures, Vu les lois sur la comptabilité de l'Etat, coordonnées le 17 juillet 1991, notamment l'article 12 tel que modifié par l'article 4 de la loi du 19 juillet 1996;
+
+Vu le décret du 21 décembre 2006 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2007, notamment l'article 38;
+
+Vu la circulaire du 18 janvier 2001Documents pertinents retrouvés type circulaire prom. 18/01/2001 pub. 20/01/2001 numac 2001014006 source ministere des communications et de l'infrastructure Circulaire portant sur la structure du dossier de candidature en vue de l'obtention d'une autorisation visée à l'arrêté royal du 18 janvier 2001 fixant le cahier des charges et la procédure relative à l'octroi d'autorisations pour les systèmes de télécommunications mobiles de la troisième génération type circulaire prom. 18/01/2001 pub. 16/02/2001 numac 2001027089 source ministere de la region wallonne Circulaire n° 2001/MINFP/001 relative à la rétribution annuelle garantie type circulaire prom. 18/01/2001 pub. 16/02/2001 numac 2001027090 source ministere de la region wallonne Circulaire n° 2001/MINFP/002 relative à la compensation des jours fériés légaux et réglementaires coïncidant avec un jour non ouvrable en 2001 fermer relative à la gestion administrative des programmes cofinancés par les Fonds européens en Région wallonne, particulièrement son point III, 2, 4e alinéa;
+
+Considérant la nécessité de transférer des crédits aux allocations de base 30.03 et 43.04 du programme 02 de la division organique 16 du budget général des dépenses de la Région wallonne pour l'année budgétaire 2007, afin de rencontrer les décisions du Gouvernement wallon des 31 août 2006 et 28 septembre 2006 dans le cadre de l'Interreg III A, à savoir, les dossiers suivants (intitulés et codifications des projets cofinancés) : Interreg III A - Wallonie-Lorraine-Luxembourg;
+
+Axe 4 : Promotion du développement humain, valorisation des ressources humaines, intégration sociale et culturelle;
+
+Mesure 4.3 : Favoriser l'intégration de la Grande Région;
+
+Intitulé : Confluence/Emission télévisée transfrontalière;
+
+Opérateur : TV Lux;
+
+Allocation de base : 30.03.02;
+
+Crédits d'ordonnancement : 30.639,50 EUR;
+
+Codification du projet : E ILL 1 40300 ID07 F;
+
+Intitulé : VEKTOR;
+
+Opérateur : CCILB;
+
+Allocation de base : 30.03.02;
+
+Crédits d'ordonnancement : 23.800,00 EUR;
+
+Codification du projet : E ILL 1 40300 ID02 F;
+
+Intitulé : Xe Sommet des Exécutifs de la Grande Région;
+
+Opérateur : IDELUX;
+
+Allocation de base : 30.03.02;
+
+Crédits d'ordonnancement : 103.250,00 EUR;
+
+Codification du projet : E ILL 1 40300 ID03 F;
+
+Interreg III A - Wallonie-Lorraine-Luxembourg;
+
+Axe 1 : Favoriser un développement spatial durable;
+
+Mesure 1.1 : Soutien aux réseaux de coopération transfrontalière entre les centres urbains supérieurs;
+
+Intitulé : Ville de Marche et Pays Val de Lorraine;
+
+Opérateur : IDELUX;
+
+Allocation de base : 43.04.02;
+
+Crédits d'ordonnancement : 35.794,44 EUR;
+
+Codification du projet : E ILL 1 10100 ID01 F, Arrête :
+
+Article 1er.Des crédits d'ordonnancement à concurrence de 194 milliers d'EUR sont transférés du programme 06 de la division organique 30 au programme 02 de la division organique 16.
+
+Art. 2. La ventilation des allocations de base suivantes du programme 02 de la division organique 16 et du programme 06 de la division organique 30 du budget général des dépenses de la Région wallonne pour l'année budgétaire 2007 est modifiée comme suit : (en milliers d'euros) Pour la consultation du tableau, voir image
+
+Art. 3. Le présent arrêté est transmis au Parlement wallon, à la Cour des comptes, à l'Inspection des Finances, au Secrétariat général du Ministère de la Région wallonne et au Contrôle des engagements.
+
+Namur, le 20 juillet 2007.
+
+Mme M.-D. SIMONET
