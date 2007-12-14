@@ -1,20 +1,24 @@
 {
   "id": "2006027183",
-  "title": "21 décembre 2006. - Décret contenant le budget des recettes de la Région wallonne pour l'année budgétaire 2007.",
-  "act": "NUMAC 2006027183",
+  "title": "21 DECEMBRE 2006. - Décret contenant le budget des recettes de la Région wallonne pour l'année budgétaire 2007.",
+  "act": "NUMAC 2006027183, dossier 2006-12-21/34",
   "made": "2006-12-21",
   "published": "2006-12-28",
-  "in_force": "2006-12-28",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 28 décembre 2006; première version, avant le texte consolidé Justel déjà publié (en vigueur 14 décembre 2007)",
-  "kind": "enactment",
-  "text_as_of": "2006-12-28",
-  "source_url": "https://etaamb.openjustice.be/fr/2006027183.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2007-12-14",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 14 décembre 2007 (En vigueur :** 14-12-2007); entrée en vigueur du texte : 28 décembre 2006",
+  "kind": "consolidation",
+  "text_as_of": "2007-12-14",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2006/12/21/2006027183/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2006027183.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2007-12-14"
+    "Source": "Région Wallonne",
+    "Publication": "2006-12-28",
+    "Numéro": "2006027183",
+    "page": "74910",
+    "Dossier numéro": "2006-12-21/34",
+    "Entrée en vigueur": "28 décembre 2006",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
