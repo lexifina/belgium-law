@@ -1,0 +1,13 @@
+# 12 décembre 2007. - Arrêté ministériel portant agrément du modèle de formulaire de déclaration du droit de suite.
+
+SERVICE PUBLIC FEDERAL ECONOMIE, P.M.E., CLASSES MOYENNES ET ENERGIE
+
+12 DECEMBRE 2007. - Arrêté ministériel portant agrément du modèle de formulaire de déclaration du droit de suite
+
+Le Ministre de l'Economie, Vu la loi du 30 juin 1994Documents pertinents retrouvés type loi prom. 30/06/1994 pub. 14/01/2009 numac 2008001061 source service public federal interieur Loi relative au droit d'auteur et aux droits voisins. - Traduction allemande de dispositions modificatives et d'exécution fermer relative au droit d'auteur et aux droits voisins, notamment l'article 13, § 1, alinéa 2, modifié par la loi du 4 décembre 2006Documents pertinents retrouvés type loi prom. 04/12/2006 pub. 23/01/2007 numac 2007011015 source service public federal economie, p.m.e., classes moyennes et energie Loi transposant en droit belge la directive 2001/84/CE du Parlement européen et du Conseil du 27 septembre 2001 relative au droit de suite au profit de l'auteur d'une oeuvre d'art originale fermer;
+
+Vu l'arrêté royal du 2 août 2007 portant exécution de la loi du 4 décembre 2006Documents pertinents retrouvés type loi prom. 04/12/2006 pub. 23/01/2007 numac 2007011015 source service public federal economie, p.m.e., classes moyennes et energie Loi transposant en droit belge la directive 2001/84/CE du Parlement européen et du Conseil du 27 septembre 2001 relative au droit de suite au profit de l'auteur d'une oeuvre d'art originale fermer transposant en droit belge la directive 2001/84/CE du Parlement européen et du Conseil du 27 septembre 2001 relative au droit de suite au profit de l'auteur d'une oeuvre d'art originale notamment l'article 2, Arrête : Article unique. Le modèle de formulaire de déclaration du droit de suite, visé à l'article 2 de l'arrêté royal du 2 août 2007 portant exécution de la loi du 4 décembre 2006Documents pertinents retrouvés type loi prom. 04/12/2006 pub. 23/01/2007 numac 2007011015 source service public federal economie, p.m.e., classes moyennes et energie Loi transposant en droit belge la directive 2001/84/CE du Parlement européen et du Conseil du 27 septembre 2001 relative au droit de suite au profit de l'auteur d'une oeuvre d'art originale fermer transposant en droit belge la directive 2001/84/CE du Parlement européen et du Conseil du 27 septembre 2001 relative au droit de suite au profit de l'auteur d'une oeuvre d'art originale, annexé au présent arrêté, est approuvé.
+
+Bruxelles, le 12 décembre 2007.
+
+M. VERWILGHEN Pour la consultation du tableau, voir image
