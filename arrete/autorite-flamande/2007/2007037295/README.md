@@ -1,0 +1,11 @@
+# Ministerieel besluit van 3 december 2007 houdende herziening van de refertelijst inzake individuele materiële bijstand
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1016475&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Text as Justel publishes it, dated 2008-01-01. Justel notes no dated amendment.
+
+Made: 2007-12-03. Published: 2008-01-07.
+
+In-force basis: Vlaamse Codex: inwerkingtreding 1 januari 2008 (Belgisch Staatsblad 7 januari 2008)
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
