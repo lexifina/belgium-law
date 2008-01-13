@@ -1,0 +1,17 @@
+# 23 NOVEMBRE 2007. - Décret portant assentiment à l'accord de stabilisation et d'association entre les Communautés européennes et leurs états membres, d'une part, et la République d'Albanie, d'autre part, et l'Acte final, signé à Luxembourg le 12 juin 2006 (TRADUCTION)
+
+Article 1. Le présent décret règle une matière communautaire et régionale.
+
+Article 2. L'accord de stabilisation et d'association entre les Communautés européennes et leurs états membres, d'une part, et la République d'Albanie, d'autre part, et l'Acte final, signé à Luxembourg le 12 juin 2006, sortiront leur plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 23 novembre 2007.
+
+Le Ministre-Président du Gouvernement flamand,
+
+K. PEETERS
+
+Le Ministre flamand des Affaires administratives, de la Politique extérieure, des Médias et du Tourisme,
+
+G. BOURGEOIS.
