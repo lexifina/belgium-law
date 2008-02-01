@@ -1,0 +1,11 @@
+# Besluit van de Vlaamse Regering van 17 februari 2006 houdende de delegatie van bevoegdheden aan de Vlaamse minister, bevoegd voor het Onderwijs, inzake het toestaan van afwijkingen van de programmatie- en rationalisatienormen aan scholen van het basisonderwijs
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1014376&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2008-02-01), dated 2008-02-01, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2006-02-17. Published: 2006-03-17.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 1 februari 2008; inwerkingtreding van het document: 1 februari 2006
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
