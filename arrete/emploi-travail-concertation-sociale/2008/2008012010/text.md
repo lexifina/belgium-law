@@ -1,0 +1,31 @@
+# 27 janvier 2008. - Arrêté royal modifiant l'arrêté royal du 28 mai 2003 relatif à la surveillance de la santé des travailleurs.
+
+27 JANVIER 2008. - Arrêté royal modifiant l'arrêté royal du 28 mai 2003 relatif à la surveillance de la santé des travailleurs (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 4 août 1996Documents pertinents retrouvés type loi prom. 04/08/1996 pub. 21/10/1999 numac 1999015088 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Protocole entre le gouvernement du Royaume de Belgique et le gouvernement de la République française relatif aux allocations de naissance, signé à Bruxelles, le 26 avril 1993 type loi prom. 04/08/1996 pub. 08/06/2005 numac 2005015073 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à la Convention entre le Royaume de Belgique et la République gabonaise tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 14 janvier 1993 fermer relative au bien-être des travailleurs lors de l'exécution de leur travail, notamment l'article 4, §1er, numéroté par la loi du 7 avril 1999Documents pertinents retrouvés type loi prom. 07/04/1999 pub. 30/04/1999 numac 1999012315 source ministere de l'emploi et du travail ministere des affaires sociales, de la sante publique et de l'environnement Loi modifiant l'arrêté royal n° 499 du 31 décembre 1986 portant réglementation de la sécurité social de certains jeunes défavorisées type loi prom. 07/04/1999 pub. 20/04/1999 numac 1999012230 source ministere de l'emploi et du travail Loi relative au contrat de travail ALE fermer et modifié par la loi du 10 janvier 2007Documents pertinents retrouvés type loi prom. 10/01/2007 pub. 06/06/2007 numac 2007200952 source service public federal emploi, travail et concertation sociale Loi modifiant plusieurs dispositions relatives au bien-être des travailleurs lors de l'exécution de leur travail dont celles relatives à la protection contre la violence et le harcèlement moral ou sexuel au travail type loi prom. 10/01/2007 pub. 28/12/2007 numac 2007001003 source service public federal interieur Loi modifiant plusieurs dispositions relatives au bien-être des travailleurs lors de l'exécution de leur travail dont celles relatives à la protection contre la violence et le harcèlement moral ou sexuel au travail. - Traduction allemande fermer;
+
+Vu l'arrêté royal du 28 mai 2003 relatif à la surveillance de la santé des travailleurs, notamment les articles 5, § 3 et 36bis, insérés par l'arrêté royal du 4 juillet 2004;
+
+Vu l'avis du Conseil supérieur pour la prévention et la protection au travail, donné le 20 avril 2007;
+
+Vu l'avis 43.610/1 du Conseil d'Etat, donné le 11 octobre 2007, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Dans l'article 5, § 3, de l'arrêté royal du 28 mai 2003 relatif à la surveillance de la santé des travailleurs, inséré par l'arrêté royal du 4 juillet 2004, les mots « ou non » sont insérés entre les mots « soumis » et « à la surveillance ».
+
+Art. 2. A l'article 36bis, du même arrêté, inséré par l'arrêté royal du 4 juillet 2004, sont apportées les modifications suivantes : 1° au § 1er, les mots « ou non » sont insérés entre les mots « travailleurs soumis » et « à la surveillance de santé »;2° au § 2, les mots « ou non » sont insérés entre les mots « travailleur soumis » et « à la surveillance de santé ».
+
+Art. 3. Notre Ministre de l'Emploi est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 27 janvier 2008.
+
+ALBERT Par le Roi : Le Ministre de l'Emploi, J. PIETTE _______ Note (1) Références au Moniteur belge : Loi du 4 août 1996Documents pertinents retrouvés type loi prom. 04/08/1996 pub. 21/10/1999 numac 1999015088 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Protocole entre le gouvernement du Royaume de Belgique et le gouvernement de la République française relatif aux allocations de naissance, signé à Bruxelles, le 26 avril 1993 type loi prom. 04/08/1996 pub. 08/06/2005 numac 2005015073 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à la Convention entre le Royaume de Belgique et la République gabonaise tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 14 janvier 1993 fermer, Moniteur belge du 18 septembre 1996; Loi du 7 avril 1999Documents pertinents retrouvés type loi prom. 07/04/1999 pub. 30/04/1999 numac 1999012315 source ministere de l'emploi et du travail ministere des affaires sociales, de la sante publique et de l'environnement Loi modifiant l'arrêté royal n° 499 du 31 décembre 1986 portant réglementation de la sécurité social de certains jeunes défavorisées type loi prom. 07/04/1999 pub. 20/04/1999 numac 1999012230 source ministere de l'emploi et du travail Loi relative au contrat de travail ALE fermer; Moniteur belge du 20 avril 1999;
+
+Loi du 10 janvier 2007Documents pertinents retrouvés type loi prom. 10/01/2007 pub. 06/06/2007 numac 2007200952 source service public federal emploi, travail et concertation sociale Loi modifiant plusieurs dispositions relatives au bien-être des travailleurs lors de l'exécution de leur travail dont celles relatives à la protection contre la violence et le harcèlement moral ou sexuel au travail type loi prom. 10/01/2007 pub. 28/12/2007 numac 2007001003 source service public federal interieur Loi modifiant plusieurs dispositions relatives au bien-être des travailleurs lors de l'exécution de leur travail dont celles relatives à la protection contre la violence et le harcèlement moral ou sexuel au travail. - Traduction allemande fermer, Moniteur belge du 6 juin 2007;
+
+Arrêté royal du 28 mai 2003, Moniteur belge du 16 juin 2003;
+
+Arrêté royal du 4 juillet 2004, Moniteur belge du 3 août 2004.
