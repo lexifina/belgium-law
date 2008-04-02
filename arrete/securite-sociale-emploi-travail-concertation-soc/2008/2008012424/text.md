@@ -1,0 +1,23 @@
+# 24 février 2008. - Arrêté royal modifiant l'article 2 de l'arrêté royal du 1er avril 2007 portant exécution de la loi du 30 juin 1971 relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales.
+
+24 FEVRIER 2008. - Arrêté royal modifiant l'article 2 de l'arrêté royal du 1er avril 2007 portant exécution de la loi du 30 juin 1971Documents pertinents retrouvés type loi prom. 30/06/1971 pub. 12/05/2009 numac 2009000304 source service public federal interieur Loi relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales. - Coordination officieuse en langue allemande fermer relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 30 juin 1971Documents pertinents retrouvés type loi prom. 30/06/1971 pub. 12/05/2009 numac 2009000304 source service public federal interieur Loi relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales. - Coordination officieuse en langue allemande fermer relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales, notamment l'article 4, alinéa 2, remplacé par la loi du 27 décembre 2006Documents pertinents retrouvés type loi prom. 27/12/2006 pub. 28/12/2006 numac 2006021363 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) type loi prom. 27/12/2006 pub. 28/12/2006 numac 2006021365 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer;
+
+Vu l'arrêté royal du 1er avril 2007 portant exécution de la loi du 30 juin 1971Documents pertinents retrouvés type loi prom. 30/06/1971 pub. 12/05/2009 numac 2009000304 source service public federal interieur Loi relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales. - Coordination officieuse en langue allemande fermer relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales;
+
+Sur la proposition de Notre Ministre des Affaires sociales et de Notre Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.A l'article 2, alinéa 2, de l'arrêté royal du 1er avril 2007 portant exécution de la loi du 30 juin 1971Documents pertinents retrouvés type loi prom. 30/06/1971 pub. 12/05/2009 numac 2009000304 source service public federal interieur Loi relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales. - Coordination officieuse en langue allemande fermer relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales sont apportées les modifications suivantes : 1° les mots « M.Paul Pirenne, directeur général » sont supprimés; 2° l'alinéa est complété comme suit : « - Mme Karla Waumans, attaché.».
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Notre Ministre des Affaires sociales et Notre Ministre de l'Emploi sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 24 février 2008.
+
+ALBERT Par le Roi : La Ministre des Affaires sociales, L. ONKELINX Le Ministre de l'Emploi, J. PIETTE _______ Notes (1) Références au Moniteur belge : Loi du 30 juin 1971Documents pertinents retrouvés type loi prom. 30/06/1971 pub. 12/05/2009 numac 2009000304 source service public federal interieur Loi relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales. - Coordination officieuse en langue allemande fermer relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales, Moniteur belge du 13 juillet 1971; Loi du 27 décembre 2006Documents pertinents retrouvés type loi prom. 27/12/2006 pub. 28/12/2006 numac 2006021363 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) type loi prom. 27/12/2006 pub. 28/12/2006 numac 2006021365 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer portant des dispositions diverses (I), Moniteur belge du 28 décembre 2006;
+
+Arrêté royal du 1er avril 2007 portant exécution de la loi du 30 juin 1971Documents pertinents retrouvés type loi prom. 30/06/1971 pub. 12/05/2009 numac 2009000304 source service public federal interieur Loi relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales. - Coordination officieuse en langue allemande fermer relative aux amendes administratives applicables en cas d'infraction à certaines lois sociales, Moniteur belge du 12 avril 2007.
