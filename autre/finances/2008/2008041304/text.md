@@ -1,0 +1,5 @@
+# 18 avril 2008. - Fonds des rentes. - Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis.
+
+SERVICE PUBLIC FEDERAL FINANCES
+
+Fonds des rentes Crédits hypothécaires. - Variabilité des taux d'intérêt. - Indices de référence. - Article 9, § 1er, de la loi du 4 août 1992 relative au crédit hypothécaire. - Avis La liste des indices de référence du mois d'avril 2008 est composée comme suit : Indice A (certificats de trésorerie 12 mois) : 3,783 Indice B (obligations linéaires 2 ans) : 3,688 Indice C (obligations linéaires 3 ans) : 3,687 Indice D (obligations linéaires 4 ans) : 3,774 Indice E (obligations linéaires 5 ans) : 3,836 Indice F (obligations linéaires 6 ans) : 3,852 Indice G (obligations linéaires 7 ans) : 3,898 Indice H (obligations linéaires 8 ans) : 4,000 Indice I (obligations linéaires 9 ans) : 4,128 Indice J (obligations linéaires 10 ans) : 4,259 Les indices périodiques correspondants sont communiqués ci-après : Pour la consultation du tableau, voir image
