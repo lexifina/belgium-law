@@ -1,0 +1,33 @@
+# 26 mars 2008. - Arrêté ministériel fixant les conditions auxquelles est soumise la dispense du permis de pêche accordée, à des fins scientifiques, à la Haute Ecole provinciale du Hainaut occidental (HEPHO) et au Centre pour l'agronomie et l'agro-industrie de la province du Hainaut (CARAH).
+
+26 MARS 2008. - Arrêté ministériel fixant les conditions auxquelles est soumise la dispense du permis de pêche accordée, à des fins scientifiques, à la Haute Ecole provinciale du Hainaut occidental (HEPHO) et au Centre pour l'agronomie et l'agro-industrie de la province du Hainaut (CARAH)
+
+Le Ministre de l'Agriculture, de la Ruralité, de l'Environnement et du Tourisme, Vu la loi du 1er juillet 1954 sur la pêche fluviale, notamment son article 14;
+
+Vu la requête du 21 septembre 2007 de D. Huart au nom de la Haute Ecole provinciale du Hainaut occidental et du Centre pour l'agronomie et l'agro-industrie de la province du Hainaut concernant le renouvellement de l'autorisation de pêche électrique;
+
+Considérant l'intérêt que présentent les études de cette nature et la nécessité d'assurer leur continuité, Arrête :
+
+Article 1er.M. D. Huart et ses collaborateurs du HEPHO et du CARAH sont autorisés à capturer, en tout temps et sans permis de pêche, toute espèce de poissons : 1. dans tous les cours d'eau, canaux et étangs de la Région wallonne où le droit de pêche appartient à l'Etat;2. dans tous les autres cours d'eau et canaux de la Région wallonne visés par la loi sur la pêche fluviale et ses arrêtés d'exécution sous réserve de l'accord écrit préalable des titulaires du droit de pêche.
+
+Art. 2. L'usage de tout engin de pêche électrique ainsi que l'emploi de tout engin ne pouvant pas blesser le poisson sont seuls autorisés en vue d'effectuer la capture visée à l'article 1er.
+
+La manoeuvre de ces engins se fait de façon à ne pas déranger les pêcheurs. Tout poisson non susceptible de subir un examen plus approfondi est immédiatement rejeté à l'eau.
+
+Art. 3. Le directeur de la Division de la Nature et des Forêts du ressort et le Service de la Pêche de la Direction de la Chasse et de la Pêche sont préalablement avisés des lieux et dates des opérations.
+
+Art. 4. Les agents de la Division de la Nature et des Forêts sont autorisés à prêter leur concours aux personnes visées à l'article 1er porteuses de la présente autorisation.
+
+Art. 5. Lorsque les captures sont effectuées au moyen d'engins électriques, les personnes visées à l'article 1er s'engagent à respecter les règles de sécurité prévues par le Règlement général des Installations électriques.
+
+Art. 6. La présente autorisation doit être exhibée à toute réquisition des agents de la force publique et des gardes champêtres particuliers chargés de la surveillance de la pêche.
+
+Art. 7. Les résultats de chaque étude piscicole, soumise aux dispositions du présent arrêté, sont rédigés en trois exemplaires sous une forme à convenir avec le Centre de Recherche de la Nature, des Forêts et du Bois.
+
+Un exemplaire est adressé, au moins une fois par an ou à leur demande expresse, à chacun des organismes suivants : - la Division de la Nature et des Forêts, Direction de la Chasse et de la Pêche; - la Direction extérieure de la Division de la Nature et des Forêts du ressort; - le Centre de Recherche de la Nature, des Forêts et du Bois.
+
+Art. 8. La présente autorisation est accordée jusqu'au 31 décembre 2013.
+
+Namur, le 26 mars 2008.
+
+B. LUTGEN
