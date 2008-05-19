@@ -1,20 +1,24 @@
 {
   "id": "2004035261",
-  "title": "16 janvier 2004. - Décret portant des dispositions de restructuration du \" Vlaamse Milieuholding \" (TRADUCTION).",
-  "act": "NUMAC 2004035261",
+  "title": "16 JANVIER 2004. - Décret portant des dispositions de restructuration du \" Vlaamse Milieuholding \" (TRADUCTION).",
+  "act": "NUMAC 2004035261, dossier 2004-01-16/35",
   "made": "2004-01-16",
   "published": "2004-02-20",
-  "in_force": "2004-02-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 février 2004; première version, avant le texte consolidé Justel déjà publié (en vigueur 19 mai 2008)",
-  "kind": "enactment",
-  "text_as_of": "2004-02-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2004035261.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2008-05-19",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 19 mai 2008 (En vigueur :** 19-05-2008); entrée en vigueur du texte : 10 février 2004 (ART. 1 - ART. 2) indéterminée (ART. 3)",
+  "kind": "consolidation",
+  "text_as_of": "2008-05-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2004/01/16/2004035261/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2004035261.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2008-05-19"
+    "Source": "Communauté flamande",
+    "Publication": "2004-02-20",
+    "Numéro": "2004035261",
+    "page": "10203",
+    "Dossier numéro": "2004-01-16/35",
+    "Entrée en vigueur": "10 février 2004 (ART. 1 - ART. 2) indéterminée (ART. 3)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
