@@ -1,20 +1,24 @@
 {
   "id": "2001035833",
-  "title": "6 juillet 2001. - Décret portant des dispositions de restructuration de la S.A. Gimvindus (TRADUCTION).",
-  "act": "NUMAC 2001035833",
+  "title": "6 JUILLET 2001. - Décret portant des dispositions de restructuration de la S.A. Gimvindus (TRADUCTION).",
+  "act": "NUMAC 2001035833, dossier 2001-07-06/32",
   "made": "2001-07-06",
   "published": "2001-07-27",
-  "in_force": "2001-07-27",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 27 juillet 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 19 mai 2008)",
-  "kind": "enactment",
-  "text_as_of": "2001-07-27",
-  "source_url": "https://etaamb.openjustice.be/fr/2001035833.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2008-05-19",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 19 mai 2008 (En vigueur :** 19-05-2008); entrée en vigueur du texte : 6 août 2001",
+  "kind": "consolidation",
+  "text_as_of": "2008-05-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2001/07/06/2001035833/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001035833.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2008-05-19"
+    "Source": "Communauté flamande",
+    "Publication": "2001-07-27",
+    "Numéro": "2001035833",
+    "page": "25460",
+    "Dossier numéro": "2001-07-06/32",
+    "Entrée en vigueur": "6 août 2001",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
