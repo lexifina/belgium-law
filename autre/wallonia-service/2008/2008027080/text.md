@@ -1,0 +1,9 @@
+# 1er juillet 2008. - Cellule administrative transitoire pour la gestion de la fiscalité wallonne. - Redevance radio et télévision. - Montant des redevances radio et télévision à percevoir pour les périodes débutant dans le courant de l'année 2009. - Avis.
+
+SERVICE PUBLIC DE WALLONIE
+
+1er JUILLET 2008. - Cellule administrative transitoire pour la gestion de la fiscalité wallonne. - Redevance radio et télévision. - Montant des redevances radio et télévision à percevoir pour les périodes débutant dans le courant de l'année 2009. - Avis
+
+L'article 6 de la loi du 13 juillet 1987 relative aux redevances radio et télévision, modifié par le décret du Conseil régional wallon du 27 mars 2003, prévoit le principe de l'indexation annuelle des redevances radio et télévision en fonction de l'évolution de l'indice des prix à la consommation entre les mois de juin de l'année précédente et de l'année en cours.
+
+Les nouveaux taux applicables pour les périodes débutant dans le courant de l'année 2009 sont les suivants : - Appareil de radio sur véhicule : euro 29,17; - Appareil de télévision : euro 163,38; - Appareil de télévision installé dans un but de lucre dans une chambre d'hôtel, d'hôpital, de maisons de repos pour personnes âgées ou dans un logement similaire : euro 81,69.
