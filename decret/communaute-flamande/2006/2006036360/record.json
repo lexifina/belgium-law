@@ -1,20 +1,24 @@
 {
   "id": "2006036360",
-  "title": "7 juillet 2006. - Décret spécial relatif aux institutions flamandes. (Traduction)",
-  "act": "NUMAC 2006036360",
+  "title": "7 JUILLET 2006. - Décret spécial relatif aux institutions flamandes. (Traduction)",
+  "act": "NUMAC 2006036360, dossier 2006-07-07/86",
   "made": "2006-07-07",
   "published": "2006-10-17",
-  "in_force": "2006-10-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 octobre 2006; première version, avant le texte consolidé Justel déjà publié (en vigueur 22 août 2008)",
-  "kind": "enactment",
-  "text_as_of": "2006-10-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2006036360.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2008-08-22",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 22 août 2008 (En vigueur : 22-08-2008); entrée en vigueur du texte : 27 octobre 2006",
+  "kind": "consolidation",
+  "text_as_of": "2008-08-22",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2006/07/07/2006036360/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2006036360.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2008-08-22"
+    "Source": "Communauté flamande",
+    "Publication": "2006-10-17",
+    "Numéro": "2006036360",
+    "page": "55096",
+    "Dossier numéro": "2006-07-07/86",
+    "Entrée en vigueur": "27 octobre 2006",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
