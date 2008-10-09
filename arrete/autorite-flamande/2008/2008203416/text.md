@@ -1,0 +1,115 @@
+# Besluit van de Vlaamse Regering van 18 juli 2008 houdende de gedeeltelijke herverdeling van het provisionele krediet voor het economisch relancebeleid, ingeschreven onder de basisallocatie 0117 b van het programma CB van de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2008
+
+De Vlaamse Regering,
+
+Gelet op het decreet van 21 december 2007 houdende de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2008, inzonderheid op artikel 48;
+
+Gelet op het akkoord van de Vlaamse minister, bevoegd voor de Financiën en de Begrotingen, gegeven op 15 juli 2008;
+
+Op voorstel van de Vlaamse minister van Economie, Ondernemen, Wetenschap, Innovatie en Buitenlandse Handel;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+De kredieten, ingeschreven onder de basisallocatie 0117 B van het programma CB van de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2008, worden gedeeltelijk herverdeeld conform de onderstaande tabel :
+
+(in duizend euro)
+
+Verdeling van
+
+|
+
+Verdeling naar
+
+|
+
+PR
+
+|
+
+BA
+
+|
+
+ENT
+
+|
+
+KS
+
+|
+
+Bedrag
+
+|
+
+PR
+
+|
+
+BA
+
+|
+
+ENT
+
+|
+
+KS
+
+|
+
+Bedrag
+
+|
+
+CB
+
+|
+
+0117
+
+|
+
+B
+
+|
+
+NGK
+
+|
+
+273
+
+|
+
+DF
+
+|
+
+4105
+
+|
+
+B
+
+|
+
+NGK
+
+|
+
+273
+
+|
+
+### Artikel 2.
+
+Een afschrift van dit besluit wordt ter kennisgeving toegestuurd aan het Rekenhof, het Vlaams Parlement en het Vlaams ministerie van Financiën en Begroting.
+
+### Artikel 3.
+
+De Vlaamse minister, bevoegd voor het afzet- en uitvoerbeleid en voor het aantrekken van buitenlandse investeringen, is belast met de uitvoering van dit besluit.
