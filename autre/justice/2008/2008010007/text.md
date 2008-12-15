@@ -1,0 +1,9 @@
+# 15 décembre 2008. - Direction du Moniteur belge. - Frais de publications
+
+SERVICE PUBLIC FEDERAL JUSTICE
+
+Direction du Moniteur belge Frais de publications A partir du 1er janvier 2009, les frais de publication des actes des personnes morales dans les annexes au Moniteur belge sont fixés comme suit : 1° Pour les entreprises : a) cent quatre-vingt-cinq euros septante cents ( euro 185,70), hors T.V.A., pour un acte de constitution; b) cent seize euros dix cents ( euro 116,10), hors T.V.A., pour un acte de modification. 2° Pour les associations sans but lucratif, les associations internationales sans but lucratif, les fondations, les organismes et autres formes juridiques que l'on peut ranger sous le terme général "associations" : a) cent vingt-trois euros ( euro 123,00), hors T.V.A., pour un acte de constitution; b) nonante-deux euros nonante cents ( euro 92,90), hors T.V.A., pour un acte de modification. 3° Pour les mentions visées à l'article 180 de l'arrêté royal du 30 janvier 2001 portant exécution du Code des sociétés, à percevoir par la Banque Nationale de Belgique pour le compte de la Direction du Moniteur belge : cinquante-six euros ( euro 56,00), hors T.V.A. Frais de publication des annonces A partir du 1er janvier 2009, le prix des annonces à insérer au Moniteur belge est porté à quatre euros trente cents ( euro 4,30), hors T.V.A., la ligne comptant au maximum 70 caractères.
+
+Frais de publication des avis d'adjudications A partir du 1er janvier 2009, le tarif d'insertion au Bulletin des Adjudications des avis transmis sur papier, par fax ou par simple mail est fixé à quatre euro trente cents ( euro 4,30), hors T.V.A., la ligne comptant au maximum 70 caractères.
+
+Pour rappel, depuis le 1er février 2006 (arrêté royal du 12 janvier 2006) la publication est gratuite pour autant que les textes soient introduits par des moyens de saisie électroniques en ligne.
