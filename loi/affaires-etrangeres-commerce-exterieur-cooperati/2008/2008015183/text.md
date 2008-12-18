@@ -1,0 +1,33 @@
+# 22 OCTOBRE 2008. - Loi portant assentiment à l'Accord, conclu par échange de lettres à Sarajevo le 19 juillet 2006, entre les Gouvernements des Etats du Benelux et le Gouvernement de Bosnie et Herzégovine relatif à la suppression de l'obligation du visa de voyage pour les titulaires d'un passeport diplomatique
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. L'accord, conclu par échange de lettres à Sarajevo le 19 juillet 2006, entre les Gouvernements des Etats du Benelux et le Gouvernement de Bosnie et Herzégovine relatif à la suppression de l'obligation du visa de voyage pour les titulaires d'un passeport diplomatique, sortira son plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 22 octobre 2008.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+K. DE GUCHT
+
+Le Ministre de l'Intérieur,
+
+P. DEWAEL
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+J. VANDEURZEN
+
+### ANNEXE.
+
+Article N. Accord, conclu par échange de lettres à Sarajevo le 19 juillet 2006, entre les Gouvernements des Etats du Benelux et le Gouvernement de Bosnie et Herzégovine relatif à la suppression de l'obligation du visa de voyage pour les titulaires d'un passeport diplomatique.
+
+(Pour l'Accord, voir [2006-07-19/74](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006071974)).
