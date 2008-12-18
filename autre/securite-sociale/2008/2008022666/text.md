@@ -1,0 +1,7 @@
+# 24 novembre 2008. - Institut national d'Assurance maladie-invalidité - Règles interprétatives de la nomenclature des prestations de santé (article 35, # 1 - règle interprétative 10)
+
+SERVICE PUBLIC FEDERAL SECURITE SOCIALE
+
+Institut national d'Assurance maladie-invalidité Règles interprétatives de la nomenclature des prestations de santé Sur proposition du Conseil technique des implants du 16 octobre 2008, et en application de l'article 22, 4°bis, de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, le Comité de l'assurance soins de santé a établi le 24 novembre 2008 la règle interprétative suivante : Règle interprétative relative aux prestations de l'article 35, § 1er, de la nomenclature des prestations de santé : « Règle interpretative 10 Question Comment peut-on rembourser une partie à remplacer de l'appareil, qui est placé pour le traitement d'affections vésicales neurogènes spastiques consécutives à une lésion irréversible de la moelle épinière et pour lequel un remboursement est prévu via la prestation 684154-684165 de l'article 35 de la nomenclature ainsi que la liste correspondante de produits admis pour le remboursement ? Réponse La partie de l'appareil qui doit être remplacé peut être remboursée via la prestation 684154-684165 et le code d'identification attribué à l'appareil complet. Le remboursement se limite au prix de la facture. » La règle interprétative précitée prend effet le 1er mars 2002.
+
+Le Fonctionnaire dirigeant, H. De Ridder Le Président, G. Perl
