@@ -1,0 +1,33 @@
+# 15 JUILLET 2008. - Loi portant assentiment à la Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de la République de Singapour tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, et au Protocole, signés à Singapour le 6 novembre 2006
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. La Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de la République de Singapour tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, et le Protocole, signés à Singapour le 6 novembre 2006, sortiront leur plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge
+
+Donné à Bruxelles, le 15 juillet 2008.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+K. DE GUCHT
+
+Le Ministre des Finances,
+
+D. REYNDERS
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+J. VANDEURZEN
+
+### ANNEXE.
+
+Article N. Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de la République de Singapour tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, et au Protocole, signés à Singapour le 6 novembre 2006.
+
+(Pour la Convention, voir [2006-11-06/32](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006110632)).
