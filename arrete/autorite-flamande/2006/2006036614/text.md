@@ -1,0 +1,13 @@
+# Ministerieel besluit van 15 september 2006 voor het aanvragen van de integratie van de melkpremie en de extra betalingen in de bedrijfstoeslagregeling
+
+...
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+...
