@@ -1,0 +1,179 @@
+# Besluit van de Vlaamse Regering van 15 mei 2009 houdende verdere verdeling van het provisioneel krediet tot dekking van de uitgaven in het kader van de uitdagingen op de arbeidsmarkt
+
+De Vlaamse Regering,
+
+Gelet op de wetten op de Rijkscomptabiliteit, gecoördineerd op 17 juli 1991, inzonderheid op artikel 15;
+
+Gelet op het decreet van 19 december 2008 houdende algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2009, inzonderheid op artikel 75;
+
+Gelet op het akkoord van de Vlaamse minister, bevoegd voor de Financiën en de Begroting, gegeven op 15 mei 2009;
+
+Op voorstel van de Vlaamse minister van Werk en Onderwijs;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+Verdeling naar
+
+De kredieten ingeschreven onder basisallocatie 01.10 B van het programma JB van de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2009 worden gedeeltelijk verdeeld overeenkomstig onderstaande tabel.
+
+(bedragen in duizend euro)
+
+|
+
+Verdeling naar
+
+|
+
+PR
+
+|
+
+BA
+
+|
+
+KS
+
+|
+
+Bedrag in duizend euro
+
+|
+
+PR
+
+|
+
+BA
+
+|
+
+KS*
+
+|
+
+Bedrag in duizend euro
+
+|
+
+JB
+
+|
+
+01.10 B
+
+|
+
+NGK
+
+|
+
+1.300
+
+|
+
+ED
+
+|
+
+99.11 C
+
+|
+
+VL MAC
+
+|
+
+620
+
+|
+
+|
+
+|
+
+|
+
+|
+
+ED
+
+|
+
+41.41 C
+
+|
+
+NGK
+
+|
+
+620
+
+|
+
+|
+
+|
+
+|
+
+|
+
+JD
+
+|
+
+33.02 B
+
+|
+
+BVJ (NGK)
+
+|
+
+Verdeling van
+
+|
+
+|
+
+|
+
+|
+
+|
+
+JD
+
+|
+
+33.03 B
+
+|
+
+NGK
+
+|
+
+128
+
+|
+
+* KS = KREDIETSOORT
+
+### Artikel 2.
+
+Een afschrift van dit besluit wordt ter kennisgeving verstuurd naar het Rekenhof, het Vlaams parlement en het Ministerie van de Vlaamse Gemeenschap.
+
+### Artikel 3.
+
+Dit besluit treedt in werking op 15 mei 2009.
+
+### Artikel 4.
+
+De Vlaamse minister, bevoegd voor Financiën en Begroting, is belast met de uitvoering van dit besluit.
