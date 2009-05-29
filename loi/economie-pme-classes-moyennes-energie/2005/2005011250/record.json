@@ -1,20 +1,24 @@
 {
   "id": "2005011250",
-  "title": "1 juin 2005. - Loi portant modification de la loi du 29 avril 1999 relative à l'organisation du marché de l'électricité.",
-  "act": "NUMAC 2005011250",
+  "title": "1 JUIN 2005. - Loi portant modification de la loi du 29 avril 1999 relative à l'organisation du marché de l'électricité.",
+  "act": "NUMAC 2005011250, dossier 2005-06-01/32",
   "made": "2005-06-01",
   "published": "2005-06-14",
-  "in_force": "2005-06-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 juin 2005; première version, avant le texte consolidé Justel déjà publié (en vigueur 29 mai 2009)",
-  "kind": "enactment",
-  "text_as_of": "2005-06-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2005011250.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2009-05-29",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 29 mai 2009 (En vigueur : 29-05-2009); entrée en vigueur du texte : 24 juin 2005 A13 A14 A16 A17 A18 A19 A2 A20 A21 A22 A23 A24 A25 A26 A27 A5 A7 A8 23 mars 2006 (ART. 20,4$) A10 A20 1 septembre 2006 (ART. 12) (ART. 20,2$ - ART. 20,3$) (ART. 3) A12 A20 A3 9 novembre 2008 A6 21 janvier 2012 A20,1° indéterminée (ART. 15) (ART. 20) (ART. 4) A15 A4",
+  "kind": "consolidation",
+  "text_as_of": "2009-05-29",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2005/06/01/2005011250/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2005011250.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2009-05-29"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2005-06-14",
+    "Numéro": "2005011250",
+    "page": "27154",
+    "Dossier numéro": "2005-06-01/32",
+    "Entrée en vigueur": "24 juin 2005 A13 A14 A16 A17 A18 A19 A2 A20 A21 A22 A23 A24 A25 A26 A27 A5 A7 A8 23 mars 2006 (ART. 20,4$) A10 A20 1 septembre 2006 (ART. 12) (ART. 20,2$ - ART. 20,3$) (ART. 3) A12 A20 A3 9 novembre 2008 A6 21 janvier 2012 A20,1° indéterminée (ART. 15) (ART. 20) (ART. 4) A15 A4",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
