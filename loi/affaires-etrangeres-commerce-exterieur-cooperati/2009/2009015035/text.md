@@ -1,0 +1,43 @@
+# 12 FEVRIER 2009. - Loi portant assentiment à la Convention sur la sécurité sociale entre le Gouvernement belge et le Gouvernement macédonien, signée à Bruxelles le 13 février 2007
+
+Article 1er. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. La Convention sur la sécurité sociale entre le Gouvernement belge et le Gouvernement macédonien, signée à Bruxelles le 13 février 2007, sortira son plein et entier effet.
+
+Article 3. Les modifications aux dispositions des articles 7 à 10 de la Convention, prévues à l'article 11 de la Convention, sortiront leur plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 12 février 2009.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+K. DE GUCHT
+
+La Ministre des Affaires sociales,
+
+Mme L. ONKELINX
+
+La Ministre des Indépendants,
+
+Mme S. LARUELLE
+
+La Ministre des Pensions,
+
+Mme M. ARENA
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+S. DE CLERCK
+
+### ANNEXE.
+
+Article N. Convention sur la sécurité sociale entre le gouvernement belge et le Gouvernement macédonien.
+
+(Pour la Convention, voir CN : [2007-02-13/43](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2007021343)).
