@@ -1,0 +1,11 @@
+# 18 mai 2009. - Arrêté royal modifiant les annexes Ire et II de l'arrêté royal du 12 octobre 2004 fixant les conditions dans lesquelles l'assurance obligatoire soins de santé et indemnités intervient dans le coût des préparations magistrales et des produits assimilés
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2009022303.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2009-06-10. Justel notes no dated amendment.
+
+Made: 2009-05-18. Published: 2009-06-10.
+
+In-force basis: date de publication au Moniteur belge (10 juin 2009); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
