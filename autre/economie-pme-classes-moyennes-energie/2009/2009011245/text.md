@@ -1,0 +1,9 @@
+# 27 mai 2009. - Recommandations du Comité consultatif pour les télécommunications : publication prescrite par l'article 6 de la loi du 17 janvier 2003 relative au statut du régulateur des secteurs des postes et des télécommunications belges
+
+SERVICE PUBLIC FEDERAL ECONOMIE, P.M.E., CLASSES MOYENNES ET ENERGIE
+
+Recommandations du Comité consultatif pour les télécommunications : publication prescrite par l'article 6 de la loi du 17 janvier 2003Documents pertinents retrouvés type loi prom. 17/01/2003 pub. 24/01/2003 numac 2003014009 source service public federal chancellerie du premier ministre Loi relatif au statut du régulateur des secteurs des postes et des télécommunications belges type loi prom. 17/01/2003 pub. 24/01/2003 numac 2003014010 source service public federal chancellerie du premier ministre Loi concernant les recours et le traitement des litiges à l'occasion de la loi du 17 janvier 2003 relative au statut du régulateur des secteurs des postes et télécommunications belges fermer relative au statut du régulateur des secteurs des postes et des télécommunications belges Le Comité consultatif pour les télécommunications a adopté les avis suivants lors de sa séance plénière du 27 mai 2009 : Avis sur les conditions générales du Service de Téléphonie mobile Belgacom;
+
+Avis sur le projet de document contenant les commentaires de l'IBPT sur le contenu de certaines dispositions du Titre IV de la loi du 13 juin 2005Documents pertinents retrouvés type loi prom. 13/06/2005 pub. 20/06/2005 numac 2005011238 source service public federal economie, p.m.e., classes moyennes et energie Loi relative aux communications électroniques fermer relative aux communications électroniques.
+
+Ces avis peuvent être intégralement retrouvés à l'adresse Internet suivante : http://www.cct-rct.be
