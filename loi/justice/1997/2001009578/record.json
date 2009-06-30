@@ -1,20 +1,24 @@
 {
   "id": "2001009578",
-  "title": "8 août 1997. - Loi relative au Casier judiciaire central.",
-  "act": "NUMAC 2001009578",
+  "title": "8 AOUT 1997. - Loi relative au Casier judiciaire central.",
+  "act": "NUMAC 2001009578, dossier 1997-08-08/14",
   "made": "1997-08-08",
   "published": "2001-08-24",
-  "in_force": "2001-08-24",
-  "in_force_basis": "publication tardive au Moniteur belge le 24 août 2001 (acte du 8 août 1997); texte tel que publié au Moniteur belge le 24 août 2001; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 juin 2009)",
-  "kind": "enactment",
-  "text_as_of": "2001-08-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2001009578.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2009-06-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 juin 2009 (En vigueur : 30-06-2009); entrée en vigueur du texte : 3 septembre 2001",
+  "kind": "consolidation",
+  "text_as_of": "2009-08-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1997/08/08/2001009578/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2001009578.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2009-06-30"
+    "Source": "Justice",
+    "Publication": "2001-08-24",
+    "Numéro": "2001009578",
+    "page": "28348",
+    "Dossier numéro": "1997-08-08/14",
+    "Entrée en vigueur": "3 septembre 2001",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
