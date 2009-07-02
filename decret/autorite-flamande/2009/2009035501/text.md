@@ -1,0 +1,17 @@
+# 30 AVRIL 2009. - Décret portant assentiment à la Convention en matière de transport aérien entre, d'une part, la Communauté européenne et ses Etats membres, et, d'autre part, les Etats-Unis d'Amérique, signée à Bruxelles le 25 avril 2007 et à Washington le 30 avril 2007
+
+Article 1er. Le présent décret règle une matière régionale.
+
+Article 2. La Convention en matière du transport aérien entre, d'une part, la Communauté européenne et ses Etats membres, et, d'autre part, les Etats-Unis d'Amérique, signée à Bruxelles le 25 avril 2007 et à Washington le 30 avril 2007 sortira son plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 30 avril 2009.
+
+Le Ministre-Président du Gouvernement flamand,
+
+K. PEETERS
+
+La Ministre flamande des Travaux publics, de l'Energie, de l'Environnement et de la Nature,
+
+Mme H. CREVITS
