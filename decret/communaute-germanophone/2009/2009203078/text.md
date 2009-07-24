@@ -1,0 +1,21 @@
+# 27 AVRIL 2009. - Décret portant assentiment à l'Accord de coopération du 22 janvier 2009 entre la Communautégermanophone et la Région wallonne concernant les fabriques d'église du culte protestant dont l'activité s'étend à la fois sur les territoires de la Région wallonne et de la Communauté germanophone
+
+Article 1er. Article unique. L'Accord de coopération du 22 janvier 2009 entre la Communauté germanophone et la Région wallonne concernant les fabriques d'église du culte protestant dont l'activité s'étend à la fois sur les territoires de la Région wallonne et de la Communauté germanophone est approuvé.
+
+Eupen, le 27 avril 2009.
+
+K.-H. LAMBERTZ,
+
+Le Ministre-Président du Gouvernement de la Communauté germanophone, Ministre des Pouvoirs locaux
+
+B. GENTGES
+
+Le Vice-ministre-président du Gouvernement de la Communauté germanophone, Ministre de la Formation et de l'Emploi, des Affaires sociales et du Tourisme
+
+O. PAASCH,
+
+Ministre de l'Enseignement et de la Recherche scientifique
+
+Mme I. WEYKMANS,
+
+Ministre de la Culture et des Médias, du Patrimoine et des Sports
