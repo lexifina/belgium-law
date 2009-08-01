@@ -1,0 +1,33 @@
+# 3 JUIN 2007. - Loi portant assentiment à la Convention du Conseil de l'Europe sur la lutte contre la traite des êtres humains, faite à Varsovie le 16 mai 2005
+
+Article 1er. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. La Convention du Conseil de l'Europe sur la lutte contre la traite des êtres humains, faite à Varsovie le 16 mai 2005, sortira son plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 3 juin 2007.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+K. DE GUCHT
+
+La Ministre de la Justice,
+
+Mme L. ONKELINX
+
+Vu et scellé du sceau de l'Etat :
+
+La Ministre de la Justice,
+
+Mme L. ONKELINX
+
+### ANNEXE.
+
+Article N. Convention du Conseil de l'Europe sur la lutte contre la traite des êtres humains, faite à Varsovie le 16 mai 2005
+
+(Pour la Convention, voir [2005-05-16/01](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2005051601))
