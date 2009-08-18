@@ -1,0 +1,33 @@
+# 10 août 2009. - Arrêté royal pris en exécution de l'article 3, § 3, alinéa 3, de la loi du 17 mai 2004 transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiement d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier
+
+10 AOUT 2009. - Arrêté royal pris en exécution de l'article 3, § 3, alinéa 3, de la loi du 17 mai 2004Documents pertinents retrouvés type loi prom. 17/05/2004 pub. 27/05/2004 numac 2004003213 source service public federal finances Loi transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiements d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier fermer transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiement d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 17 mai 2004Documents pertinents retrouvés type loi prom. 17/05/2004 pub. 27/05/2004 numac 2004003213 source service public federal finances Loi transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiements d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier fermer transposant en droit belge la Directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiement d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier, l'article 3, § 3, alinéa 3;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 11 mai 2009;
+
+Vu l'accord de Notre Secrétaire d'Etat au Budget, donné le 19 juin 2009;
+
+Vu l'avis 46.929/2 du Conseil d'Etat donné le 13 juillet 2009 en application de l'article 84, § 1er, alinéa 1er, 1°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Sur la proposition de Notre Vice-Premier Ministre et Ministre des Finances, Nous avons arrêté et arrêtons :
+
+Article 1er.L'option prévue à l'article 3, § 3, alinéa 2, de la loi du 17 mai 2004Documents pertinents retrouvés type loi prom. 17/05/2004 pub. 27/05/2004 numac 2004003213 source service public federal finances Loi transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiements d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier fermer transposant en droit belge la Directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiement d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier est confirmée par un certificat dont le modèle est repris en annexe.
+
+Art. 2. Le certificat visé à l'article 1er est délivré par le dirigeant de l'administration en charge de l'établissement de l'impôt ou par le fonctionnaire délégué par lui.
+
+Art. 3. Le certificat visé à l'article 1er est valide durant trois ans, à partir de la date d'émission, à moins que l'entité visée à l'article 3, § 3 de la loi du 17 mai 2004Documents pertinents retrouvés type loi prom. 17/05/2004 pub. 27/05/2004 numac 2004003213 source service public federal finances Loi transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiements d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier fermer précitée ait renoncé à l'option. L'entité devra informer immédiatement le service qui a délivré le certificat et tout opérateur économique dont elle reçoit un paiement d'intérêt de cette renonciation.
+
+Art. 4. Notre Ministre qui a les Finances dans ses attributions, est chargé de l'exécution du présent arrêté.
+
+Donné à Pise, le 10 août 2009.
+
+ALBERT Par le Roi : Le Vice-Premier Ministre et Ministre des Finances, D. REYNDERS _______ Note (1) Références au Moniteur belge : Loi du 17 mai 2004Documents pertinents retrouvés type loi prom. 17/05/2004 pub. 27/05/2004 numac 2004003213 source service public federal finances Loi transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiements d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier fermer, Moniteur belge du 27 mai 2004, éd.2.
+
+Lois sur le Conseil d'Etat, coordonnées par arrêté royal du 12 janvier 1973, Moniteur belge du 21 mars 1973.
+
+Annexe à l'arrêté royal du 10 août 2009 pris en exécution de l'article 3, § 3, alinéa 3, de la loi du 17 mai 2004Documents pertinents retrouvés type loi prom. 17/05/2004 pub. 27/05/2004 numac 2004003213 source service public federal finances Loi transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiements d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier fermer transposant en droit belge la Directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiement d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier Pour la consultation du tableau, voir image Vu pour être annexé à Notre arrêté du 10 août 2009 pris en exécution de l'article 3, § 3, alinéa 3, de la loi du 17 mai 2004Documents pertinents retrouvés type loi prom. 17/05/2004 pub. 27/05/2004 numac 2004003213 source service public federal finances Loi transposant en droit belge la directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiements d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier fermer transposant en droit belge la Directive 2003/48/CE du 3 juin 2003 du Conseil de l'Union européenne en matière de fiscalité des revenus de l'épargne sous forme de paiement d'intérêts et modifiant le Code des impôts sur les revenus 1992 en matière de précompte mobilier.
+
+ALBERT Par le Roi : Le Vice-Premier Ministre et Ministre des Finances, D. REYNDERS
