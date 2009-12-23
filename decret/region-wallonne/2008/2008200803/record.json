@@ -1,20 +1,24 @@
 {
   "id": "2008200803",
-  "title": "5 mars 2008. - Décret portant création d'un éco-malus sur les émissions de CO2 par les véhicules automobiles des personnes physiques dans le Code des taxes assimilées aux impôts sur les revenus",
-  "act": "NUMAC 2008200803",
+  "title": "5 MARS 2008. - Décret portant création d'un éco-malus sur les émissions de CO2 par les véhicules automobiles des personnes physiques dans le Code des taxes assimilées aux impôts sur les revenus",
+  "act": "NUMAC 2008200803, dossier 2008-03-05/32",
   "made": "2008-03-05",
   "published": "2008-03-12",
-  "in_force": "2008-03-12",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 12 mars 2008; première version, avant le texte consolidé Justel déjà publié (en vigueur 23 décembre 2009)",
-  "kind": "enactment",
-  "text_as_of": "2008-03-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2008200803.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2009-12-23",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 23 décembre 2009 (En vigueur : 23-12-2009); entrée en vigueur du texte : 1 avril 2008",
+  "kind": "consolidation",
+  "text_as_of": "2009-12-23",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2008/03/05/2008200803/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2008200803.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2009-12-23"
+    "Source": "Région Wallonne",
+    "Publication": "2008-03-12",
+    "Numéro": "2008200803",
+    "page": "15117",
+    "Dossier numéro": "2008-03-05/32",
+    "Entrée en vigueur": "1 avril 2008",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
