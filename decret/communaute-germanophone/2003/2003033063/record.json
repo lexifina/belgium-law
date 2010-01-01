@@ -1,20 +1,24 @@
 {
   "id": "2003033063",
-  "title": "3 février 2003. - Décret-programme 2002",
-  "act": "NUMAC 2003033063",
+  "title": "3 FEVRIER 2003. - Décret-programme 2002",
+  "act": "NUMAC 2003033063, dossier 2003-02-03/51",
   "made": "2003-02-03",
   "published": "2003-08-26",
-  "in_force": "2003-08-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 août 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2010)",
-  "kind": "enactment",
-  "text_as_of": "2003-08-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2003033063.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2010-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2010 (En vigueur : 01-01-2010); entrée en vigueur du texte : 5 septembre 2003",
+  "kind": "consolidation",
+  "text_as_of": "2010-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2003/02/03/2003033063/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003033063.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute germanophone",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2010-01-01"
+    "Source": "Communauté germanophone",
+    "Publication": "2003-08-26",
+    "Numéro": "2003033063",
+    "page": "41925",
+    "Dossier numéro": "2003-02-03/51",
+    "Entrée en vigueur": "5 septembre 2003",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
