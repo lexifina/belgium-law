@@ -1,20 +1,24 @@
 {
   "id": "2002029467",
-  "title": "17 juillet 2002. - Décret relatif à l'octroi de subventions aux collectivités locales pour les projets d'infrastructures culturelles",
-  "act": "NUMAC 2002029467",
+  "title": "17 JUILLET 2002. - Décret relatif à l'octroi de subventions aux collectivités locales pour les projets d'infrastructures culturelles",
+  "act": "NUMAC 2002029467, dossier 2002-07-17/55",
   "made": "2002-07-17",
   "published": "2002-09-24",
-  "in_force": "2002-09-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 septembre 2002; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2010)",
-  "kind": "enactment",
-  "text_as_of": "2002-09-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2002029467.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2010-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2010 (En vigueur : 01-01-2010); entrée en vigueur du texte : 4 octobre 2002",
+  "kind": "consolidation",
+  "text_as_of": "2010-02-12",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2002/07/17/2002029467/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2002029467.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2010-01-01"
+    "Source": "Communauté française",
+    "Publication": "2002-09-24",
+    "Numéro": "2002029467",
+    "page": "43094",
+    "Dossier numéro": "2002-07-17/55",
+    "Entrée en vigueur": "4 octobre 2002",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
