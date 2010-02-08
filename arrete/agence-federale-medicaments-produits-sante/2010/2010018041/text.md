@@ -1,0 +1,25 @@
+# 19 janvier 2010. - Arrêté royal modifiant l'arrêté royal du 10 juin 2006 portant création du point-contact visé à l'article 10, § 5, de la loi du 25 mars 1964 sur les médicaments
+
+19 JANVIER 2010. - Arrêté royal modifiant l'arrêté royal du 10 juin 2006 portant création du point-contact visé à l'article 10, § 5, de la loi du 25 mars 1964Documents pertinents retrouvés type loi prom. 25/03/1964 pub. 11/12/2017 numac 2017031760 source agence federale des medicaments et des produits de sante Loi sur les médicaments - Publication conformément à l'article 13bis, § 2quinquies, dernier alinéa, des montants indexés des contributions et rétributions type loi prom. 25/03/1964 pub. 21/06/2011 numac 2011000361 source service public federal interieur Loi sur les médicaments Coordination officieuse en langue allemande fermer sur les médicaments
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 25 mars 1964Documents pertinents retrouvés type loi prom. 25/03/1964 pub. 11/12/2017 numac 2017031760 source agence federale des medicaments et des produits de sante Loi sur les médicaments - Publication conformément à l'article 13bis, § 2quinquies, dernier alinéa, des montants indexés des contributions et rétributions type loi prom. 25/03/1964 pub. 21/06/2011 numac 2011000361 source service public federal interieur Loi sur les médicaments Coordination officieuse en langue allemande fermer relative aux médicaments, notamment l'article 10, tel que remplacé par la loi du 16 décembre 2004 modifiant la réglementation relative à la lutte contre les excès de la promotion des médicaments;
+
+Vu la loi du 20 juillet 2006Documents pertinents retrouvés type loi prom. 20/07/2006 pub. 08/09/2006 numac 2006022888 source service public federal sante publique, securite de la chaine alimentaire et environnement Loi relative à la création et au fonctionnement de l'Agence fédérale des médicaments et des produits de santé fermer relative à la création et au fonctionnement de l'Agence Fédérale des Médicaments et des Produits de Santé;
+
+Vu l'arrêté royal du 10 juin 2006 portant création du point-contact visé à l'article 10, § 5, de la loi du 25 mars 1964Documents pertinents retrouvés type loi prom. 25/03/1964 pub. 11/12/2017 numac 2017031760 source agence federale des medicaments et des produits de sante Loi sur les médicaments - Publication conformément à l'article 13bis, § 2quinquies, dernier alinéa, des montants indexés des contributions et rétributions type loi prom. 25/03/1964 pub. 21/06/2011 numac 2011000361 source service public federal interieur Loi sur les médicaments Coordination officieuse en langue allemande fermer sur les médicaments;
+
+Vu l'avis 47.338/3 du Conseil d'Etat, donné le 10 novembre 2009, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois sur le Conseil d'Etat coordonnées le 12 janvier 1973;
+
+Sur la proposition du Ministre de la Santé publique, Nous avons arrêté et arrêtons :
+
+Article 1er.A l'article 1er de l'arrêté royal du 10 juin 2006 portant création du point-contact visé à l'article 10, § 5, de la loi du 25 mars 1964Documents pertinents retrouvés type loi prom. 25/03/1964 pub. 11/12/2017 numac 2017031760 source agence federale des medicaments et des produits de sante Loi sur les médicaments - Publication conformément à l'article 13bis, § 2quinquies, dernier alinéa, des montants indexés des contributions et rétributions type loi prom. 25/03/1964 pub. 21/06/2011 numac 2011000361 source service public federal interieur Loi sur les médicaments Coordination officieuse en langue allemande fermer sur les médicaments, les modifications suivantes sont apportées : 1° les mots « du Service public fédéral Santé publique, Sécurité de la Chaîne alimentaire et Environnement, Direction générale Médicaments, Département Bon usage du médicament » sont remplacés par les mots « de l'Agence Fédérale des Médicaments et des Produits de Santé (ci-après dénommée « AFMPS »), Direction générale Inspection »;2° un deuxième alinéa est ajouté, libellé comme suit : « Pour l'application de l'article 10 de la loi du 25 mars 1964Documents pertinents retrouvés type loi prom. 25/03/1964 pub. 11/12/2017 numac 2017031760 source agence federale des medicaments et des produits de sante Loi sur les médicaments - Publication conformément à l'article 13bis, § 2quinquies, dernier alinéa, des montants indexés des contributions et rétributions type loi prom. 25/03/1964 pub. 21/06/2011 numac 2011000361 source service public federal interieur Loi sur les médicaments Coordination officieuse en langue allemande fermer sur les médicaments et du présent arrêté, l'administrateur général de l'AFMPS est désigné comme le délégué du Ministre.»
+
+Art. 2. A l'article 4 du même arrêté, les mots « du Département Bon usage du médicament de la Direction générale Médicaments » sont remplacés par les mots « de la Direction générale Inspection de l'AFMPS ».
+
+Art. 3. Le Ministre qui a la Santé publique dans ses attributions est chargée de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 19 janvier 2010.
+
+ALBERT Par le Roi : La Ministre de la Santé publique, Mme L. ONKELINX
