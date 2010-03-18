@@ -1,0 +1,43 @@
+# 30 JUIN 2009. - Loi portant assentiment aux Actes internationaux suivants : 1) Accord entre l'Union européenne et les Etats-Unis d'Amérique en matière d'entraide judiciaire, fait à Washington D.C. le 25 juin 2003 2) Instrument, fait à Bruxelles le 16 décembre 2004, visé par l'article 3, 2°, de l'Accord entre l'Union européenne et les Etats-Unis d'Amérique en matière d'entraide judiciaire, fait le 25 juin 2003, concernant l'application de la Convention entre le Royaume de Belgique et les Etats-Unis d'Amérique concernant l'entraide judiciaire en matière pénale, signée le 28 janvier 1988
+
+Article 1er. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. L'Accord entre l'Union européenne et les Etats-Unis d'Amérique en matière d'entraide judiciaire, fait à Washington D.C. le 25 juin 2003, sortira son plein et entier effet.
+
+Article 3. L'Instrument, fait à Bruxelles le 16 décembre 2004, visé par l'article 3, 2°, de l'Accord entre l'Union européenne et les Etats-Unis d'Amérique en matière d'entraide judiciaire, fait le 25 juin 2003, concernant l'application de la Convention entre le Royaume de Belgique et les Etats-Unis d'Amérique concernant l'entraide judiciaire en matière pénale, signée le 28 janvier 1988, sortira son plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 30 juin 2009.
+
+ALBERT
+
+Par le Roi :
+
+Le Ministre des Affaires étrangères,
+
+K. DE GUCHT
+
+Le Ministre de la Justice,
+
+S. DE CLERCK
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+S. DE CLERCK
+
+### ANNEXES.
+
+Article N1. Accord entre l'Union européenne et les Etats-Unis d'Amérique en matière d'entraide judiciaire
+
+(Pour l'accord, voir : [2003-06-25/36](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2003062536))
+
+Article N2. Instrument visé par l'article 3, 2°, de l'Accord entre l'Union européenne et les Etats-Unis d'Amérique en matière d'entraide judiciaire, fait le 25 juin 2003, concernant l'application de la Convention entre le Royaume de Belgique et les Etats-Unis d'Amérique concernant l'entraide judiciaire en matière pénale, signée le 28 janvier 1988.
+
+(Pour l'instrument, voir : [2004-12-16/61](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2004121661))
+
+Article N3. Convention entre le Royaume de Belgique et les Etats-Unis d'Amérique concernant l'entraide judiciaire en matière pénale.
+
+(Pour la convention, voir : [1988-01-28/40](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=1988012840))
