@@ -1,20 +1,24 @@
 {
   "id": "2008031007",
-  "title": "22 mars 2007. - Décret relatif à la politique d'hébergement et d'accueil à mener envers les personnes âgées",
-  "act": "NUMAC 2008031007",
+  "title": "22 MARS 2007. - Décret relatif à la politique d'hébergement et d'accueil à mener envers les personnes âgées",
+  "act": "NUMAC 2008031007, dossier 2007-03-22/50",
   "made": "2007-03-22",
   "published": "2008-01-23",
-  "in_force": "2008-01-23",
-  "in_force_basis": "publication tardive au Moniteur belge le 23 janvier 2008 (acte du 22 mars 2007); texte tel que publié au Moniteur belge le 23 janvier 2008; première version, avant le texte consolidé Justel déjà publié (en vigueur 19 août 2010)",
-  "kind": "enactment",
-  "text_as_of": "2008-01-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2008031007.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2010-08-19",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 19 août 2010 (En vigueur : 19-08-2010); entrée en vigueur du texte : 1 juin 2009",
+  "kind": "consolidation",
+  "text_as_of": "2010-08-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2007/03/22/2008031007/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2008031007.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "commission communautaire francaise de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2010-08-19"
+    "Source": "Commission communautaire française - Région de Bruxelles-Capitale",
+    "Publication": "2008-01-23",
+    "Numéro": "2008031007",
+    "page": "3518",
+    "Dossier numéro": "2007-03-22/50",
+    "Entrée en vigueur": "1 juin 2009",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
