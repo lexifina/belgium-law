@@ -1,0 +1,31 @@
+# Besluit van de Vlaamse Regering van 29 januari 2010 betreffende de subsidiëring van voortrajecten binnen het stelsel van leren en werken in de Vlaamse Gemeenschap
+
+De Vlaamse Regering,
+
+Gelet op het decreet van 10 juli 2008 betreffende het stelsel van leren en werken in de Vlaamse Gemeenschap, artikel 100, voorlaatste lid; ;
+
+Gelet op het akkoord van de Vlaamse minister, bevoegd voor de begroting, gegeven op 11 december 2009;
+
+Gelet op het advies 47.609/1 van de Raad van State, gegeven op 7 januari 2010, met toepassing van artikel 84, § 1, eerste lid, 1° van de wetten op de Raad van State, gecoördineerd op 12 januari 1973;
+
+Op voorstel van de Vlaamse minister van Onderwijs, Jeugd, Gelijke Kansen en Brussel;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+### Artikel 3.
+
+...
+
+### Artikel 4.
+
+...
