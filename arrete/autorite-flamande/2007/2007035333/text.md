@@ -1,0 +1,61 @@
+# Besluit van de Vlaamse Regering van 26 januari 2007 betreffende de modulaire structuur van het secundair onderwijs voor sociale promotie voor het studiegebied Lichaamsverzorging
+
+De Vlaamse Regering,
+
+Gelet op het decreet van 2 maart 1999 tot regeling van een aantal aangelegenheden van het volwassenenonderwijs, inzonderheid op artikel 14, op artikel 15, § 1, gewijzigd bij de decreten van 14 februari 2003 en 7 mei 2004, en op artikel 75;
+
+Gelet op het advies van de Vlaamse Onderwijsraad, gegeven op 20 december 2005;
+
+Gelet op het advies van de Inspectie van Financiën, gegeven op 31 oktober 2006;
+
+Gelet op protocol nr. 615 van 1 december 2006 houdende conclusies van de onderhandelingen die gevoerd werden in de gemeenschappelijke vergaderingen. van sectorcomité X en van de onderafdeling Vlaamse Gemeenschap van afdeling 2 van het comité voor de provinciale en plaatselijke overheidsdiensten;
+
+Gelet op protocol nr. 380 van 1 december 2006 houdende conclusies van de onderhandelingen die gevoerd werden in de vergadering van het overkoepelend onderhandelingscomité vrij gesubsidieerd onderwijs;
+
+Gelet op het advies 41.947/1 van de Raad van State, gegeven op 11 januari 2007, met toepassing van artikel 84, § 1, eerste lid, 1°, van de gecoördineerde wetten op de Raad van state;
+
+Op voorstel van de Vlaamse minister van Werk, Onderwijs en Vorming;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+### Artikel 3.
+
+...
+
+### Artikel 4.
+
+...
+
+### Artikel 5.
+
+...
+
+### Bijlage I
+
+...
+
+### Bijlage II
+
+...
+
+### Bijlage III
+
+...
+
+### Bijlage IV
+
+...
+
+### Bijlage V
+
+...
