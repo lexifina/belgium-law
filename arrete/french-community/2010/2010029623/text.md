@@ -1,0 +1,249 @@
+# 21 octobre 2010. - Arrêté du Gouvernement de la Communauté française fixant les caractéristiques techniques de Bruxelles 101.4 MHz assignable à un éditeur de services pour la diffusion de service de radiodiffusion sonore en mode analogique par voie hertzienne terrestre sans qu'une autre Communauté soit empêchée de mener sa propre politique en matière de radiodiffusion sonore en mode analogique par voie hertzienne terrestre
+
+MINISTERE DE LA COMMUNAUTE FRANÇAISE
+
+21 OCTOBRE 2010. - Arrêté du Gouvernement de la Communauté française fixant les caractéristiques techniques de Bruxelles 101.4 MHz assignable à un éditeur de services pour la diffusion de service de radiodiffusion sonore en mode analogique par voie hertzienne terrestre sans qu'une autre Communauté soit empêchée de mener sa propre politique en matière de radiodiffusion sonore en mode analogique par voie hertzienne terrestre
+
+Le Gouvernement de la Communauté française, Vu le décret du 20 décembre 2001 fixant le cadastre initial de référence de la Communauté française pour la radiodiffusion sonore en modulation de fréquence dans la bande 87.5-108 MHz et modifiant le décret du 24 juillet 1997 relatif au Conseil supérieur de l'audiovisuel et aux services privés de radiodiffusion sonore de la Communauté française;
+
+Vu le décret du 30 avril 2009 portant ratification de l'arrêté du Gouvernement de la Communauté française du 26 mars 2009 portant coordination du décret sur les services de médias audiovisuels, et en particulier l'article 99;
+
+Considérant que la liberté d'expression est consacrée par le droit international, notamment par l'article 19 de la Déclaration universelle des droits de l'homme, l'article 19 du Pacte international relatif aux droits civils et politiques, l'article 10 de la Convention européenne de sauvegarde des droits de l'homme et des libertés fondamentales et l'article 9 de la Convention-cadre pour la protection des minorités nationales;
+
+Considérant que la liberté d'expression est consacrée par l'article 25 de la Constitution;
+
+Considérant que la loi du 13 juin 2005Documents pertinents retrouvés type loi prom. 13/06/2005 pub. 20/06/2005 numac 2005011238 source service public federal economie, p.m.e., classes moyennes et energie Loi relative aux communications électroniques fermer relative aux communications électroniques régit la matière à l'échelon fédéral;
+
+Considérant que l'article 13, alinéa 2, de la loi précitée prévoit que, pour l'assignation et la coordination des radiofréquences, l'IBPT tient notamment compte des accords internationaux, régionaux ou particuliers y relatifs ainsi que des dispositions européennes concernant l'harmonisation des radiofréquences;
+
+Considérant que l'article 14 de la loi précitée énonce que le Roi détermine par arrêté délibéré en Conseil des Ministres les prescriptions techniques concernant l'utilisation des radiofréquences et les prescriptions techniques concernant l'attribution de radiofréquences destinées exclusivement à des signaux de radiodiffusion, qui doivent rester communes à l'ensemble de la radiodiffusion, quelle que soit leur destination;
+
+Considérant que l'article 17 de la loi précitée prévoit que la coordination des radiofréquences en matière de radiodiffusion fait l'objet d'un accord de coopération avec les Communautés, en application de l'article 92bis de la loi spéciale du 8 août 1980 de réformes institutionnelles;
+
+Considérant que l'arrêté délibéré en Conseil des Ministres exécutant l'article 14 de la loi précitée n'a pas été adopté;
+
+Considérant que l'accord de coopération exécutant l'article 17 de la loi précitée n'a pas été adopté;
+
+Considérant que la loi du 13 juin 2005Documents pertinents retrouvés type loi prom. 13/06/2005 pub. 20/06/2005 numac 2005011238 source service public federal economie, p.m.e., classes moyennes et energie Loi relative aux communications électroniques fermer relative aux communications électroniques a abrogé la loi du 30 juillet 1979 sur les radiocommunications (article 156);
+
+Considérant que, partant, elle a abrogé l'arrêté royal du 10 janvier 1992 réglementant la radiodiffusion sonore en modulation de fréquence dans la bande 87.5 MHz -108 MHz;
+
+Considérant la carence législative de l'Etat fédéral;
+
+Considérant la nécessité d'adapter une fréquence;
+
+Considérant l'urgence à agir, motivée, notamment, par la volonté de l'IBPT de sanctionner les éditeurs de services qui ne disposeraient pas d'une assignation;
+
+Sur proposition de la Ministre de l'Audiovisuel;
+
+Après délibération, Arrête :
+
+Article 1er.Conformément à l'article 99 du décret du 30 avril 2009 portant ratification de l'arrêté du Gouvernement de la Communauté française du 26 mars 2009 portant coordination du décret sur les services de médias audiovisuels, le Gouvernement arrête les listes des radiofréquences attribuables aux éditeurs de services pour la diffusion de service de radiodiffusion sonore en mode analogique par voie hertzienne terrestre.
+
+Art. 2. Pour chaque radiofréquence, le Gouvernement indique les coordonnées géographiques, la hauteur d'antenne par rapport au sol, la valeur maximale de la puissance apparente rayonnée et les atténuations imposées.
+
+Art. 3. est attribuable aux éditeurs de services pour la diffusion de service de radiodiffusion sonore en mode analogique par voie hertzienne terrestre : BRUXELLES 101.4 MHz
+
+Nom de la station :
+
+BRUXELLES
+
+Fréquence :
+
+101.4 MHz
+
+Identifiant :
+
+1014.0
+
+Coordonnées géographiques :
+
+50 N 49 17 / 004 E 20 32
+
+PAR totale :
+
+500 W (27 dBW)
+
+Directivité de l'antenne :
+
+D
+
+Hauteur de l'antenne au-dessus du niveau du sol :
+
+70 m
+
+Polarisation :
+
+V
+
+Diagramme directionnel de l'antenne :
+
+azimut [deg]
+
+atténuation [dB]
+
+azimut [deg]
+
+atténuation [dB]
+
+azimut [deg]
+
+atténuation [dB]
+
+azimut [deg]
+
+atténuation [dB]
+
+0
+
+4.0
+
+90
+
+4.0
+
+180
+
+1.1
+
+270
+
+1.1
+
+10
+
+4.2
+
+100
+
+3.8
+
+190
+
+0.7
+
+280
+
+1.5
+
+20
+
+4.4
+
+110
+
+3.5
+
+200
+
+0.4
+
+290
+
+1.9
+
+30
+
+4.6
+
+120
+
+3.2
+
+210
+
+0.2
+
+300
+
+2.3
+
+40
+
+4.8
+
+130
+
+3.0
+
+220
+
+0.0
+
+310
+
+2.7
+
+50
+
+5.0
+
+140
+
+2.7
+
+230
+
+0.0
+
+320
+
+3.0
+
+60
+
+4.8
+
+150
+
+2.3
+
+240
+
+0.2
+
+330
+
+3.2
+
+70
+
+4.6
+
+160
+
+1.9
+
+250
+
+0.4
+
+340
+
+3.5
+
+80
+
+4.4
+
+170
+
+1.5
+
+260
+
+0.7
+
+350
+
+3.8
+
+Art. 4. A l'article 3 de l'arrêté du Gouvernement de la Communauté française du 21 décembre 2007 fixant la liste des radiofréquences assignables aux éditeurs de services pour la diffusion de service de radiodiffusion sonore en mode analogique par voie hertzienne terrestre ayant fait l'objet d'un accord technique au sein du groupe de travail mis en place par décision du Comité de concertation Gouvernement fédéral - Exécutifs des Communautés et Régions du 20 avril 2005, sont supprimées la fréquence Bruxelles 101.4 MHz et les caractéristiques techniques y afférentes.
+
+Art. 5. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 6. La Ministre en charge de l'Audiovisuel est chargée de l'exécution du présent arrêté.
+
+Bruxelles, le 21 octobre 2010.
+
+La Ministre de la Culture, de l'Audiovisuel, de la Santé et de l'Egalité des chances, Mme F. LAANAN
