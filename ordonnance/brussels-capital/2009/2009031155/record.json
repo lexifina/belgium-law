@@ -1,20 +1,24 @@
 {
   "id": "2009031155",
-  "title": "19 mars 2009. - Ordonnance portant modification du titre VII et du titre X du Code bruxellois de l'aménagement du territoire relative au droit de préemption",
-  "act": "NUMAC 2009031155",
+  "title": "19 MARS 2009. - Ordonnance portant modification du titre VII et du titre X du Code bruxellois de l'aménagement du territoire relative au droit de préemption",
+  "act": "NUMAC 2009031155, dossier 2009-03-19/43",
   "made": "2009-03-19",
   "published": "2009-04-07",
-  "in_force": "2009-04-07",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 7 avril 2009; première version, avant le texte consolidé Justel déjà publié (en vigueur 27 décembre 2010)",
-  "kind": "enactment",
-  "text_as_of": "2009-04-07",
-  "source_url": "https://etaamb.openjustice.be/fr/2009031155.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2010-12-27",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 27 décembre 2010 (En vigueur : 27-12-2010); entrée en vigueur du texte : 17 avril 2009",
+  "kind": "consolidation",
+  "text_as_of": "2010-12-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2009/03/19/2009031155/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2009031155.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2010-12-27"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2009-04-07",
+    "Numéro": "2009031155",
+    "page": "26038",
+    "Dossier numéro": "2009-03-19/43",
+    "Entrée en vigueur": "17 avril 2009",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
