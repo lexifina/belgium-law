@@ -1,0 +1,25 @@
+# Besluit van de Vlaamse Regering van 26 november 2010 houdende verlenging van de erkenning als regionale televisieomroeporganisatie van de VZW TV Kempen en Mechelen
+
+De Vlaamse Regering,
+
+Gelet op het decreet van 27 maart 2009 betreffende radio-omroep en televisie, gewijzigd bij het decreet van 24 juli 2009 en de decreten van 18 december 2009;
+
+Gelet op het akkoord van de Vlaamse minister, bevoegd voor de begroting, gegeven op 15 oktober 2010;
+
+Overwegende dat de VZW TV Kempen en Mechelen op 5 juli 2010 een tijdige aanvraag tot verlenging van haar erkenning heeft ingediend;
+
+Overwegende dat aan de decretale voorwaarden voor de gevraagde verlenging van die erkenning is voldaan;
+
+Op voorstel van de Vlaamse minister van Innovatie, Overheidsinvesteringen, Media en Armoedebestrijding;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+De erkenning als regionale televisieomroeporganisatie van de VZW TV Kempen en Mechelen, Lossing 16, in 2260 Westerlo, wordt verlengd van 1 juli 2011 tot en met 30 juni 2020.
+
+### Artikel 2.
+
+De Vlaamse minister, bevoegd voor het mediabeleid, is belast met de uitvoering van dit besluit.
