@@ -1,0 +1,285 @@
+# 1 décembre 2010. - Organisation européenne pour la sécurité de la navigation aérienne. - EUROCONTROL. - Décisions de la Commission élargie. - Décision n° 107 relative à l'établissement des taux unitaires pour la période d'application commençant le 1er janvier 2011
+
+SERVICE PUBLIC FEDERAL MOBILITE ET TRANSPORTS
+
+1er DECEMBRE 2010. - Organisation européenne pour la sécurité de la navigation aérienne. - EUROCONTROL. - Décisions de la Commission élargie. - Décision n° 107 relative à l'établissement des taux unitaires pour la période d'application commençant le 1er janvier 2011
+
+La Commission élargie, Vu la Convention internationale de coopération pour la sécurité de la navigation aérienne « EUROCONTROL » amendée à Bruxelles le 12 février 1981, et notamment son article 5, paragraphe 2;
+
+Vu l'Accord multilatéral relatif aux redevances de route du 12 février 1981, et notamment son article 3, paragraphe 2, point (e), ainsi que son article 6, paragraphe 1er, point (a);
+
+Sur proposition du Comité élargi et du Conseil provisoire, Prend la décision suivante : Article unique. Les taux unitaires annexés à la présente décision sont approuvés et entrent en vigueur le 1er janvier 2011.
+
+Bruxelles, le 1er décembre 2010.
+
+G. TONELLI, Président de la Commission
+
+Taux unitaires de base applicables à partir du 1er janvier 2011 Basic unit rates applicable from 1 January 2011
+
+ZONE
+
+Taux unitaire global/ Global Unit Rate euro
+
+Taux de change appliqué/ Exchange Rate Applied 1 euro =
+
+Belg.-Luxembourg *
+
+76.59
+
+-/-
+
+Allemagne/Germany *
+
+71.99
+
+-/-
+
+France *
+
+67.08
+
+-/-
+
+R.U./U.K.
+
+78.78
+
+0.840273
+
+GBP
+
+Pays-Bas/Netherlands *
+
+65.81
+
+-/-
+
+Irlande/Ireland *
+
+33.16
+
+-/-
+
+Suisse/Switzerland
+
+90.99
+
+1.30966
+
+CHF
+
+Portugal Lisboa *
+
+47.58
+
+-/-
+
+Autriche/Austria *
+
+69.15
+
+-/-
+
+Espagne/Spain Con. *
+
+77.83
+
+-/-
+
+Espagne/Spain Can. *
+
+63.18
+
+-/-
+
+Portugal Santa Maria *
+
+12.21
+
+-/-
+
+Grèce/Greece *
+
+37.72
+
+-/-
+
+Turquie/Turkey **
+
+30.82
+
+-/-
+
+Malte/Malta *
+
+20.90
+
+-/-
+
+Italie/Italy *
+
+70.51
+
+-/-
+
+Chypre/Cyprus *
+
+35.37
+
+-/-
+
+Hongrie/Hungary
+
+39.86
+
+281.259
+
+HUF
+
+Norvège/Norway
+
+67.19
+
+7.90612
+
+NOK
+
+Danemark/Denmark
+
+67.94
+
+7.44529
+
+DKK
+
+Slovénie/Slovenia *
+
+73.63
+
+-/-
+
+Roumanie/Romania
+
+44.48
+
+4.26025
+
+RON
+
+Rép. Tchèque/Czech Rep.
+
+46.21
+
+24.6200
+
+CZK
+
+Suède/Sweden
+
+68.86
+
+9.21646
+
+SEK
+
+Slovaquie/Slovakia *
+
+54.04
+
+-/-
+
+Croatie/Croatia
+
+40.49
+
+7.28532
+
+HRK
+
+Bulgarie/Bulgaria
+
+39.77
+
+1.95524
+
+BGN
+
+ERYM/FYROM
+
+56.48
+
+61.2586
+
+MKD
+
+Moldavie/Moldova
+
+37.18
+
+15.9314
+
+MDL
+
+Finlande/Finland *
+
+40.38
+
+-/-
+
+Albanie/Albania
+
+43.80
+
+136.578
+
+ALL
+
+Bosnie-Herzégovine/Bosnia and Herzegovina
+
+36.38
+
+1.93344
+
+BAM
+
+Serbie-Monténégro/Serbia-Montenegro
+
+40.22
+
+105.373
+
+RSD
+
+Lituanie/Lithuania
+
+49.73
+
+3.45044
+
+LTL
+
+Pologne/Poland
+
+39.46
+
+3.94710
+
+PLN
+
+Arménie/Armenia
+
+27.24
+
+474.086
+
+AMD
+
+Lettonie/Latvia***
+
+29.59
+
+0.708432
+
+LVL
+
+* : Etat participant à l'UME/State participating in the EMU. ** : Etat établissant son assiette de redevance en euros/State establishing its cost-base in euro. *** : Intégration technique prévue le 1er jour du 2e mois suivant la date à laquelle les instruments de ratification ont été deposés/Technical integration foreseen on the 1st day of the 2nd month following the date on which the instruments of ratification were deposited.
