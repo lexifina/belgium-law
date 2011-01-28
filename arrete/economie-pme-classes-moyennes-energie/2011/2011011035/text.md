@@ -1,0 +1,11 @@
+# 20 janvier 2011. - Arrêté ministériel désignant les agents chargés de rechercher et de constater les infractions à l'arrêté royal du 12 octobre 2010 fixant les conditions d'agrément et la procédure d'agrément pour les éditeurs des titres-repas sous forme électronique, exécutant les articles 183 à 185 de la loi du 30 décembre 2009 portant dispositions diverses
+
+SERVICE PUBLIC FEDERAL SANTE PUBLIQUE, SECURITE DE LA CHAINE ALIMENTAIRE ET ENVIRONNEMENT
+
+20 JANVIER 2011. - Arrêté ministériel désignant les agents chargés de rechercher et de constater les infractions à l'arrêté royal du 12 octobre 2010 fixant les conditions d'agrément et la procédure d'agrément pour les éditeurs des titres-repas sous forme électronique, exécutant les articles 183 à 185 de la loi du 30 décembre 2009Documents pertinents retrouvés type loi prom. 30/12/2009 pub. 31/12/2009 numac 2009021138 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses fermer portant dispositions diverses
+
+Le Ministre pour l'Economie et la Simplification, Vu l'arrêté royal du 12 octobre 2010 fixant les conditions d'agrément et la procédure d'agrément pour les éditeurs des titres-repas sous forme électronique, exécutant les articles 183 à 185 de la loi du 30 décembre 2009Documents pertinents retrouvés type loi prom. 30/12/2009 pub. 31/12/2009 numac 2009021138 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses fermer portant dispositions diverses, l'article 7, Arrête : Article unique. Les agents de la Direction générale du Contrôle et de la Médiation du Service public fédéral Economie, P.M.E., Classes moyennes et Energie, sont chargés de rechercher et de constater les infractions à l'arrêté royal du 12 octobre 2010 fixant les conditions d'agrément et la procédure d'agrément pour les éditeurs des titres-repas sous forme électronique, exécutant les articles 183 à 185 de la loi du 30 décembre 2009Documents pertinents retrouvés type loi prom. 30/12/2009 pub. 31/12/2009 numac 2009021138 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses fermer portant dispositions diverses.
+
+Bruxelles, le 20 janvier 2011.
+
+V. VAN QUICKENBORNE
