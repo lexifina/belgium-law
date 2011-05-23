@@ -1,0 +1,5 @@
+# 23 mai 2011. - Qualité et Sécurité. - Service Réglementation Explosifs. - Liste des explosifs reconnus. - Marginal B1-3ter
+
+SERVICE PUBLIC FEDERAL ECONOMIE, P.M.E., CLASSES MOYENNES ET ENERGIE
+
+Qualité et Sécurité Service Réglementation Explosifs Liste des explosifs reconnus Marginal B1-3ter La liste annexée à l'arrêté ministériel du 3 novembre 1958 portant reconnaissance officielle et classement des explosifs (Moniteur belge du 24 décembre 1958) est à compléter comme suit en vertu de l'arrêté ministériel du 15 avril 2011 : - au marginal B1-3ter, le chiffre 8 est remplacé par : 8. Sont reconnus à l'emploi les détonateurs électroniques de marques : a) « I-KON », fabriqués à Brownsburg-Chatham (Canada) par la société « ORICA CANADA » à Brownsburg-Chatham;b) « DAVEYTRONIC III », fabriqués à Héry (France) par la société « DAVEY-BICKFORD » à Rouen.Le produit explosif « DAVEYTRONIC III » peut porter également la dénomination « RIOTRONIC DT »; c) « HOTSHOT », fabriqués à Modderfontein (Afrique du Sud) par la société « DETNET SOUTH AFRICA (PTY) LTD » à Modderfontein.
