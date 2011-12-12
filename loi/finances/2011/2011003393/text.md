@@ -1,0 +1,27 @@
+# 26 NOVEMBRE 2011. - Loi portant approbation des modifications de la Convention portant création de l'Agence multilatérale de garantie des investissements, et des Annexes, faites à Séoul le 11 novembre 1985, par la résolution n° 86 du 30 juillet 2010 du conseil des gouverneurs de l'Agence multilatérale de garantie des investissements en vue de moderniser le mandat de l'Agence multilatérale de garantie des investissements
+
+Article 1er. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. La résolution n° 86, adoptée le 30 juillet 2010 par le Conseil des gouverneurs de l'Agence multilatérale de garantie des investissements, sortira son plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Ciergnon, le 26 novembre 2011.
+
+ALBERT
+
+Par le Roi :
+
+Le Vice-Premier Ministre et Ministre des Affaires étrangères et des Réformes institutionnelles,
+
+S. VANACKERE
+
+Le Vice-Premier Ministre et Ministre des Finances et des Réformes institutionnelles,
+
+D. REYNDERS
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+S. DE CLERCK
