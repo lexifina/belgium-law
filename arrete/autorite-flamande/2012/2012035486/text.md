@@ -1,0 +1,86 @@
+# Besluit van de Vlaamse Regering van 20 april 2012 houdende de vaststelling van de zendtijd voor 2012 voor de levensbeschouwelijke verenigingen die erkend zijn om televisieprogramma's op de VRT te verzorgen
+
+De Vlaamse Regering,
+
+Gelet op de wet van 16 mei 2003 tot vaststelling van de algemene bepalingen die gelden voor de begrotingen, de controle op de subsidies en voor de boekhouding van de gemeenschappen en de gewesten, alsook voor de organisatie van de controle door het Rekenhof, artikel 11 tot en met 14;
+Gelet op het decreet van 27 maart 2009 betreffende radio-omroep en televisie, artikel 35;
+
+Gelet op het decreet van 8 juli 2011 houdende regeling van de begroting, de boekhouding, de toekenning van subsidies en de controle op de aanwending ervan, en de controle door het Rekenhof, artikel 53 tot en met 57;
+
+Gelet op het decreet van 23 december 2011 houdende de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2012, artikel 15;
+
+Gelet op het besluit van de Vlaamse Regering van 13 juli 2009 tot bepaling van de bevoegdheden van de leden van de Vlaamse Regering, gewijzigd bij de besluiten van de Vlaamse Regering van 24 juli 2009, 4 december 2009, 6 juli 2010, 7 juli 2010, 24 september 2010, 19 november 2010, 13 mei 2011, 10 juni 2011, 9 september 2011 en 14 oktober 2011;
+
+Gelet op het besluit van de Vlaamse Regering van 17 december 2010 houdende de erkenning van levensbeschouwelijke verenigingen voor het verzorgen van televisieprogramma's op de Vlaamse Radio- en Televisieomroep (VRT);
+
+Gelet op het advies van de Inspectie van Financiën, gegeven op 27 maart 2012;
+
+Op voorstel van de Vlaamse minister van Innovatie, Overheidsinvesteringen, Media en Armoedebestrijding;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+De totale zendtijd voor de verenigingen die erkend zijn om televisieprogramma's te verzorgen, bedraagt voor het kalenderjaar 2012, 50 uur.
+
+### Artikel 2.
+
+De zendtijd, vermeld in artikel 1, wordt als volgt verdeeld:
+
+1. vzw Katholieke Televisie- en Radio-omroep (KTRO)
+
+|
+
+21 uur
+
+|
+
+2. vzw Het Vrije Woord - Lichtpunt
+
+|
+
+21 uur
+
+|
+
+3. vzw Moslim Televisie- en Radio Omroep (MTRO)
+
+|
+
+4 uur
+
+|
+
+4. vzw Pro-Erts
+
+|
+
+2 uur
+
+|
+
+5. vzw Israëlitisch - Godsdienstige Uitzendingen
+
+|
+
+1 uur
+
+|
+
+6. Orthodoxe Kerk in België
+
+|
+
+1 uur
+
+|
+
+### Artikel 3.
+
+Dit besluit heeft uitwerking met ingang van 1 januari 2012.
+
+### Artikel 4.
+
+De Vlaamse minister, bevoegd voor het mediabeleid, is belast met de uitvoering van dit besluit.
