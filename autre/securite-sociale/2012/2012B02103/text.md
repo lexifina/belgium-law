@@ -1,0 +1,3 @@
+# 19 AVRIL 2012. - Accidents du travail. - Indexation du montant visé à l'article 4, alinéa 1er, de l'arrêté royal du 18 avril 2000 fixant les conditions spéciales de calcul de la rémunération de base pour l'application de la loi du 10 avril 1971 sur les accidents du travail à certaines catégories de travailleurs
+
+Article M. Le montant fixé à l'article 4, alinéa 1er, de l'arrêté royal du 18 avril 2000 fixant les conditions spéciales de calcul de la rémunération de base pour l'application de la loi du 10 avril 1971 sur les accidents du travail à certaines catégories de travailleurs, s'élève, en application de l'article 4, alinéa 2 du même arrêté, à partir du 1er janvier 2012 à 18.426,67 EUR.
