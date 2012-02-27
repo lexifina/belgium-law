@@ -1,0 +1,27 @@
+# 2 DECEMBRE 2011. - Loi modifiant l'article 22 de la loi du 7 décembre 1998 organisant un service de police intégré, structuré à deux niveaux, en ce qui concerne le remplacement des membres du conseil de police
+
+Article 1er. La présente loi règle une matière visée à l'article 78 de la Constitution.
+
+Article 2. A l'article 22 de la loi du 7 décembre 1998 organisant un service de police intégré, structuré à deux niveaux, les modifications suivantes sont apportées :
+
+1° le chiffre " 11, " est abrogé;
+
+2° l'article est complété par un alinéa, rédigé comme suit: " Le membre du conseil de police qui est remplacé pour empêchement au sein du conseil communal ou en qualité de bourgmestre est remplacé de plein droit pour la même durée au sein du conseil de police. "
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 2 décembre 2011.
+
+ALBERT
+
+Par le Roi :
+
+La Ministre de l'Intérieur,
+
+Mme A. TURTELBOOM
+
+Scellé du sceau de l'Etat:
+
+Le Ministre de la Justice,
+
+S. DE CLERCK
