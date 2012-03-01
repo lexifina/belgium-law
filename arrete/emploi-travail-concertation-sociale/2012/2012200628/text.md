@@ -1,0 +1,29 @@
+# 15 février 2012. - Arrêté royal relatif au modèle de bulletins de vote pour les entreprises qui ressortissent à la Commission paritaire pour les entreprises de travail adapté et les ateliers sociaux (CP 327)
+
+15 FEVRIER 2012. - Arrêté royal relatif au modèle de bulletins de vote pour les entreprises qui ressortissent à la Commission paritaire pour les entreprises de travail adapté et les ateliers sociaux (CP 327) (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer portant organisation de l'économie, notamment l'article 20, alinéa 6;
+
+Vu la loi du 4 août 1996Documents pertinents retrouvés type loi prom. 04/08/1996 pub. 30/06/1998 numac 1998015016 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992 type loi prom. 04/08/1996 pub. 21/10/1999 numac 1999015088 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Protocole entre le gouvernement du Royaume de Belgique et le gouvernement de la République française relatif aux allocations de naissance, signé à Bruxelles, le 26 avril 1993 type loi prom. 04/08/1996 pub. 24/07/1997 numac 1996015142 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de la Convention entre le Royaume de Belgique et la République Arabe d'Egypte tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée au Caire le 3 janvier 1991 type loi prom. 04/08/1996 pub. 08/06/2005 numac 2005015073 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à la Convention entre le Royaume de Belgique et la République gabonaise tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 14 janvier 1993 fermer relative au bien-être des travailleurs lors de l'exécution de leur travail, notamment l'article 58, alinéa 2;
+
+Vu l'avis du 13 septembre 2011 de la Commission paritaire pour les entreprises de travail adapté et les ateliers sociaux (CP 327);
+
+Vu l'avis n° 50.688/1 du Conseil d'Etat, donné le 20 décembre 2011, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois coordonnées sur le Conseil d'Etat;
+
+Sur la proposition de la Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Le présent arrêté s'applique aux travailleurs et aux employeurs des entreprises qui ressortissent à la Commission paritaire pour les entreprises de travail adapté et les ateliers sociaux.
+
+Art. 2. Il est autorisé d'ajouter sur les bulletins de vote la photo de chaque candidat conformément au modèle joint en annexe, pour autant que le handicap des électeurs le justifie et moyennant l'accord entre l'employeur et toutes les organisations représentatives des travailleurs qui ont déposé des listes de candidats.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 4. Le Ministre qui a l'Emploi dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 15 février 2012.
+
+ALBERT Par le Roi : La Ministre de l'Emploi, Mme. DE CONINCK _______ Note (1) Références au Moniteur belge : Loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer, Moniteur belge des 27-28 septembre 1948. Loi du 4 août 1996Documents pertinents retrouvés type loi prom. 04/08/1996 pub. 30/06/1998 numac 1998015016 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de l'Accord sur le Transport routier entre le Royaume de Belgique, la République d'Estonie, la République de Lettonie, la République de Lituanie, le Grand-Duché de Luxembourg et le Royaume des Pays-Bas, signé à Athènes le 11 juin 1992 type loi prom. 04/08/1996 pub. 21/10/1999 numac 1999015088 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation internationale Loi portant assentiment au Protocole entre le gouvernement du Royaume de Belgique et le gouvernement de la République française relatif aux allocations de naissance, signé à Bruxelles, le 26 avril 1993 type loi prom. 04/08/1996 pub. 24/07/1997 numac 1996015142 source ministere des affaires etrangeres, du commerce exterieur et de la cooperation au developpement Loi portant approbation de la Convention entre le Royaume de Belgique et la République Arabe d'Egypte tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée au Caire le 3 janvier 1991 type loi prom. 04/08/1996 pub. 08/06/2005 numac 2005015073 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à la Convention entre le Royaume de Belgique et la République gabonaise tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 14 janvier 1993 fermer, Moniteur belge du 18 septembre 1996.
+
+Pour la consultation du tableau, voir image
