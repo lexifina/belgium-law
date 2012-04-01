@@ -1,0 +1,13 @@
+# 19 MARS 2012. - Arrêté ministériel modifiant la liste jointe à l'arrêté royal du 21 décembre 2001 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des spécialités pharmaceutiques
+
+Article 1er.A l'annexe Ire de l'arrêté royal du 21 décembre 2001 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des spécialités pharmaceutiques, tel qu'il a été modifié à ce jour, sont apportées les modifications suivantes :
+(Tableaux non repris pour des raisons techniques, voir M.B. du 21-03-2012, p. 17509-17613) <Erratum, M.B. 30-04-2012, p. 25869>
+
+Art. 2. A l'annexe IV du même arrêté, tel qu'il a été modifié à ce jour, le code ATC libellé comme suit est ajouté :
+- " J01DF01 - Aztreonam ";
+- " J05AE12 - Boceprevir ".
+
+Art. 3. Le présent arrêté entre en vigueur le premier jour du mois qui suit l'expiration d'un délai de dix jours prenant cours le jour suivant sa publication au Moniteur belge.
+
+Bruxelles, le 19 mars 2012.
+Mme L. ONKELINX
