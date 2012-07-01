@@ -1,11 +1,13 @@
-# 1 février 2012. - Décret modifiant certaines dispositions relatives à l'enseignement spécialisé
+# 1 FEVRIER 2012. - Décret modifiant certaines dispositions relatives à l'enseignement spécialisé
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2012029110.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Communauté française.
 
-Text as Justel publishes it, dated 2012-03-15. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/decret/2012/02/01/2012029110/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012029110.md (CC0 copy of Justel))).
+
+Current consolidated text as Justel publishes it (updated to 2012-08-30), dated 2012-07-01, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2012-02-01. Published: 2012-03-15.
 
-In-force basis: texte tel que publié au Moniteur belge le 15 mars 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juillet 2012)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juillet 2012 (En vigueur : 01-07-2012); entrée en vigueur du texte : 25 mars 2012
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
