@@ -1,0 +1,67 @@
+# 3 juillet 2012. - Arrêté royal relatif au permis de conduire modèle carte
+
+3 JUILLET 2012. - Arrêté royal relatif au permis de conduire modèle carte
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi relative à la police de la circulation routière, coordonnée le 16 mars 1968, l'article 1er, alinéa 1er, l'article 21, remplacé par la loi du 9 juillet 1976 et modifié par la loi du 18 juillet 1990, l'article 26, remplacé par la loi du 9 juillet 1976 et l'article 27, remplacé par la loi du 9 juillet 1976 et modifié par la loi du 18 juillet 1990;
+
+Vu l'arrêté royal du 23 mars 1998 relatif au permis de conduire;
+
+Vu l'arrêté royal du 28 avril 2011 modifiant les catégories du permis de conduire, le modèle du permis de conduire et les conditions pour les examinateurs, conformément à la Directive 2006/126/CE du Parlement européen et du Conseil du 20 décembre 2006 relative au permis de conduire;
+
+Vu l'association des gouvernements de région;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 16 avril 2012;
+
+Vu l'accord du Ministre du Budget, donné le 23 mai 2012;
+
+Vu l'avis 51.236/4 du Conseil d'Etat, donné le 7 mai 2012, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Vu l'examen préalable de la nécessité de réaliser une évaluation d'incidence, concluant qu'une évaluation d'incidence n'est pas requise;
+
+Sur la proposition de la Ministre de l'Intérieur et du Secrétaire d'Etat à la Mobilité, Nous avons arrêté et arrêtons : CHAPITRE 1er. - Dispositions générales
+
+Article 1er.Le présent arrêté transpose la Directive 2011/94/UE de la Commission du 28 novembre 2011 modifiant la directive 2006/126/CE du Parlement européen et du Conseil relative au permis de conduire. CHAPITRE 2. - Modifications à l'arrêté royal du 23 mars 1998 relatif au permis de conduire
+
+Art. 2. Dans l'article 64sexies, alinéa 1er, de l'arrêté royal du 23 mars 1998 relatif au permis de conduire, inséré par l'arrêté royal du 23 juin 2010, les modifications suivantes sont apportées : 1° les mots « Délivrance d'un permis de conduire visé à l'article 64bis via une procédure d'urgence le premier jour ouvrable suivant le jour de la remise d'une demande de permis de conduire dûment complétée..... [100,00 euros] » sont abrogés; 2° l'alinéa 2 est abrogé.
+
+Art. 3. Dans le même arrêté, l'annexe 1re, remplacée par l'arrêté royal du 24 août 2007, est remplacée par l'annexe jointe au présent arrêté.
+
+Art. 4. Dans l'annexe 7 du même arrêté, remplacée par l'arrêté royal du 5 septembre 2002 et modifiée par les arrêtés royaux des 24 avril 2006, 1er septembre 2006, 4 mai 2007, 16 juillet 2009 et 26 novembre 2010, les modifications suivantes sont apportées : 1° les mots « Codes harmonisés communautaires » sont remplacés par les mots « Codes harmonisés de l'Union européenne »; 2° le point 95 est complété par les mots « [par exemple : 95(01.01.12)] »; 3° dans le point 78, les mots « (Directive 91/439/CEE, annexe II, point 8.1.1, paragraphe 2) » sont abrogés; 4° dans le point 79, les mots « l'article 10, paragraphe 1er, de la directive » sont remplacés par les mots « l'article 13, paragraphe 1er, de la Directive 2006/126/CE »;5° un point 96 est inséré, rédigé comme suit : « 96 : conducteur ayant réussi une épreuve de contrôle de aptitudes et des comportements conformément aux dispositions prévues à l'annexe V de la Directive 2006/126/CE.»; 6° le II.est complété par un point 372 rédigé comme suit : « 372. peut conduire des véhicules de la catégorie A1 ». CHAPITRE 3. - Modifications à l'arrêté royal du 28 avril 2011 modifiant les catégories du permis de conduire, le modèle du permis de conduire et les conditions pour les examinateurs, conformément à la Directive 2006/126/CE du Parlement européen et du Conseil du 20 décembre 2006 relative au permis de conduire
+
+Art. 5. Dans l'article 42 de l'arrêté royal du 28 avril 2011 modifiant les catégories du permis de conduire, le modèle du permis de conduire et les conditions pour les examinateurs, conformément à la Directive 2006/126/CE du Parlement européen et du Conseil du 20 décembre 2006 relative au permis de conduire, les modifications suivantes sont apportées : 1° dans le a), le 5° est abrogé;2° le b) est abrogé.
+
+Art. 6. Les articles 65 et 72 du même arrêté sont abrogés.
+
+Art. 7. L'annexe 1re du même arrêté est abrogée. CHAPITRE 4. - Dispositions finales
+
+Art. 8. Le présent arrêté entre en vigueur le dixième jour suivant sa publication au Moniteur belge, à l'exception des articles 3 et 4, qui entrent en vigueur le 19 janvier 2013.
+
+Art. 9. Le ministre qui a la Circulation routière dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 3 juillet 2012.
+
+ALBERT Par le Roi : La Ministre de l'Intérieur, Mme J. MILQUET Le Secrétaire d'Etat à la Mobilité, M. WATHELET
+
+Annexe à l'arrêté royal du 3 juillet 2012 relatif au permis de conduire modèle carte Annexe 1re à l'arrêté royal du 23 mars 1998 relatif au permis de conduire DISPOSITIONS RELATIVES AU MODELE CARTE DE PERMIS DE CONDUIRE 1. Les caractéristiques physiques de la carte du modèle de permis de conduire de l'Union européenne sont conformes à la norme ISO 7810. La carte est réalisée en polycarbonate.
+
+Les méthodes de vérification des caractéristiques des permis de conduire destinées à assurer leur conformité avec les normes internationales sont conformes à la norme ISO 10373. 2. Le matériau utilisé pour les permis de conduire est protégé contre la falsification par l'utilisation des techniques suivantes : - le corps de la carte ne réagit pas aux rayons UV; - le motif du fond de sécurité est conçu pour résister à la contrefaçon par balayage, impression ou copie par le recours à l'impression irisée au moyen d'encres de sécurité polychromes et l'impression guillochée positive et négative. Le motif n'est pas composé des couleurs primaires (CMJN), il contient des dessins complexes comprenant au minimum deux couleurs spéciales et comporte des micro-caractères; - des marques optiques variables offrant une protection adéquate contre la copie et l'altération de la photographie; - la gravure laser; - dans la partie réservée à la photographie, le motif du fond de sécurité et la photographie doivent se superposer au moins sur le bord de celle-ci (lignes de fragilisation); - encres à couleur changeante; - hologrammes personnalisés; - images laser variables; - encre ultraviolette fluorescente, visible et transparente; - caractères, symboles ou motifs tactiles. 3. Le permis est composé de deux faces. La page 1 contient : a) la mention « permis de conduire » imprimée en lettres majuscules, dans les trois langues nationales et l'anglais;b) le signe distinctif « B » de Belgique, imprimé en négatif dans un rectangle bleu et entouré de douze étoiles jaunes;c) les informations spécifiques au permis délivré, numérotées comme suit : 1.le nom du titulaire; 2. le prénom du titulaire;3. la date et le lieu de naissance du titulaire;4. a.la date de délivrance du permis; b. la date d'expiration de la durée de validité administrative du permis;c. la désignation de l'autorité qui délivre le permis;5. le numéro de permis;6. la photo du titulaire;7. la signature du titulaire;9. la catégorie de véhicules que le titulaire a le droit de conduire (les catégories nationales sont imprimées dans un autre type de caractères que les catégories harmonisées);d) la mention « modèle de l'Union européenne » et la mention « permis de conduire » dans les autres langues de la Communauté, imprimées en rose afin de constituer la toile de fond du permis :
+
+Pour la consultation du tableau, voir image e) les couleurs de référence : - bleu : Pantone Reflex Blue; - jaune : Pantone Yellow.
+
+La page 2 contient : a) 9.la catégorie de véhicules que le titulaire a le droit de conduire (les catégories nationales sont imprimées dans un autre type de caractères que les catégories harmonisées); 10. la date de première délivrance pour chaque catégorie (cette date doit être retranscrite sur le nouveau permis lors de tout remplacement ou échange ultérieurs);les champs de la date comportent chacun deux chiffres et figurent dans l'ordre suivant : jour.mois.année (JJ.MM.AA); 11. la date d'expiration de la validité de chaque catégorie;les champs de la date comportent chacun deux chiffres et figurent dans l'ordre suivant : jour.mois.année (JJ.MM.AA); 12. les mentions additionnelles ou restrictives éventuelles sous forme codifiée, conformément à l'annexe 7, en regard de chaque catégorie concernée. Lorsqu'un code s'applique à toutes les catégories pour lesquelles le permis est délivré, il peut être imprimé sous les rubriques 9, 10 et 11; b) une explication des rubriques numérotées suivantes apparaissant aux pages 1 et 2 du permis : rubriques 1, 2, 3, 4a, 4b, 4c, 5, 10, 11 et 12.4. Les informations figurant au recto et au verso du permis doivent être lisibles à l'oeil nu;en ce qui concerne les éléments des points 9 à 12 situés au verso, la hauteur des caractères est d'au moins 5 points.
+
+Pour la consultation du tableau, voir image Vu pour être annexé à l'arrêté royal du 3 juillet 2012 relatif au permis de conduire modèle carte.
+
+ALBERT Par le Roi : La Ministre de l'Intérieur, Mme J. MILQUET Le Secrétaire d'Etat à la Mobilité, M. WATHELET
+
+Anlage zum Königlichen Erlass vom 3. Juli 2012 über den Kartenführerschein Anlage 1 des Königlichen Erlasses vom 23. März 1998 über den Führerschein BESTIMMUNGEN ZUM KARTENMODELL DES FÜHRERSCHEINS 1. Die äusseren Merkmale der Karte für den Führerschein gemäss dem Modell der Europäischen Union entsprechen der ISO-Norm 7810. Die Karte besteht aus Polycarbonat.
+
+Die Verfahren, mit denen die Merkmale der Führerscheine auf Übereinstimmung mit den internationalen Normen geprüft werden, entsprechen der ISO-Norm 10373. 2. Das Trägermaterial für Führerscheine ist mit folgenden Techniken fälschungssicher zu gestalten: - Kartenträger ohne optische Aufheller; - Sicherheits-Untergrundmuster, das durch die Verwendung von Irisdruck mit Mehrfarben-Sicherheitsdruckfarbe und Positiv- und Negativ-Guillochendruck vor Fälschung durch Scannen, Drucken oder Kopieren geschützt ist. Das Muster darf nicht aus den Primärfarben (CMYK) zusammengesetzt sein; es muss einen komplexen Musteraufbau in mindestens zwei Spezialfarben und Mikroschrift aufweisen; - optisch variable Komponenten, die einen angemessenen Schutz gegen Kopieren und Manipulation des Lichtbilds bieten; - Lasergravur; - im Bereich des Lichtbilds sollten sich der Sicherheitsuntergrund und das Lichtbild mindestens an dessen Rand überlappen (verlaufendes Muster); - vom Blickwinkel abhängige Farben; - spezielle Hologramme; - variable Laserbilder; - sichtbare und transparente UV-Fluoreszenzfarbe; - fühlbare Zeichen, Symbole oder Muster. 3. Der Führerschein hat zwei Seiten. Seite 1 enthält: a) in Grossbuchstaben die Aufschrift « Führerschein » in den drei Landessprachen und Englisch;b) das Unterscheidungszeichen « B », im Negativdruck in einem blauen Rechteck, umgeben von zwölf gelben Sternen;c) Angaben, die bei Ausstellung des Führerscheins unter Verwendung folgender Nummerierung einzutragen sind: 1.Name des Inhabers; 2. Vorname(n) des Inhabers;3. Geburtsdatum und Geburtsort des Inhabers;4. a.Ausstellungsdatum des Führerscheins; b. Datum, an dem der Führerschein ungültig wird;c. Bezeichnung der Behörde, die den Führerschein ausstellt;5. Nummer des Führerscheins;6. Lichtbild des Inhabers;7. Unterschrift des Inhabers;9. Klassen der Fahrzeuge, die der Inhaber zu führen berechtigt ist (die nationalen Klassen sind mit anderen Schrifttypen zu drucken als die harmonisierten Klassen);d) die Aufschrift « Modell der Europäischen Union« und die Aufschrift « Führerschein« in den anderen Sprachen der Gemeinschaft in rosafarbenem Druck als Hintergrund des Führerscheins:
+
+Pour la consultation du tableau, voir image e) Referenzfarben: - blau : Pantone Reflex Blue; - gelb : Pantone Yellow.
+
+Seite 2 enthält a) 9.die Klassen der Fahrzeuge, die der Inhaber zu führen berechtigt ist (die nationalen Klassen sind mit anderen Schrifttypen zu drucken als die harmonisierten Klassen); 10. das Datum der ersten Fahrerlaubniserteilung für jede Klasse (dieses Datum ist bei jeder späteren Ersetzung oder jedem späteren Umtausch erneut in dem Führerschein einzutragen);jedes Datumsfeld ist mit zwei Ziffern in der folgenden Reihenfolge anzugeben : Tag.Monat.Jahr (TT.MM.JJ); 11. das Datum, an dem die Fahrerlaubnis für die jeweilige Klasse ungültig wird;jedes Datumsfeld ist mit zwei Ziffern in der folgenden Reihenfolge anzugeben : Tag.Monat.Jahr (TT.MM.JJ); 12. gegebenenfalls Zusatzangaben oder Einschränkungen in kodierter Form, gemäss Anhang 7, neben der betroffenen Klasse. Gilt ein Code für alle Klassen, für die der Führerschein ausgestellt ist, so kann er unterhalb der Rubriken 9, 10 und 11 gedruckt werden; b) Erläuterungen zu den auf den Seiten 1 und 2 des Führerscheins erscheinenden nummerierten Rubriken : 1, 2, 3, 4a, 4b, 4c, 5, 10, 11 und 12.4. Angaben auf der Vorder- und Rückseite der Karte müssen mit blossem Auge lesbar sein, wofür in den Rubriken 9 bis 12 auf der Rückseite eine Fontgrösse von mindestens 5 Punkten zu verwenden ist. Pour la consultation du tableau, voir image Gesehen, um dem Königlichen Erlass vom 3. Juli 2012 über den Kartenführerschein beigefügt zu werden.
+
+ALBERT Von Königs wegen: Die Ministerin des Innern, Frau J. MILQUET Der Staatssekretär für Mobilität, M. WATHELET
