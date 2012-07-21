@@ -1,0 +1,35 @@
+# 31 MAI 2012. - Décret portant assentiment à l'Accord entre le Royaume de Belgique et la République d'Albanie, la Bosnie-Herzégovine, la République de Croatie, l'Ancienne République yougoslave de Macédoine, la République de Moldavie, le Monténégro, la République de Serbie et la " United Nations Interim Administration Mission Kosovo " au nom du Kosovo conformément à la Résolution 1244 du Conseil de Sécurité des Nations unies sur les privilèges et immunités du Secrétariat du " Central European Free Trade Agreement ", signé à Bruxelles, le 26 juin 2008
+
+Article 1. Article unique. L'Accord entre le Royaume de Belgique et la République d'Albanie, la Bosnie-Herzégovine, la République de Croatie, l'Ancienne République yougoslave de Macédoine, la République de Moldavie, le Monténégro, la République de Serbie et la United Nations Intérim Administration Mission in Kosovo au nom du Kosovo conformément à la Résolution 1244 du Conseil de Sécurité des Nations Unies sur les privilèges et immunités du Secrétariat du Central European Free Trade Agreement, signé à Bruxelles, le 26 juin 2008, sortira son plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 31 mai 2012.
+
+Le Ministre-Président du Gouvernement de la Communauté française,
+
+R. DEMOTTE
+
+Le Vice-Président et Ministre de l'Enfance, de la Recherche et de la Fonction publique,
+
+J.-M. NOLLET
+
+Le Vice-Président et Ministre du Budget, des Finances et des Sports,
+
+A. ANTOINE
+
+Le Vice-Président et Ministre de l'Enseignement supérieur,
+
+J.-Cl. MARCOURT
+
+La Ministre de la Jeunesse,
+
+Mme E. HUYTEBROECK
+
+La Ministre de la Culture, de l'Audiovisuel, de la Santé et de l'Egalité des chances,
+
+Mme F. LAANAN
+
+La Ministre de l'Enseignement obligatoire et de Promotion sociale,
+
+Mme M.-D. SIMONET
