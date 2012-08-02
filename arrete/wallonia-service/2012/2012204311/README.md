@@ -1,0 +1,11 @@
+# 19 juillet 2012. - Arrêté du Gouvernement wallon reprenant les listes énumérant les biens classés sur lesquels l'Institut du Patrimoine wallon exerce sa mission de gestion et de valorisation
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2012204311.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2012-08-02. Justel notes no dated amendment.
+
+Made: 2012-07-19. Published: 2012-08-02.
+
+In-force basis: date de publication au Moniteur belge (2 août 2012); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
