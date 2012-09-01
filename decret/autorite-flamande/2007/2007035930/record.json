@@ -1,20 +1,24 @@
 {
   "id": "2007035930",
-  "title": "27 avril 2007. - [décret sanctionnant la suppression et l'adaptation des objectifs finaux de la discipline 'algemene vorming' (formation générale), à l'exception de la formation 'Aanvullende Algemene Vorming' (formation générale complémentaire) de l'enseignement secondaire des adultes] <Intitulé remplacé par DCFL 2012-04-20/20 , art. 3, 002; En vigueur : 01-09-2012> (TRADUCTION)",
-  "act": "NUMAC 2007035930",
+  "title": "27 AVRIL 2007. - [décret sanctionnant la suppression et l'adaptation des objectifs finaux de la discipline 'algemene vorming' (formation générale), à l'exception de la formation 'Aanvullende Algemene Vorming' (formation générale complémentaire) de l'enseignement secondaire des adultes] <Intitulé remplacé par DCFL 2012-04-20/20, art. 3, 002; En vigueur : 01-09-2012> (TRADUCTION)",
+  "act": "NUMAC 2007035930, dossier 2007-04-27/A6",
   "made": "2007-04-27",
   "published": "2007-07-02",
-  "in_force": "2007-07-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 juillet 2007; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2012)",
-  "kind": "enactment",
-  "text_as_of": "2007-07-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2007035930.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2012-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2012 (En vigueur : 01-09-2012); entrée en vigueur du texte : 1 septembre 2007",
+  "kind": "consolidation",
+  "text_as_of": "2012-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2007/04/27/2007035930/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2007035930.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2012-09-01"
+    "Source": "Autorité flamande",
+    "Publication": "2007-07-02",
+    "Numéro": "2007035930",
+    "page": "36162",
+    "Dossier numéro": "2007-04-27/A6",
+    "Entrée en vigueur": "1 septembre 2007",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
