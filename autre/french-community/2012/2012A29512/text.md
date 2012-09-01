@@ -1,0 +1,16 @@
+# 5 JUILLET 2012. - Décision de la Commission paritaire centrale de l'enseignement libre subventionné confessionnel du 5 juillet 2012 relative à l'appel à candidatures pour l'engagement à titre définitif ou pour l'engagement à titre temporaire dans un emploi définitivement vacant pour une durée de plus de 15 semaines dans une fonction de sélection de secrétaire de direction et d'éducateur-économe
+
+Article 1er. La décision de la Commission paritaire centrale de l'enseignement libre confessionnel subventionné du 5 juillet 2012 relative à l'appel à candidatures pour l'engagement à titre définitif ou pour l'engagement à titre temporaire dans un emploi définitivement vacant pour une durée de plus de 15 semaines dans une fonction de sélection de secrétaire de direction et d'éducateur-économe, ci-annexée, est rendue obligatoire.
+
+Art. 2. Le présent arrêté produit ses effets au 1er septembre 2012.
+
+Art. 3. Le Ministre ayant le statut des membres du personnel subsidiés de l'enseignement libre subventionné dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Bruxelles, le 18 octobre 2012.
+La Ministre de l'Enseignement obligatoire et de Promotion sociale,
+Mme M.-D. SIMONET
+
+### ANNEXE.
+
+Art. N. Décision du 5 juillet 2012 relative à l'appel à candidatures pour l'engagement à titre définitif ou pour l'engagement à titre temporaire dans un emploi définitivement vacant ou temporairement vacant pour une durée de plus de 15 semaines dans une fonction de sélection de secrétaire de direction et d'éducateur-économe
+(Pour la décision, voir : 2012-07-05/33)
