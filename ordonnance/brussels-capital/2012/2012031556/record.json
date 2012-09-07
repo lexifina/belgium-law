@@ -1,20 +1,24 @@
 {
   "id": "2012031556",
-  "title": "12 juillet 2012. - Ordonnance visant le contrôle des communications et la promotion des autorités publiques locales en période électorale",
-  "act": "NUMAC 2012031556",
+  "title": "12 JUILLET 2012. - Ordonnance visant le contrôle des communications et la promotion des autorités publiques locales en période électorale",
+  "act": "NUMAC 2012031556, dossier 2012-07-12/04",
   "made": "2012-07-12",
   "published": "2012-07-16",
-  "in_force": "2012-07-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 juillet 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 septembre 2012)",
-  "kind": "enactment",
-  "text_as_of": "2012-07-16",
-  "source_url": "https://etaamb.openjustice.be/fr/2012031556.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2012-09-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 septembre 2012 (En vigueur : 07-09-2012); entrée en vigueur du texte : 26 juillet 2012",
+  "kind": "consolidation",
+  "text_as_of": "2012-09-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2012/07/12/2012031556/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012031556.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2012-09-07"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2012-07-16",
+    "Numéro": "2012031556",
+    "page": "38929",
+    "Dossier numéro": "2012-07-12/04",
+    "Entrée en vigueur": "26 juillet 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
