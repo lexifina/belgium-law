@@ -1,20 +1,24 @@
 {
   "id": "2003000309",
-  "title": "2 avril 2003. - Loi modifiant la loi du 15 avril 1994, relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire, et réglant le transfert de certains agents du Service de la Sûreté de l'Etat dans le domaine de l'énergie nucléaire",
-  "act": "NUMAC 2003000309",
+  "title": "2 AVRIL 2003. - Loi modifiant la loi du 15 avril 1994, relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire, et réglant le transfert de certains agents du Service de la Sûreté de l'Etat dans le domaine de l'énergie nucléaire",
+  "act": "NUMAC 2003000309, dossier 2003-04-02/38",
   "made": "2003-04-02",
   "published": "2003-05-02",
-  "in_force": "2003-05-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 mai 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er octobre 2012)",
-  "kind": "enactment",
-  "text_as_of": "2003-05-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2003000309.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2012-10-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er octobre 2012 (En vigueur : 01-10-2012); entrée en vigueur du texte : 1 mars 2001 (ART. 18,L2) 2 mai 2003 (ART. 18,L1) 1 juin 2003 (ART. 11(1)) (ART. 14(1)) (ART. 16(1)) (ART. 19(1)) (ART. 2 - ART. 9(1)) indéterminée (ART. (20))",
+  "kind": "consolidation",
+  "text_as_of": "2012-10-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/04/02/2003000309/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003000309.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2012-10-01"
+    "Source": "Intérieur",
+    "Publication": "2003-05-02",
+    "Numéro": "2003000309",
+    "page": "23745",
+    "Dossier numéro": "2003-04-02/38",
+    "Entrée en vigueur": "1 mars 2001 (ART. 18,L2) 2 mai 2003 (ART. 18,L1) 1 juin 2003 (ART. 11(1)) (ART. 14(1)) (ART. 16(1)) (ART. 19(1)) (ART. 2 - ART. 9(1)) indéterminée (ART. (20))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
