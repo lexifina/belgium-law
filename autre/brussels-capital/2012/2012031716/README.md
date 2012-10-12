@@ -1,0 +1,11 @@
+# 12 octobre 2012. - Elections communales du 14 octobre 2012. - Instructions pour les présidents des bureaux principaux lors des élections communales. - Communes qui utilisent le système de vote automatisé organisé par la loi du 11 avril 1994.
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2012031716.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2012-10-12. Justel notes no dated amendment.
+
+Made: 2012-10-12. Published: 2012-10-12.
+
+In-force basis: date de publication au Moniteur belge (12 octobre 2012); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
