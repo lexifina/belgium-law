@@ -1,0 +1,11 @@
+# 6 septembre 2012. - Arrêté royal portant octroi d'une augmentation de la dotation pour 2012 en faveur de l'Agence fédérale pour la Sécurité de la Chaîne alimentaire
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2012024350.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2012-11-13. Justel notes no dated amendment.
+
+Made: 2012-09-06. Published: 2012-11-13.
+
+In-force basis: date de publication au Moniteur belge (13 novembre 2012); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
