@@ -1,0 +1,11 @@
+# 3 août 2012. - Arrêté royal octroyant un subside au " Ziekenhuis Oost-Limburg " à l'appui d'un projet pilote concernant " Unités de crise, comprenant la fonction de case manager, spécifiques aux personnes présentant des troubles liés aux substances psychoactives "
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2012024321.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2012-11-22. Justel notes no dated amendment.
+
+Made: 2012-08-03. Published: 2012-11-22.
+
+In-force basis: date de publication au Moniteur belge (22 novembre 2012); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
