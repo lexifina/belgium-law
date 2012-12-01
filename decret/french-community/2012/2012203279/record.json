@@ -1,20 +1,24 @@
 {
   "id": "2012203279",
-  "title": "19 avril 2012. - Décret élargissant les conditions de nationalité pour l'accès aux emplois de la Fonction publique de la Communauté française",
-  "act": "NUMAC 2012203279",
+  "title": "19 AVRIL 2012. - Décret élargissant les conditions de nationalité pour l'accès aux emplois de la Fonction publique de la Communauté française",
+  "act": "NUMAC 2012203279, dossier 2012-04-19/25",
   "made": "2012-04-19",
   "published": "2012-06-21",
-  "in_force": "2012-06-21",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 21 juin 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er décembre 2012)",
-  "kind": "enactment",
-  "text_as_of": "2012-06-21",
-  "source_url": "https://etaamb.openjustice.be/fr/2012203279.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2012-12-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er décembre 2012 (En vigueur : 01-12-2012); entrée en vigueur du texte : 1 juillet 2012",
+  "kind": "consolidation",
+  "text_as_of": "2013-07-18",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2012/04/19/2012203279/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012203279.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2012-12-01"
+    "Source": "Communauté française",
+    "Publication": "2012-06-21",
+    "Numéro": "2012203279",
+    "page": "33894",
+    "Dossier numéro": "2012-04-19/25",
+    "Entrée en vigueur": "1 juillet 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
