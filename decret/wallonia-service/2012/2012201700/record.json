@@ -1,20 +1,24 @@
 {
   "id": "2012201700",
-  "title": "15 mars 2012. - Décret élargissant les conditions de nationalité pour l'accès aux emplois de la Fonction publique de la Région wallonne",
-  "act": "NUMAC 2012201700",
+  "title": "15 MARS 2012. - Décret élargissant les conditions de nationalité pour l'accès aux emplois de la Fonction publique de la Région wallonne",
+  "act": "NUMAC 2012201700, dossier 2012-03-15/02",
   "made": "2012-03-15",
   "published": "2012-03-23",
-  "in_force": "2012-03-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 mars 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er décembre 2012)",
-  "kind": "enactment",
-  "text_as_of": "2012-03-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2012201700.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2012-12-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er décembre 2012 (En vigueur : 01-12-2012); entrée en vigueur du texte : 2 avril 2012",
+  "kind": "consolidation",
+  "text_as_of": "2013-07-25",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2012/03/15/2012201700/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012201700.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2012-12-01"
+    "Source": "Service public de Wallonie",
+    "Publication": "2012-03-23",
+    "Numéro": "2012201700",
+    "page": "18088",
+    "Dossier numéro": "2012-03-15/02",
+    "Entrée en vigueur": "2 avril 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
