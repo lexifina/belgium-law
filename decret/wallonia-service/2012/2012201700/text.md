@@ -1,21 +1,15 @@
-# 15 mars 2012. - Décret élargissant les conditions de nationalité pour l'accès aux emplois de la Fonction publique de la Région wallonne
+# 15 MARS 2012. - Décret élargissant les conditions de nationalité pour l'accès aux emplois de la Fonction publique de la Région wallonne
 
-15 MARS 2012. - Décret élargissant les conditions de nationalité pour l'accès aux emplois de la Fonction publique de la Région wallonne (1)
+Article 1er. Le présent décret règle une matière visée à l'article 39 de la Constitution.
 
-Le Parlement wallon a adopté et Nous, Gouvernement, sanctionnons ce qui suit :
+Article 2. [¹ Pour l'ensemble de la fonction publique en Région wallonne,]¹ [¹ les ressortissants ou non de l'Union européenne]¹ sont admissibles, dans les services du Gouvernement et des personnes morales de droit public qui dépendent de la Région wallonne, [¹ les administrations locales, provinciales et les personnes morales qui en dépendent,]¹ aux emplois qui ne comportent pas de participation directe ou indirecte à l'exercice de la puissance publique et aux fonctions qui n'ont pas pour objet la sauvegarde des intérêts généraux de l'état ou des autres collectivités publiques.
 
-Article 1er.Le présent décret règle une matière visée à l'article 39 de la Constitution.
+----------
 
-Art. 2. Les non-Belges sont admissibles, dans les services du Gouvernement et des personnes morales de droit public qui dépendent de la Région wallonne, aux emplois qui ne comportent pas de participation directe ou indirecte à l'exercice de la puissance publique et aux fonctions qui n'ont pas pour objet la sauvegarde des intérêts généraux de l'état ou des autres collectivités publiques.
+(1)<DRW [2013-07-10/12](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2013071012), art. 1, 002; En vigueur : 01-12-2012>
 
-Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+Article 3.. 3.[¹ Les ressortissants hors de l'Union européenne, admissibles dans les conditions visées à l'article 2, restent soumis à la réglementation relative à l'occupation des travailleurs étrangers applicable en Région wallonne.]¹
 
-Namur, le 15 mars 2012.
+----------
 
-Le Ministre-Président, R. DEMOTTE Le Ministre du Développement durable et de la Fonction publique, J.-M. NOLLET Le Ministre du Budget, des Finances, de l'Emploi, de la Formation et des Sports, A. ANTOINE Le Ministre de l'Economie, des P.M.E., du Commerce extérieur et des Technologies nouvelles, J.-C. MARCOURT Le Ministre des Pouvoirs locaux et de la Ville, P. FURLAN La Ministre de la Santé, de l'Action sociale et de l'Egalité des Chances, Mme E. TILLIEUX Le Ministre de l'Environnement, de l'Aménagement du Territoire et de la Mobilité, Ph. HENRY Le Ministre des Travaux publics, de l'Agriculture, de la Ruralité, de la Nature, de la Forêt et du Patrimoine, C. DI ANTONIO _______ Note (1) Session 2011-2012. Documents du Parlement wallon, 532 (2011-2012), nos 1 à 3.
-
-Compte rendu intégral, séance plénière du 14 mars 2012.
-
-Discussion.
-
-Vote.
+(1)<Inséré par DRW [2013-07-10/12](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2013071012), art. 2, 002; En vigueur : 01-12-2012>
