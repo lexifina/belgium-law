@@ -1,0 +1,25 @@
+# 29 NOVEMBRE 2012. - Ordonnance portant assentiment à : l'Accord de partenariat et de coopération établissant un partenariat entre les Communautés européennes et leurs Etats membres, d'une part, et la République d'Indonésie, d'autre part, et à l'Acte final, faits à Djakarta le 9 novembre 2009
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 135 de la Constitution.
+
+Article 2. L'Accord de partenariat et de coopération établissant un partenariat entre les Communautés européennes et leurs Etats membres, d'une part, et la République d'Indonésie, d'autre part, et l'Acte final, faits à Djakarta le 9 novembre 2009, sortiront leur plein et entier effet.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Bruxelles, le 29 novembre 2012.
+
+Le Membre du Collège réuni compétent pour la Politique de la Santé, les Finances, le Budget et les Relations extérieures,
+
+G. VANHENGEL
+
+Le Membre du Collège réuni compétent pour la Politique de la Santé,
+
+B. CEREXHE
+
+La Membre du Collège réuni compétent pour la Politique d'Aide aux Personnes,
+
+Mme B. GROUWELS
+
+La Membre du Collège réuni compétent pour la Politique d'Aide aux Personnes,
+
+Mme E. HUYTEBROECK
