@@ -1,0 +1,13 @@
+# 27 DECEMBRE 2012. - Loi fixant le contingent de l'armée pour l'année 2013
+
+Official issuer: Défense Nationale.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/loi/2012/12/27/2013007006/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013007006.md (CC0 copy of Justel))).
+
+Text as Justel publishes it, dated 2013-01-01. Justel notes no dated amendment.
+
+Made: 2012-12-27. Published: 2013-01-28.
+
+In-force basis: Justel: Entrée en vigueur : 1 janvier 2013
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
