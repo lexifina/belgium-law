@@ -1,20 +1,24 @@
 {
   "id": "2010029050",
-  "title": "17 décembre 2009. - Décret programme portant diverses mesures concernant les établissements d'enseignement, les internats, les Centres psycho-médico-sociaux, la réduction du nombre de chargés de mission à charge du budget de la Communauté, les bâtiments scolaires, la formation en cours de carrière, le traitement d'attente dans le cas de perte partielle de charge, le refinancement des universités et des Hautes Ecoles, le statut des membres des personnels des universités, les dotations et subventions à certains organismes sous contrat de gestion, les services de médias audiovisuels, l'octroi de subventions aux collectivités locales pour les projets d'infrastructures culturelles, les conditions de subventionnement à l'emploi dans les secteurs socioculturels et la reconnaissance et le subventionnement des musées et autres institutions muséales",
-  "act": "NUMAC 2010029050",
+  "title": "17 DECEMBRE 2009. - Décret programme portant diverses mesures concernant les établissements d'enseignement, les internats, les Centres psycho-médico-sociaux, la réduction du nombre de chargés de mission à charge du budget de la Communauté, les bâtiments scolaires, la formation en cours de carrière, le traitement d'attente dans le cas de perte partielle de charge, le refinancement des universités et des Hautes Ecoles, le statut des membres des personnels des universités, les dotations et subventions à certains organismes sous contrat de gestion, les services de médias audiovisuels, l'octroi de subventions aux collectivités locales pour les projets d'infrastructures culturelles, les conditions de subventionnement à l'emploi dans les secteurs socioculturels et la reconnaissance et le subventionnement des musées et autres institutions muséales",
+  "act": "NUMAC 2010029050, dossier 2009-12-17/57",
   "made": "2009-12-17",
   "published": "2010-02-12",
-  "in_force": "2010-02-12",
-  "in_force_basis": "publication tardive au Moniteur belge le 12 février 2010 (acte du 17 décembre 2009); texte tel que publié au Moniteur belge le 12 février 2010; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2013)",
-  "kind": "enactment",
-  "text_as_of": "2010-02-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2010029050.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2013-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2013 (En vigueur : 01-01-2013); entrée en vigueur du texte : 1 janvier 2010",
+  "kind": "consolidation",
+  "text_as_of": "2013-08-14",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2009/12/17/2010029050/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2010029050.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2013-01-01"
+    "Source": "Communauté française",
+    "Publication": "2010-02-12",
+    "Numéro": "2010029050",
+    "page": "8869",
+    "Dossier numéro": "2009-12-17/57",
+    "Entrée en vigueur": "1 janvier 2010",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
