@@ -1,20 +1,24 @@
 {
   "id": "2011009810",
-  "title": "30 novembre 2011. - Loi modifiant la législation en ce qui concerne l'amélioration de l'approche des abus sexuels et des faits de pédophilie dans une relation d'autorité",
-  "act": "NUMAC 2011009810",
+  "title": "30 NOVEMBRE 2011. - Loi modifiant la législation en ce qui concerne l'amélioration de l'approche des abus sexuels et des faits de pédophilie dans une relation d'autorité",
+  "act": "NUMAC 2011009810, dossier 2011-11-30/28",
   "made": "2011-11-30",
   "published": "2012-01-20",
-  "in_force": "2012-01-20",
-  "in_force_basis": "publication tardive au Moniteur belge le 20 janvier 2012 (acte du 30 novembre 2011); texte tel que publié au Moniteur belge le 20 janvier 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2013)",
-  "kind": "enactment",
-  "text_as_of": "2012-01-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2011009810.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2013-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2013 (En vigueur : 01-01-2013); entrée en vigueur du texte : 30 janvier 2012",
+  "kind": "consolidation",
+  "text_as_of": "2013-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2011/11/30/2011009810/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2011009810.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2013-01-01"
+    "Source": "Justice",
+    "Publication": "2012-01-20",
+    "Numéro": "2011009810",
+    "page": "4386",
+    "Dossier numéro": "2011-11-30/28",
+    "Entrée en vigueur": "30 janvier 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
