@@ -1,55 +1,111 @@
-# 30 novembre 2011. - Loi modifiant la législation en ce qui concerne l'amélioration de l'approche des abus sexuels et des faits de pédophilie dans une relation d'autorité
+### CHAPITRE 1er. - Disposition générale
 
-30 NOVEMBRE 2011. - Loi modifiant la législation en ce qui concerne l'amélioration de l'approche des abus sexuels et des faits de pédophilie dans une relation d'autorité (1)
+Article 1er. La présente loi règle une matière visée à l'article 78 de la Constitution.
 
-ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+### CHAPITRE 2. - L'allongement du délai de prescription à quinze ans
 
-Les Chambres ont adopté et Nous sanctionnons ce qui suit : CHAPITRE 1er. - Disposition générale
+Article 2. Dans l'article 21 de la loi du 17 avril 1878 contenant le Titre préliminaire du Code de procédure pénale, remplacé par la loi du 30 mai 1961 et modifié par les lois des 24 décembre 1993, 16 juillet 2002, 5 août 2003 et 21 décembre 2009, est inséré entre les alinéas 2 et 3 un alinéa rédigé comme suit :
 
-Article 1er.La présente loi règle une matière visée à l'article 78 de la Constitution. CHAPITRE 2. - L'allongement du délai de prescription à quinze ans
+" En ce qui concerne les infractions définies aux articles 372 à 377, 379, 380, 409 et 433 quinquies , § 1er, alinéa 1er, 1°, du Code pénal, le délai sera de quinze ans si elles ont été commises sur une personne âgée de moins de dix-huit ans. "
 
-Art. 2. Dans l'article 21 de la loi du 17 avril 1878 contenant le Titre préliminaire du Code de procédure pénale, remplacé par la loi du 30 mai 1961 et modifié par les lois des 24 décembre 1993, 16 juillet 2002, 5 août 2003 et 21 décembre 2009, est inséré entre les alinéas 2 et 3 un alinéa rédigé comme suit : « En ce qui concerne les infractions définies aux articles 372 à 377, 379, 380, 409 et 433quinquies , § 1er, alinéa 1er, 1°, du Code pénal, le délai sera de quinze ans si elles ont été commises sur une personne âgée de moins de dix-huit ans. »
+Article 3. Dans l'article 21bis de la même loi, inséré par la loi du 13 avril 1995 et modifié par les lois des 28 novembre 2000 et 10 août 2005, le deuxième alinéa est remplacé comme suit :
 
-Art. 3. Dans l'article 21bis de la même loi, inséré par la loi du 13 avril 1995Documents pertinents retrouvés type loi prom. 13/04/1995 pub. 02/07/2009 numac 2009000438 source service public federal interieur Loi contenant des dispositions en vue de la répression de la traite et du trafic des êtres humains. - Coordination officieuse en langue allemande fermer et modifié par les lois des 28 novembre 2000 et 10 août 2005, le deuxième alinéa est remplacé comme suit : « En cas de correctionnalisation d'un crime visé à l'alinéa premier, le délai de prescription de l'action publique reste celui qui est prévu à l'article 21, alinéa 3. » CHAPITRE 3. - L'obligation de l'enregistrement audiovisuel des auditions
+" En cas de correctionnalisation d'un crime visé à l'alinéa premier, le délai de prescription de l'action publique reste celui qui est prévu à l'article 21, alinéa 3. "
 
-Art. 4. L'article 92 du Code d'instruction criminelle, abrogé par la loi du 20 juillet 1990Documents pertinents retrouvés type loi prom. 20/07/1990 pub. 02/12/2010 numac 2010000669 source service public federal interieur Loi relative à la détention préventive Coordination officieuse en langue allemande type loi prom. 20/07/1990 pub. 10/06/2010 numac 2010000325 source service public federal interieur Loi instaurant un âge flexible de la retraite pour les travailleurs salariés et adaptant les pensions des travailleurs salariés à l'évolution du bien-être général. - Coordination officieuse en langue allemande type loi prom. 20/07/1990 pub. 26/05/2011 numac 2011000307 source service public federal interieur Loi visant à promouvoir la présence équilibrée d'hommes et de femmes dans les organes possédant une compétence d'avis. - Coordination officieuse en langue allemande fermer et rétabli par la loi du 28 novembre 2000Documents pertinents retrouvés type loi prom. 28/11/2000 pub. 17/03/2001 numac 2001009048 source ministere de la justice Loi relative à la protection pénale des mineurs type loi prom. 28/11/2000 pub. 03/02/2001 numac 2001009035 source ministere de la justice Loi du 28 novembre 2000 relative à la criminalité informatique fermer, est remplacé par ce qui suit : «
+### CHAPITRE 3. - L'obligation de l'enregistrement audiovisuel des auditions
 
-Art. 92. § 1er. L'audition des mineurs victimes ou témoins d'infractions visées aux articles 372 à 377, 379, 380, §§ 4 et 5, et 409 du Code pénal fait l'objet d'un enregistrement audiovisuel, sauf décision contraire motivée prise par le procureur du Roi ou le juge d'instruction tenant compte des circonstances propres à l'affaire et dans l'intérêt du mineur.
+Article 4. L'article 92 du Code d'instruction criminelle, abrogé par la loi du 20 juillet 1990 et rétabli par la loi du 28 novembre 2000, est remplacé par ce qui suit :
+
+" Art. 92. § 1er. L'audition des mineurs victimes ou témoins d'infractions visées aux articles 372 à 377, 379, 380, §§ 4 et 5, et 409 du Code pénal fait l'objet d'un enregistrement audiovisuel, sauf décision contraire motivée prise par le procureur du Roi ou le juge d'instruction tenant compte des circonstances propres à l'affaire et dans l'intérêt du mineur.
 
 Le procureur du Roi ou le juge d'instruction peut ordonner l'enregistrement audiovisuel de l'audition des mineurs victimes ou témoins d'autres infractions visées à l'article 91bis.
 
-L'enregistrement est réalisé avec le consentement du mineur. Si le mineur a moins de douze ans, il suffit de l'en informer. § 2. L'enregistrement audiovisuel de l'audition des mineurs victimes ou témoins d'autres infractions que celles visées à l'article 91bis peut être ordonné en raison de circonstances graves et exceptionnelles.
+L'enregistrement est réalisé avec le consentement du mineur. Si le mineur a moins de douze ans, il suffit de l'en informer.
 
-L'enregistrement est réalisé avec le consentement du mineur. Si le mineur a moins de douze ans, il suffit de l'en informer. »
+§ 2. L'enregistrement audiovisuel de l'audition des mineurs victimes ou témoins d'autres infractions que celles visées à l'article 91bis peut être ordonné en raison de circonstances graves et exceptionnelles.
 
-Art. 5. Dans l'article 95, alinéa 1er, du même Code, abrogé par la loi du 20 juillet 1990Documents pertinents retrouvés type loi prom. 20/07/1990 pub. 02/12/2010 numac 2010000669 source service public federal interieur Loi relative à la détention préventive Coordination officieuse en langue allemande type loi prom. 20/07/1990 pub. 10/06/2010 numac 2010000325 source service public federal interieur Loi instaurant un âge flexible de la retraite pour les travailleurs salariés et adaptant les pensions des travailleurs salariés à l'évolution du bien-être général. - Coordination officieuse en langue allemande type loi prom. 20/07/1990 pub. 26/05/2011 numac 2011000307 source service public federal interieur Loi visant à promouvoir la présence équilibrée d'hommes et de femmes dans les organes possédant une compétence d'avis. - Coordination officieuse en langue allemande fermer et rétablie par la loi du 28 novembre 2000Documents pertinents retrouvés type loi prom. 28/11/2000 pub. 17/03/2001 numac 2001009048 source ministere de la justice Loi relative à la protection pénale des mineurs type loi prom. 28/11/2000 pub. 03/02/2001 numac 2001009035 source ministere de la justice Loi du 28 novembre 2000 relative à la criminalité informatique fermer, les mots « il souhaite procéder à l'enregistrement audiovisuel de l'audition » sont remplacés par les mots « l'enregistrement audiovisuel de l'audition est réalisé ». CHAPITRE 4. - Le secret professionnel : l'extension du droit de parole
+L'enregistrement est réalisé avec le consentement du mineur. Si le mineur a moins de douze ans, il suffit de l'en informer. "
 
-Art. 6. L'article 458 bis du Code pénal, inséré par la loi du 28 novembre 2000Documents pertinents retrouvés type loi prom. 28/11/2000 pub. 17/03/2001 numac 2001009048 source ministere de la justice Loi relative à la protection pénale des mineurs type loi prom. 28/11/2000 pub. 03/02/2001 numac 2001009035 source ministere de la justice Loi du 28 novembre 2000 relative à la criminalité informatique fermer, est remplacé par ce qui suit : «
+Article 5. Dans l'article 95, alinéa 1er, du même Code, abrogé par la loi du 20 juillet 1990 et rétablie par la loi du 28 novembre 2000, les mots " il souhaite procéder à l'enregistrement audiovisuel de l'audition " sont remplacés par les mots " l'enregistrement audiovisuel de l'audition est réalisé ".
 
-Art. 458bis. Toute personne qui, par état ou par profession, est dépositaire de secrets et a de ce fait connaissance d'une infraction prévue aux articles 372 à 377, 392 à 394, 396 à 405ter, 409, 423, 425 et 426, qui a été commise sur un mineur ou sur une personne qui est vulnérable en raison de son âge, d'un état de grossesse, d'une maladie, d'une infirmité ou d'une déficience physique ou mentale peut, sans préjudice des obligations que lui impose l'article 422bis, en informer le procureur du Roi, soit lorsqu'il existe un danger grave et imminent pour l'intégrité physique ou mentale du mineur ou de la personne vulnérable visée, et qu'elle n'est pas en mesure, seule ou avec l'aide de tiers, de protéger cette intégrité, soit lorsqu'il y a des indices d'un danger sérieux et réel que d'autres mineurs ou personnes vulnérables visées soient victimes des infractions prévues aux articles précités et qu'elle n'est pas en mesure, seule ou avec l'aide de tiers, de protéger cette intégrité. » CHAPITRE 5. - La clarification de l'incrimination de la pédopornographie
+### CHAPITRE 4. - Le secret professionnel : l'extension du droit de parole
 
-Art. 7. Dans l'article 383bis, § 2, du même Code, inséré par la loi du 13 avril 1995Documents pertinents retrouvés type loi prom. 13/04/1995 pub. 02/07/2009 numac 2009000438 source service public federal interieur Loi contenant des dispositions en vue de la répression de la traite et du trafic des êtres humains. - Coordination officieuse en langue allemande fermer et modifié par la loi du 26 juin 2000, les mots « ou y aura, en connaissance de cause, accédé par un système informatique ou par tout moyen technologique » sont insérés entre les mots « visés sous le § 1er » et les mots « , sera puni ». CHAPITRE 6. - Les sets d'agression sexuelle
+Article 6. L'article 458 bis du Code pénal, inséré par la loi du 28 novembre 2000, est remplacé par ce qui suit :
 
-Art. 8. L'article 44sexies du Code d'instruction criminelle, inséré par la loi du 7 novembre 2011Documents pertinents retrouvés type loi prom. 07/11/2011 pub. 12/07/2012 numac 2012000400 source service public federal interieur Loi modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale. - Traduction allemande type loi prom. 07/11/2011 pub. 30/11/2011 numac 2011009773 source service public federal justice Loi modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale fermer modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale, est complété par un § 3 rédigé comme suit : « § 3. Si, dans le cadre d'un dossier d'attentat à la pudeur ou de viol, le procureur du Roi décide de ne pas faire établir de profil ADN de traces ou d'un échantillon de référence découverts ou prélevés lors de l'exploration corporelle de la victime, visée à l'article 90bis, il fournit à ce sujet des explications à la victime à la fin de l'information. »
+" Art. 458bis. Toute personne qui, par état ou par profession, est dépositaire de secrets et a de ce fait connaissance d'une infraction prévue aux articles 372 à 377, 392 à 394, 396 à 405ter, 409, 423, 425 et 426, qui a été commise sur un mineur ou sur une personne qui est vulnérable en raison de son âge, d'un état de grossesse, d'une maladie, d'une infirmité ou d'une déficience physique ou mentale peut, sans préjudice des obligations que lui impose l'article 422bis, en informer le procureur du Roi, soit lorsqu'il existe un danger grave et imminent pour l'intégrité physique ou mentale du mineur ou de la personne vulnérable visée, et qu'elle n'est pas en mesure, seule ou avec l'aide de tiers, de protéger cette intégrité, soit lorsqu'il y a des indices d'un danger sérieux et réel que d'autres mineurs ou personnes vulnérables visées soient victimes des infractions prévues aux articles précités et qu'elle n'est pas en mesure, seule ou avec l'aide de tiers, de protéger cette intégrité. "
 
-Art. 9. L'article 90duodecies du même Code, inséré par la loi du 7 novembre 2011Documents pertinents retrouvés type loi prom. 07/11/2011 pub. 12/07/2012 numac 2012000400 source service public federal interieur Loi modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale. - Traduction allemande type loi prom. 07/11/2011 pub. 30/11/2011 numac 2011009773 source service public federal justice Loi modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale fermer modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale, est complété par un § 4 rédigé comme suit : « § 4. Si, dans le cadre d'un dossier d'attentat à la pudeur ou de viol, le juge d'instruction décide de ne pas faire établir de profil ADN de traces ou d'un échantillon de référence découverts ou prélevés lors de l'exploration corporelle de la victime, visée à l'article 90bis, il fournit à ce sujet des explications à la victime à la fin de l'instruction. » CHAPITRE 7. - L'extension de la mise à la disposition du tribunal de l'application des peines
+(NOTE : par son arrêt n°127/2013 du 26-09-2013, la Cour constitutionnelle a annulé cet article).
 
-Art. 10. Dans l'article 3 de la loi du 26 avril 2007Documents pertinents retrouvés type loi prom. 26/04/2007 pub. 13/07/2007 numac 2007009525 source service public federal justice Loi relative à la mise à disposition du tribunal de l'application des peines fermer relative à la mise à la disposition du tribunal de l'application des peines, l'article 34quater est complété par un 4° rédigé comme suit : « 4° en cas d'application des articles 61, 62 ou 65, les condamnations sur la base d'infractions concurrentes non visées aux 1° à 3°. » CHAPITRE 8. - La déclaration de personne lésée
+### CHAPITRE 5. - La clarification de l'incrimination de la pédopornographie
 
-Art. 11. A l'article 5bis de la loi du 17 avril 1878 contenant le Titre préliminaire du Code de procédure pénale, inséré par la loi du 12 mars 1998, les modifications suivantes sont apportées : 1° un § 1er/1 est inséré, rédigé comme suit : « § 1er/1 La personne qui dépose une plainte auprès des services de police sera informée systématiquement de la possibilité de se constituer personne lésée et des droits qui y sont attachés.Un formulaire ad hoc lui sera remis lors de son dépôt de plainte. »; 2° § 2, alinéa 3, est remplacé par deux alinéas rédigés comme suit : « La déclaration à joindre au dossier, et dont il est dressé acte, est reçue par le secrétariat du ministère public, par le secrétariat de police, le fonctionnaire de police qui établit le procès verbal ou envoyée par lettre recommandée au secrétariat du ministère public. Si la déclaration est reçue par le secrétariat de police ou le fonctionnaire de police qui établit le procès-verbal, elle est transmise sans délai au secrétariat du ministère public. » CHAPITRE 9. - Entrée en vigueur
+Article 7. Dans l'article 383bis, § 2, du même Code, inséré par la loi du 13 avril 1995 et modifié par la loi du 26 juin 2000, les mots " ou y aura, en connaissance de cause, accédé par un système informatique ou par tout moyen technologique " sont insérés entre les mots " visés sous le § 1er " et les mots " , sera puni ".
 
-Art. 12. La présente loi entre en vigueur dix jours après sa publication au Moniteur belge, à l'exception des articles 4 et 5.
+### CHAPITRE 6. - Les sets d'agression sexuelle
 
-Les articles 4 et 5 entrent en vigueur le 1er janvier 2013.
+Article 8. L'article 44sexies du Code d'instruction criminelle, inséré par la loi du 7 novembre 2011 modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale, est complété par un § 3 rédigé comme suit :
+
+" § 3. Si, dans le cadre d'un dossier d'attentat à la pudeur ou de viol, le procureur du Roi décide de ne pas faire établir de profil ADN de traces ou d'un échantillon de référence découverts ou prélevés lors de l'exploration corporelle de la victime, visée à l'article 90bis, il fournit à ce sujet des explications à la victime à la fin de l'information. "
+
+Article 9. L'article 90duodecies du même Code, inséré par la loi du 7 novembre 2011 modifiant le Code d'instruction criminelle et la loi du 22 mars 1999 relative à la procédure d'identification par analyse ADN en matière pénale, est complété par un § 4 rédigé comme suit :
+
+" § 4. Si, dans le cadre d'un dossier d'attentat à la pudeur ou de viol, le juge d'instruction décide de ne pas faire établir de profil ADN de traces ou d'un échantillon de référence découverts ou prélevés lors de l'exploration corporelle de la victime, visée à l'article 90bis, il fournit à ce sujet des explications à la victime à la fin de l'instruction. "
+
+### CHAPITRE 7. - L'extension de la mise à la disposition du tribunal de l'application des peines
+
+Article 10. Dans l'article 3 de la loi du 26 avril 2007 relative à la mise à la disposition du tribunal de l'application des peines, l'article 34quater est complété par un 4° rédigé comme suit :
+
+" 4° en cas d'application des articles 61, 62 ou 65, les condamnations sur la base d'infractions concurrentes non visées aux 1° à 3°. "
+
+### CHAPITRE 8. - La déclaration de personne lésée
+
+Article 11. A l'article 5bis de la loi du 17 avril 1878 contenant le Titre préliminaire du Code de procédure pénale, inséré par la loi du 12 mars 1998, les modifications suivantes sont apportées :
+
+1° un § 1er/1 est inséré, rédigé comme suit :
+
+" § 1er/1 La personne qui dépose une plainte auprès des services de police sera informée systématiquement de la possibilité de se constituer personne lésée et des droits qui y sont attachés. Un formulaire ad hoc lui sera remis lors de son dépôt de plainte. ";
+
+2° § 2, alinéa 3, est remplacé par deux alinéas rédigés comme suit :
+
+" La déclaration à joindre au dossier, et dont il est dressé acte, est reçue par le secrétariat du ministère public, par le secrétariat de police, le fonctionnaire de police qui établit le procès verbal ou envoyée par lettre recommandée au secrétariat du ministère public.
+
+Si la déclaration est reçue par le secrétariat de police ou le fonctionnaire de police qui établit le procès-verbal, elle est transmise sans délai au secrétariat du ministère public. "
+
+### CHAPITRE 9. - Entrée en vigueur
+
+Article 12. La présente loi entre en vigueur dix jours après sa publication au Moniteur belge, à l'exception des articles [¹ 4, 5 et 11]¹.
+
+Les articles [¹ 4, 5 et 11]¹ entrent en vigueur le 1er janvier 2013.
 
 Le Roi peut fixer une date d'entrée en vigueur antérieure à celle mentionnée à l'alinéa 2.
 
 Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
 
+----------
+
+(1)<L [2011-12-28/03](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2011122803), art. 4, 002; En vigueur : 01-01-2013>
+
 Donné à Bruxelles, le 30 novembre 2011.
 
-ALBERT Par le Roi : La Vice-Première Ministre et Ministre de l'Emploi et de l'Egalité des chances, chargée de la Politique de migration et d'asile, Mme J. MILQUET La Ministre de l'Intérieur, Mme A. TURTELBBOM Le Secrétaire d'Etat à la Politique de migration et d'asile, M. WATHELET Scellé du sceau de l'Etat : La Ministre de la Justice, Mme A. TURTELBOOM _______ Notes (1) Session 2010-2011. Chambre des représentants Documents. - Doc 53 1639/ : 001 : Proposition de loi de Mmes Lalieux, De Wit et Marghem, MM. Terwingen, Landuyt, Deleuze et Van Hecke, Mme Van Cauter et M. Brotcorne. 002 : Amendements. 003 : Rapport. 004 : Texte adopté par la commission. 005 : Texte adopté en séance plénière et transmis au Senat.
+ALBERT
 
-Voir aussi : Compte rendu intégral : 20 juillet 2011.
+Par le Roi :
 
-Sénat Document. - 5-1188 -2011/2012 N° 1 : Projet non évoqué par le Sénat.
+La Vice-Première Ministre et Ministre de l'Emploi et de l'Egalité des chances,
+
+chargée de la Politique de migration et d'asile,
+
+Mme J. MILQUET
+
+La Ministre de l'Intérieur,
+
+Mme A. TURTELBBOM
+
+Le Secrétaire d'Etat à la Politique de migration et d'asile,
+
+M. WATHELET
+
+[Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+S. DE CLERCK] (ERRATUM, voir M.B. 02-02-2012, p. 8146)
