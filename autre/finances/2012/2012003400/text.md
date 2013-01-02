@@ -1,0 +1,15 @@
+# 21 décembre 2012. - Décision du président du Comité de direction du Service public fédéral Finances portant modification des compétences de certains services de l'Administration des contributions directes
+
+Décision du président du Comité de direction du Service public fédéral Finances portant modification des compétences de certains services de l'Administration des contributions directes Le Président du comité de direction, Vu l'arrêté royal du 15 mars 2010 relatif à la création de services au sein du Service public fédéral Finances, à la fixation de leur siège et à leurs compétences matérielles et territoriales;
+
+Vu l'arrêté ministériel du 23 avril 2010 donnant délégation au président du comité de direction en matière de création de services, de fixation de leur siège et de leurs compétences matérielles et territoriales, Décide :
+
+Article 1er.Au sein des directions régionales recouvrement des contributions directes de Liège et de Charleroi, la compétence, en matière de perception et de recouvrement du précompte immobilier, des bureaux de recettes suivants est modifiée comme suit : a) le bureau de recettes de La Louvière 1 pour toutes les divisions cadastrales de la commune de La Louvière, en lieu et place du bureau de recettes de la Louvière 2;b) le bureau de recettes de La Louvière 1 pour toutes les divisions cadastrales de la commune Le Roeulx, en lieu et place du bureau de recettes de La Louvière 2;c) le bureau de recettes de Liège 1 pour toutes les divisions cadastrales de la commune d'Ans, en lieu et place du bureau de recettes de Liège 3;d) le bureau de recettes de Liège 1 pour toutes les divisions cadastrales de la commune d'Awans, en lieu et place du bureau de recettes de Liège 3;e) le bureau de recettes de Liège 1 pour toutes les divisions cadastrales de la commune de Chaudfontaine, en lieu et place du bureau de recettes de Liège 6;f) le bureau de recettes de Liège 1 pour toutes les divisions cadastrales de la commune de Trooz, en lieu et place du bureau de recettes de Liège 6.
+
+Art. 2. Au sein de la direction régionale recouvrement des contributions directes de Bruxelles, la compétence, en matière de recouvrement du précompte immobilier de toutes les divisions cadastrales de la commune d'Uccle, est attribuée au bureau de recettes d'Uccle 1 en lieu et place du bureau de recettes d'Uccle 2.
+
+Art. 3. La présente décision entre en vigueur le 1er janvier 2013.
+
+Bruxelles, le 21 décembre 2012.
+
+H. D'HONDT
