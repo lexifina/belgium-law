@@ -1,0 +1,13 @@
+# 21 novembre 2013. - Arrêté ministériel portant modification de l'arrêté ministériel du 28 décembre 2001 portant exécution de certaines dispositions de l'arrêté royal du 30 mars 2001 portant la position juridique du personnel des services de police, en ce qui concerne les critères médicaux
+
+SERVICE PUBLIC FEDERAL INTERIEUR
+
+Autorisation de fournir des services d'entreprise de consultance en sécurité, en application de la loi du 10 avril 1990Documents pertinents retrouvés type loi prom. 10/04/1990 pub. 08/04/2000 numac 2000000153 source ministere de l'interieur Loi sur les entreprises de gardiennage, sur les entreprises de sécurité et sur les services internes de gardiennage . - Traduction allemande fermer réglementant la sécurité privée et particulière. - Modifications Par arrêté du 25/09/2012 l'autorisation de fournir des services d'entreprise de consultance en sécurité accordée pour une période de cinq ans en date du 14/02/2012 à M GRYNSZPAN, Edmond, établi rue de Gembloux 297, à 5002 NAMUR (Saint-Servais), a été modifiée (changement d'adresse à partir du 18/09/2012). Cette autorisation reste valable jusqu'au 13/02/2017.
+
+Par arrêté du 01/10/2012 l'autorisation de fournir des services d'entreprise de consultance en sécurité accordée pour une période de cinq ans en date du 13/06/2006 à l'entreprise AA SERVICES CONSULT SPRL, établie rue des Prés 31, à 1300 WAVRE (Limal), a été modifiée (changement d'adresse à partir du 04/04/2012). Cette autorisation reste valable jusqu'au 12/06/2011.
+
+Par arrêté du 19/10/2012 l'autorisation de fournir des services d'entreprise de consultance en sécurité accordée pour une période de cinq ans en date du 28/02/2008 à l'entreprise OPTIMAL PRECAUTION SYSTEMS GROUP SPRL, établie sous la dénomination OPS GROUP, Port Arthurlaan 11, à 9000 GAND, a été modifiée (changement d'adresse à partir du 01/02/2009). Cette autorisation reste valable jusqu'au 27/02/2013.
+
+Par arrêté du 22/10/2012 l'autorisation de fournir des services d'entreprise de consultance en sécurité accordée pour une période de cinq ans en date du 07/09/2011 à l'entreprise CORLYRA SPRL, établie avenue Van Crombrugghe 25, à 1150 WOLUWE-SAINT-PIERRE, a été modifiée (changement d'adresse à partir du 10/10/2012). Cette autorisation reste valable jusqu'au 06/09/2016.
+
+Par arrêté du 22/10/2012 l'autorisation de fournir des services d'entreprise de consultance en sécurité accordée pour une période de cinq ans en date du 29/09/2008 à M. LANXNER, ERIC, établi sous la dénomination CORLYRA SECURITY CONSULTING, avenue Van Crombrugghe 25, à 1150 WOLUWE-SAINT-PIERRE, a été modifiée (changement d'adresse à partir du 10/10/2012). Cette autorisation reste valable jusqu'au 28/09/2013.
