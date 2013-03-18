@@ -1,0 +1,33 @@
+# 1 mars 2013. - Arrêté royal fixant, pour les entreprises ressortissant à la Commission paritaire de l'industrie des briques (CP 114), les conditions dans lesquelles le manque de travail résultant de causes économiques suspend l'exécution du contrat de travail d'ouvrier
+
+1er MARS 2013. - Arrêté royal fixant, pour les entreprises ressortissant à la Commission paritaire de l'industrie des briques (CP 114), les conditions dans lesquelles le manque de travail résultant de causes économiques suspend l'exécution du contrat de travail d'ouvrier (1)
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 3 juillet 1978Documents pertinents retrouvés type loi prom. 03/07/1978 pub. 12/03/2009 numac 2009000158 source service public federal interieur Loi relative aux contrats de travail type loi prom. 03/07/1978 pub. 03/07/2008 numac 2008000527 source service public federal interieur Loi relative aux contrats de travail Coordination officieuse en langue allemande fermer relative aux contrats de travail, l'article 51, § 1er, remplacé par la loi du 30 décembre 2001;
+
+Vu l'avis de la Commission paritaire de l'industrie des briques, donné le 23 novembre 2012;
+
+Vu l'avis 52.708/1 du Conseil d'Etat, donné le 31 janvier 2013, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Sur la proposition de la Ministre de l'Emploi, Nous avons arrêté et arrêtons :
+
+Article 1er.Le présent arrêté s'applique aux employeurs et aux ouvriers des entreprises ressortissant à la Commission paritaire de l'industrie des briques.
+
+Art. 2. En cas de manque de travail résultant de causes économiques, l'exécution du contrat de travail d'ouvrier peut être totalement suspendue moyennant notification au moins sept jours à l'avance par voie d'affichage, à un endroit apparent dans les locaux de l'entreprise.
+
+Lorsque l'ouvrier est absent le jour même de l'affichage, la notification lui est adressée par lettre recommandée le même jour.
+
+Art. 3. La durée de la suspension totale de l'exécution du contrat de travail ne peut dépasser vingt-six semaines.
+
+Lorsque la suspension totale de l'exécution du contrat a atteint la durée maximale de vingt-six semaines, l'employeur doit rétablir le régime de travail à temps plein pendant une semaine complète de travail, avant qu'une nouvelle suspension totale ne puisse prendre cours.
+
+Art. 4. En application de l'article 51, § 1er, alinéa 5, de la loi du 3 juillet 1978Documents pertinents retrouvés type loi prom. 03/07/1978 pub. 12/03/2009 numac 2009000158 source service public federal interieur Loi relative aux contrats de travail type loi prom. 03/07/1978 pub. 03/07/2008 numac 2008000527 source service public federal interieur Loi relative aux contrats de travail Coordination officieuse en langue allemande fermer sur les contrats de travail, la notification visée à l'article 2 mentionne la date à laquelle la suspension totale de l'exécution du contrat prend cours, la date à laquelle cette suspension prend fin ainsi que les dates auxquelles les ouvriers sont mis en chômage.
+
+Art. 5. Le présent arrêté entre en vigueur le 1er avril 2013 et cesse d'être en vigueur le 31 mars 2014.
+
+Art. 6. Le ministre qui a l'Emploi dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 1er mars 2013.
+
+ALBERT Par le Roi : La Ministre de l'Emploi, Mme M. DE CONINCK _______ Note (1) Références au Moniteur belge : Loi du 3 juillet 1978Documents pertinents retrouvés type loi prom. 03/07/1978 pub. 12/03/2009 numac 2009000158 source service public federal interieur Loi relative aux contrats de travail type loi prom. 03/07/1978 pub. 03/07/2008 numac 2008000527 source service public federal interieur Loi relative aux contrats de travail Coordination officieuse en langue allemande fermer, Moniteur belge du 22 août 1978. Loi du 30 décembre 2001, Moniteur belge du 31 décembre 2001.
