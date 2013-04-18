@@ -1,0 +1,25 @@
+# 21 mars 2013. - Arrêté royal modifiant l'arrêté royal du 28 septembre 2009 concernant la désignation des fonctionnaires chargés de la recherche et de la constatation des infractions de la loi du 15 juillet 1985 relative à l'utilisation de substances à effet hormonal, à effet antihormonal, à effet beta-adrénergique ou à effet stimulateur de production chez les animaux
+
+21 MARS 2013. - Arrêté royal modifiant l'arrêté royal du 28 septembre 2009 concernant la désignation des fonctionnaires chargés de la recherche et de la constatation des infractions de la loi du 15 juillet 1985Documents pertinents retrouvés type loi prom. 15/07/1985 pub. 09/02/2012 numac 2012000067 source service public federal interieur Loi relative à l'utilisation de substances à effet hormonal, à effet anti-hormonal, à effet bêta-adrénergique ou à effet stimulateur de production chez les animaux. - Coordination officieuse en langue allemande fermer relative à l'utilisation de substances à effet hormonal, à effet antihormonal, à effet beta-adrénergique ou à effet stimulateur de production chez les animaux
+
+ALBERT II, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 15 juillet 1985Documents pertinents retrouvés type loi prom. 15/07/1985 pub. 09/02/2012 numac 2012000067 source service public federal interieur Loi relative à l'utilisation de substances à effet hormonal, à effet anti-hormonal, à effet bêta-adrénergique ou à effet stimulateur de production chez les animaux. - Coordination officieuse en langue allemande fermer relative à l'utilisation de substances à effet hormonal, à effet antihormonal, à effet beta-adrénergique ou à effet stimulateur de production chez les animaux, l'article 6, alinéa 1er, modifié par l'arrêté royal du 22 février 2001, confirmé par la loi du 19 juillet 2001;
+
+Vu l'arrêté royal du 28 septembre 2009 concernant la désignation des fonctionnaires chargés de la recherche et de la constatation des infractions de la loi du 15 juillet 1985Documents pertinents retrouvés type loi prom. 15/07/1985 pub. 09/02/2012 numac 2012000067 source service public federal interieur Loi relative à l'utilisation de substances à effet hormonal, à effet anti-hormonal, à effet bêta-adrénergique ou à effet stimulateur de production chez les animaux. - Coordination officieuse en langue allemande fermer relative à l'utilisation de substances à effet hormonal, à effet antihormonal, à effet beta-adrénergique ou à effet stimulateur de production chez les animaux;
+
+Vu qu'en vertu de l'article 19/1, § 1, de la loi du 5 mai 1997Documents pertinents retrouvés type loi prom. 05/05/1997 pub. 18/06/1997 numac 1997021155 source services du premier ministre 5 MAI 1997 Loi relative à la coordination de la politique fédérale de développement durable fermer relative à la coordination de la politique fédérale de développement durable, un examen préalable de la nécessité de réaliser une évaluation d'incidence (le "test EIDD") a été effectué et qu'il ressort de cet examen préliminaire qu'un test EIDD n'est pas requis;
+
+Vu l'avis 52.062/3 du Conseil d'Etat, donné le 9 octobre 2012, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Sur la proposition de la Ministre de la Santé publique, Nous avons arrêté et arrêtons :
+
+Article 1er.Dans l'arrêté royal du 28 septembre 2009 concernant la désignation des fonctionnaires chargés de la recherche et de la constatation des infractions de la loi du 15 juillet 1985Documents pertinents retrouvés type loi prom. 15/07/1985 pub. 09/02/2012 numac 2012000067 source service public federal interieur Loi relative à l'utilisation de substances à effet hormonal, à effet anti-hormonal, à effet bêta-adrénergique ou à effet stimulateur de production chez les animaux. - Coordination officieuse en langue allemande fermer relative à l'utilisation de substances à effet hormonal, à effet antihormonal, à effet beta-adrénergique ou à effet stimulateur de production chez les animaux, il est inséré un article 1/1 rédigé comme suit : «
+
+Art. 1/1.Les membres de la police fédérale et locale ayant qualité d'officiers de police judiciaire et les fonctionnaires de douane et accises sont chargés de rechercher et de constater des infractions à la loi du 15 juillet 1985Documents pertinents retrouvés type loi prom. 15/07/1985 pub. 09/02/2012 numac 2012000067 source service public federal interieur Loi relative à l'utilisation de substances à effet hormonal, à effet anti-hormonal, à effet bêta-adrénergique ou à effet stimulateur de production chez les animaux. - Coordination officieuse en langue allemande fermer relative à l'utilisation de substances à effet hormonal, à effet antihormonal, à effet beta-adrénergique ou à effet stimulateur de production chez les animaux et de ses arrêtés d'exécutions. ».
+
+Art. 2. Le ministre qui a la Santé publique dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 21 mars 2013.
+
+ALBERT Par le Roi : La Ministre de la Santé publique, Mme L. ONKELINX
