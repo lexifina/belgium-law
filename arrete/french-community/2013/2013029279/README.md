@@ -1,0 +1,11 @@
+# 28 mars 2013. - Arrêté du Gouvernement de la Communauté française autorisant l'Institut de la formation en cours de carrière à participer au régime des pensions instauré par la loi du 28 avril 1958 relative à la pension des membres du personnel de certains organismes d'intérêt public et de leurs ayants droit
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2013029279.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2013-04-24. Justel notes no dated amendment.
+
+Made: 2013-03-28. Published: 2013-04-24.
+
+In-force basis: date de publication au Moniteur belge (24 avril 2013); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
