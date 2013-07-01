@@ -1,20 +1,24 @@
 {
   "id": "2013035608",
-  "title": "28 juin 2013. - Décret contenant diverses dispositions en matière d'énergie",
-  "act": "NUMAC 2013035608",
+  "title": "28 JUIN 2013. - Décret contenant diverses dispositions en matière d'énergie",
+  "act": "NUMAC 2013035608, dossier 2013-06-28/01",
   "made": "2013-06-28",
   "published": "2013-06-28",
-  "in_force": "2013-06-28",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 28 juin 2013; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juillet 2013)",
-  "kind": "enactment",
-  "text_as_of": "2013-06-28",
-  "source_url": "https://etaamb.openjustice.be/fr/2013035608.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2013-07-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juillet 2013 (En vigueur : 01-07-2013); entrée en vigueur du texte : 28 juin 2013",
+  "kind": "consolidation",
+  "text_as_of": "2014-03-28",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2013/06/28/2013035608/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013035608.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2013-07-01"
+    "Source": "Autorité flamande",
+    "Publication": "2013-06-28",
+    "Numéro": "2013035608",
+    "page": "41099",
+    "Dossier numéro": "2013-06-28/01",
+    "Entrée en vigueur": "28 juin 2013",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
