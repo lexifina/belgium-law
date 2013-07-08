@@ -1,20 +1,24 @@
 {
   "id": "2006003578",
-  "title": "28 décembre 2006. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2007",
-  "act": "NUMAC 2006003578",
+  "title": "28 DECEMBRE 2006. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2007",
+  "act": "NUMAC 2006003578, dossier 2006-12-28/31",
   "made": "2006-12-28",
   "published": "2006-12-29",
-  "in_force": "2006-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2006; première version, avant le texte consolidé Justel déjà publié (en vigueur 8 juillet 2013)",
-  "kind": "enactment",
-  "text_as_of": "2006-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2006003578.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2013-07-08",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 8 juillet 2013 (En vigueur : 08-07-2013); entrée en vigueur du texte : 1 janvier 2007",
+  "kind": "consolidation",
+  "text_as_of": "2013-07-08",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2006/12/28/2006003578/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2006003578.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal budget et controle de la gestion",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2013-07-08"
+    "Source": "Budget et Contrôle de la gestion",
+    "Publication": "2006-12-29",
+    "Numéro": "2006003578",
+    "page": "76310",
+    "Dossier numéro": "2006-12-28/31",
+    "Entrée en vigueur": "1 janvier 2007",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
