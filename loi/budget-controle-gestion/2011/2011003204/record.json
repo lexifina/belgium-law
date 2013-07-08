@@ -1,20 +1,24 @@
 {
   "id": "2011003204",
-  "title": "30 mai 2011. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2011",
-  "act": "NUMAC 2011003204",
+  "title": "30 MAI 2011. - Loi contenant le budget des Voies et Moyens de l'année budgétaire 2011",
+  "act": "NUMAC 2011003204, dossier 2011-05-30/03",
   "made": "2011-05-30",
   "published": "2011-06-15",
-  "in_force": "2011-06-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 juin 2011; première version, avant le texte consolidé Justel déjà publié (en vigueur 8 juillet 2013)",
-  "kind": "enactment",
-  "text_as_of": "2011-06-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2011003204.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2013-07-08",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 8 juillet 2013 (En vigueur : 08-07-2013); entrée en vigueur du texte : 1 janvier 2011",
+  "kind": "consolidation",
+  "text_as_of": "2013-07-08",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2011/05/30/2011003204/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2011003204.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal budget et controle de la gestion",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2013-07-08"
+    "Source": "Budget et Contrôle de la gestion",
+    "Publication": "2011-06-15",
+    "Numéro": "2011003204",
+    "page": "34596",
+    "Dossier numéro": "2011-05-30/03",
+    "Entrée en vigueur": "1 janvier 2011",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
