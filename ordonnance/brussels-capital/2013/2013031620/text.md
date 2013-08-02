@@ -1,0 +1,29 @@
+# 11 JUILLET 2013. - Ordonnance portant assentiment à l'Accord, fait à Bruxelles le 23 octobre 2009, entre le Royaume de Belgique et le Gouvernement de la Principauté d'Andorre en vue de l'échange de renseignements en matière fiscale
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. L'Accord, fait à Bruxelles le 23 octobre 2009, entre le Royaume de Belgique et le Gouvernement de la Principauté d'Andorre en vue de l'échange de renseignements en matière fiscale, sortira son plein et entier effet.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Bruxelles, le 11 juillet 2013.
+
+R. VERVOORT,
+
+Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, de l'Aménagement du Territoire, des Monuments et Sites, et de la Propreté publique et de la Coopération au Développement
+
+G. VANHENGEL,
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé des Finances, du Budget, la Fonction publique et des Relations extérieures
+
+Mme E. HUYTEBROECK,
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée de l'Environnement, de l'Energie et de la Politique de l'Eau, de la Rénovation urbaine, de la Lutte contre l'Incendie et l'Aide médicale urgente et du Logement
+
+Mme B. GROUWELS,
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée des Travaux publics et des Transports
+
+Mme C. FREMAULT,
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée de l'Emploi, de l'Economie, de la Recherche scientifique
