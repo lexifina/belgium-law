@@ -1,0 +1,43 @@
+# 11 juillet 2013. - Arrêté du Gouvernement wallon modifiant l'arrêté royal du 2 juin 1999 portant le règlement général de la comptabilité provinciale
+
+11 JUILLET 2013. - Arrêté du Gouvernement wallon modifiant l'arrêté royal du 2 juin 1999 portant le règlement général de la comptabilité provinciale
+
+Le Gouvernement wallon, Vu le Code de la démocratie locale et de la décentralisation, l'article L2231-1;
+
+Vu l'arrêté royal du 2 juin 1999 portant le règlement général de la comptabilité provinciale;
+
+Vu l'avis du Conseil supérieur des Villes, Communes et Provinces de la Région wallonne du 17 avril 2012;
+
+Vu l'avis n° 53.257/4 du Conseil d'Etat, donné le 15 mai 2013, en application de l'article 84, § 1er, alinéa 1er, 1°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Sur la proposition du Ministre des Pouvoirs locaux et de la Ville;
+
+Après délibération, Arrête :
+
+Article 1er.L'article 12 de l'arrêté royal du 2 juin 1999 portant le règlement général de la comptabilité provinciale est remplacé par ce qui suit : « Le collège provincial établit le projet de budget, après avoir recueilli l'avis financier du directeur financier. Cet avis est réputé favorable après l'écoulement d'un délai de dix jours calendrier prenant cours le jour de la réception du dossier contenant le projet et ses annexes explicatives éventuelles. Le délai de 10 jours peut être prorogé de 10 jours par décision de l'auteur de l'acte concerné s'il en fait la demande motivée.
+
+Le directeur financier peut être entendu par le collège provincial sur toutes les questions qui ont une incidence financière ou budgétaire. »
+
+Art. 2. L'article 48 du même arrêté est abrogé.
+
+Art. 3. L'article 59 du même arrêté est remplacé par ce qui suit : « Les factures et autres pièces de dépenses sont transmises au directeur financier, avec tous les documents justificatifs, afin qu'il procède à l'imputation aux comptes budgétaires et généraux.
+
+L'imputation aux comptes généraux consiste à enregistrer la charge et les mouvements du bilan liés à la dépense et à contre-passer l'enregistrement visé à l'article 58 si nécessaire. Par l'imputation, le montant réellement dû est enregistré dans les comptes budgétaires et dans le grand livre des engagements et, le cas échéant, l'engagement est adapté. »
+
+Art. 4. L'article 62 du même arrêté est remplacé par ce qui suit : « En cas d'avis défavorable du directeur financier tel que prévu à l'article L2212-65 du Code de la démocratie locale et de la décentralisation, le Collège peut décider, sous sa responsabilité, que la dépense doit être imputée et exécutée. La délibération motivée du Collège est jointe au mandat de paiement et information en est donnée immédiatement au Conseil. Le Collège peut également décider de soumettre sa décision à la ratification du Conseil à sa plus prochaine séance. »
+
+Art. 5. L'article 78 du même arrêté est remplacé par ce qui suit : « En vue d'assurer l'exactitude des comptes en cas de déficit résultant d'un vol ou d'une perte, une créance d'un même montant est enregistrée à charge du directeur financier. Dès notification de la décision définitive prise à ce sujet, le directeur financier porte, le cas échéant, en dépense le montant pour lequel il a obtenu décharge. »
+
+Art. 6. Aux articles 1er, 2, 4, 7, 18, 32, 33, 34, 35, 43, 44, 47, 49, 50, 51, 52, 58, 67, 68, 72, 73, 74, 75, 76, 77, 79, 80, 81, 82, 83, 86, 89 et 91 du même arrêté, ainsi qu'aux intitulés du Chapitre V et de la section 1re du Chapitre V, les mots « receveur provincial » sont remplacés par les mots « directeur financier ».
+
+Art. 7. A l'article 81 du même arrêté, les mots « les deux receveurs » sont remplacés par les mots « les deux directeurs financiers ».
+
+Art. 8. A l'article 83 du même arrêté, les mots « receveur sortant » sont remplacés par les mots « directeur financier sortant ».
+
+Art. 9. Le présent arrêté entre en vigueur le premier jour du mois qui suit sa publication au Moniteur belge.
+
+Art. 10. Le Ministre des Pouvoirs locaux et de la Ville est chargé de l'exécution du présent arrêté.
+
+Namur, le 11 juillet 2013.
+
+Le Ministre-Président, R. DEMOTTE Le Ministre des Pouvoirs locaux et de la Ville, P. FURLAN
