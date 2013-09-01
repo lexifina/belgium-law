@@ -1,0 +1,29 @@
+# Besluit van de Vlaamse Regering van 19 september 2011 tot tijdelijke erkenning van de masteropleiding master in de theater- en filmwetenschap van de Universiteit Antwerpen
+
+De Vlaamse Regering,
+
+Gelet op het decreet van 4 april 2003 betreffende de herstructurering van het hoger onderwijs in Vlaanderen, artikel 60bis, ingevoegd bij het decreet van 19 maart 2004;
+
+Gelet op het besluit van de Vlaamse Regering van 11 juni 2004 betreffende de tijdelijke erkenning van opleidingen in het hoger onderwijs;
+
+Gelet op het door de Nederlands-Vlaamse Accreditatieorganisatie definitief vastgestelde accreditatierapport van 22 juni 2011 met een negatief eindoordeel voor de opleiding master in de theater- en filmwetenschap van de Universiteit Antwerpen;
+
+Gelet op het aanvraagdossier voor tijdelijke erkenning, ingediend op 29 juni 2011 door de Universiteit Antwerpen;
+
+Gelet op het advies van de Erkenningscommissie, gegeven op 7 juli 2011;
+
+Gelet op het advies van de Inspectie van Financiën, gegeven op 14 september 2011;
+
+Op voorstel van de Vlaamse minister van Onderwijs, Jeugd, Gelijke Kansen en Brussel;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
