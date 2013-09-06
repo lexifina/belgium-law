@@ -1,20 +1,24 @@
 {
   "id": "2006011269",
-  "title": "10 juin 2006. - Loi sur la protection de la concurrence économique.",
-  "act": "NUMAC 2006011269",
+  "title": "10 JUIN 2006. - Loi sur la protection de la concurrence économique.",
+  "act": "NUMAC 2006011269, dossier 2006-06-10/60",
   "made": "2006-06-10",
   "published": "2006-06-29",
-  "in_force": "2006-06-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 juin 2006; première version, avant le texte consolidé Justel déjà publié (en vigueur 6 septembre 2013)",
-  "kind": "enactment",
-  "text_as_of": "2006-06-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2006011269.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2013-09-06",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 6 septembre 2013 (En vigueur :** 06-09-2013); entrée en vigueur du texte : 1 octobre 2006 (Art.63)",
+  "kind": "consolidation",
+  "text_as_of": "2013-09-06",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2006/06/10/2006011269/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2006011269.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2013-09-06"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2006-06-29",
+    "Numéro": "2006011269",
+    "page": "32755",
+    "Dossier numéro": "2006-06-10/60",
+    "Entrée en vigueur": "1 octobre 2006 (Art.63)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
