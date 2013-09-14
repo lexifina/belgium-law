@@ -1,0 +1,29 @@
+# 26 JUILLET 2013. - Ordonnance portant assentiment au : Protocole relatif aux préoccupations du peuple irlandais concernant le Traité de Lisbonne, fait à Bruxelles le 13 juin 2012
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. Le Protocole relatif aux préoccupations du peuple irlandais concernant le Traité de Lisbonne, fait à Bruxelles le 13 juin 2012, sortira son plein et entier effet.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Bruxelles, le 26 juillet 2013.
+
+R. VERVOORT
+
+Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, de l'Aménagement du Territoire, des Monuments et Sites, et de la Propreté publique et de la Coopération au Développement
+
+G. VANHENGEL
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée des Finances, du Budget, la Fonction publique et des Relations extérieures
+
+Mme E. HUYTEBROECK
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée de l'Environnement, de l'Energie et de la Politique de l'Eau, de la Rénovation urbaine, de la Lutte contre l'Incendie et l'Aide médicale urgente et du Logement
+
+Mme B. GROUWELS
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée des Travaux publics et des Transports
+
+Mme C. FREMAULT
+
+Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de l'Emploi, de l'Economie, de la Recherche scientifique
