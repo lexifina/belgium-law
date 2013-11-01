@@ -1,0 +1,35 @@
+# 25 AOUT 2012. - Loi portant assentiment au Mémorandum d'Accord concernant la coopération dans le domaine de la gestion des crises pouvant avoir des conséquences transfrontalières entre le Royaume de Belgique, le Royaume des Pays-Bas et le grand-duché de Luxembourg, fait à Luxembourg le 1er juin 2006
+
+Article 1er. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. Le Mémorandum d'Accord concernant la coopération dans le domaine de la gestion des crises pouvant avoir des conséquences transfrontalières entre le Royaume de Belgique, le Royaume des Pays-Bas et le grand-duché de Luxembourg, fait à Luxembourg le 1er juin 2006, sortira son plein et entier effet.
+
+Promulguons la présente loi, ordonnons qu'elle soi revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Split, le 25 août 2012.
+
+ALBERT
+
+Par le Roi :
+
+Le Vice-Premier Ministre et Ministre des Affaires étrangères,
+
+D. REYNDERS
+
+La Vice-Première Ministre et Ministre de l'Intérieur,
+
+Mme J. MILQUET
+
+Vu et scellé du sceau de l'Etat :
+
+La Ministre de la Justice,
+
+Mme A. TURTELBOOM
+
+### ANNEXE.
+
+Article N. Mémorandum d'Accord concernant la coopération dans le domaine de la gestion des crises pouvant avoir des conséquences transfrontalières entre le Royaume de Belgique, le Royaume des Pays-Bas et le grand-duché de Luxembourg
+
+(NOTE : pour le Mémorandum, voir [2006-06-01/54](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2006060154))
+
+(NOTE : Ce Mémorandum entre en vigueur le 01/11/2013.)
