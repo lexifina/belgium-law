@@ -1,20 +1,24 @@
 {
   "id": "2003011208",
-  "title": "3 avril 2003. - Loi relative à la normalisation",
-  "act": "NUMAC 2003011208",
+  "title": "3 AVRIL 2003. - Loi relative à la normalisation",
+  "act": "NUMAC 2003011208, dossier 2003-04-03/68",
   "made": "2003-04-03",
   "published": "2003-05-27",
-  "in_force": "2003-05-27",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 27 mai 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 12 décembre 2013)",
-  "kind": "enactment",
-  "text_as_of": "2003-05-27",
-  "source_url": "https://etaamb.openjustice.be/fr/2003011208.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2013-12-12",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 12 décembre 2013 (En vigueur : 12-12-2013); entrée en vigueur du texte : 1 octobre 2004 (ART. 2 - ART. 19) (ART. 32) 1 décembre 2006 A33 indéterminée (ART. (34))",
+  "kind": "consolidation",
+  "text_as_of": "2013-12-12",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/04/03/2003011208/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003011208.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2013-12-12"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2003-05-27",
+    "Numéro": "2003011208",
+    "page": "29088",
+    "Dossier numéro": "2003-04-03/68",
+    "Entrée en vigueur": "1 octobre 2004 (ART. 2 - ART. 19) (ART. 32) 1 décembre 2006 A33 indéterminée (ART. (34))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
