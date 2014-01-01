@@ -1,20 +1,24 @@
 {
   "id": "2012204229",
-  "title": "19 juillet 2012. - Loi spéciale portant un juste financement des Institutions bruxelloises",
-  "act": "NUMAC 2012204229",
+  "title": "19 JUILLET 2012. - Loi spéciale portant un juste financement des Institutions bruxelloises",
+  "act": "NUMAC 2012204229, dossier 2012-07-19/31",
   "made": "2012-07-19",
   "published": "2012-08-22",
-  "in_force": "2012-08-22",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 22 août 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2014)",
-  "kind": "enactment",
-  "text_as_of": "2012-08-22",
-  "source_url": "https://etaamb.openjustice.be/fr/2012204229.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2014-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2014 (En vigueur : 01-01-2014); entrée en vigueur du texte : 1 septembre 2012",
+  "kind": "consolidation",
+  "text_as_of": "2014-01-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2012/07/19/2012204229/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012204229.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre et service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2014-01-01"
+    "Source": "Chancellerie du Premier Ministre - Finances",
+    "Publication": "2012-08-22",
+    "Numéro": "2012204229",
+    "page": "49268",
+    "Dossier numéro": "2012-07-19/31",
+    "Entrée en vigueur": "1 septembre 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
