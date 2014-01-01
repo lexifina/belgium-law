@@ -1,0 +1,23 @@
+# 25 AVRIL 2014. - Loi modifiant la loi du 8 avril 1965 instituant le dépôt légal à la Bibliothèque royale de Belgique
+
+Article 1er. La présente loi règle une matière visée à l'article 78 de la Constitution
+
+Article 2. A l'article 6 de la loi du 8 avril 1965 instituant le dépôt légal à la Bibliothèque royale de Belgique, sont apportées les modifications suivantes :
+
+1° l'alinéa 1erformera le paragraphe 1er;
+
+2° l'alinéa 2, qui formera le paragraphe 2, est remplacé par ce qui suit :
+
+" § 2. Le contrevenant qui s'est soustrait à ses obligations est passible d'une amende administrative de 156 à 1.500 euros ou, en cas de récidive dans l'année qui suit une première contravention, de 300 à 6.000 euros.";
+
+3° l'alinéa 3 est abrogé;
+
+4° l'alinéa 4 est remplacé par le paragraphe suivant :
+
+" § 3. Le Directeur général de la Bibliothèque royale de Belgique ou, par délégation, le chef du service du dépôt légal, inflige les amendes visées au § 2.
+
+L'amende doit être payée endéans un délai de 20 jours à compter du jour de la mise en demeure formelle. La notification prend effet le troisième jour suivant l'expédition par la poste du pli recommandé instrumentant l'amende.
+
+Le contrevenant qui conteste l'amende dispose d'un délai de deux mois pour introduire un recours devant le tribunal de première instance."
+
+Article 3. La présente loi entre en vigueur le 1erjanvier 2014.
