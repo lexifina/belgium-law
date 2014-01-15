@@ -1,20 +1,24 @@
 {
   "id": "2005011439",
-  "title": "17 septembre 2005. - Loi relative aux activités de lancement, d'opération de vol ou de guidage d'objets spatiaux",
-  "act": "NUMAC 2005011439",
+  "title": "17 SEPTEMBRE 2005. - Loi relative aux activités de lancement, d'opération de vol ou de guidage d'objets spatiaux",
+  "act": "NUMAC 2005011439, dossier 2005-09-17/74",
   "made": "2005-09-17",
   "published": "2005-11-16",
-  "in_force": "2005-11-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 novembre 2005; première version, avant le texte consolidé Justel déjà publié (en vigueur 15 janvier 2014)",
-  "kind": "enactment",
-  "text_as_of": "2005-11-16",
-  "source_url": "https://etaamb.openjustice.be/fr/2005011439.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2014-01-15",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 15 janvier 2014 (En vigueur : 15-01-2014); entrée en vigueur du texte : 1 janvier 2006",
+  "kind": "consolidation",
+  "text_as_of": "2014-01-15",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2005/09/17/2005011439/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2005011439.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2014-01-15"
+    "Source": "Politique Scientifique",
+    "Publication": "2005-11-16",
+    "Numéro": "2005011439",
+    "page": "48818",
+    "Dossier numéro": "2005-09-17/74",
+    "Entrée en vigueur": "1 janvier 2006",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
