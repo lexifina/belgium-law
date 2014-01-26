@@ -1,0 +1,25 @@
+# 20 DECEMBRE 2013. - Ordonnance (communautaire) portant assentiment au : Traité sur la stabilité, la coordination et la gouvernance au sein de l'Union économique et monétaire entre le Royaume de Belgique, la République de Bulgarie, le Royaume du Danemark, la République fédérale d'Allemagne, la République d'Estonie, l'Irlande, la République hellénique, le Royaume d'Espagne, la République française, la République italienne, la République de Chypre, la République de Lettonie, la République de Lituanie, le grand-duché de Luxembourg, la Hongrie, Malte, le Royaume des Pays-Bas, la République d'Autriche, la République de Pologne, la République portugaise, la Roumanie, la République de Slovénie, la République slovaque, la République de Finlande et le Royaume de Suède, et au procès-verbal de signature du Traité sur la stabilité, la coordination et la gouvernance au sein de l'Union économique et monétaire, signés à Bruxelles le 2 mars 2012
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 135 de la Constitution.
+
+Article 2. Le Traité sur la stabilité, la coordination et la gouvernance au sein de l'Union économique et monétaire entre le Royaume de Belgique, la République de Bulgarie, le Royaume du Danemark, la République fédérale d'Allemagne, la République d'Estonie, l'Irlande, la République hellénique, le Royaume d'Espagne, la République française, la République italienne, la République de Chypre, la République de Lettonie, la République de Lituanie, le grand-duché de Luxembourg, la Hongrie, Malte, le Royaume des Pays-Bas, la République d'Autriche, la République de Pologne, la République portugaise, la Roumanie, la République de Slovénie, la République slovaque, la République de Finlande et le Royaume de Suède, et le Procès-verbal de signature du Traité sur la stabilité, la coordination et la gouvernance au sein de l'Union économique et monétaire, signés à Bruxelles le 2 mars 2012, sortiront leur plein et entier effet.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Bruxelles, le 20 décembre 2013.
+
+Le Membre du Collège réuni compétent pour la politique de la santé, les Finances, le Budget et les Relations extérieures,
+
+G. VANHENGEL
+
+Le Membre du Collège réuni compétent pour la Politique de la santé,
+
+Mme C. FREMAULT
+
+Le Membre du Collège réuni compétent pour la Politique d'aide aux Personnes,
+
+Mme Br. GROUWELS
+
+Le Membre du Collège réuni compétent pour la Politique d'aide aux Personnes,
+
+Mme E. HUYTEBROECK
