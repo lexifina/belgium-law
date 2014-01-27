@@ -1,0 +1,17 @@
+# 29 NOVEMBRE 2013. - Décret portant assentiment à la convention du Conseil de l'Europe sur la prévention de et la lutte contre la violence à l'égard des femmes et la violence domestique, et à l'annexe, établie à Istanbul le 11 mai 2011 et signée à Strasbourg le 11 septembre 2012
+
+Article 1er. Le présent décret règle une matière communautaire et régionale.
+
+Article 2. La convention du Conseil de l'Europe sur la prévention de et la lutte contre la violence à l'égard des femmes et la violence domestique, et l'annexe, établie à Istanbul le 11 mai 2011, sortira son plein et entier effet.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Bruxelles, le 29 novembre 2013.
+
+Le Ministre-Président du Gouvernement flamand, Ministre flamand de l'Economie, de la Politique extérieure, de l'Agriculture et de la Ruralité,
+
+K. PEETERS
+
+Le Ministre flamand du Bien-Etre, de la Santé publique et de la Famille,
+
+J. VANDEURZEN
