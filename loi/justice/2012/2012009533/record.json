@@ -1,20 +1,24 @@
 {
   "id": "2012009533",
-  "title": "31 décembre 2012. - Loi portant des dispositions diverses en matière de justice",
-  "act": "NUMAC 2012009533",
+  "title": "31 DECEMBRE 2012. - Loi portant des dispositions diverses en matière de justice",
+  "act": "NUMAC 2012009533, dossier 2012-12-31/02",
   "made": "2012-12-31",
   "published": "2012-12-31",
-  "in_force": "2012-12-31",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 31 décembre 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 janvier 2014)",
-  "kind": "enactment",
-  "text_as_of": "2012-12-31",
-  "source_url": "https://etaamb.openjustice.be/fr/2012009533.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2014-01-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 janvier 2014 (En vigueur : 31-01-2014); entrée en vigueur du texte : 10 janvier 2013",
+  "kind": "consolidation",
+  "text_as_of": "2014-01-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2012/12/31/2012009533/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012009533.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2014-01-31"
+    "Source": "Justice",
+    "Publication": "2012-12-31",
+    "Numéro": "2012009533",
+    "page": "88941",
+    "Dossier numéro": "2012-12-31/02",
+    "Entrée en vigueur": "10 janvier 2013",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
