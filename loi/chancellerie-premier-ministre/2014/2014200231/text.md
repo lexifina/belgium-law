@@ -1,0 +1,41 @@
+# 6 JANVIER 2014. - Révision de l'article 57 de la Constitution
+
+Article 1. Article unique. A l'article 57 de la Constitution, les modifications suivantes sont apportées :
+
+1° l'alinéa 2 est remplacé par ce qui suit :
+
+"La Chambre des représentants a le droit de renvoyer aux ministres les pétitions qui lui sont adressées. Les ministres sont tenus de donner des explications sur leur contenu, chaque fois que la Chambre l'exige.";
+
+2° l'article est complété par une disposition transitoire rédigée comme suit :
+
+" Disposition transitoire
+
+L'alinéa 2 entre en vigueur le jour des élections en vue du renouvellement intégral des Parlements de communauté et de région en 2014. Jusqu'à ce jour, la disposition suivante est d'application en lieu et place de l'alinéa 2 :
+
+"Chaque Chambre a le droit de renvoyer aux ministres les pétitions qui lui sont adressées. Les ministres sont tenus de donner des explications sur leur contenu, chaque fois que la Chambre l'exige.". ".
+
+Promulguons la présente disposition, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 6 janvier 2014.
+
+PHILIPPE
+
+Par le Roi :
+
+Le Premier Ministre,
+
+E. DI RUPO
+
+Le Secrétaire d'Etat aux Réformes institutionnelles,
+
+M. WATHELET
+
+Le Secrétaire d'Etat aux Réformes institutionnelles,
+
+S. VERHERSTRAETEN
+
+Scellé du sceau de l'Etat :
+
+La Ministre de la Justice,
+
+Mme A. TURTELBOOM
