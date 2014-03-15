@@ -1,0 +1,13 @@
+# 3 AVRIL 2014. - Ordonnance portant sur l'approbation de l'Accord de coopération du 12 juin 2013, entre l'Autorité fédérale, les Régions et les Communautés visant à créer un Centre interfédéral pour l'égalité des chances et la lutte contre le racisme et les discriminations sous la forme d'une institution commune, au sens de l'article 92bis de la loi spéciale de réformes institutionnelles du 8 août 1980
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 135 de la Constitution.
+
+Article 2. Assentiment est donné à l'accord de coopération du 12 juin 2013 entre l'Autorité fédérale, les Régions et les Communautés visant à créer un Centre interfédéral pour l'égalité des chances et la lutte contre le racisme et les discriminations sous la forme d'une institution commune, au sens de l'article 92bis de la loi spéciale de réformes institutionnelles du 8 août 1980.
+
+Article 3. La présente ordonnance entre en vigueur le 15 mars 2014.
+
+### ANNEXE.
+
+Article N. ACCORD DE COOPERATION Entre l'Autorité fédérale, les Régions et les Communautés visant à créer un Centre interfédéral pour l'égalité des chances et la lutte contre le racisme et les discriminations sous la forme d'une institution commune, au sens de l'article 92bis de la loi spéciale de réformes institutionnelles du 8 août 1980
+
+(NOTE : pour l'accord de coopération, voir [2013-06-12/09](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2013061209))
