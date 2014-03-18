@@ -1,0 +1,5 @@
+# Decreet van 29 november 2013 houdende goedkeuring van het Protocol tot wijziging van het verdrag tussen het Koninkrijk der Nederlanden en de Vlaamse Gemeenschap van België inzake de accreditatie van opleidingen binnen het Nederlandse en Vlaamse hoger onderwijs van 3 september 2003, ondertekend in Den Haag op 12 december 2012 en in Brussel op 16 januari 2013 - Addendum
+
+Bij diplomatieke nota's van 21 mei 2013 en 25 februari 2014 stelden het Koninkrijk der Nederlanden en de Vlaamse Gemeenschap elkaar op de hoogte van het beëindigen van de interne constitutioneel voorziene procedures die vereist zijn voor de inwerkingtreding van het protocol tot wijziging van het verdrag tussen het Koninkrijk der Nederlanden en de Vlaamse Gemeenschap inzake de accreditatie van opleiding binnen het Nederlandse en Vlaamse hoger onderwijs van 3 september 2003, ondertekend in Den Haag op 12 december 2012 en in Brussel op 16 januari 2013.
+
+Overeenkomstig zijn artikel E treedt het verdrag in werking op 1 april 2014.
