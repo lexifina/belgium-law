@@ -1,0 +1,3 @@
+# 27 MARS 2014. - Décret portant assentiment à l'accord de coopération du 8 octobre 2010 entre l'Etat fédéral et les Régions en vue de l'exécution des Règlements des Communautés européennes relatifs à une politique de capacité des flottes communautaires dans la navigation intérieure en vue de promouvoir le transport par voie navigable
+
+Article 1. Article unique. Assentiment est donné à l'accord de coopération du 8 octobre 2010 entre l'Etat fédéral et les Régions en vue de l'exécution des Règlements des Communautés européennes relatifs à une politique de capacité des flottes communautaires dans la navigation intérieure en vue de promouvoir le transport par voie navigable.
