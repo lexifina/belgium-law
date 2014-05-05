@@ -1,0 +1,3 @@
+# 24 FEVRIER 2014. - Décret portant assentiment à l'Accord de coopération du 13 décembre 2013 entre l'Etat fédéral, les Communautés, les Régions et les Commissions communautaires relatif à la mise en oeuvre de l'article 3, § 1er, du Traité sur la stabilité, la coordination et la gouvernance au sein de l'Union économique et monétaire
+
+Article 1. Article unique. Il est donné assentiment à l'Accord de coopération du 13 décembre 2013 entre l'Etat fédéral, les Communautés, les Régions et les Commissions communautaires relatif à la mise en oeuvre de l'article 3, § 1er, du Traité sur la stabilité, la coordination et la gouvernance au sein de l'Union économique et monétaire.
