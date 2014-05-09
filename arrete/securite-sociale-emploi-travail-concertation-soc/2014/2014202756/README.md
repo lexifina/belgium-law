@@ -1,0 +1,11 @@
+# 10 avril 2014. - Arrêté royal fixant, pour l'année 2014, le montant de l'allocation spécifique attribué à l'Office national de l'Emploi pour le financement des conventions de premier emploi en application de l'article 7, § 1er, alinéa 3, r), de l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2014202756.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2014-05-09. Justel notes no dated amendment.
+
+Made: 2014-04-10. Published: 2014-05-09.
+
+In-force basis: date de publication au Moniteur belge (9 mai 2014); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
