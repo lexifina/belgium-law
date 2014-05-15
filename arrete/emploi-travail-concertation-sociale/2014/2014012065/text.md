@@ -1,0 +1,579 @@
+# 25 avril 2014. - Arrêté ministériel fixant les modèles de formulaires devant servir de base au rapport d'analyse sur la structure de rémunération des travailleurs
+
+25 AVRIL 2014. - Arrêté ministériel fixant les modèles de formulaires devant servir de base au rapport d'analyse sur la structure de rémunération des travailleurs
+
+La Ministre de l'Emploi, Vu la loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer portant organisation de l'économie, l'article 15, m), 1°, alinéa 6, y inséré par la loi du 22 avril 2012Documents pertinents retrouvés type loi prom. 22/04/2012 pub. 28/08/2012 numac 2012204357 source service public federal emploi, travail et concertation sociale Loi visant à lutter contre l'écart salarial entre hommes et femmes fermer visant à lutter contre l'écart salarial entre hommes et femmes, telle que modifiée par la loi du 12 juillet 2013 portant modification de la législation relative à la lutte contre l'écart salarial entre hommes et femmes;
+
+Vu la loi du 10 mai 2007Documents pertinents retrouvés type loi prom. 10/05/2007 pub. 30/05/2007 numac 2007002098 source service public federal de programmation integration sociale, lutte contre la pauvrete et economie sociale Loi tendant à lutter contre la discriminination entre les femmes et les hommes type loi prom. 10/05/2007 pub. 30/05/2007 numac 2007002099 source service public federal de programmation integration sociale, lutte contre la pauvrete et economie sociale Loi tendant à lutter contre certaines formes de discrimination fermer tendant à lutter contre la discrimination entre les femmes et les hommes, l'article 13/1 y inséré par la loi du 22 avril 2012Documents pertinents retrouvés type loi prom. 22/04/2012 pub. 28/08/2012 numac 2012204357 source service public federal emploi, travail et concertation sociale Loi visant à lutter contre l'écart salarial entre hommes et femmes fermer visant à lutter contre l'écart salarial entre hommes et femmes;
+
+Vu l'arrêté royal du 25 avril 2014 relatif au rapport d'analyse sur la structure de la rémunération des travailleurs, l'article 2 et 3;
+
+Vu l'avis 55.601/1 du Conseil d'Etat, donné le 1er avril 2014 en application de l'article 84, § 1er, alinéa 1er, 2°, des lois coordonnées sur le Conseil d'Etat, Arrête :
+
+Article 1er.Le formulaire complet visé à l'article 3, § 1er, de l'arrêté royal du 25 avril 2014 relatif au rapport d'analyse sur la structure de la rémunération des travailleurs doit correspondre au modèle repris en annexe 1 du présent arrêté.
+
+Art. 2. Le formulaire abrégé visé à l'article 3, § 2, de l'arrêté royal du 25 avril 2014 relatif au rapport d'analyse sur la structure de la rémunération des travailleurs doit correspondre au modèle repris en annexe 2 du présent arrêté.
+
+Bruxelles, le 25 avril 2014.
+
+Mme M. DE CONINCK _______ Note (1) Références au Moniteur belge : Loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer, Moniteur belge du 27 septembre 1948. Loi du 10 mai 2007Documents pertinents retrouvés type loi prom. 10/05/2007 pub. 30/05/2007 numac 2007002098 source service public federal de programmation integration sociale, lutte contre la pauvrete et economie sociale Loi tendant à lutter contre la discriminination entre les femmes et les hommes type loi prom. 10/05/2007 pub. 30/05/2007 numac 2007002099 source service public federal de programmation integration sociale, lutte contre la pauvrete et economie sociale Loi tendant à lutter contre certaines formes de discrimination fermer, Moniteur belge du 30 mai 2007.
+
+Arrêté royal du 25 avril 2014, Moniteur belge du 15 mai 2014.
+
+Annexe 1re Formulaire complet devant servir de base au rapport d'analyse sur la structure de rémunération des travailleurs (entreprises de 100 travailleurs et plus) La loi du 22 avril 2012Documents pertinents retrouvés type loi prom. 22/04/2012 pub. 28/08/2012 numac 2012204357 source service public federal emploi, travail et concertation sociale Loi visant à lutter contre l'écart salarial entre hommes et femmes fermer visant à lutter contre l'écart salarial entre hommes et femmes, a pour objectif principal de faire de l'écart salarial entre les hommes et les femmes un thème de la concertation sociale tant au niveau des secteurs qu'au niveau des entreprises.
+
+Plus particulièrement, pour atteindre cet objectif au sein de l'entreprise, la loi impose à l'employeur de dresser tous les deux ans une analyse détaillée de la structure de rémunération au sein de son entreprise. L'objectif est de déterminer si, au niveau de l'entreprise, la politique de rémunération est neutre sur le plan du genre, et si tel n'est pas le cas, d'engager une concertation avec la délégation du personnel en vue d'y arriver.
+
+Cette analyse fait l'objet d'un rapport qui doit être transmis au Conseil d'entreprise (ou à défaut à la délégation syndicale) tous les deux ans (application de l'article 15, m), 1°, de la loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer portant organisation de l'économie).
+
+A cette fin, l'employeur d'une entreprise occupant habituellement en moyenne au moins 50 travailleurs devra remplir le formulaire simplifié.
+
+L'employeur d'une entreprise occupant habituellement en moyenne au moins 100 travailleurs devra quant à lui obligatoirement remplir le formulaire complet. L'employeur transmet aux membres du Conseil d'entreprise ou de la délégation syndicale le rapport d'analyse de la structure des rémunérations relatives aux deux derniers exercices comptables.
+
+L'employeur devra mentionner également si, lors de l'élaboration de la structure de la rémunération, il a été fait usage de la Check list non sexisme dans l'évaluation et la classification des fonctions (lien : http://igvm-iefh.belgium.be/fr/binaries/39%20-%20Checklist_FR_tcm337-99427.pdf).
+
+Sur la base du rapport d'analyse, le Conseil d'entreprise ou les membres de la délégation syndicale en concertation avec l'employeur jugent s'il est opportun d'établir un plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise.
+
+Si un tel plan d'action est établi, le prochain rapport d'analyse comportera un volet supplémentaire sur l'état d'avancement dudit plan.
+
+RECOMMANDATIONS pour remplir le formulaire ? Le formulaire comporte 3 parties : o Indentification de l'entreprise/Check-list non sexisme o Informations sur la structure de la rémunération o Plan d'action ? Les données à fournir sont des informations brutes sur les rémunérations de travailleurs de chaque catégorie. ? Pour les travailleurs à temps partiel, les informations sur les rémunérations sont exprimées en équivalent temps plein. ? Les informations relatives au salaire sont des données à caractère personnel et leur traitement est protégé à ce titre par la loi du 8 décembre 1992 relative à la protection de la vie privée. Par conséquent, afin d'éviter l'identification des travailleurs concernés, les informations demandées ne doivent pas être communiquées lorsque le nombre de travailleurs concernés est inférieur ou égal à trois.
+
+Lorsqu'une telle situation se présente, il n'est pas nécessaire de donner les informations concernant l'autre sexe. En outre, les membres du Conseil d'entreprise ou de la délégation syndicale sont tenus de respecter le caractère confidentiel des données fournies. ? Les données relatives aux rémunérations et avantages sociaux directs correspondent à celles reprises sous le Code 620 des comptes annuels de l'entreprise (voir rubrique C 5.10). ? Les données relatives aux primes patronales pour assurances extra-légales correspondent à celles reprises sous le Code 622 des comptes annuels de l'entreprise (voir rubrique C 5.10). ? Les données relatives au total des autres avantages accordés en sus du salaire est une rubrique résiduaire dans laquelle devront être mentionnées tous les autres avantages non encore comptabilisés dans les rubriques précédentes (plus spécifiquement cela correspond aux Codes 623 des comptes annuels et 1033 du bilan social ainsi qu'aux avantages de toute nature repris sur la fiche de 281.1 du travailleur). Sont spécifiquement visés par cette rubrique les avantages octroyés au travailleur tels que par exemple l'usage privé d'une voiture de société, d'un téléphone ou d'un ordinateur portable, d'une connexion Internet, ... ? Le paramètre relatif au niveau de fonction doit être réparti suivant les classes de fonction mentionnées dans le système de classification applicable dans l'entreprise. A défaut, il y aura lieu de remplir les informations suivant la classification de fonction suivante : personnel d'exécution (tâches manuelles ou intellectuelles de pure exécution, ne nécessitant la prise d'aucune décision en matière de ressources humaines, de budget, ...) personnel de cadre tel que défini à l'article 14, § 1er, 3°, de la loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer portant organisation de l'économie (travailleurs qui, sans faire partie du personnel de direction, exercent dans l'entreprise une fonction supérieure réservée généralement au titulaire d'un diplôme d'un niveau déterminé ou à celui qui possède une expérience professionnelle équivalente), personnel de direction tel que défini à l'article 4, 4°, de la loi du 4 décembre 2007 relative aux élections sociales (les travailleurs chargés de la gestion journalière de l'entreprise, qui ont pouvoir de représenter et d'engager l'employeur, ainsi que les membres du personnel directement subordonnés à ces personnes, lorsqu'ils remplissent également des missions de gestion journalière).
+
+FORMULAIRE COMPLET (entreprises de 100 travailleurs et plus)
+
+A Identification de l'entreprise
+
+Nom
+
+Adresse
+
+Secteur d'activités
+
+Commission paritaire
+
+Nombre de travailleurs (en ETP)
+
+Hommes
+
+Femmes
+
+Total
+
+Pour déterminer les classifications de fonctions, il a été fait usage de la checklist non sexisme
+
+OUI
+
+NON
+
+B. Informations sur la structure de la rémunération
+
+Exercice 1
+
+Rémunérations et avantages sociaux directs (Code 620)
+
+Primes patronales pour assurances extra légales (Code 622)
+
+Total des autres avantages accordés en sus du salaire (Codes 623+1033+autres)
+
+FONCTION (1)
+
+Hommes
+
+Femmes
+
+Hommes
+
+Femmes
+
+Hommes
+
+Femmes
+
+Personnel d'exécution
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+Personnel de cadre
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+Personnel de direction
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+ANCIENNETE
+
+Moins de 10 ans
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+De 10 à moins de 20 ans
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+A partir de vingt ans
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+QUALIFICATION/ FORMATION
+
+Primaire
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+Secondaire
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+Bachelier
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+Master
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+Exercice 2
+
+Rémunérations et avantages sociaux directs (Code 620)
+
+Primes patronales pour assurances extra légales (Code 622)
+
+Total des autres avantages accordés en sus du salaire (Codes 623+1033+autres)
+
+FONCTION (4)
+
+Hommes
+
+Femmes
+
+Hommes
+
+Femmes
+
+Hommes
+
+Femmes
+
+Personnel d'exécution
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombres de travailleurs
+
+Personnel de cadre
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+Personnel de direction
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+ANCIENNETE
+
+Moins de 10 ans
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+De 10 à moins de 20 ans
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+A partir de vingt ans
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs
+
+QUALIFICATION/ FORMATION
+
+Primaire
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs (ETP)
+
+Secondaire
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs (ETP)
+
+Bachelier
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs (ETP)
+
+Master
+
+€
+
+€
+
+€
+
+€
+
+€
+
+€
+
+Nombre de travailleurs (ETP)
+
+(1) Le niveau de fonction doit être réparti suivant les classes de fonction mentionnées dans le système de classification applicable dans l'entreprise.A défaut, il y aura lieu de remplir les informations suivant la classification de fonction résiduaire reprise dans le formulaire : personnel d'exécution /personnel de cadre/ personnel de direction.
+
+B. Plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise
+
+Mise en place d'un plan d'action : Sur la base du rapport d'analyse relatif aux exercices de l'année 20... et 20..., les membres du Conseil d'entreprise ou l'employeur en concertation avec les membres de la délégation syndicale ont jugé opportun d'établir un plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise : Oui/ Non ? OUI -> Veuillez joindre ce plan d'action détaillé dans un document repris en annexe et mentionnez les années auxquelles il se rapporte. ? NON -> fin de l'évaluation Etat des lieux : Lors de l'analyse précédente, un plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise a été établi.
+
+L'état d'avancement dudit plan est repris en annexe du présent rapport.
+
+Vu pour être annexé à l'arrêté ministériel du 25 avril 2014.
+
+La Ministre de l'Emploi, Mme M. DE CONINCK
+
+Annexe 2 Formulaire abrégé devant servir de base au rapport d'analyse sur la structure de rémunération des travailleurs (entreprises de 50 à moins de 100 travailleurs) La loi du 22 avril 2012Documents pertinents retrouvés type loi prom. 22/04/2012 pub. 28/08/2012 numac 2012204357 source service public federal emploi, travail et concertation sociale Loi visant à lutter contre l'écart salarial entre hommes et femmes fermer visant à lutter contre l'écart salarial entre hommes et femmes, a pour objectif principal de faire de l'écart salarial entre les hommes et les femmes un thème de la concertation sociale tant au niveau des secteurs qu'au niveau des entreprises.
+
+Plus particulièrement, pour atteindre cet objectif au sein de l'entreprise, la loi impose à l'employeur de dresser tous les deux ans une analyse détaillée de la structure de rémunération au sein de son entreprise. L'objectif est de déterminer si, au niveau de l'entreprise, la politique de rémunération est neutre sur le plan du genre, et si tel n'est pas le cas, d'engager une concertation avec la délégation du personnel en vue d'y arriver.
+
+Cette analyse fait l'objet d'un rapport qui doit être transmis au Conseil d'entreprise (ou à défaut à la délégation syndicale) tous les deux ans (application de l'article 15, m), 1°, de la loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer portant organisation de l'économie).
+
+A cette fin, l'employeur d'une entreprise occupant habituellement en moyenne au moins 50 travailleurs devra remplir le formulaire simplifié.
+
+L'employeur d'une entreprise occupant habituellement en moyenne au moins 100 travailleurs devra quant à lui obligatoirement remplir le formulaire complet. L'employeur transmet aux membres du Conseil d'entreprise ou de la délégation syndicale le rapport d'analyse de la structure des rémunérations relatives aux deux derniers exercices comptables.
+
+L'employeur devra mentionner également si, lors de l'élaboration de la structure de la rémunération, il a été fait usage de la Check list non sexisme dans l'évaluation et la classification des fonctions (lien : http://igvm-iefh.belgium.be/fr/binaries/39%20-%20Checklist_FR_tcm337-99427.pdf ).
+
+Sur la base du rapport d'analyse, le Conseil d'entreprise ou les membres de la délégation syndicale en concertation avec l'employeur jugent s'il est opportun d'établir un plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise.
+
+Si un tel plan d'action est établi, le prochain rapport d'analyse comportera un volet supplémentaire sur l'état d'avancement dudit plan.
+
+RECOMMANDATIONS pour remplir le formulaire ? Le formulaire comporte 3 parties : o Indentification de l'entreprise/Check-list non sexisme o Informations sur la structure de la rémunération o Plan d'action ? Les données à fournir sont des informations brutes sur les rémunérations de travailleurs de chaque catégorie. ? Pour les travailleurs à temps partiel, les informations sur les rémunérations sont exprimées en équivalent temps plein. ? Les informations relatives au salaire sont des données à caractère personnel et leur traitement est protégé à ce titre par la loi du 8 décembre 1992 relative à la protection de la vie privée. Par conséquent, afin d'éviter l'identification des travailleurs concernés, les informations demandées ne doivent pas être communiquées lorsque le nombre de travailleurs concernés est inférieur ou égal à trois.
+
+Lorsqu'une telle situation se présente, il n'est pas nécessaire de donner les informations concernant l'autre sexe. En outre, les membres du Conseil d'entreprise ou de la délégation syndicale sont tenus de respecter le caractère confidentiel des données fournies. ? Les données relatives aux rémunérations et avantages sociaux directs correspondent à celles reprises sous le Code 620 des comptes annuels de l'entreprise (voir rubrique C 5.10). ? Les données relatives aux primes patronales pour assurances extra-légales correspondent à celles reprises sous le Code 622 des comptes annuels de l'entreprise (voir rubrique C 5.10). ? Les données relatives au total des autres avantages accordés en sus du salaire est une rubrique résiduaire dans laquelle devront être mentionnées tous les autres avantages non encore comptabilisés dans les rubriques précédentes (plus spécifiquement cela correspond aux Codes 623 des comptes annuels et 1033 du bilan social ainsi qu'aux avantages de toute nature repris sur la fiche de 281.1 du travailleur). Sont spécifiquement visés par cette rubrique les avantages octroyés au travailleur tels que par exemple l'usage privé d'une voiture de société, d'un téléphone ou d'un ordinateur portable, d'une connexion Internet, ... ? Le paramètre relatif au niveau de fonction doit être réparti suivant les classes de fonction mentionnées dans le système de classification applicable dans l'entreprise. A défaut, il y aura lieu de remplir les informations suivant la classification de fonction suivante : personnel d'exécution (tâches manuelles ou intellectuelles de pure exécution, ne nécessitant la prise d'aucune décision en matière de ressources humaines, de budget, ...), personnel de cadre tel que défini à l'article 14, § 1er, 3° de la loi du 20 septembre 1948Documents pertinents retrouvés type loi prom. 20/09/1948 pub. 06/07/2010 numac 2010000388 source service public federal interieur Loi portant organisation de l'économie Coordination officieuse en langue allemande fermer portant organisation de l'économie (travailleurs qui, sans faire partie du personnel de direction, exercent dans l'entreprise une fonction supérieure réservée généralement au titulaire d'un diplôme d'un niveau déterminé ou à celui qui possède une expérience professionnelle équivalente), personnel de direction tel que défini à l'article 4, 4°, de la loi du 4 décembre 2007 relative aux élections sociales (les travailleurs chargés de la gestion journalière de l'entreprise, qui ont pouvoir de représenter et d'engager l'employeur, ainsi que les membres du personnel directement subordonnés à ces personnes, lorsqu'ils remplissent également des missions de gestion journalière).
+
+FORMULAIRE ABREGE (entreprises de 50 à moins de 100 travailleurs)
+
+A. Identification de l'entreprise
+
+Nom
+
+Adresse
+
+Secteur d'activités
+
+Commission paritaire
+
+Nombre de travailleurs (en ETP)
+
+Hommes
+
+Femmes
+
+Total
+
+Pour déterminer les classifications de fonctions, il a été fait usage de la checklist non sexisme
+
+OUI
+
+NON
+
+B. Informations sur la structure de la rémunération
+
+Exercice 1
+
+Rémunérations et avantages sociaux directs (en €) (Code 620)
+
+Avantages extra légaux en sus du salaire (en €) (Codes 622+623+1033+autres)
+
+Hommes
+
+Femmes
+
+Hommes
+
+Femmes
+
+Nbre H
+
+Nbre F
+
+ANCIENNETE
+
+Moins de 10 ans
+
+A partir de 10 ans
+
+QUALIFICATION/ FORMATION
+
+Primaire
+
+Secondaire
+
+Bachelier
+
+Master
+
+Exercice 2
+
+Rémunérations et avantages sociaux directs (en €) (Code 620)
+
+Avantages extra légaux en sus du salaire (en €) (Codes 622+623+1033+autres)
+
+Hommes
+
+Femmes
+
+Hommes
+
+Femmes
+
+Nbre H
+
+Nbre F
+
+ANCIENNETE
+
+Moins de 10 ans
+
+A partir de 10 ans
+
+QUALIFICATION/ FORMATION
+
+Primaire
+
+Secondaire
+
+Bachelier
+
+Master
+
+C. Plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise
+
+Mise en place d'un plan d'action : Sur la base du rapport d'analyse relatif aux exercices de l'année 20... et 20..., les membres du Conseil d'entreprise ou l'employeur en concertation avec les membres de la délégation syndicale ont jugé opportun d'établir un plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise : Oui/ Non ? OUI -> Veuillez joindre ce plan d'action détaillé dans un document repris en annexe et mentionnez les années auxquelles il se rapporte. ? NON -> fin de l'évaluation Etat des lieux : Lors de l'analyse précédente, un plan d'action en vue de l'application d'une structure de rémunération neutre sur le plan du genre au sein de l'entreprise a été établi.
+
+L'état d'avancement dudit plan est repris en annexe du présent rapport.
+
+Vu pour être annexé à l'arrêté ministériel du 25 avril 2014.
+
+La Ministre de l'Emploi, Mme M. DE CONINCK
