@@ -1,0 +1,43 @@
+# 5 MAI 1999. - Loi relative aux effets de la dissolution [de la Chambre des représentants à l'égard des projets et propositions de loi dont les Chambres législatives sont saisies].<L 2014-01-06/62, art. 15, 002; En vigueur : 25-05-2014>
+
+Article 1. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. En cas de dissolution [¹ de la Chambre des représentants]¹, sont considérés comme non avenus tous les projets et propositions de loi dont [¹ les Chambres législatives]¹ sont saisies.
+
+[¹ ...]¹
+
+----------
+
+(1)<L [2014-01-06/62](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014010662), art. 16, 002; En vigueur : 25-05-2014>
+
+Article 3.
+
+<Abrogé par L [2014-01-06/62](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014010662), art. 17, 002; En vigueur : 25-05-2014>
+
+Article 4.
+
+<Abrogé par L [2014-01-06/62](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014010662), art. 18, 002; En vigueur : 25-05-2014>
+
+Article 5.
+
+<Abrogé par L [2014-01-06/62](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014010662), art. 19, 002; En vigueur : 25-05-2014>
+
+Article 6. La présente loi entre en vigueur le jour de sa publication au Moniteur belge.
+
+Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+
+Donné à Bruxelles, le 5 mai 1999.
+
+ALBERT
+
+Par le Roi :
+
+Le Premier Ministre,
+
+J.-L. DEHAENE
+
+Scellé du sceau de l'Etat :
+
+Le Ministre de la Justice,
+
+T. VAN PARYS
