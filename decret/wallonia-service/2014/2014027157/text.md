@@ -1,0 +1,3 @@
+# 28 AVRIL 2014. - Décret portant assentiment à la Convention entre le Royaume de Belgique et la République tchèque tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée le 6 décembre 1996, telle que modifiée par le Protocole fait à Bruxelles le 15 mars 2010
+
+Article 1. Article unique. La Convention entre le Royaume de Belgique et la République tchèque tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 6 décembre 1996, telle que modifiée par le Protocole fait à Bruxelles le 15 mars 2010, sortira son plein et entier effet.
