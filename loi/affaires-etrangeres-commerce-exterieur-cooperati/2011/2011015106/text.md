@@ -1,0 +1,31 @@
+# 19 AOUT 2011. - Loi portant assentiment au Protocole, fait à Berlin le 23 juin 2009, modifiant la Convention entre le Royaume de Belgique et le Royaume des Pays-Bas tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et les Protocoles I et II, signés à Luxembourg le 5 juin 2001, et adaptant la législation fiscale belge à certaines dispositions dudit Protocole
+
+Article 1er. La présente loi règle une matière visée à l'article 77 de la Constitution.
+
+Article 2. Le Protocole, fait à Berlin le 23 juin 2009 (ci-après " le Protocole "), modifiant la Convention entre le Royaume de Belgique et le Royaume des Pays-Bas tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et les Protocoles I et II, signés à Luxembourg le 5 juin 2001 (ci-après " la Convention "), sortira son plein et entier effet.
+
+Article 3. Dans les 24 mois à compter de la date d'entrée en vigueur du Protocole, l'administration est autorisée à recueillir, en dehors des délais prévus par le droit fiscale interne, des renseignements :
+
+- visés à l'article 29 de la Convention, telle que modifiée par le Protocole, et
+
+- se rapportant à des périodes imposables commençant avant l'entrée en vigueur du Protocole mais auxquelles s'applique néanmoins la Convention, telle que modifier par le Protocole.
+
+Article 4. Dans les 24 mois à compter de la date d'entrée en vigueur du Protocole, un impôt ou un supplément d'impôt peut encore être valablement établi en dehors des délais prévus par le droit fiscal interne sur la base de renseignements :
+
+- fournis, dans le cadre de l'article 29 de la Convention, telle que modifiée par le Protocole, par l'autorité compétente néerlandaise désignée conformément à la Convention, et
+
+- se rapportant à des périodes imposables commençant avant l'entrée en vigueur du Protocole mais auxquelles s'applique néanmoins la Convention, telle que modifiée par le Protocole.
+
+Article 5. Dans les 24 mois à compter de la date d'entrée en vigueur du Protocole, un dégrèvement d'impôt peut encore être valablement accordé en dehors des délais prévus par le droit fiscal interne sur base de renseignements :
+
+- fournis, dans le cadre de l'article 29 de la Convention, telle que modifiée par le Protocole, par l'autorité compétente néerlandaise désignée conformément à la Convention, et
+
+- se rapportant à des périodes imposables commençant avant l'entrée en vigueur du Protocole mais auxquelles s'applique néanmoins la Convention, telle que modifiée par le Protocole.
+
+Article 6. Les sanctions administratives et pénales prévues par le droit fiscal interne en cas de contravention aux obligations résultant, dans le chef du contrevenant, des pouvoirs d'investigation conférés à l'administration par le droit fiscal interne sont applicables à celui qu contrevient aux obligations résultant, dans son chef, des pouvoirs d'investigation conférés à l'administration par l'article 3 de la présente loi.
+
+### ANNEXE.
+
+Article N. Protocole, fait à Berlin le 23 juin 2009, modifiant la Convention entre le Royaume de Belgique et le Royaume des Pays-Bas tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et les Protocoles I et II, signés à Luxembourg le 5 juin 2001
+
+(Pour le Protocol, voir : [2009-06-23/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2009062304))
