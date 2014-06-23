@@ -1,0 +1,83 @@
+# 27 mai 2014. - Arrêté royal portant modification de l'article 31ter, de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969 révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs et de l'article 28/10 de l'arrêté royal du 16 mai 2003 pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002 (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale
+
+27 MAI 2014. - Arrêté royal portant modification de l'article 31ter, de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs et de l'article 28/10 de l'arrêté royal du 16 mai 2003 pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale
+
+RAPPORT AU ROI Sire, Le présent arrêté royal fait suite à l'avis n° 56.036/1 du Conseil d'Etat rendu le 16 avril 2014. A noter qu'il a été tenu compte des remarques du Conseil d'Etat, à l'exception de la motivation relative à l'article 1er du projet d'arrêté royal.
+
+L'article 1er du projet d'arrêté royal apporte des modifications à l'article 31ter de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs.
+
+Le forfait journalier s'élève à présent à exactement six fois le forfait horaire.
+
+Suite à l'indexation prévue des deux montants, il est apparu que ce rapport de 1 à 6 ne se tient pas exactement, à cause des règles d'arrondi.
+
+Ceci génère un nombre de problèmes techniques quant à la programmation auprès des secrétariats sociaux agréés. Ce problème peut se résoudre en ne soumettant que le forfait horaire à l'indexation et en décrivant alors le forfait journalier comme "six fois le forfait horaire" au lieu d'un montant effectif.
+
+De cette façon, le rapport entre les deux montants reste, nonobstant des indexations futures.
+
+Ces modifications visent donc à corriger d'une part, un problème d'indexation lié aux règles d'arrondi et d'autre part, un certain nombre de problèmes techniques liés à la programmation des secrétariats sociaux.
+
+A partir du 2e trimestre [1er avril 2014], les nouveaux montants du forfait journalier résulteront donc du produit de 6 fois le forfait horaire.
+
+Sur la base notamment de leurs approbations, ces nouveaux montants ont été portés à la connaissance des stakeholders, dans les instructions aux employeurs de l'Office national de Sécurité sociale. Ceci à la demande des secrétariats sociaux afin d'éviter toute complexité inutile du système (et sans conséquences pour l'employeur ou pour le travailleur).
+
+Il est dès lors nécessaire que la mesure entre en vigueur le 1er avril. Toutefois, la rétroactivité est relative en raison du fait que les conséquences pratiques finales auront lieu seulement à partir de juillet 2014, mois au cours duquel toutes les cotisations du deuxième trimestre doivent être payées.
+
+Nous avons l'honneur d'être, Sire, De Votre Majesté, les très respectueux et très fidèles serviteurs, Le Premier Ministre E. DI RUPO La Ministre des Affaires sociales Mme L. ONKELINX La Ministre de l'Emploi, Mme M. DE CONINCK Le Secrétaire d'Etat pour la Lutte contre la Fraude sociale et fiscale, J. CROMBEZ
+
+Conseil d'Etat Section de législation avis 56.036/1 du 16 avril 2014 sur un projet
+
+d'arrêté royal 'portant modification de l'article 31ter, de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs et de l'article 28/10 de l'arrêté royal du 16 mai 2003 pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale' Le 10 avril 2014, le Conseil d'Etat, section de législation, a été invité par la Ministre des Affaires sociales à communiquer un avis, dans un délai de cinq jours ouvrables, sur un projet d'arrêté royal 'portant modification de l'article 31ter, de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs et de l'article 28/10 de l'arrêté royal du 16 mai 2003 pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale'.
+
+Le projet a été examiné par la première chambre le 15 avril 2014. La chambre était composée de Jan Smets, conseiller d'Etat, président, Kaat Leus et Wouter Pas, conseillers d'Etat, et Wim Geurts, greffier.
+
+Le rapport a été présenté par Wendy Depester, auditeur adjoint.
+
+La concordance entre la version française et la version néerlandaise de l'avis a été vérifiée sous le contrôle de Wouter Pas, conseiller d'Etat.
+
+L'avis, dont le texte suit, a été donné le 16 avril 2014. 1. Conformément à l'article 84, § 1er, alinéa 1er, 3° des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, la demande d'avis doit indiquer les motifs qui en justifient le caractère urgent. En l'occurrence, l'urgence est motivée comme suit : 2. La motivation fournie par le demandeur d'avis concerne seulement l'article 2 du projet d'arrêté royal soumis pour avis.Cet article dispose que la période transitoire est prolongée dans l'article 28/10 de l'arrêté royal du 16 mai 2003 "pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale". Durant cette période transitoire, la réduction des cotisations sociales peut, sous certaines conditions, être également accordée lorsque la caisse enregistreuse n'est pas encore opérationnelle.
+
+La motivation figurant dans la demande d'avis ne justifie cependant pas en quoi les dispositions inscrites à l'article 1er du projet, seraient urgentes. Pour autant que la demande d'avis concerne l'article 1er du projet, elle est dès lors irrecevable et elle devra être à nouveau soumise au Conseil d'Etat, section de législation. 3. En application de l'article 84, § 3, alinéa 1er, des lois sur le Conseil d'Etat, la section de législation a dû se limiter à l'examen de la compétence de l'auteur de l'acte, du fondement juridique et de l'accomplissement des formalités prescrites. Dans le cadre de cet examen limité, il y a uniquement lieu d'observer qu'il ressort des documents joints à la demande d'avis qu'une analyse d'impact a été réalisée le 20 mars 2014. On ajoutera au préambule du projet un alinéa qui en fait état.
+
+Le greffier, W. Geurts.
+
+Le président, J. Smets.
+
+27 MAI 2014. - Arrêté royal portant modification de l'article 31ter, de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer revisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs et de l'article 28/10 de l'arrêté royal du 16 mai 2003 pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vue la Constitution, l'article 108;
+
+Vu la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs, article 2;
+
+Vu la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer portant modernisation de la sécurité sociale et assurant la viabilité des régimes légaux des pensions, article 38;
+
+Vu la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer, l'article 353bis/8, inséré par la loi du 11 novembre 2013;
+
+Vu l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs;
+
+Vu l'arrêté royal du 16 mai 2003 pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale;
+
+Vu l'avis n° 1.861 du Conseil national du Travail, donné le 16 juillet 2013;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 19 mars 2014;
+
+Vu l'accord du Ministre du Budget, donné le 1er avril 2014;
+
+Vu l'analyse d'impact de la réglementation réalisée conformément aux articles 6 et 7 de la loi du 15 décembre 2013Documents pertinents retrouvés type loi prom. 15/12/2013 pub. 31/12/2013 numac 2013021138 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses concernant la simplification administrative fermer portant des dispositions diverses en matière de simplification administrative;
+
+Vu l'urgence motivée par le fait : - que, à cause du retard dans l'opérationnalisation des caisses, la plupart des employeurs enregistrés n'ont pas réussi à avoir une caisse opérationnelle pour le 28 février 2014; - que, à cause de ce retard, ils n'ont pas droit à la réduction de cotisations de sécurité sociale pourtant prévue à cet effet depuis le 1er janvier 2014; - que, ce faisant, une discrimination injustifiée est créée qu'il convient de corriger au plus vite;
+
+Vu l'avis 56.036/1 du Conseil d'Etat, donné le 16 avril 2014, en application de l'article 84, § 1er, alinéa 1er, 3° des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Sur proposition du Premier Ministre, de la Ministre des Affaires sociales, de la Ministre de l'Emploi et du Secrétaire d'Etat pour la lutte contre la fraude sociale et fiscale, et de l'avis des Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
+
+Article 1er.Dans l'article 31ter de l'arrêté royal du 28 novembre 1969 pris en exécution de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs, les modifications suivantes sont apportées: 1° dans le deuxième alinéa, le mot "respectivement" est abrogé et les mots "sans pouvoir dépasser 45 euros ou 45 euros par bloc journalier" sont remplaçés par les mots "sans pouvoir dépasser six fois ce forfait journalier ou six fois ce forfait journalier par bloc journalier";2° dans le troisième alinéa, les mots "Les montants sont indexés" sont remplaçés par les mots "Le montant dans l'alinéa précédent est indexé".
+
+Art. 2. Dans l'article 28/10 de l'arrêté royal du 16 mai 2003 pris en exécution du Chapitre 7 du Titre IV de la loi-programme du 24 décembre 2002Documents pertinents retrouvés type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021488 source service public federal chancellerie du premier ministre Loi-programme (1) type loi-programme prom. 24/12/2002 pub. 31/12/2002 numac 2002021495 source service public federal chancellerie du premier ministre Loi-programme (1) fermer (I), visant à harmoniser et à simplifier les régimes de réductions de cotisations de sécurité sociale, inséré par l'arrêté royal du 21 décembre 2013, les mots "31 mars" au § 1er sont remplaçés par les mots "30 juin" et et les mots "28 février" sont remplaçés par les mots "30 juin".
+
+Art. 3. L'article 1er produit ses effets le 1er avril 2014. L'article 2 produit ses effets le 1er janvier 2014.
+
+Art. 4. Le Premier Ministre, le Ministre qui a les Affaires sociales dans ses attributions et le Ministre qui a l'Emploi dans ses attributions sont, chacun en ce qui le concerne, chargés de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 27 mai 2014.
+
+PHILIPPE Par le Roi : Le Premier Ministre, E. DI RUPO La Ministre des Affaires sociales, Mme L. ONKELINX La Ministre de l'Emploi, Mme M. DE CONINCK Le Secrétaire d'Etat pour la Lutte contre la Fraude sociale et fiscale, J. CROMBEZ
