@@ -1,20 +1,24 @@
 {
   "id": "2005015145",
-  "title": "6 octobre 2005. - Loi portant assentiment au et exécution du Protocole de 2003 à la Convention internationale de 1992 portant création d'un Fonds international d'indemnisation pour les dommages dus à la pollution par les hydrocarbures, fait à Londres le 16 mai 2003",
-  "act": "NUMAC 2005015145",
+  "title": "6 OCTOBRE 2005. - Loi portant assentiment au et exécution du Protocole de 2003 à la Convention internationale de 1992 portant création d'un Fonds international d'indemnisation pour les dommages dus à la pollution par les hydrocarbures, fait à Londres le 16 mai 2003",
+  "act": "NUMAC 2005015145, dossier 2005-10-06/35",
   "made": "2005-10-06",
   "published": "2005-12-21",
-  "in_force": "2005-12-21",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 21 décembre 2005; première version, avant le texte consolidé Justel déjà publié (en vigueur 27 juin 2014)",
-  "kind": "enactment",
-  "text_as_of": "2005-12-21",
-  "source_url": "https://etaamb.openjustice.be/fr/2005015145.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2014-06-27",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 27 juin 2014 (En vigueur : 27-06-2014); entrée en vigueur du texte : 31 décembre 2005",
+  "kind": "consolidation",
+  "text_as_of": "2014-06-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2005/10/06/2005015145/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2005015145.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal affaires etrangeres, commerce exterieur et cooperation au developpement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2014-06-27"
+    "Source": "Affaires étrangères, Commerce extérieur et Coopération au développement",
+    "Publication": "2005-12-21",
+    "Numéro": "2005015145",
+    "page": "54516",
+    "Dossier numéro": "2005-10-06/35",
+    "Entrée en vigueur": "31 décembre 2005",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
