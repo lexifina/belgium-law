@@ -1,0 +1,44 @@
+### CHAPITRE I. - Champ d'application.
+
+Article 1. <AR 1991-11-06/31, art 9; En vigueur : 01-01-1992> Le présent arrêté est applicable :
+1° aux agents de l'Etat soumis à l'arrêté royal du 2 octobre 1937 portant le statut des agents de l'Etat;
+2° aux stagiaires, candidats agents de l'Etat.
+
+### CHAPITRE II. - Dispositions applicables à tous les agents soumis au présent arrêté.
+
+Art. 2. <AR 1976-04-05, art 2; M.B. 27-05-1976> Les agents visés à l'article 1 sont d'office en congé pendant les fractions de mois du calendrier au cours desquelles ils accomplissent, en temps de paix, des prestations militaires quelles qu'elles soient, ou des services en application des articles des 17bis ou 18 de la loi du 3 juin 1964 portant le statut des objecteurs de conscience.
+
+Art. 3. Les agents visés à l'article 1 sont d'office en congé pendant la période au cours de laquelle ils accomplissent dans les forces armées (ou à la protection civile) des rappels ordinaires ou rappels d'urgence. <AR 1971-01-19, art 3; MB 01-07-1971>
+
+### CHAPITRE III. - Dispositions applicables aux agents dont il est question à l'article 1, 1°.
+
+Art. 4. Sont considérées comme périodes de non-activité sans traitement :
+1° les mois entiers du calendrier durant lesquels l'agent de l'Etat effectue son terme de service actif éventuellement prolongé par application des lois sur la milice, ainsi que des rappels disciplinaires;
+2° les mois entiers du calendrier durant lesquels l'agent de l'Etat accomplit, à un titre quelconque, des prestations volontaires dans les forces armées;
+3° les mois entiers du calendrier durant lesquels l'agent de l'Etat, officier de réserve a été autorisé à servir dans une formation des forces armées, en application de l'article 63, § 1, de la loi du 1er mars 1958.
+(4° les mois entiers du calendrier durant lesquels l'agent de l'Etat, objecteur de conscience, effectue des services en application des articles 17bis ou 18 de la loi du 3 juin 1964 précitée, ainsi que des rappels disciplinaires.) <AR 1976-04-05, art 3; MB 27-05-1976>
+
+Art. 5. Pendant les périodes de non-activité dont il est question à l'article 4, l'agent de l'Etat conserve ses titres à la promotion et ses droits à l'avancement de traitement.
+
+### CHAPITRE IV. - Dispositions applicables aux agents dont il est question à l'article 1, 2° (...).
+
+Art. 6. Sont considérés comme suspension de service sans traitement :
+1° les mois entiers du calendrier durant lesquels l'agent effectue son terme de service actif éventuellement prolongé par application des lois sur la milice, ainsi que des rappels disciplinaires;
+2° les mois entiers du calendrier durant lesquels l'agent, officier de réserve a été autorisé à servir dans une formation des forces armées, en application de l'article 63, § 1, de la loi du 1er mars 1958.
+3° (les mois entiers du calendrier durant lesquels l'agent accomplit dans les forces armées, des prestations volontaires en application de l'article 4, 1°, de l'arrêté ministériel du 13 juillet 1964, fixant la durée des engagements et des rengagements volontaires en temps de paix;) <AR 1971-01-19, art. 5 et 6; MB 01-07-1971>
+(4° les mois entiers du calendrier durant lesquels l'agent, objecteur de conscience, effectue des services en application des articles 17bis ou 18 de la loi du 3 juin 1964 précitée, ainsi que des rappels disciplinaires.) <AR 1976-04-05, art 4; MB 27-05-1976>
+
+Art. 7. Les périodes de suspension de service ne sont pas rémunérées. Pendant ces périodes, l'agent conserve néanmoins ses droits à l'avancement de traitement.
+
+Art. 8. L'agent est réputé démissionnaire le premier jour où, à titre quelconque, il accomplit, dans les forces armées, des prestations volontaires autres que celles qui sont prévues aux articles 2 et 6, 3°.
+
+### CHAPITRE V. - Dispositions particulières et finales.
+
+Art. 9. Des dispositions particulières, arrêtées par Nous, règlent la situation des agents, officiers de réserve, qui sont autorisés, en application de l'article 63, § 2 de la loi du 1er mars 1958, à servir en temps de paix, en vue d'assurer l'exécution des obligations contractées par la Belgique en sa qualité de membre d'organisations internationales.
+
+Art. 10. Des dispositions particulières, arrêtées par Nous, règlent la situation des agents qui accomplissent des prestations militaires en cas de mobilisation des forces armées.
+
+Art. 11. L'arrêté royal du 18 mars 1953 déterminant la position administrative des agents appelés à remplir des obligations de milice en temps de paix, modifié par les arrêtés royaux des 1er février 1954 et 20 juillet 1962, est abrogé.
+L'article 7 de l'arrêté royal du 9 juillet 1923 fixant la situation pécuniaire, au titre civil, des agents de l'Etat appelés au service militaire, en qualité de milicien, rappelés sous les armes en la même qualité ou en qualité d'officier de réserve, modifié par l'arrêté royal du 18 juin 1924, cesse d'être applicable aux agents soumis au présent arrêté.
+
+Art. 12. Le présent arrêté entre en vigueur le 1er août 1964.
