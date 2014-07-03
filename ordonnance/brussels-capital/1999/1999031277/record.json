@@ -1,20 +1,24 @@
 {
   "id": "1999031277",
-  "title": "20 mai 1999. - Ordonnance relative à la Société de Développement pour la Région de Bruxelles-Capitale.",
-  "act": "NUMAC 1999031277",
+  "title": "20 MAI 1999. - Ordonnance relative à la Société de Développement pour la Région de Bruxelles-Capitale.",
+  "act": "NUMAC 1999031277, dossier 1999-05-20/47",
   "made": "1999-05-20",
   "published": "1999-07-29",
-  "in_force": "1999-07-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 juillet 1999; première version, avant le texte consolidé Justel déjà publié (en vigueur 3 juillet 2014)",
-  "kind": "enactment",
-  "text_as_of": "1999-07-29",
-  "source_url": "https://etaamb.openjustice.be/fr/1999031277.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2014-07-03",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 3 juillet 2014 (En vigueur : 03-07-2014); entrée en vigueur du texte : 31 mai 1999 (ART. (31)) indéterminée (ART. (31))",
+  "kind": "consolidation",
+  "text_as_of": "2014-07-03",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/1999/05/20/1999031277/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1999031277.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2014-07-03"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "1999-07-29",
+    "Numéro": "1999031277",
+    "page": "28397",
+    "Dossier numéro": "1999-05-20/47",
+    "Entrée en vigueur": "31 mai 1999 (ART. (31)) indéterminée (ART. (31))",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
