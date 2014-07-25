@@ -1,0 +1,59 @@
+# 29 juin 2014. - Arrêté royal portant modification de l'arrêté royal du 12 janvier 1973 relatif à la réparation des dommages résultant des maladies professionnelles en faveur de certains membres du personnel des provinces, des communes, des agglomérations et fédérations de communes, des associations de communes, des centres publics d'aide sociale, des centres publics intercommunaux d'aide sociale, des services, établissements et associations d'aide sociale et des caisses publiques de prêts
+
+29 JUIN 2014. - Arrêté royal portant modification de l'arrêté royal du 12 janvier 1973 relatif à la réparation des dommages résultant des maladies professionnelles en faveur de certains membres du personnel des provinces, des communes, des agglomérations et fédérations de communes, des associations de communes, des centres publics d'aide sociale, des centres publics intercommunaux d'aide sociale, des services, établissements et associations d'aide sociale et des caisses publiques de prêts
+
+PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 3 juillet 1967Documents pertinents retrouvés type loi prom. 03/07/1967 pub. 24/10/2001 numac 2001000905 source ministere de l'interieur Loi sur la prévention ou la réparation des dommages résultant des accidents du travail, des accidents survenus sur le chemin du travail et des maladies professionnelles dans le secteur public. - Traduction allemande type loi prom. 03/07/1967 pub. 23/03/2018 numac 2018030614 source service public federal interieur Loi sur la prévention ou la réparation des dommages résultant des accidents du travail, des accidents survenus sur le chemin du travail et des maladies professionnelles dans le secteur public. - Traduction allemande de dispositions modificatives fermer sur la prévention ou la réparation des dommages résultant des accidents du travail, des accidents survenus sur le chemin du travail et des maladies professionnelles dans le secteur public, l'article 1er, alinéa 1er, modifié par la loi du 20 décembre 1995 et l'article 6, 5° des lois relatives à la prévention des maladies professionnelles et à la réparation des dommages résultant de celles-ci, coordonnées le 3 juin 1970, inséré par l'arrêté royal n° 529 du 31 mars 1987;
+
+Vu l'arrêté royal du 12 janvier 1973 relatif à la réparation des dommages résultant des maladies professionnelles en faveur de certains membres du personnel des provinces, des communes, des agglomérations et fédérations de communes, des associations de communes, des centres publics d'aide sociale, des centres publics intercommunaux d'aide sociale, des services, établissements et associations d'aide sociale et des caisses publiques de prêts;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 4 janvier 2013;
+
+Vu l'accord du Ministre du Budget, donné le 28 janvier 2013;
+
+Vu l'avis du Comité de gestion du Fonds des maladies professionnelles, donné le 11 septembre 2013;
+
+Vu le protocole n° 193/2 du 18 mars 2014 du Comité commun à l'ensemble des services publics;
+
+Vu l'avis 55.751/1 du Conseil d'Etat, donné le 14 avril 2014, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Sur la proposition de la Ministre des Affaires sociales, du Ministre des Finances, chargé de la Fonction publique, du Secrétaire d'Etat aux Affaires sociales, chargé des Risques professionnels, du Secrétaire d'Etat à la Fonction publique, et de l'avis des Ministres qui en ont délibéré en Conseil, Arrêtent :
+
+Article 1er.L'intitulé du chapitre IV de l'arrêté royal du 12 janvier 1973 relatif à la réparation des dommages résultant des maladies professionnelles en faveur de certains membres du personnel des provinces, des communes, des agglomérations et fédérations de communes, des associations de communes, des centres publics d'aide sociale, des centres publics intercommunaux d'aide sociale, des services, établissements et associations d'aide sociale et des caisses publiques de prêts est remplacé par ce qui suit : « CHAPITRE IV. Des frais médicaux, chirurgicaux, pharmaceutiques, hospitaliers, de prothèse, d'orthopédie, des frais de déplacements et de nuitée, des frais funéraires et des frais de transfert ».
+
+Art. 2. Dans le même arrêté, est inséré un article 6bis rédigé comme suit : «
+
+Art. 6bis. § 1er. La victime a droit à l'indemnisation des frais de déplacement et de nuitée qui résultent de la maladie professionnelle chaque fois qu'elle doit se déplacer : 1° à la demande de l'autorité ou du service médical;2° à la demande de l'autorité judiciaire visée à l'article 19 de la loi ou de l'expert désigné par cette autorité;3° à sa demande, avec l'autorisation du service médical. Sont applicables à la victime, les dispositions de l'article 36, alinéas 2 à 5, de l'arrêté royal du 21 décembre 1971 portant exécution de certaines dispositions de la loi du 10 avril 1971Documents pertinents retrouvés type loi prom. 10/04/1971 pub. 17/10/2014 numac 2014000710 source service public federal interieur Loi sur les accidents du travail type loi prom. 10/04/1971 pub. 23/03/2018 numac 2018030615 source service public federal interieur Loi sur les accidents du travail type loi prom. 10/04/1971 pub. 11/06/1998 numac 1998000213 source ministere de l'interieur Loi sur les accidents du travail - Traduction allemande fermer sur les accidents du travail. § 2. Le conjoint, le partenaire cohabitant légal, les enfants et les parents de la victime ont droit à l'indemnisation des frais de déplacement et de nuitée qui résultent de la maladie professionnelle, aux conditions et dans les limites prévues par l'article 37 de l'arrêté royal du 21 décembre 1971 précité.
+
+Toutefois, par dérogation à l'article 37, § 4, l'accord de l'assureur est remplacé par l'accord du service médical. ».
+
+Art. 3. L'article 7 du même arrêté est remplacé par ce qui suit : « Art 7. L'indemnité pour frais funéraires est allouée conformément aux articles 2, 3 et 4 de l'arrêté royal du 8 juillet 2005 réglant l'octroi d'une indemnité pour frais funéraires en cas de décès d'un membre du personnel d'un service public fédéral.
+
+La dernière rétribution brute d'activité prévue par l'article 3, § 1er, de l'arrêté royal précité est celle qui a été acquise en dernier lieu par la victime dans l'administration, le service ou l'établissement auquel elle a appartenu.
+
+L'autorité pourvoit au transfert de la dépouille au lieu des funérailles ainsi qu'à l'accomplissement des formalités administratives; les frais de transfert sont à sa charge. ».
+
+Art. 4. Dans l'article 10 du même arrêté, modifié par l'arrêté royal du 1er décembre 2013, sont apportées les modifications suivantes : 1° le mot « invalidité » est remplacé par le mot « incapacité »;2° les mots « selon les dispositions du règlement concernant les maladies professionnelles appliqué par l'Administration de l'expertise médicale » sont abrogés.
+
+Art. 5. A l'article 11, alinéa 1, du même arrêté, le mot « invalidité » est remplacé par le mot « incapacité ».
+
+Art. 6. A l'article 14 du même arrêté, le mot « infirmité » est remplacé par le mot « incapacité ».
+
+Art. 7. L'article 15, § 2, alinéa 1er, du même arrêté, inséré par l'arrêté royal du 9 mai 1988, est remplacé par la disposition suivante : « L'autorité peut demander d'office au Service médical d'examiner la victime. ».
+
+Art. 8. Dans l'article 16, § 1er, du même arrêté, modifié par l'arrêté royal du 1er décembre 2013, sont apportées les modifications suivantes : 1° le mot « invalidité » est remplacé par le mot « incapacité »;2° les mots « selon les dispositions du règlement concernant les maladies professionnelles appliqué par l'Administration de l'expertise médicale » sont abrogés.
+
+Art. 9. A l'article 17 du même arrêté, le mot « invalidité » est remplacé par le mot « incapacité ».
+
+Art. 10. A l'article 22, alinéa 3, du même arrêté, modifié par l'arrêté royal du 9 mai 1988, les modifications suivantes sont apportées : 1° le mot « 10 % » est remplacé par le mot « 16 % »;2° le mot « invalidité » est remplacé par le mot « incapacité ».
+
+Art. 11. Dans l'article 24 du même arrêté, sont apportées les modifications suivantes : 1° Le paragraphe 1er, alinéa 1er, est remplacé par ce qui suit : « § 1er La charge des indemnités et rentes octroyées par application du présent arrêté, des frais médicaux, chirurgicaux, pharmaceutiques, hospitaliers, de prothèse et d'orthopédie, des frais de déplacement et de nuitée, des frais funéraires et des frais de transfert de la dépouille au lieu des funérailles, incombe à l'administration ou à l'établissement qui occupait la victime au moment de la constatation de la maladie professionnelle.Il en est de même de la charge des frais de la procédure administrative ainsi que des dépens, sauf si la demande est téméraire et vexatoire. Par frais de la procédure administrative, il y a lieu d'entendre notamment les frais des envois recommandés à la poste, les frais administratifs liés à la rédaction et à la délivrance des rapports médicaux,, les honoraires du médecin qui assiste la victime auprès du service médical. ». 2° Dans le paragraphe 2, les mots « et des frais de transfert de la dépouille au lieu des funérailles » sont insérés entre les mots « les frais funéraires » et les mots « sont payés ».
+
+Art. 12. Le présent arrêté entre en vigueur le premier jour du mois qui suit l'expiration d'un délai de dix jours prenant cours le jour suivant sa publication au Moniteur belge.
+
+Art. 13. Le ministre qui a les Affaires sociales dans ses attributions et le ministre qui a la Fonction publique dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 29 juin 2014.
+
+PHILIPPE Par le Roi : La Ministre des Affaires sociales, Mme L. ONKELINX Le Ministre des Finances, chargé de la Fonction publique, K. GEENS Le Secrétaire d'Etat aux Affaires sociales, chargé des Risques professionnels, Ph. COURARD Le Secrétaire d'Etat à la Fonction publique, H. BOGAERT
