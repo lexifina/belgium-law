@@ -1,0 +1,3 @@
+# 6 MAI 2014. - Décret portant assentiment à l'accord de coopération du 19 décembre 2013 entre la Communauté française, la Communauté germanophone, la Région wallonne et la Commission communautaire française de la Région de Bruxelles-Capitale relatif à l'installation du Conseil Wallonie-Bruxelles de la Coopération internationale
+
+Article 1. Article unique. Il est donné assentiment à l'accord de coopération du 19 décembre 2013 entre la Communauté française, la Communauté germanophone, la Région wallonne et la Commission communautaire française de la Région de Bruxelles-Capitale relatif à l'installation du Conseil Wallonie-Bruxelles de la Coopération internationale.
