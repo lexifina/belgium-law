@@ -1,20 +1,24 @@
 {
   "id": "2014014174",
-  "title": "9 mars 2014. - Loi modifiant la loi relative à la police de la circulation routière, coordonnée le 16 mars 1968, la loi du 29 juin 1964 concernant la suspension, le sursis et la probation, la loi du 21 juin 1985 relative aux conditions techniques auxquelles doivent répondre tout véhicule de transport par terre, ses éléments ainsi que les accessoires de sécurité et la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs",
-  "act": "NUMAC 2014014174",
+  "title": "9 MARS 2014. - Loi modifiant la loi relative à la police de la circulation routière, coordonnée le 16 mars 1968, la loi du 29 juin 1964 concernant la suspension, le sursis et la probation, la loi du 21 juin 1985 relative aux conditions techniques auxquelles doivent répondre tout véhicule de transport par terre, ses éléments ainsi que les accessoires de sécurité et la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs",
+  "act": "NUMAC 2014014174, dossier 2014-03-09/16",
   "made": "2014-03-09",
   "published": "2014-04-30",
-  "in_force": "2014-04-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 avril 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 28 juillet 2014)",
-  "kind": "enactment",
-  "text_as_of": "2014-04-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2014014174.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2014-07-28",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 28 juillet 2014 (En vigueur : 28-07-2014); entrée en vigueur du texte : 1 juillet 2014 1 janvier 2015",
+  "kind": "consolidation",
+  "text_as_of": "2014-07-28",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/03/09/2014014174/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014014174.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal mobilite et transports",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2014-07-28"
+    "Source": "Mobilité et Transports",
+    "Publication": "2014-04-30",
+    "Numéro": "2014014174",
+    "page": "35420",
+    "Dossier numéro": "2014-03-09/16",
+    "Entrée en vigueur": "1 juillet 2014 1 janvier 2015",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
