@@ -1,0 +1,11 @@
+# Besluit van de secretaris-generaal van 1 februari 2010 houdende delegatie van sommige bevoegdheden aan de afdelingshoofden van het Departement Cultuur, Jeugd, Sport en Media
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1018800&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2014-08-11), dated 2014-08-11, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2010-02-01. Published: 2010-03-05.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 11 augustus 2014; inwerkingtreding van het document: 5 januari 2010
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
