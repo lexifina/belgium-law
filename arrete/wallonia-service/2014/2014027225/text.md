@@ -1,0 +1,483 @@
+# 9 mai 2014. - Arrêté ministériel portant classification des aires de stationnement qui desservent les autoroutes
+
+9 MAI 2014. - Arrêté ministériel portant classification des aires de stationnement qui desservent les autoroutes
+
+Le Ministre des Travaux publics, de l'Agriculture, de la Ruralité, de la Nature, de la Forêt et du Patrimoine, Vu la loi spéciale du 8 août 1980 de réformes institutionnelles, modifiée par les lois spéciales des 8 août 1988, 12 et 16 janvier 1989 et 16 juillet 1993 visant à achever la structure fédérale de l'Etat;
+
+Vu la loi du 12 juillet 1956Documents pertinents retrouvés type loi prom. 12/07/1956 pub. 06/07/2011 numac 2011000414 source service public federal interieur Loi établissant le statut des autoroutes fermer établissant le statut des autoroutes;
+
+Vu l'arrêté du Gouvernement wallon du 19 décembre 2013 portant classification des aires de stationnement qui desservent les autoroutes, Arrête :
+
+Article 1er.La classification des aires de stationnement qui desservent les autoroutes selon les dispositions définies dans les articles 2 à 6 de l'arrêté du Gouvernement wallon du 19 décembre 2013 figure dans le tableau ci-annexé.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Namur, le 9 mai 2014.
+
+C. DI ANTONIO
+
+ANNEXE
+
+Type
+
+Nom
+
+Localité
+
+Route
+
+I
+
+Aire de Tignée
+
+Barchon
+
+A3
+
+I
+
+Aire de Bierges
+
+Bierges
+
+A4
+
+I
+
+Aire de Cronchamps
+
+Francorchamps
+
+A27
+
+I
+
+Aire de Froyennes
+
+Froyennes
+
+A8
+
+I
+
+Aire de Hondelange
+
+Hondelange
+
+A4
+
+I
+
+Aire de Bastogne
+
+Bastogne
+
+A26
+
+I
+
+Aire de Sprimont
+
+Sprimont
+
+A26
+
+I
+
+Aire du Roeulx-Thieu
+
+Thieu
+
+A7
+
+I
+
+Aire de Wanlin
+
+Wanlin
+
+A4
+
+II
+
+Aire d'Aische-en-Refail
+
+Aische-en-Refail
+
+A4
+
+II
+
+Aire d'Hellebecq
+
+Hellebecq
+
+A8
+
+II
+
+Aire de Léglise
+
+Léglise
+
+A4
+
+II
+
+Aire de Nivelles
+
+Nivelles
+
+A7
+
+II
+
+Aire de Saint-Ghislain
+
+Saint-Ghislain
+
+A7
+
+II
+
+Aire de Spy
+
+Spy
+
+A15
+
+II
+
+Aire d'Hélécine
+
+Hélécine
+
+A3
+
+II
+
+Aire de Verlaine
+
+Verlaine
+
+A15
+
+II
+
+Aire de Waremme
+
+Waremme
+
+A3
+
+III
+
+Aire de Hautregard
+
+Battice
+
+A3
+
+III
+
+Aire de Couthuin
+
+Couthuin
+
+A15
+
+III
+
+Aire de Bourgambray
+
+Gaurain-Ramecroix
+
+A16
+
+III
+
+Aire de Harre
+
+Harre
+
+A26
+
+III
+
+Aire des Amoudries
+
+Heppignies
+
+A15
+
+III
+
+Aire du Bois du Gard
+
+Maisières
+
+A7
+
+III
+
+Aire des Nutons
+
+Mont
+
+A26
+
+III
+
+Aire de Salazine
+
+Sovet
+
+A4
+
+III
+
+Aire de Tellin
+
+Tellin
+
+A4
+
+IV
+
+Aire de Hubaumont
+
+Arquennes
+
+A7
+
+IV
+
+Aire de Crisnée
+
+Crisnée
+
+A3
+
+IV
+
+Rastplatz Emmelser Wald Aire de Emmelser Wald
+
+Recht
+
+A27
+
+IV
+
+Aire d'Ostin
+
+Dhuy
+
+A4
+
+IV
+
+Aire de Besonrieux
+
+Familleureux
+
+A7
+
+IV
+
+Aire de Fernelmont
+
+Franc-Waret
+
+A15
+
+IV
+
+Aire de Nantimont
+
+Habay-la-Vieille
+
+A4
+
+IV
+
+Aire de Haut-Vent
+
+Welkenraedt
+
+A3
+
+IV
+
+Aire d'Horion-Hozémont
+
+Horion-Hozémont
+
+A15
+
+IV
+
+Rastplatz Drei Hütten Aire de Drei Hütten
+
+Lommersweiler
+
+A27
+
+IV
+
+Aire de Fromiée
+
+Buzet
+
+A54
+
+IV
+
+Aire de Melen
+
+Soumagne
+
+A3
+
+IV
+
+Aire de Burenville
+
+Burenville
+
+A602
+
+IV
+
+Aire de Breuze
+
+Mourcourt
+
+A8
+
+IV
+
+Aire de Nil-Saint-Vincent
+
+Nil-Saint-Vincent
+
+A4
+
+IV
+
+Aire de Fontaine-l'Evêque
+
+Fontaine-l'Evêque
+
+R3
+
+IV
+
+Aire de Polleur
+
+Polleur
+
+A27
+
+IV
+
+Aire de Oreye
+
+Oreye
+
+A3
+
+IV
+
+Aire de Recogne
+
+Recogne
+
+A4
+
+IV
+
+Aire de Hulplanche
+
+Rhisnes
+
+A15
+
+IV
+
+Aire de Remichampagne
+
+Sibret
+
+A26
+
+IV
+
+Aire de Slins
+
+Slins
+
+A13
+
+IV
+
+Aire de Genotte
+
+Péruwelz
+
+A16
+
+IV
+
+Aire de Visé
+
+Visé
+
+A25
+
+IV
+
+Rastplatz Walhorner HeideAire de Walhorner Heide
+
+Walhorn
+
+A3
+
+DOUA
+
+Grenzrastplatz Lichtenbusch Aire frontalière de Lichtenbusch
+
+Lichtenbusch
+
+A3
+
+DOUA
+
+Aire frontalière de Sterpenich
+
+Sterpenich
+
+A4
+
+DOUA
+
+Aire frontalière d'Hensies
+
+Hensies
+
+A7
+
+DOUA
+
+Aire frontalière de Lamain
+
+Lamain
+
+A8
+
+DOUA
+
+Aire frontalière d'Aubange
+
+Aubange
+
+A28
