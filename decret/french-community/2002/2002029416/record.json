@@ -1,20 +1,24 @@
 {
   "id": "2002029416",
-  "title": "17 juillet 2002. - Décret portant modifications urgentes en matière d'enseignement",
-  "act": "NUMAC 2002029416",
+  "title": "17 JUILLET 2002. - Décret portant modifications urgentes en matière d'enseignement",
+  "act": "NUMAC 2002029416, dossier 2002-07-17/38",
   "made": "2002-07-17",
   "published": "2002-08-24",
-  "in_force": "2002-08-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 août 2002; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 août 2014)",
-  "kind": "enactment",
-  "text_as_of": "2002-08-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2002029416.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2014-08-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 août 2014 (En vigueur : 21-08-2014); entrée en vigueur du texte : 1 septembre 2002",
+  "kind": "consolidation",
+  "text_as_of": "2014-08-21",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2002/07/17/2002029416/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2002029416.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2014-08-21"
+    "Source": "Communauté française",
+    "Publication": "2002-08-24",
+    "Numéro": "2002029416",
+    "page": "37327",
+    "Dossier numéro": "2002-07-17/38",
+    "Entrée en vigueur": "1 septembre 2002",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
