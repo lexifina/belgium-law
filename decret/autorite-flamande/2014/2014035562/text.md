@@ -1,0 +1,15 @@
+# 25 AVRIL 2014. - Décret modifiant le décret du 7 mai 2004 portant transformation de l'asbl de Rand en une agence autonomisée externe de droit privé et portant fixation des compétences de la province du Brabant flamand relatives à l'appui du Vlaamse Rand
+
+Article 1er. Le présent décret règle une matière communautaire.
+
+Article 2. Dans le décret du 7 mai 2004 portant transformation de l'asbl de Rand en une agence autonomisée externe de droit privé et portant fixation des compétences de la province du Brabant flamand relatives à l'appui du Vlaamse Rand, est inséré un article 10/2, rédigé comme suit :
+
+" Art. 10/2. Par dérogation à l'article 10/1, dernier alinéa, les conditions et modalités dérogatoires suivantes s'appliquent au subventionnement des priorités politiques flamandes Sport pour Tous, visées à l'article 10/1, deuxième alinéa, 3° :
+
+1° les règlements de subventionnement que l'asbl De Rand doit établir en vue du subventionnement de tiers en exécution des priorités politiques flamandes Sport pour Tous visées à l'article 5 du décret du 6 juillet 2012 portant la promotion et le subventionnement d'une politique sportive locale, doivent, avant leur entrée en vigueur, être approuvés par le Ministre flamand chargé des sports, après l'avis du Bloso, visé à l'article 2, 14°, du même décret ;
+
+2° les taux d'utilisation attribués aux priorités politiques flamandes Sport pour Tous, visés à l'article 7 du décret précité du 6 juillet 2012, sont fixés dans la convention de coopération conclue entre le Ministre flamand chargé des sports et l'asbl de Rand, visé à l'article 10/1, dernier alinéa ;
+
+3° l'article 9 du décret précité du 6 juillet 2012 ne s'applique pas à la subvention que le Gouvernement flamand accorde, en vertu de l'article 10/1, à l'asbl de Rand pour l'exécution des priorités politiques flamandes Sport pour Tous ;
+
+4° les missions et compétences du conseil sportif visé à l'article 15 du décret précité du 6 juillet 2012 sont prises en charge par un groupe représentatif d'organisations sportives des communes périphériques concernées. ".
