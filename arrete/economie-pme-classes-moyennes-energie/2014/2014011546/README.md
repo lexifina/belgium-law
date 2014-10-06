@@ -1,0 +1,11 @@
+# 19 septembre 2014. - Arrêté royal fixant, pour l'année budgétaire 2015, les modalités particulières pour le calcul de la redevance de médiation pour le financement du service de médiation de l'énergie
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2014011546.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2014-10-06. Justel notes no dated amendment.
+
+Made: 2014-09-19. Published: 2014-10-06.
+
+In-force basis: date de publication au Moniteur belge (6 octobre 2014); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
