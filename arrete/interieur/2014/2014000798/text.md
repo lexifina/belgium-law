@@ -1,0 +1,11 @@
+# 8 octobre 2014. - Arrêté ministériel modifiant l'arrêté ministériel du 3 avril 2006 relatif au registre contenant des données ayant trait à certains actes posés par les agents de sécurité
+
+SERVICE PUBLIC FEDERAL INTERIEUR
+
+8 OCTOBRE 2014. - Arrêté ministériel modifiant l'arrêté ministériel du 3 avril 2006 relatif au registre contenant des données ayant trait à certains actes posés par les agents de sécurité
+
+Le Ministre de l'Intérieur, Vu la loi du 10 avril 1990Documents pertinents retrouvés type loi prom. 10/04/1990 pub. 08/04/2000 numac 2000000153 source ministere de l'interieur Loi sur les entreprises de gardiennage, sur les entreprises de sécurité et sur les services internes de gardiennage . - Traduction allemande fermer réglementant la sécurité privée et particulière, l'article 13.15, alinéa 3, tel que modifiée par la loi du 3 août 2012Documents pertinents retrouvés type loi prom. 03/08/2012 pub. 11/09/2012 numac 2012024282 source service public federal sante publique, securite de la chaine alimentaire et environnement Loi modifiant la loi du 25 mars 1964 sur les médicaments type loi prom. 03/08/2012 pub. 19/10/2012 numac 2012003296 source service public federal finances, service public federal economie, p.m.e., classes moyennes et energie et service public federal justice Loi relative à certaines formes de gestion collective de portefeuilles d'investissement type loi prom. 03/08/2012 pub. 24/08/2012 numac 2012003256 source service public federal finances, service public federal economie, p.m.e., classes moyennes et energie et service public federal justice Loi instaurant un régime légal pour les covered bonds belges fermer;
+
+Vu l'avis 56.594/2/V du Conseil d'Etat, donné le 25 août 2014, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, Arrête : Article unique : L'article 1er, 4°, de l'arrêté ministériel du 3 avril 2006 relatif au registre contenant des données ayant trait à certains actes posés par les agents de sécurité est remplacé comme suit : "4° Les actes concernés : les actes visés aux articles 13.1, § 5, 13.5 et 13.11 à 13.14 de la loi." Donné à Bruxelles, le 8 octobre 2014.
+
+Le Ministre, M. WATHELET
