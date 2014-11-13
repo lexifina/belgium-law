@@ -1,0 +1,38 @@
+# Ministerieel besluit van 13 november 2014 tot overschrijving van de vastleggingskredieten en vereffeningskredieten van de begroting van het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden voor het begrotingsjaar 2014
+
+De Vlaamse minister van Welzijn, Volksgezondheid en Gezin,
+
+Gelet op het decreet van 2 juni 2006 tot omvorming van het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden tot een intern verzelfstandigd agentschap met rechtspersoonlijkheid, en tot wijziging van het decreet van 23 februari 1994 inzake de infrastructuur voor persoonsgebonden aangelegenheden;
+
+Gelet op het decreet van 20 december 2013 houdende de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2014;
+
+Gelet op het advies van de Inspectie van Financiën, gegeven op 3 juli 2014;
+
+Gelet op het akkoord van de Vlaamse minister, bevoegd voor de begroting, gegeven op 26 augustus 2014,
+
+Besluit :
+
+### Artikel 1.
+
+Het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden wordt ertoe gemachtigd om in zijn begroting voor het jaar 2014 volgende herverdeling van de dotatie door te voeren:
+1° de dotatie van de alternatieve financiering (GB0/1GI-D-2-Y/IS) wordt verminderd met 7.000 duizend euro;
+2° de dotatie van de klassieke financiering (GB0/1GI-D-5-Y/IS) wordt vermeerderd met 7.000 duizend euro.
+
+### Artikel 2.
+
+Het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden wordt ertoe gemachtigd om in zijn begroting voor het jaar 2014 volgende herverdeling van de vastleggingskredieten door te voeren:
+1° de vastleggingskredieten van de alternatieve financiering worden verminderd met 7.000 duizend euro;
+
+### Artikel 3.
+
+Het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden wordt ertoe gemachtigd om in zijn begroting voor het jaar 2014 volgende herverdeling van de vereffeningskredieten door te voeren:
+1° het vereffeningskrediet van de alternatieve financiering wordt verminderd met 7.000 duizend euro;
+2° het vereffeningskrediet van de klassieke financiering wordt vermeerderd met 7.000 duizend euro.
+
+### Artikel 4.
+
+Dit besluit heeft uitwerking met ingang van de datum van ondertekening van dit besluit.
+
+### Artikel 5.
+
+De Vlaamse minister, bevoegd voor het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden, is belast met de uitvoering van dit besluit.
