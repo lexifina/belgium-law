@@ -1,0 +1,11 @@
+# 17 mars 2014. - Règlement portant exécution des articles 9bis et 22, 11°, de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2014022526.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2014-11-25. Justel notes no dated amendment.
+
+Made: 2014-03-17. Published: 2014-11-25.
+
+In-force basis: date de publication au Moniteur belge (25 novembre 2014); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
