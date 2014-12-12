@@ -1,0 +1,240 @@
+# Ministerieel besluit van 12 december 2014 houdende goedkeuring van de lijst met de definitieve indeling van gemeenten in categorieën in het kader van de voortgangstoets van 2014
+
+De Vlaamse minister van Binnenlands Bestuur, Inburgering, Wonen, Gelijke Kansen en Armoede Bestrijding
+Gelet op het decreet van 15 juli 1997 houdende de Vlaamse Wooncode, artikel 22bis, § 2, ingevoerd bij het decreet van 27 maart 2009, hernummerd bij het decreet van 29 april 2011 en gewijzigd bij de decreten van 23 december 2011 en 31 mei 2013;
+Gelet op het besluit van de Vlaamse Regering van 10 november 2011 tot bepaling van de nadere regelen voor de opvolging van de realisatie van het bindend sociaal objectief en tot bepaling van de methodologie en de criteria voor de uitvoering van een tweejaarlijkse voortgangstoets;
+Na mededeling aan de Vlaamse Regering,
+Besluit :
+
+### Artikel 1.
+
+De lijst met de definitieve indeling van gemeenten in categorieën in het kader van de voortgangstoets van 2014 wordt goedgekeurd. De goedgekeurde lijst is opgenomen in de bijlage bij dit besluit.
+
+### Artikel 2.
+
+Dit besluit treedt in werking op de datum van ondertekening ervan.
+
+### Bijlage
+
+Voortgangstoets 2014 - Definitieve indeling in categorieën
+
+I. Gemeenten in categorie 1: 209
+|
+AALST | AALTER | ALKEN
+|
+ALVERINGEM | ANTWERPEN | ANZEGEM
+|
+ARDOOIE | ASSE | ASSENEDE
+|
+BAARLE-HERTOG | BALEN | BEERNEM
+|
+BEERSE | BEERSEL | BERINGEN
+|
+BERLARE | BEVEREN | BIERBEEK
+|
+BILZEN | BLANKENBERGE | BOCHOLT
+|
+BOECHOUT | BONHEIDEN | BOOM
+|
+BOORTMEERBEEK | BORGLOON | BORNEM
+|
+BORSBEEK | BRAKEL | BRASSCHAAT
+|
+BRECHT | BREDENE | BRUGGE
+|
+BUGGENHOUT | |
+|
+DAMME | DE PANNE | DEERLIJK
+|
+DEINZE | DENDERLEEUW | DESSEL
+|
+DIEPENBEEK | DIEST | DIKSMUIDE
+|
+DILSEN-STOKKEM | EDEGEM | EEKLO
+|
+ERPE-MERE | ESSEN | EVERGEM
+|
+GEEL | GEETBETS | GENK
+|
+GENT | GERAARDSBERGEN | GINGELOM
+|
+GISTEL | HAACHT | HAM
+|
+HAMME | HAMONT-ACHEL | HARELBEKE
+|
+HASSELT | HECHTEL-EKSEL | HEERS
+|
+HEIST-OP-DEN-BERG | HEMIKSEM | HERENTALS
+|
+HERENTHOUT | HERNE | HERSELT
+|
+HERSTAPPE | HERZELE | HEUVELLAND
+|
+HOEGAARDEN | HOESELT | HOLSBEEK
+|
+HOOGLEDE | HOOGSTRATEN | HOUTHALEN-HELCHTEREN
+|
+HULSHOUT | ICHTEGEM | IEPER
+|
+INGELMUNSTER | IZEGEM | KALMTHOUT
+|
+KAMPENHOUT | KAPELLEN | KAPRIJKE
+|
+KASTERLEE | KINROOI | KNOKKE-HEIST
+|
+KOKSIJDE | KORTEMARK | KORTENBERG
+|
+KORTESSEM | KORTRIJK | KRUIBEKE
+|
+KUURNE | LAAKDAL | LAARNE
+|
+LANAKEN | LANGEMARK-POELKAPELLE | LEBBEKE
+|
+LEDELEDEGEM | LEOPOLDSBURG | LEUVEN
+|
+LICHTERVELDE | LIEDEKERKE | LIER
+|
+LOCHRISTI | LOKEREN | LO-RENINGE
+|
+LOVENDEGEM | LUMMEN | MAASEIK
+|
+MAASMECHELEN | MACHELEN | MALDEGEM
+|
+MALLE | MECHELEN | MEERHOUT
+|
+MEEUWEN-GRUITRODE | MELLE | MENEN
+|
+MEULEBEKE | MIDDELKERKE | MOERBEKE
+|
+MOL | MOORSLEDE | MORTSEL
+|
+NAZARETH | NEVELE | NIEUWPOORT
+|
+NIJLEN | NINOVE | OLEN
+|
+OOSTENDE | OOSTERZELE | OOSTKAMP
+|
+OOSTROZEBEKE | OPGLABBEEK | OPWIJK
+|
+OUDENAARDE | OUDENBURG | OUD-TURNHOUT
+|
+OVERPELT | PEER | POPERINGE
+|
+PUTTE | RAVELS | RETIE
+|
+RIEMST | RIJKEVORSEL | ROESELARE
+|
+RONSE | ROOSDAAL | RUISELEDE
+|
+RUMST | SCHELLE | SCHOTEN
+|
+SINT-AMANDS | SINT-LAUREINS | SINT-NIKLAAS
+|
+SINT-PIETERS-LEEUW | SINT-TRUIDEN | SPIERE-HELKIJN
+|
+STABROEK | STADEN | STEKENE
+|
+TEMSE | TERNAT | TESSENDERLO
+|
+TIELT | TIELT-WINGE | TIENEN
+|
+TONGEREN | TURNHOUT | VEURNE
+|
+VILVOORDE | VOEREN | VORSELAAR
+|
+VOSSELAAR | WAARSCHOOT | WAASMUNSTER
+|
+WACHTEBEKE | WAREGEM | WERVIK
+|
+WESTERLO | WETTEREN | WEVELGEM
+|
+WICHELEN | WIELSBEKE | WIJNEGEM
+|
+WINGENE | WUUSTWEZEL | ZANDHOVEN
+|
+ZEDELGEM | ZELE | ZELZATE
+|
+ZEMST | ZOERSEL | ZOMERGEM
+|
+ZONHOVEN | ZONNEBEKE | ZOTTEGEM
+|
+ZOUTLEEUW | ZULTE | ZUTENDAAL
+|
+|
+II. Gemeenten in categorie 2a: 92
+|
+AARSCHOT | AARTSELAAR* | AFFLIGEM*
+|
+ARENDONK | AS* | AVELGEM*
+|
+BEGIJNENDIJK* | BEKKEVOORT* | BERLAAR*
+|
+BERTEM* | BEVER* | BOUTERSEM*
+|
+BREE* | DE HAAN* | DE PINTE*
+|
+DENDERMONDE* | DENTERGEM* | DESTELBERGEN*
+|
+DILBEEK* | DROGENBOS* | DUFFEL
+|
+GALMAARDEN* | GAVERE | GLABBEEK*
+|
+GOOIK* | GRIMBERGEN* | GROBBENDONK*
+|
+HAALTERT* | HALEN* | HALLE*
+|
+HERENT* | HERK-DE-STAD* | HEUSDEN-ZOLDER*
+|
+HOEILAART* | HOREBEKE* | HOUTHULST
+|
+HOVE* | HULDENBERG* | JABBEKE*
+|
+KAPELLE-OP-DEN-BOS* | KLUISBERGEN* | KNESSELARE*
+|
+KONTICH | KORTENAKEN* | KRAAINEM*
+|
+KRUISHOUTEM* | LANDEN* | LENDELEDE*
+|
+LENNIK* | LIERDE* | LILLE*
+|
+LINKEBEEK* | LINT* | LINTER*
+|
+LOMMEL* | LONDERZEEL | LUBBEEK*
+|
+MAARKEDAL* | MEISE* | MERCHTEM*
+|
+MERELBEKE* | MERKSPLAS | MESEN*
+|
+NEERPELT* | NIEL | NIEUWERKERKEN*
+|
+OUD-HEVERLEE | PEPINGEN* | PITTEM*
+|
+PUURS* | ROTSELAAR* | SCHERPENHEUVEL-ZICHEM*
+|
+SCHILDE* | SINT-GENESIUS-RODE* | SINT-GILLIS-WAAS*
+|
+SINT-KATELIJNE-WAVER* | SINT-LIEVENS-HOUTEM* | SINT-MARTENS-LATEM*
+|
+STEENOKKERZEEL* | TERVUREN* | TORHOUT*
+|
+VLETEREN* | WELLEN* | WEMMEL*
+|
+WOMMELGEM* | WORTEGEM-PETEGEM* | ZAVENTEM*
+|
+ZINGEM* | ZUIENKERKE* | ZWALM*
+|
+ZWEVEGEM* | ZWIJNDRECHT** |
+|
+
+_______
+Nota
+* Gemeenten waarvan het plan van aanpak tijdens het natraject van VGT 2012 positief werd beoordeeld.
+
+III. Gemeente in categorie 2b: 7
+|
+KEERBERGEN | KOEKELARE | OVERIJSE
+|
+RANST | TREMELO | WEZEMBEEK-OPPEM
+|
+WILLEBROEK | |
+|
