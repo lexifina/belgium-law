@@ -1,0 +1,3 @@
+# 27 NOVEMBRE 2014. - Décret portant assentiment à l'accord de coopération du 24 septembre 2013 entre l'Etat fédéral, les Communautés et les Régions sur la représentation du Royaume de Belgique au sein de l'Agence internationale pour les énergies renouvelables (IRENA) et sur les contributions financières à cette organisation
+
+Article 1. Article unique. Assentiment est donné à l'accord de coopération du 24 septembre 2013 entre l'Etat fédéral, les Communautés et les Régions portant sur la représentation du Royaume de Belgique au sein de l'Agence internationale pour les énergies renouvelables (IRENA) et sur les contributions financières à cette organisation.
