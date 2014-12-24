@@ -1,0 +1,641 @@
+# 24 décembre 2014. - Tarif des actes accomplis par les huissiers de justice en matières civiles et commerciales. - Indexation. - Tarif 2015
+
+SERVICE PUBLIC FEDERAL JUSTICE
+
+Tarif des actes accomplis par les huissiers de justice en matières civiles et commerciales. - Indexation. - Tarif 2015 (sur base de l'arrêté royal du 30 novembre 1976) Art. 6.
+
+Droit -
+
+Recht
+
+Si à charge du Trésor :
+
+Indien ten laste van de Schatkist :
+
+impôts directs et taxes assimilés . . . . .
+
+Classe E
+
+directe belastingen en gelijkgestelde taksen . . . . .
+
+Klasse E
+
+autres matières . . . . .
+
+Classe D
+
+andere zaken . . . . .
+
+Klasse D
+
+Art. 7.
+
+Art. 7.
+
+Sommation avec menace :
+
+Aanmaning met dreiging :
+
+Jusqu'à 124,99 . . . . .
+
+14,48
+
+Tot 124,99 . . . . .
+
+14,48
+
+A partir de 125 . . . . .
+
+17,13
+
+Vanaf 125 . . . . .
+
+17,13
+
+Art. 8.
+
+Art. 8.
+
+Droit de recette : 1 % du montant principal et intérêts
+
+Inningsrecht : 1 % van de hoofdsom en intresten
+
+Minimum . . . . .
+
+11,58
+
+Minimum . . . . .
+
+11,58
+
+Maximum . . . . .
+
+114,83
+
+Maximum . . . . .
+
+114,83
+
+Droit de recette sur acompte :
+
+Inningsrecht op afkorting :
+
+Jusqu'à 24,99 . . . . .
+
+2,39
+
+Tot 24,99 ... . . . . .
+
+2,39
+
+25 à 124,99 . . . . .
+
+4,00
+
+25 tot 124,99 . . . . .
+
+4,00
+
+125 à 249,99 . . . . .
+
+6,59
+
+125 tot 249,990 . . . . .
+
+6,59
+
+250 à 494,99 . . . . .
+
+11,58
+
+250 tot 494,99 . . . . .
+
+11,58
+
+495 à 744,99 . . . . .
+
+24,76
+
+495 tot 744,99 . . . . .
+
+24,76
+
+745 à ... . . . . .
+
+32,81
+
+745 tot ... . . . . .
+
+32,81
+
+Art. 9.
+
+Art. 9.
+
+Acte de protêt : 1 % sur le montant du titre
+
+Protestakte : 1 % op het bedrag van de titel
+
+Minimum . . . . .
+
+11,58
+
+Minimum . . . . .
+
+11,58
+
+Maximum . . . . .
+
+57,42
+
+Maximum . . . . .
+
+57,42
+
+Art. 10.
+
+Art. 10.
+
+Vente publique
+
+Openbare verkoping
+
+3 % sur les premiers 1.250 EUR
+
+3 % op de eerste 1.250 EUR
+
+2,5 % sur la tranche de 1.250 à 2.500
+
+2,5 % op de schijf van 1.250 tot 2.500
+
+2 % sur la tranche de 2.500 à 12.400
+
+2 % op de schijf van 2.500 tot 12.400
+
+1,5 % sur la tranche de 12.400 à 18.600
+
+1,5 % op de schijf van 12.400 tot 18.600
+
+1 % sur la tranche de 18.600 à 24.800
+
+1 % op de schijf van 18.600 tot 24.800
+
+0,50 % sur le surplus
+
+0,50 % op het overige
+
+Vente publique - Minimum par jour de prestation . . . . .
+
+65,62
+
+Openbare verkoping - Minimumrecht per dagprestatie . . . . .
+
+65,62
+
+Art. 11.
+
+Art. 11.
+
+Distribution par contribution
+
+Evenredige verdeling
+
+2 % sur les premiers 1.250 EUR
+
+2 % op de eerste 1.250 EUR
+
+1,50 % sur la tranche de 1.250 à 2.500
+
+1,50 % op de schijf van 1.250 tot 2.500
+
+1 % sur la tranche de 2.500 à 12.400
+
+1 % op de schijf van 2.500 tot 12.400
+
+0,50 % sur le surplus
+
+0,50 % op het overige
+
+Distribution par contribution - Droit minimum . . . . .
+
+32,81
+
+Evenredige verdeling - Minimum recht . . . . .
+
+32,81
+
+Art. 12.
+
+Art. 12.
+
+Vacation par heure . . . . .
+
+19,73
+
+Vacatierecht per uur . . . . .
+
+19,73
+
+Minimum . . . . .
+
+39,45
+
+Minimum . . . . .
+
+39,45
+
+Lorsque la valeur du litige est inférieure à 37 euros, le minimum est réduit à . . . . .
+
+19,73
+
+Wanneer de waarde van het geschil minder dan 37 euro bedraagt, minimum vermindering tot . . . . .
+
+19,73
+
+Chaque heure commencée est due en entier.
+
+Elk begonnen uur is geheel verschuldigd.
+
+Vacation applicable pour tout exploit de signification . . . . .
+
+11,42
+
+Vacatie toepasselijk op elk exploot van betekening . . . . .
+
+11,42
+
+Art. 13.
+
+Art. 13.
+
+1. Levée d'expédition non suivie de siginification, de copie ou extrait - Recherches et renseignements .. . . .
+
+7,11
+
+1. Lichting van uitgifte niet gevolgd door betekening van een afschrift of uittreksel - Opzoeking en inlichtingen .. . . .
+
+7,11
+
+2. Insertions journaux - Publicités pour affiches - Déclaration de vente - Avis de saisie .. . . .
+
+10,59
+
+2. Inlassing in dagbladen - Publiciteit aanplakbiljetten - Aangifte van verkoping - Bericht van beslag .. . . .
+
+10,59
+
+3. Extrait cadastral et hypothécaire .. . . .
+
+14,17
+
+3. Kadastraal en hypothecair uittreksel .. . . .
+
+14,17
+
+- Inscription et transcription
+
+- In- en overschrijving en rand melding
+
+- Mise au rôle dans un autre arrondissement
+
+- Rolzetting in een ander arrondissement
+
+- Droits de correspondance et papeterie
+
+- Rechten briefwisseling en papierbehoeften
+
+- Consultation fichier des saisies
+
+- Raadpleging van het kaartenstelsel van beslaglegging
+
+- Dépôt de requête
+
+- Neerlegging van verzoekschrift
+
+- P.V. suite de cantonnement
+
+- P.V. ingevolge kantonnement
+
+- Dépôt et retrait Caisse des Dépôts et Consignations
+
+- Neerlegging en opvraging Deposito- en Consignatiekas
+
+- P.V. déclaration tiers saisi
+
+- P.V. verklaring derdenbeslagene
+
+- Recherches et renseignements relatifs à l'indivision de biens immobiliers
+
+- Opzoeking en lichtingen betreffende onverdeeldheid van onroerende goederen
+
+- Renouvellement de transcription hypothécaire
+
+- Vernieuwing hypothecaire overschrijving
+
+- Attestation de paiement lettre de change
+
+- Bewijs van betaling wisselbrief
+
+4. Réception caution après surenchère vente de navire - Rédaction requête .. . . .
+
+28,24
+
+4. In ontvangstname van borgtocht bij hoger bod verkoopschip - Opstellen van verzoekschrift .. . . .
+
+28,24
+
+5. Rédaction cahier de charge - P.V. de déclaration de command d'adjudication de navire ou bateau . . . . .
+
+42,26
+
+5. Opstellen lastenkohier - P.V. van verklaring van lastgeving van toewijzing van een schip . . . . .
+
+42,26
+
+Art. 15.
+
+Art. 15.
+
+Par rôle d'écriture de 600 syllabes . . . . .
+
+6,59
+
+Per rol geschreven tekst met de hand of getypt van 600 lettergrepen . . . . .
+
+6,59
+
+Idem en photocopie ou imprimé . . . . .
+
+3,32
+
+Idem fotokopie of gedrukt . . . . .
+
+3,32
+
+Toute fraction de rôle est comptée en entier.
+
+Ieder gedeelte van een rol wordt ten volle aangerekend.
+
+Expédition du P.V. de vente par page . . . . .
+
+6,59
+
+Uitgifte P.V. van verkoop per blad . . . . .
+
+6,59
+
+Traduction par rôle . . . . .
+
+13,19
+
+Vertaling per rol . . . . .
+
+13,19
+
+Parcours. (Voir tableau)
+
+Verplaatsing. (Zie tabel)
+
+Antwerpen . . . . .
+
+10,14
+
+Arlon . . . . .
+
+13,72
+
+Brugge . . . . .
+
+14,11
+
+Bruxelles . . . . .
+
+8,93
+
+Charleroi . . . . .
+
+13,22
+
+Dendermonde . . . . .
+
+11,96
+
+Dinant . . . . .
+
+20,50
+
+Gent . . . . .
+
+12,07
+
+Hasselt . . . . .
+
+14,47
+
+Huy . . . . .
+
+15,00
+
+Ieper . . . . .
+
+10,43
+
+Kortrijk . . . . .
+
+10,25
+
+Leuven . . . . .
+
+13,36
+
+Liège . . . . .
+
+10,11
+
+Marche-en-Famenne . . . . .
+
+18,04
+
+Mechelen . . . . .
+
+10,89
+
+Mons . . . . .
+
+12,14
+
+Namur . . . . .
+
+12,93
+
+Neufchâteau . . . . .
+
+18,36
+
+Nivelles . . . . .
+
+17,11
+
+Oudenaarde . . . . .
+
+10,54
+
+Tongeren . . . . .
+
+14,47
+
+Tournai . . . . .
+
+15,93
+
+Turnhout . . . . .
+
+13,29
+
+Veriers-Eupen . . . . .
+
+17,07
+
+Veurne . . . . .
+
+9,57
+
+Art. 17.
+
+Art. 17.
+
+1. Témoin - Vacation par heure .. . . .
+
+6,59
+
+1. Getuige - Vacatie per uur .. . . .
+
+6,59
+
+La 1re vacation est comptée en entier. Les autres sont payées par 1/2 heure au prorata du temps employé.
+
+De 1e vacatie wordt geheel gerekend. De andere worden betaald per 1/2 uur naar rata van de bestede tijd.
+
+2. Transport témoin.(Voir tableau)
+
+2. Vervoer van getuige.(Zie tabel)
+
+Antwerpen . . . . .
+
+5,07
+
+Arlon . . . . .
+
+6,86
+
+Brugge . . . . .
+
+7,06
+
+Bruxelles . . . . .
+
+4,47
+
+Charleroi . . . . .
+
+6,61
+
+Dendermonde . . . . .
+
+5,98
+
+Dinant . . . . .
+
+10,25
+
+Gent . . . . .
+
+6,04
+
+Hasselt . . . . .
+
+7,24
+
+Huy . . . . .
+
+7,50
+
+Ieper . . . . .
+
+5,22
+
+Kortrijk . . . . .
+
+5,13
+
+Leuven . . . . .
+
+6,68
+
+Liège . . . . .
+
+5,06
+
+Marche-en-Famenne . . . . .
+
+9,02
+
+Mechelen . . . . .
+
+5,45
+
+Mons . . . . .
+
+6,07
+
+Namur . . . . .
+
+6,47
+
+Neufchâteau . . . . .
+
+9,18
+
+Nivelles . . . . .
+
+8,56
+
+Oudenaarde . . . . .
+
+5,27
+
+Tongeren . . . . .
+
+7,24
+
+Tournai . . . . .
+
+7,97
+
+Turnhout . . . . .
+
+6,65
+
+Veriers-Eupen . . . . .
+
+8,54
+
+Veurne . . . . .
+
+4,79
+
+3. Gardien par jour .. . . .
+
+3,32
+
+3. Bewaker per dag .. . . .
+
+3,32
+
+4. Commissaire de police .. . . .
+
+6,59
+
+4. Politiecommissaris .. . . .
+
+6,59
