@@ -1,0 +1,3 @@
+# 24 NOVEMBRE 2014. - Décret portant assentiment à la convention entre le Royaume de Belgique et le Royaume de Bahreïn tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et au protocole, faits à Manama le 4 novembre 2007
+
+Article 1. Article unique. La Convention entre le Royaume de Belgique et le Royaume de Bahreïn tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et le Protocole, faits à Manama le 4 novembre 2007, sortiront leur plein et entier effet.
