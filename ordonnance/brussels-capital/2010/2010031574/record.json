@@ -1,20 +1,24 @@
 {
   "id": "2010031574",
-  "title": "9 décembre 2010. - Ordonnance relative aux sanctions applicables en cas de violation du Règlement (CE) n° 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l'enregistrement, l'évaluation et l'autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH)",
-  "act": "NUMAC 2010031574",
+  "title": "9 DECEMBRE 2010. - Ordonnance relative aux sanctions applicables en cas de violation du Règlement (CE) n° 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l'enregistrement, l'évaluation et l'autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH)",
+  "act": "NUMAC 2010031574, dossier 2010-12-09/04",
   "made": "2010-12-09",
   "published": "2010-12-17",
-  "in_force": "2010-12-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 décembre 2010; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2015)",
-  "kind": "enactment",
-  "text_as_of": "2010-12-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2010031574.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2015 (En vigueur : 01-01-2015); entrée en vigueur du texte : 27 décembre 2010",
+  "kind": "consolidation",
+  "text_as_of": "2015-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2010/12/09/2010031574/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2010031574.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-01-01"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2010-12-17",
+    "Numéro": "2010031574",
+    "page": "77854",
+    "Dossier numéro": "2010-12-09/04",
+    "Entrée en vigueur": "27 décembre 2010",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
