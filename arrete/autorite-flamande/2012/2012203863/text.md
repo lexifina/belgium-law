@@ -1,0 +1,29 @@
+# Ministerieel besluit van 25 juni 2012 tot vaststelling van nadere regels ter voorkoming van verstruiking van grasland met ongewenste vegetatie, ter uitvoering van artikel 11, 4°, eerste lid, van het besluit van de Vlaamse Regering van 8 juli 2005 tot instelling van een bedrijfstoeslagregeling en tot vaststelling van bepaalde steunregelingen voor landbouwers en tot toepassing van de randvoorwaarden
+
+De Vlaamse minister van Economie, Buitenlands Beleid, Landbouw en Plattelandsbeleid,
+
+Gelet op verordening (EG) nr. 73/2009 van de Raad van 19 januari 2009 tot vaststelling van gemeenschappelijke voorschriften voor regelingen inzake rechtstreekse steunverlening aan landbouwers in het kader van het gemeenschappelijk landbouwbeleid en tot vaststelling van bepaalde steunregelingen voor landbouwers, tot wijziging van Verordeningen (EG) nr. 1290/2005, (EG) nr. 247/2006, (EG) nr. 378/2007 en tot intrekking van Verordening (EG) nr. 1782/2003, het laatst gewijzigd bij uitvoeringsverordening (EU) nr. 785/2011 van de Commissie van 5 augustus 2011;
+
+Gelet op verordening (EG) nr. 1120/2009 van de Commissie van 29 oktober 2009 houdende bepalingen voor de uitvoering van de bedrijfstoeslagregeling waarin is voorzien bij titel III van Verordening (EG) nr. 73/2009 van de Raad tot vaststelling van gemeenschappelijke voorschriften inzake rechtstreekse steunverlening in het kader van het gemeenschappelijk landbouwbeleid en tot vaststelling van bepaalde steunregelingen voor landbouwers, het laatst gewijzigd bij uitvoeringsverordening (EU) nr. 1126/2011 van de Commissie van 7 november 2011;
+
+Gelet op verordening (EG) nr. 1122/2009 van de Commissie van 29 oktober 2009 tot vaststelling van bepalingen ter uitvoering van verordening (EG) nr. 73/2009 van de Raad wat betreft de randvoorwaarden, de modulatie en het geïntegreerd beheers- en controlesysteem in het kader van de bij die verordening ingestelde regelingen inzake rechtstreekse steunverlening aan landbouwers en ter uitvoering van Verordening (EG) nr. 1234/2007 van de Raad wat betreft de randvoorwaarden in het kader van de steunregeling voor de wijnsector, het laatst gewijzigd bij uitvoeringsverordening (EU) nr. 1368/2011 van de Commissie van 21 december 2011;
+
+Gelet op de wet van 28 maart 1975 betreffende de handel in landbouw-, tuinbouw- en zeevisserijproducten, artikel 3, § 1, 1°, vervangen bij de wet van 29 december 1990;
+
+Gelet op het besluit van de Vlaamse Regering van 8 juli 2005 tot instelling van een bedrijfstoeslagregeling en tot vaststelling van bepaalde steunregelingen voor landbouwers en tot toepassing van de randvoorwaarden, artikel 11, 4°, eerste lid, vervangen bij het besluit van de Vlaamse Regering van 23 maart 2012;
+
+Gelet op het overleg tussen de gewestregeringen in de permanente werkgroep van het Intergewestelijk Ministerieel Overleg (PW-IMO) op 19 april 2012;
+
+Gelet op het advies van de Inspectie van Financiën, gegeven op 16 april 2012;
+
+Gelet op advies nr. 51.354/3 van de Raad van State, gegeven op 29 mei 2012, met toepassing van artikel 84, § 1, eerste lid, 1°, van wetten op de Raad van State, gecoördineerd op 12 januari 1973,
+
+Besluit :
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
