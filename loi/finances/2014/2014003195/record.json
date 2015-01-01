@@ -1,20 +1,24 @@
 {
   "id": "2014003195",
-  "title": "25 avril 2014. - Loi portant des dispositions diverses",
-  "act": "NUMAC 2014003195",
+  "title": "25 AVRIL 2014. - Loi portant des dispositions diverses",
+  "act": "NUMAC 2014003195, dossier 2014-04-25/09",
   "made": "2014-04-25",
   "published": "2014-05-07",
-  "in_force": "2014-05-07",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 7 mai 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2015)",
-  "kind": "enactment",
-  "text_as_of": "2014-05-07",
-  "source_url": "https://etaamb.openjustice.be/fr/2014003195.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2015 (En vigueur : 01-01-2015); entrée en vigueur du texte : 7 mai 2014",
+  "kind": "consolidation",
+  "text_as_of": "2015-12-28",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/04/25/2014003195/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014003195.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-01-01"
+    "Source": "Finances",
+    "Publication": "2014-05-07",
+    "Numéro": "2014003195",
+    "page": "36946",
+    "Dossier numéro": "2014-04-25/09",
+    "Entrée en vigueur": "7 mai 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
