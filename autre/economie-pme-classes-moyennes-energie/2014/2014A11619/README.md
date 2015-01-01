@@ -1,0 +1,13 @@
+# 5 DECEMBRE 2014. - Décision du 5 décembre 2014 relative à la rémunération équitable due par les exploitations qui offrent de l'hébergement et/ou préparent et/ou servent des repas et/ou des boissons, ainsi que par les discothèques/dancings, prise par la commission visée à l'article 42 de la loi du 30 juin 1994 relative au droit d'auteur et aux droits voisins
+
+Official issuer: Economie, PME, Classes moyennes et Energie.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2014A11619&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Text as Justel publishes it, dated 2015-01-01. Justel notes no dated amendment.
+
+Made: 2014-12-05. Published: 2014-12-24.
+
+In-force basis: Justel: Entrée en vigueur : 1 janvier 2015
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
