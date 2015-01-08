@@ -1,0 +1,3 @@
+# 24 NOVEMBRE 2014. - Décret portant assentiment à l'accord de coopération du 20 mars 2014 entre la Communauté française, la Région wallonne, la Région de Bruxelles-Capitale, la Commission communautaire française et la Communauté germanophone organisant la mise en oeuvre d'un cadastre des parcours éducatifs et post-éducatifs (TRADUCTION)
+
+Article 1. Article unique. Assentiment est donné à l'accord de coopération du 20 mars 2014 entre la Communauté française, la Région wallonne, la Région de Bruxelles-Capitale, la Commission communautaire française et la Communauté germanophone organisant la mise en oeuvre d'un cadastre des parcours éducatifs et post-éducatifs.
