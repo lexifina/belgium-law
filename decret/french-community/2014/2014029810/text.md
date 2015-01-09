@@ -1,0 +1,3 @@
+# 4 DECEMBRE 2014. - Décret portant assentiment à la Convention entre le Royaume de Belgique et la République d'Islande tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et au Protocole, signés à Bruxelles le 23 mai 2000, ainsi qu'à son Protocole modificatif, fait à Bruxelles le 15 septembre 2009
+
+Article 1. Article unique. La Convention entre le Royaume de Belgique et la République d'Islande tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et le Protocole, signés à Bruxelles le 23 mai 2000, ainsi que son Protocole modificatif, fait à Bruxelles le 15 septembre 2009, sortiront leur plein et entier effet.
