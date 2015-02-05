@@ -1,0 +1,13 @@
+# 24 AVRIL 2014. - Décret portant assentiment à l'avenant à l'accord de coopération-cadre relatif à la formation en alternance, conclu à Bruxelles, le 24 octobre 2008, entre la Communauté française, la Région wallonne et la Commission communautaire française
+
+Article 1er. Le présent décret règle, en vertu de l'article 138 de la Constitution, des matières visées aux articles 127 et 128 de celle-ci.
+
+Article 2. Assentiment est donné à l'avenant à l'accord de coopération-cadre relatif à la formation en alternance, conclu à Bruxelles, le 24 octobre 2008, entre la Communauté française, la Région wallonne et la Commission communautaire française
+
+Cet avenant est annexé au présent décret.
+
+### ANNEXE.
+
+Article N. Avenant à l'Accord de coopération-cadre relatif à la formation en alternance, conclu à Bruxelles le 24 octobre 2008, entre la Communauté française, la Région wallonne et la Commission communautaire française
+
+(Pour l'avenant, voir : [2014-03-27/72](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2014032772))
