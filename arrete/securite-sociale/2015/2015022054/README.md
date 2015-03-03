@@ -1,0 +1,11 @@
+# 17 février 2015. - Arrêté ministériel portant approbation du règlement du Comité de l'assurance soins de santé de l'Institut national d'assurance maladie-invalidité modifiant le règlement du 22 mai 2006 portant exécution de l'article 22, § 2, a), de la loi du 11 avril 1995 visant à instituer "la Charte" de l'assuré social
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2015022054.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2015-03-03. Justel notes no dated amendment.
+
+Made: 2015-02-17. Published: 2015-03-03.
+
+In-force basis: date de publication au Moniteur belge (3 mars 2015); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
