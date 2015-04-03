@@ -1,0 +1,3 @@
+# 12 MARS 2015. - Décret portant assentiment à l'Accord entre le Gouvernement du Royaume de Belgique et le Gouvernement de Montserrat, autorisé par le Gouvernement du Royaume-Uni de Grande-Bretagne et d'Irlande du Nord, en vue de l'échange de renseignements en matière fiscale, fait à Londres, le 16 février 2010
+
+Article 1. Article unique. L'Accord entre le Gouvernement du Royaume de Belgique et le Gouvernement de Montserrat, autorisé par le Gouvernement du Royaume-Uni de Grande-Bretagne et d'Irlande du Nord en vue de l'échange de renseignements en matière fiscale, fait à Londres le 16 février 2010, sort son plein et entier effet.
