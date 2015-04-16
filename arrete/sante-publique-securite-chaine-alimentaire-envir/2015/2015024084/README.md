@@ -1,0 +1,11 @@
+# 26 février 2015. - Arrêté royal déterminant la contribution financière de l'autorité fédérale belge pour l'année 2015 au Conseil International pour l'Exploration de la Mer (CIEM)
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2015024084.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2015-04-16. Justel notes no dated amendment.
+
+Made: 2015-02-26. Published: 2015-04-16.
+
+In-force basis: date de publication au Moniteur belge (16 avril 2015); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
