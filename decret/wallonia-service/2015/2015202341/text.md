@@ -1,0 +1,3 @@
+# 7 MAI 2015. - Décret portant assentiment à l'accord de coopération conclu le 26 février 2015 entre la Communauté française, la Région wallonne et la Commission communautaire française concernant la création et la gestion d'un Cadre francophone des certifications pour l'éducation et la formation tout au long de la vie, en abrégé "C.F.C."
+
+Article 1. Article unique. Assentiment est donné à l'accord de coopération conclu le 26 février 2015 entre la Communauté française, la Région wallonne et la Commission communautaire française concernant la création et la gestion d'un Cadre francophone des certifications pour l'éducation et la formation tout au long de la vie, en abrégé " C.F.C. ".
