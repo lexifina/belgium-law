@@ -1,0 +1,33 @@
+# 30 AVRIL 2015. - Décret instaurant le prix du Parlement de la Communauté française pour la Démocratie et les Droits de l'Homme
+
+Article 1er. Le Parlement de la Communauté française décerne chaque année le " prix pour la Démocratie et les Droits de l'Homme ".
+
+Ce prix consacre une réalisation spécifique s'inscrivant dans le cadre de l'Organisation internationale de la Francophonie et des valeurs qu'elle défend en matière de promotion de la paix, de la démocratie et des droits de l'homme.
+
+Par " réalisation spécifique ", il y a lieu d'entendre toute action, oeuvre ou tout engagement qui s'inscrit dans la volonté de promouvoir pleinement la démocratie et les droits de l'homme.
+
+Article 2. Le Prix du Parlement peut être attribué, soit à une organisation ou institution, sans lien obligatoire avec la possession d'une personnalité morale, soit à une personne physique.
+
+Article 3. Les membres du Parlement peuvent proposer la candidature d'une organisation, d'une institution ou d'une personnalité à honorer.
+
+Cette candidature doit être appuyée par cinq membres au moins, motivée et signée.
+
+Le jury tel que visé à l'article 4 peut décider d'entendre les membres qui proposent une candidature sur base d'un formulaire arrêté par celui-ci.
+
+Article 4. Le prix est décerné par un jury composé du président du Parlement, des membres du Bureau et des présidents des groupes politiques reconnus.
+
+Le jury est présidé par le président du Parlement.
+
+Le secrétariat du jury est assuré par le greffier du Parlement.
+
+Article 5. Les décisions du jury sont prises à la majorité absolue des voix.
+
+Le jury peut, à la majorité des deux tiers, décider de ne pas décerner de prix.
+
+Article 6. Le jury arrête son règlement selon les modalités qu'il détermine.
+
+Article 7. Le montant du prix est de 10.000 euros et est indexé selon les modalités définies par le Bureau du Parlement.
+
+Article 8. Le président du Parlement remet officiellement le prix lors d'une cérémonie qui a lieu au cours d'une journée de séance du Parlement.
+
+Article 9. Le crédit budgétaire relatif au prix du Parlement de la Communauté française est inscrit au budget de fonctionnement du Parlement.
