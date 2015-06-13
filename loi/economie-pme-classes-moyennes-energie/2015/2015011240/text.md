@@ -1,0 +1,9 @@
+# 12 JUIN 2015. - Loi portant confirmation de certains articles de l'arrêté royal du 4 avril 2014 modifiant l'arrêté royal du 16 juillet 2002 relatif à l'établissement de mécanismes visant la promotion de l'électricité produite à partir des sources d'énergie renouvelables et de l'arrêté royal du 19 septembre 2014 fixant, pour l'année budgétaire 2015, les modalités particulières pour le calcul de la redevance de médiation pour le financement du service de médiation de l'énergie
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+Article 2. Les articles 2, 4, 5, 6, 7, 8 et 9 de l'arrêté royal du 4 avril 2014 modifiant l'arrêté royal du 16 juillet 2002 relatif à l'établissement de mécanismes visant la promotion de l'électricité produite à partir des sources d'énergie renouvelables sont confirmés avec effet au 14 juin 2014.
+
+Article 3. L'arrêté royal du 19 septembre 2014 fixant, pour l'année budgétaire 2015, les modalités particulières pour le calcul de la redevance de médiation pour le financement du service de médiation est confirmé avec effet au 16 octobre 2014.
+
+Article 4. La présente loi entre en vigueur le 13 juin 2015.
