@@ -1,20 +1,24 @@
 {
   "id": "1997003340",
-  "title": "6 juillet 1997. - Loi ajustant le budget des Voies et Moyens de l'année budgétaire 1997",
-  "act": "NUMAC 1997003340",
+  "title": "6 JUILLET 1997. - Loi ajustant le budget des Voies et Moyens de l'année budgétaire 1997",
+  "act": "NUMAC 1997003340, dossier 1997-07-06/53",
   "made": "1997-07-06",
   "published": "1997-08-09",
-  "in_force": "1997-08-09",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 9 août 1997; première version, avant le texte consolidé Justel déjà publié (en vigueur 22 juin 2015)",
-  "kind": "enactment",
-  "text_as_of": "1997-08-09",
-  "source_url": "https://etaamb.openjustice.be/fr/1997003340.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-06-22",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 22 juin 2015 (En vigueur : 22-06-2015); entrée en vigueur du texte : 9 août 1997",
+  "kind": "consolidation",
+  "text_as_of": "2015-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1997/07/06/1997003340/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1997003340.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere des finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-06-22"
+    "Source": "Intérieur",
+    "Publication": "1997-08-09",
+    "Numéro": "1997003340",
+    "page": "20332",
+    "Dossier numéro": "1997-07-06/53",
+    "Entrée en vigueur": "9 août 1997",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
