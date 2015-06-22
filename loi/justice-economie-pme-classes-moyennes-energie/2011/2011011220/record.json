@@ -1,20 +1,24 @@
 {
   "id": "2011011220",
-  "title": "31 mai 2011. - Loi portant des dispositions diverses en matière de télécommunications",
-  "act": "NUMAC 2011011220",
+  "title": "31 MAI 2011. - Loi portant des dispositions diverses en matière de télécommunications",
+  "act": "NUMAC 2011011220, dossier 2011-05-31/02",
   "made": "2011-05-31",
   "published": "2011-06-21",
-  "in_force": "2011-06-21",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 21 juin 2011; première version, avant le texte consolidé Justel déjà publié (en vigueur 22 juin 2015)",
-  "kind": "enactment",
-  "text_as_of": "2011-06-21",
-  "source_url": "https://etaamb.openjustice.be/fr/2011011220.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-06-22",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 22 juin 2015 (En vigueur : 22-06-2015); entrée en vigueur du texte : 1 juillet 2011",
+  "kind": "consolidation",
+  "text_as_of": "2015-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2011/05/31/2011011220/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2011011220.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice et service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-06-22"
+    "Source": "Justice - Economie, PME, Classes moyennes et Energie",
+    "Publication": "2011-06-21",
+    "Numéro": "2011011220",
+    "page": "36503",
+    "Dossier numéro": "2011-05-31/02",
+    "Entrée en vigueur": "1 juillet 2011",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
