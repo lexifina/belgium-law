@@ -1,35 +1,77 @@
-# 18 juillet 2008. - Décret portant promotion du développement durable (TRADUCTION)
+# 18 JUILLET 2008. - Décret portant promotion du développement durable (TRADUCTION)
 
-18 JUILLET 2008. - Décret portant promotion du développement durable (1)
+Article 1. Le présent décret règle une matière communautaire et régionale.
 
-Le Parlement flamand a adopté et Nous, Gouvernement, sanctionnons ce qui suit : décret portant promotion du développement durable.
+Article 2. Dans le présent décret, on entend par :
 
-Article 1er.Le présent décret règle une matière communautaire et régionale.
+1° développement durable : un développement qui vise à subvenir aux besoins de la génération actuelle sans compromettre ceux des générations futures, une attention particulière étant réservée à l'intégration des et la synergie entre les dimensions sociale, écologique et économique et dont la réalisation requiert un processus de changement impliquant l'adéquation de l'utilisation des ressources, de l'affectation des investissements, de la priorité donnée aux développements technologiques et des réformes institutionnelles avec les besoins tant actuels que futurs;
 
-Art. 2. Dans le présent décret, on entend par : 1° développement durable : un développement qui vise à subvenir aux besoins de la génération actuelle sans compromettre ceux des générations futures, une attention particulière étant réservée à l'intégration des et la synergie entre les dimensions sociale, écologique et économique et dont la réalisation requiert un processus de changement impliquant l'adéquation de l'utilisation des ressources, de l'affectation des investissements, de la priorité donnée aux développements technologiques et des réformes institutionnelles avec les besoins tant actuels que futurs;2° politique inclusive : la politique qui permet à chaque Ministre flamand de traduire de sa manière en la politique de son domaine politique une orientation politique transversale adoptée par le Gouvernement flamand;3° politique coordonnée : la politique harmonisée au sein de l'Autorité flamande en vue de sa cohérence et consistance;4° politique participative : la politique réalisée par le biais d'une large participation et implication des acteurs sociaux dans son développement et son exécution.
+2° politique inclusive : la politique qui permet à chaque Ministre flamand de traduire de sa manière en la politique de son domaine politique une orientation politique transversale adoptée par le Gouvernement flamand;
 
-Art. 3. En vue de la promotion d'un développement durable, le présent décret établit le cadre pour une politique flamande coordonnée en matière de développement durable et en assure la continuité. Cette politique privilège la coopération et la création maximale de synergies en vue de réaliser le développement durable.
+3° politique coordonnée : la politique harmonisée au sein de l'Autorité flamande en vue de sa cohérence et consistance;
 
-Art. 4. La politique flamande en matière de développement durable est une politique inclusive, coordonnée et participative.
+4° politique participative : la politique réalisée par le biais d'une large participation et implication des acteurs sociaux dans son développement et son exécution.
 
-A cet effet, le Gouvernement flamand assure au moins : 1° le processus de préparation, d'établissement, d'exécution, de rapportage et d'évaluation de la stratégie flamande en matière de développement durable, telle que visée à l'article 5;2° la concertation dépassant les domaines politiques au sein de l'Autorité flamande;3° l'association des et la concertation avec les acteurs sociaux;4° la transposition des politiques européen et international en matière de développement durable en politique flamande et une prise de position au sein des forums européen et international pour le développement durable;5° la concertation et la coopération avec le niveau d'administration fédéral et celui des communautés et régions en matière de développement durable;6° la concertation et la coopération avec le niveau d'administration communal et provincial lors du développement et de l'exécution de la politique flamande en matière de développement durable et l'aide à la politique communale et provinciale en matière de développement durable;7° les bases scientifiques de la politique flamande en matière de développement durable.
+Article 3. En vue de la promotion d'un développement durable, le présent décret établit le cadre pour une politique flamande coordonnée en matière de développement durable et en assure la continuité. Cette politique privilège la coopération et la création maximale de synergies en vue de réaliser le développement durable.
 
-Art. 5. § 1er. La stratégie flamande en matière de développement durable est cohérente et dépasse les domaines politiques. Elle est consignée dans une note stratégique. Cette note stratégique contient en particulier : 1° une évaluation de l'exécution de la note stratégique flamande approuvée au cours de la législature parlementaire précédente;2° une analyse de la situation actuelle, des développements sociaux escomptés, des tendances et des risques en matière de développement durable;3° la vision et les objectifs à long terme pour la politique à mener sur le plan du développement durable;4° les objectifs opérationnels à court terme et les options politiques prioritaires et les actions pour la législature. La stratégie flamande réserve une attention particulière aux dimensions européenne et internationale du développement durable. § 2. Le Gouvernement flamand prépare la stratégie flamande en matière de développement durable en concertation avec les divers niveaux d'administration et les acteurs sociaux, visés à l'article 6. § 3. Le Gouvernement flamand soumet le projet de note stratégique au Conseil socio-économique de la Flandre, au Conseil de l'Environnement et de la Nature de la Flandre, au Conseil consultatif stratégique "Internationaal Vlaanderen" et le transmet aux autres conseils consultatifs stratégiques concernés. § 4. Au plus tard dix mois après sa prestation de serment, le Gouvernement flamand approuve la stratégie flamande en matière de développement durable et la communique au Parlement flamand. § 5. La stratégie peut toujours être revue, à l'initiative du Gouvernement flamand.
+Article 4. La politique flamande en matière de développement durable est une politique inclusive, coordonnée et participative.
 
-Art. 6. En vue d'une large participation, la concertation avec les niveaux d'administration communale et provinciale et les acteurs sociaux et le rapportage y afférent, a lieu dans toutes les phases du développement et de l'exécution de la stratégie flamande.
+A cet effet, le Gouvernement flamand assure au moins :
 
-La concertation avec les acteurs sociaux a lieu avec les représentants des acteurs économiques et groupes sociaux de la société civile parmi lesquels au moins des représentants des : 1° employeurs;2° travailleurs;3° organisations de défense de l'environnement;4° organisations du tiers monde;5° organisations des consommateurs;6° les organisations de développement durable qui défendent également les intérêts de bon nombre d'organisations qui sont actives dans le domaine du développement durable.
+1° le processus de préparation, d'établissement, d'exécution, de rapportage et d'évaluation de la stratégie flamande en matière de développement durable, telle que visée à l'article 5;
 
-Art. 7. La politique flamande en matière de développement durable dispose d'un propre programme dans le budget général des dépenses.
+2° la concertation dépassant les domaines politiques au sein de l'Autorité flamande;
 
-Dans les limites des crédits budgétaires disponibles, le Gouvernement flamand peut octroyer des subventions de projet et/ou de fonctionnement aux autorités communales et provinciales et aux organisations en vue de soutenir des projets ou activités qui concrétisent la politique flamande en matière de développement durable. Ces projets ou activités s'inscrivent dans le cadre de la stratégie flamande en matière de développement durable.
+3° l'association des et la concertation avec les acteurs sociaux;
 
-Art. 8. Le Gouvernement flamand arrête les modalités de l'exécution du présent décret.
+4° la transposition des politiques européen et international en matière de développement durable en politique flamande et une prise de position au sein des forums européen et international pour le développement durable;
 
-Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge .
+5° la concertation et la coopération avec le niveau d'administration fédéral et celui des communautés et régions en matière de développement durable;
 
-Bruxelles, le 18 juillet 2008.
+6° la concertation et la coopération avec le niveau d'administration communal et provincial lors du développement et de l'exécution de la politique flamande en matière de développement durable et l'aide à la politique communale et provinciale en matière de développement durable;
 
-Le Ministre-Président du Gouvernement flamand, K. PEETERS _______ Note (1) Session 2007-2008. Documents : - Projet de décret : 1629 - N° 1. - Amendements : 1629 - N° 2. - Rapport : 1629 - N° 3. - Texte adopté en séance plénière : 1629 - N° 4.
+7° les bases scientifiques de la politique flamande en matière de développement durable.
 
-Annales - Discussion et adoption : séance du 9 juillet 2008.
+Article 5. § 1er. La stratégie flamande en matière de développement durable est cohérente et dépasse les domaines politiques. Elle est consignée dans une note stratégique. Cette note stratégique contient en particulier :
+
+1° une évaluation de l'exécution de la note stratégique flamande approuvée au cours de la législature parlementaire précédente;
+
+2° une analyse de la situation actuelle, des développements sociaux escomptés, des tendances et des risques en matière de développement durable;
+
+3° la vision et les objectifs à long terme pour la politique à mener sur le plan du développement durable;
+
+4° les objectifs opérationnels à court terme et les options politiques prioritaires et les actions pour la législature.
+
+La stratégie flamande réserve une attention particulière aux dimensions européenne et internationale du développement durable.
+
+§ 2. Le Gouvernement flamand prépare la stratégie flamande en matière de développement durable en concertation avec les divers niveaux d'administration et les acteurs sociaux, visés à l'article 6.
+
+§ 3. Le Gouvernement flamand soumet le projet de note stratégique au Conseil socio-économique de la Flandre, [¹ et au Conseil flamand de l'Environnement et de la Nature de la Flandre]¹ et le transmet aux autres conseils consultatifs stratégiques concernés.
+
+§ 4. Au plus tard dix mois après sa prestation de serment, le Gouvernement flamand approuve la stratégie flamande en matière de développement durable et la communique au Parlement flamand.
+
+§ 5. La stratégie peut toujours être revue, à l'initiative du Gouvernement flamand.
+
+----------
+
+(1)<DCFL [2015-07-03/01](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2015070301), art. 16, 002; En vigueur : 01-07-2015>
+
+Article 6. En vue d'une large participation, la concertation avec les niveaux d'administration communale et provinciale et les acteurs sociaux et le rapportage y afférent, a lieu dans toutes les phases du développement et de l'exécution de la stratégie flamande.
+
+La concertation avec les acteurs sociaux a lieu avec les représentants des acteurs économiques et groupes sociaux de la société civile parmi lesquels au moins des représentants des :
+
+1° employeurs;
+
+2° travailleurs;
+
+3° organisations de défense de l'environnement;
+
+4° organisations du tiers monde;
+
+5° organisations des consommateurs;
+
+6° les organisations de développement durable qui défendent également les intérêts de bon nombre d'organisations qui sont actives dans le domaine du développement durable.
+
+Article 7. La politique flamande en matière de développement durable dispose d'un propre programme dans le budget général des dépenses. Dans les limites des crédits budgétaires disponibles, le Gouvernement flamand peut octroyer des subventions de projet et/ou de fonctionnement aux autorités communales et provinciales et aux organisations en vue de soutenir des projets ou activités qui concrétisent la politique flamande en matière de développement durable. Ces projets ou activités s'inscrivent dans le cadre de la stratégie flamande en matière de développement durable.
+
+Article 8. Le Gouvernement flamand arrête les modalités de l'exécution du présent décret.
