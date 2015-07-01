@@ -1,20 +1,24 @@
 {
   "id": "2011011026",
-  "title": "10 janvier 2011. - Loi sur la protection des obtentions végétales",
-  "act": "NUMAC 2011011026",
+  "title": "10 JANVIER 2011. - Loi sur la protection des obtentions végétales",
+  "act": "NUMAC 2011011026, dossier 2011-01-10/06",
   "made": "2011-01-10",
   "published": "2011-02-25",
-  "in_force": "2011-02-25",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 25 février 2011; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juillet 2015)",
-  "kind": "enactment",
-  "text_as_of": "2011-02-25",
-  "source_url": "https://etaamb.openjustice.be/fr/2011011026.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-07-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juillet 2015 (En vigueur : 01-07-2015); entrée en vigueur du texte : indéterminée",
+  "kind": "consolidation",
+  "text_as_of": "2015-07-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2011/01/10/2011011026/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2011011026.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-07-01"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2011-02-25",
+    "Numéro": "2011011026",
+    "page": "13734",
+    "Dossier numéro": "2011-01-10/06",
+    "Entrée en vigueur": "indéterminée",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
