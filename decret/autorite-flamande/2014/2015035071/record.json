@@ -1,20 +1,24 @@
 {
   "id": "2015035071",
-  "title": "19 décembre 2014. - Décret portant diverses dispositions en matière d'enseignement",
-  "act": "NUMAC 2015035071",
+  "title": "19 DECEMBRE 2014. - Décret portant diverses dispositions en matière d'enseignement",
+  "act": "NUMAC 2015035071, dossier 2014-12-19/95",
   "made": "2014-12-19",
   "published": "2015-01-27",
-  "in_force": "2015-01-27",
-  "in_force_basis": "publication tardive au Moniteur belge le 27 janvier 2015 (acte du 19 décembre 2014); texte tel que publié au Moniteur belge le 27 janvier 2015; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 juillet 2015)",
-  "kind": "enactment",
-  "text_as_of": "2015-01-27",
-  "source_url": "https://etaamb.openjustice.be/fr/2015035071.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-07-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 juillet 2015 (En vigueur : 25-07-2015); entrée en vigueur du texte : 1 janvier 2015",
+  "kind": "consolidation",
+  "text_as_of": "2015-07-25",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2014/12/19/2015035071/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015035071.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-07-25"
+    "Source": "Autorité flamande",
+    "Publication": "2015-01-27",
+    "Numéro": "2015035071",
+    "page": "7173",
+    "Dossier numéro": "2014-12-19/95",
+    "Entrée en vigueur": "1 janvier 2015",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
