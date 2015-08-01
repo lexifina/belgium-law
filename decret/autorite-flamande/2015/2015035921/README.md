@@ -1,0 +1,13 @@
+# 26 JUIN 2015. - Décret portant assentiment à l'accord d'association entre l'Union européenne et la Communauté européenne de l'énergie atomique et leurs Etats membres, d'une part, et la République de Moldavie, d'autre part, signé à Bruxelles le 27 juin 2014
+
+Official issuer: Autorité flamande.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/decret/2015/06/26/2015035921/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015035921.md (CC0 copy of Justel))).
+
+Text as Justel publishes it, dated 2015-08-01. Justel notes no dated amendment.
+
+Made: 2015-06-26. Published: 2015-07-22.
+
+In-force basis: Justel: Entrée en vigueur : 1 août 2015
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
