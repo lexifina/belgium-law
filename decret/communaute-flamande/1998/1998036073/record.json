@@ -1,20 +1,24 @@
 {
   "id": "1998036073",
-  "title": "14 juillet 1998. - Décret spécial relatif à l'enseignement communautaire (TRADUCTION)",
-  "act": "NUMAC 1998036073",
+  "title": "14 JUILLET 1998. - Décret spécial relatif à l'enseignement communautaire (TRADUCTION)",
+  "act": "NUMAC 1998036073, dossier 1998-07-14/56",
   "made": "1998-07-14",
   "published": "1998-09-30",
-  "in_force": "1998-09-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 septembre 1998; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2015)",
-  "kind": "enactment",
-  "text_as_of": "1998-09-30",
-  "source_url": "https://etaamb.openjustice.be/fr/1998036073.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2015 (En vigueur : 01-09-2015); entrée en vigueur du texte : 1 avril 1999 (Art. 68) (Art.68)",
+  "kind": "consolidation",
+  "text_as_of": "2015-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1998/07/14/1998036073/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1998036073.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-09-01"
+    "Source": "Communauté flamande",
+    "Publication": "1998-09-30",
+    "Numéro": "1998036073",
+    "page": "31863",
+    "Dossier numéro": "1998-07-14/56",
+    "Entrée en vigueur": "1 avril 1999 (Art. 68) (Art.68)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
