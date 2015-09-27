@@ -1,0 +1,3 @@
+# 29 JUIN 2015. - Décret portant assentiment à l'accord de coopération entre la Communauté française (ONE), la Commission communautaire commune de la Région de Bruxelles-Capitale et la Communauté germanophone relatif à l'achat de vaccins destinés à protéger les enfants, les femmes enceintes et les adolescents, fait à Bruxelles le 18 février 2015
+
+Article 1. Article unique. Assentiment est donné à l'accord de coopération entre la Communauté française (ONE), la Commission communautaire commune de la Région de Bruxelles-Capitale et la Communauté germanophone relatif à l'achat de vaccins destinés à protéger les enfants, les femmes enceintes et les adolescents, fait à Bruxelles le 18 février 2015.
