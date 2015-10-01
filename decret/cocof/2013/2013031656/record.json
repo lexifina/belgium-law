@@ -1,20 +1,24 @@
 {
   "id": "2013031656",
-  "title": "18 juillet 2013. - Décret de la Commission communautaire française visant au soutien de l'accueil de l'enfance",
-  "act": "NUMAC 2013031656",
+  "title": "18 JUILLET 2013. - Décret de la Commission communautaire française visant au soutien de l'accueil de l'enfance",
+  "act": "NUMAC 2013031656, dossier 2013-07-18/39",
   "made": "2013-07-18",
   "published": "2013-09-19",
-  "in_force": "2013-09-19",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 19 septembre 2013; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er octobre 2015)",
-  "kind": "enactment",
-  "text_as_of": "2013-09-19",
-  "source_url": "https://etaamb.openjustice.be/fr/2013031656.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-10-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er octobre 2015 (En vigueur : 01-10-2015); entrée en vigueur du texte : 19 septembre 2013",
+  "kind": "consolidation",
+  "text_as_of": "2016-03-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2013/07/18/2013031656/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013031656.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "commission communautaire francaise de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-10-01"
+    "Source": "Commission communautaire française",
+    "Publication": "2013-09-19",
+    "Numéro": "2013031656",
+    "page": "66645",
+    "Dossier numéro": "2013-07-18/39",
+    "Entrée en vigueur": "19 septembre 2013",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
