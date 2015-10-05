@@ -1,0 +1,43 @@
+# 31 juillet 2015. - Arrêté ministériel relatif à l'octroi d'une dotation exceptionnelle à l'Institut royal des Sciences naturelles de Belgique pour couvrir des besoins d'investissement unique
+
+31 JUILLET 2015. - Arrêté ministériel relatif à l'octroi d'une dotation exceptionnelle à l'Institut royal des Sciences naturelles de Belgique pour couvrir des besoins d'investissement unique
+
+La Secrétaire d'Etat à la politique scientifique, Vu la loi du 22 mai 2003Documents pertinents retrouvés type loi prom. 22/05/2003 pub. 03/07/2003 numac 2003003367 source service public federal budget et controle de la gestion et service public federal finances Loi portant organisation du budget et de la comptabilité de l'Etat fédéral fermer portant organisation du budget et de la comptabilité de l'Etat fédéral, notamment les articles 33, 52 et 121 à 124;
+
+Vu la loi du 20 juillet portant le premier ajustement du budget général des dépenses pour l'année budgétaire 2015;
+
+Vu l'arrêté royal du 16 novembre 1994 relatif au contrôle administratif et budgétaire, notamment les articles 14 et 22;
+
+Vu l'arrêté royal du 1er février 2000 fixant les règles organiques de la gestion financière et matérielle des établissements scientifiques de l'état relevant du ministre qui a la politique scientifique dans ses attributions, en tant que services de l'état à gestion séparée, notamment l'art. 49 Considérant que selon l'exposé des motifs complétant la loi du 20 juillet 2015Documents pertinents retrouvés type loi prom. 20/07/2015 pub. 29/07/2015 numac 2015003267 source service public federal budget et controle de la gestion Loi contenant l'ajustement du budget des Voies et Moyens de l'année budgétaire 2015 type loi prom. 20/07/2015 pub. 21/08/2015 numac 2015203871 source service public federal securite sociale Loi portant dispositions diverses en matière sociale fermer, les crédits prévus sur l'allocation de base 60 37 41 30 17 seront attribués sur base des arrêtés ministériels;
+
+Vu l'avis de l'Inspection des Finances, donné le 27 juillet 2015;
+
+Sur la proposition de la Secrétaire d'Etat à la Politique scientifique, Arrête :
+
+Article 1er.§ 1 Une subvention de 1.848.000 EUR (un million huit cent quarante-huit mille euro) est allouée à l'Institut royal des Sciences naturelles de Belgique pour couvrir le besoin d'investissement unique suivant : - "entretien majeur du RV Belgica (1.019 k€) - "digitalisation specimen" (829 k€) § 2. En cas de sous-estimation d'un des investissements mentionnés ci-dessus, le crédit pourra provenir d'un autre projet unique de la même institution, voire d'autres institutions, moyennant l'avis favorable de l'Inspection des finances.
+
+Art. 2. La première partie de cette subvention, à savoir 1.019 k€ sera utilisée pour un entretien majeur du navire de recherche RV Belgica, qui vise à résoudre les problèmes de sécurité en vigueur concernant la propulsion et les systèmes d'alarmes et d'autres composantes opérationnelles, à entretenir ou renouveler, de sorte que le fonctionnement en toute sécurité et le déploiement du navire pourraient être de nouveau assuré.
+
+L'établissement mettra les fonds supplémentaires obtenus directement à la disposition du Ministère de la Défense, le gestionnaire opérationnel du navire, dans le cadre d'un accord de gestion "Convention Belgica", conclu entre la Politique Scientifique et la Défense.
+
+Le Ministère de la Défense sera responsable de l'approbation finale des travaux de maintenance.
+
+L'institution ne pourra liquider le montant qu'après réception d'une facture du Ministère de la Défense. - La deuxième partie de cette subvention, à savoir 829 k€, sera utilisée pour : - l'achat d'un microscanner pour specimen biologique; - l'achat d'un microscanner pour specimen géologique et paléonthologique; - l'achat de mémoire externe.
+
+Art. 3. La subvention spécifiée à l'art.1er est accordée en deux étapes: - d 'abord par voie de réaffectation du montant de la subvention en engagement ainsi qu'en liquidation de l'AB 60 37 41 30 17 (dotation exceptionnelle) vers l'AB 60 33 41 30 17 (dotation à l'établissement).
+
+Cette redistribution aura lieu avant la fin du troisième trimestre 2015; - puis, la subvention exceptionnelle pour des investissements uniques sera versée avec la deuxième tranche de la dotation à l'établissement conformément à l'art 49 de l'AR du 1er février 2000.
+
+Art. 4. L'établissement impute les recettes et dépenses découlant de ces investissements subventionnés dans un ou des centres de frais séparé qui doit être créé en section 0 de leur budget.
+
+Art. 5. L'établissement est tenu de préfinancer les dépenses de ces investissements avec ses moyens propres jusqu'au moment où le montant de la tranche supplémentaire de la dotation est versé. Le cas échéant, en dérogation avec l'article 3, la subvention exceptionnelle ne pourra être versée qu'après que l'institution ait engagé le montant de ladite dotation pour les investissements visés par celle-ci.
+
+Art. 6. Dans la mesure où les dépenses d'investissement ne seraient pas totalement liquidées au 31 décembre 2015, l'établissement pourra utiliser les soldes budgétaires reportés en crédits de liquidation dans le ou les centres de frais créés à cet effet, et ceci en dérogation aux dispositions de l'art. 28 § 2 1° de l'AR du 1er février 2000.
+
+Art. 7. Si à la clôture des opérations liées à ces investissements uniques, il reste un solde positif dans le ou les centres de frais concernés, ce montant sera déduit de la dotation suivante à l'établissement.
+
+Art. 8. Le Président du Service public fédéral de programmation Politique scientifique est chargé de l'exécution du présent arrêté.
+
+Bruxelles, le 31 juillet 2015.
+
+Mme E. SLEURS
