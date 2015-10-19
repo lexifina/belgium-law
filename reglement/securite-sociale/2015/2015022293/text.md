@@ -1,0 +1,17 @@
+# 13 juillet 2015. - Règlement modifiant le règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, repris dans la liste des prestations des implants et des dispositifs médicaux invasifs remboursables
+
+13 JUILLET 2015. - Règlement modifiant le règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, repris dans la liste des prestations des implants et des dispositifs médicaux invasifs remboursables
+
+Le Comité de l'assurance soins de santé de l'Institut national d'assurance maladie-invalidité, Vu la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, l'article 22, 11° ;
+
+Vu l'annexe I de l'Arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs Après en avoir délibéré au cours de sa réunion du 13 juillet 2015, Arrête :
+
+Article 1er.A l'annexe III du règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, les formulaires C-Form-I-07, C-Form-I-08 et C-Form-I-09 concernant la procédure de demande, auquel il est fait référence au chapitre « C. Oto-rhino-laryngologie » de la liste, sont ajoutés. Ces formulaires suivent en annexe 1rede ce règlement.
+
+Art. 2. Le présent règlement entre en vigueur le 1er septembre 2015.
+
+Bruxelles, le 13 juillet 2015.
+
+Le Fonctionnaire Dirigeant, H. DE RIDDER Le Président, G. PERL
+
+Pour la consultation du tableau, voir image
