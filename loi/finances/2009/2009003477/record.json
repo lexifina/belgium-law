@@ -1,20 +1,24 @@
 {
   "id": "2009003477",
-  "title": "22 décembre 2009. - Loi modifiant la loi du 2 août 2002 relative à la surveillance du secteur financier et aux services financiers et instaurant l'action en cessation des infractions à la loi du 10 décembre 2009 relative aux services de paiement",
-  "act": "NUMAC 2009003477",
+  "title": "22 DECEMBRE 2009. - Loi modifiant la loi du 2 août 2002 relative à la surveillance du secteur financier et aux services financiers et instaurant l'action en cessation des infractions à la loi du 10 décembre 2009 relative aux services de paiement",
+  "act": "NUMAC 2009003477, dossier 2009-12-22/27",
   "made": "2009-12-22",
   "published": "2010-01-19",
-  "in_force": "2010-01-19",
-  "in_force_basis": "publication tardive au Moniteur belge le 19 janvier 2010 (acte du 22 décembre 2009); texte tel que publié au Moniteur belge le 19 janvier 2010; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 novembre 2015)",
-  "kind": "enactment",
-  "text_as_of": "2010-01-19",
-  "source_url": "https://etaamb.openjustice.be/fr/2009003477.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-11-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 novembre 2015 (En vigueur : 09-11-2015); entrée en vigueur du texte : 1 novembre 2009",
+  "kind": "consolidation",
+  "text_as_of": "2015-11-09",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2009/12/22/2009003477/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2009003477.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-11-09"
+    "Source": "Finances",
+    "Publication": "2010-01-19",
+    "Numéro": "2009003477",
+    "page": "2223",
+    "Dossier numéro": "2009-12-22/27",
+    "Entrée en vigueur": "1 novembre 2009",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
