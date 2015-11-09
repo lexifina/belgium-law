@@ -1,20 +1,24 @@
 {
   "id": "2014011266",
-  "title": "19 avril 2014. - Loi portant insertion du livre VII \"Services de paiement et de crédit \" dans le Code de droit économique, portant insertion des définitions propres au livre VII et des peines relatives aux infractions au livre VII, dans les livres I et XV du Code de droit économique, et portant diverses autres dispositions",
-  "act": "NUMAC 2014011266",
+  "title": "19 AVRIL 2014. - Loi portant insertion du livre VII \"Services de paiement et de crédit \" dans le Code de droit économique, portant insertion des définitions propres au livre VII et des peines relatives aux infractions au livre VII, dans les livres I et XV du Code de droit économique, et portant diverses autres dispositions",
+  "act": "NUMAC 2014011266, dossier 2014-04-19/39",
   "made": "2014-04-19",
   "published": "2014-05-28",
-  "in_force": "2014-05-28",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 28 mai 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 novembre 2015)",
-  "kind": "enactment",
-  "text_as_of": "2014-05-28",
-  "source_url": "https://etaamb.openjustice.be/fr/2014011266.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-11-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 novembre 2015 (En vigueur : 09-11-2015); entrée en vigueur du texte : 7 juin 2014",
+  "kind": "consolidation",
+  "text_as_of": "2015-11-09",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/04/19/2014011266/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014011266.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-11-09"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2014-05-28",
+    "Numéro": "2014011266",
+    "page": "41686",
+    "Dossier numéro": "2014-04-19/39",
+    "Entrée en vigueur": "7 juin 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
