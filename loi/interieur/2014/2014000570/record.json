@@ -1,20 +1,24 @@
 {
   "id": "2014000570",
-  "title": "19 avril 2014. - Loi fixant certains aspects de l'aménagement du temps de travail des membres professionnels opérationnels des zones de secours et du Service d'incendie et d'aide médicale urgente de la Région Bruxelles-Capitale et modifiant la loi du 15 mai 2007 relative à la sécurité civile",
-  "act": "NUMAC 2014000570",
+  "title": "19 AVRIL 2014. - Loi fixant certains aspects de l'aménagement du temps de travail des membres professionnels opérationnels des zones de secours et du Service d'incendie et d'aide médicale urgente de la Région Bruxelles-Capitale et modifiant la loi du 15 mai 2007 relative à la sécurité civile",
+  "act": "NUMAC 2014000570, dossier 2014-04-19/69",
   "made": "2014-04-19",
   "published": "2014-07-23",
-  "in_force": "2014-07-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 juillet 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 décembre 2015)",
-  "kind": "enactment",
-  "text_as_of": "2014-07-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2014000570.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-12-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 décembre 2015 (En vigueur : 10-12-2015); entrée en vigueur du texte : 2 août 2014",
+  "kind": "consolidation",
+  "text_as_of": "2015-12-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/04/19/2014000570/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014000570.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-12-10"
+    "Source": "Intérieur",
+    "Publication": "2014-07-23",
+    "Numéro": "2014000570",
+    "page": "55031",
+    "Dossier numéro": "2014-04-19/69",
+    "Entrée en vigueur": "2 août 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
