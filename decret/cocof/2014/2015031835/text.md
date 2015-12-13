@@ -1,0 +1,11 @@
+# 2 AVRIL 2014. - Décret portant assentiment à l'Accord-cadre global de partenariat et de coopération entre la Communauté européenne et ses Etats membres, d'une part, et la République d'Indonésie, d'autre part, et à l'Acte final, faits à Djakarta le 9 novembre 2009
+
+Article 1er. Le présent décret règle, en vertu de l'article 138 de la Constitution, des matières visées aux articles 127 et 128 de celle-ci.
+
+Article 2. L'Accord-cadre global de partenariat et de coopération entre la Communauté européenne et ses Etats membres, d'une part, et la République d'Indonésie, d'autre part, et à l'Acte final, faits à Djakarta le 9 novembre 2009, sortiront leur plein et entier effet.
+
+### ANNEXE.
+
+Article N. Accord-cadre global de partenariat et de coopération entre la Communauté européenne et ses Etats membres, d'une part, et la République d'Indonésie, d'autre part, et à l'Acte final, faits à Djakarta le 9 novembre 2009
+
+(Pour l'accord-cadre, voir : [2009-11-09/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2009110906))
