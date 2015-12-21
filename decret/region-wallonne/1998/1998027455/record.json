@@ -1,20 +1,24 @@
 {
   "id": "1998027455",
-  "title": "23 juillet 1998. - Décret déterminant le jour de fête et les emblèmes propres à la Région wallonne",
-  "act": "NUMAC 1998027455",
+  "title": "23 JUILLET 1998. - Décret déterminant le jour de fête et les emblèmes propres à la Région wallonne",
+  "act": "NUMAC 1998027455, dossier 1998-07-23/38",
   "made": "1998-07-23",
   "published": "1998-08-08",
-  "in_force": "1998-08-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 août 1998; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 décembre 2015)",
-  "kind": "enactment",
-  "text_as_of": "1998-08-08",
-  "source_url": "https://etaamb.openjustice.be/fr/1998027455.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-12-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 décembre 2015 (En vigueur : 21-12-2015); entrée en vigueur du texte : 18 août 1998",
+  "kind": "consolidation",
+  "text_as_of": "2015-12-21",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/1998/07/23/1998027455/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1998027455.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-12-21"
+    "Source": "Région Wallonne",
+    "Publication": "1998-08-08",
+    "Numéro": "1998027455",
+    "page": "25551",
+    "Dossier numéro": "1998-07-23/38",
+    "Entrée en vigueur": "18 août 1998",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
