@@ -1,18 +1,14 @@
-# 23 juillet 1998. - Décret déterminant le jour de fête et les emblèmes propres à la Région wallonne
+# 23 JUILLET 1998. - Décret déterminant le jour de fête et les emblèmes propres à la Région wallonne
 
-23 JUILLET 1998. - Décret déterminant le jour de fête et les emblèmes propres à la Région wallonne (1)
+Article 1. La fête de la Région wallonne est célébrée chaque année le troisième dimanche du mois de septembre.
 
-Le Conseil régional wallon a adopté et Nous, Gouvernement, sanctionnons ce qui suit :
+Article 2. Les armoiries de la Région wallonne sont d'or au coq hardi de gueules; elles sont représentées conformément au modèle figurant en annexe 1 du présent décret. Le coq hardi de ces armoiries peut être utilisé isolément comme symbole de la Région.
 
-Article 1er.La fête de la Région wallonne est célébrée chaque année le troisième dimanche du mois de septembre.
-
-Art. 2. Les armoiries de la Région wallonne sont d'or au coq hardi de gueules; elles sont représentées conformément au modèle figurant en annexe 1 du présent décret. Le coq hardi de ces armoiries peut être utilisé isolément comme symbole de la Région.
-
-Art. 3. Le sceau de la Région wallonne porte le coq hardi de ses armoiries avec la légende « Région wallonne ».
+Article 3. Le sceau de la Région wallonne porte le coq hardi de ses armoiries avec la légende " Région wallonne ".
 
 Cette légende est inscrite entre deux filets conformément au modèle figurant en annexe 2 du présent décret.
 
-Art. 4. Le drapeau de la Région wallonne est jaune au coq hardi rouge.
+Article 4. Le drapeau de la Région wallonne est jaune au coq hardi rouge.
 
 Conformément au modèle figurant en annexe 3 du présent décret, ce drapeau a les proportions deux : trois; le coq hardi est inscrit dans un cercle non apparent dont le centre coïncide avec celui du tablier, dont le diamètre est égal au guindant et dont la circonférence passe par les extrémités des pennes supérieures et inférieures de la queue et par l'extrémité de la patte levée.
 
@@ -24,14 +20,28 @@ Dans la même Région, il est également arboré sur les bâtiments officiels da
 
 Le Gouvernement wallon peut ordonner le pavoisement, à d'autres dates, des édifices visés aux alinéas précédents.
 
-Art. 5. Les hautes autorités et les représentants officiels de la Région wallonne peuvent faire usage, dans l'exercice de leurs fonctions, d'une marque honorifique distinctive. Cette marque, conforme au modèle figurant en annexe 4 du présent décret, consiste en un fanion aux proportions vingt-six : trente, construit comme le drapeau décrit à l'article 4 et garni d'une frange jaune et rouge.
+Article 5. Les hautes autorités et les représentants officiels de la Région wallonne peuvent faire usage, dans l'exercice de leurs fonctions, d'une marque honorifique distinctive. Cette marque, conforme au modèle figurant en annexe 4 du présent décret, consiste en un fanion aux proportions vingt-six : trente, construit comme le drapeau décrit à l'article 4 et garni d'une frange jaune et rouge.
 
-Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+Article 6.. 6. [¹ L'emblème floral de la Région wallonne est la gaillarde ou gaillardia, rouge et jaune.]¹
 
-Namur, le 23 juillet 1998.
+----------
 
-Le Ministre-Président du Gouvernement wallon, chargé de l'Economie, du Commerce extérieur, des P.M.E, du Tourisme et du Patrimoine, R. COLLIGNON Le Ministre de l'Aménagement du Territoire, de l'Equipement et des Transports, M. LEBRUN Le Ministre des Affaires intérieures et de la Fonction publique, B. ANSELME Le Ministre du Budget et des Finances, de l'Emploi et de la Formation, J.-Cl. VAN CAUWENBERGHE Le Ministre de l'Environnement, des Ressources naturelles et de l'Agriculture, G. LUTGEN Le Ministre de l'Action sociale, du Logement et de la Santé, W. TAMINIAUX Le Ministre de la Recherche, du Développement technologique, du Sport et des Relations internationales, W. ANCION _______ Note (1) Session 1997-1998 : Documents du Conseil 384 (1997-1998), n° 1. Compte rendu intégral. - Séance publique du 15 juillet 1998.
+(1)<Inséré par DRW [2015-12-03/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2015120304), art. 1, 002; En vigueur : 21-12-2015>
 
-Discussion. - Vote.
+### ANNEXES.
 
-Annexe Pour la consultation du tableau, voir image
+Article N1. Annexe 1. Armoiries de la Région wallonne.
+
+(Modèle non repris pour des raisons techniques. Voir M.B. 08-08-1998, p. 25554).
+
+Article N2. Annexe 2. Sceau de la Région wallonne.
+
+(Modèle non repris pour des raisons techniques. Voir M.B. 08-08-1998, p. 25554).
+
+Article N3. Annexe 3. Drapeau de la Région wallonne.
+
+(Modèle non repris pour des raisons techniques. Voir M.B. 08-08-1998, p. 25555).
+
+Article N4. Annexe 4. Marque honorifique distinctive.
+
+(Modèle non repris pour des raisons techniques. Voir M.B. 08-08-1998, p. 25555).
