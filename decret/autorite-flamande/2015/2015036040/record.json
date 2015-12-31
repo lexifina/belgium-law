@@ -1,20 +1,24 @@
 {
   "id": "2015036040",
-  "title": "17 juillet 2015. - Décret modifiant le Code flamand de la Fiscalité du 13 décembre 2013",
-  "act": "NUMAC 2015036040",
+  "title": "17 JUILLET 2015. - Décret modifiant le Code flamand de la Fiscalité du 13 décembre 2013",
+  "act": "NUMAC 2015036040, dossier 2015-07-17/22",
   "made": "2015-07-17",
   "published": "2015-08-14",
-  "in_force": "2015-08-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 août 2015; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 décembre 2015)",
-  "kind": "enactment",
-  "text_as_of": "2015-08-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2015036040.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-12-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 décembre 2015 (En vigueur : 31-12-2015); entrée en vigueur du texte : 14 août 2015",
+  "kind": "consolidation",
+  "text_as_of": "2015-12-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2015/07/17/2015036040/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015036040.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-12-31"
+    "Source": "Autorité flamande",
+    "Publication": "2015-08-14",
+    "Numéro": "2015036040",
+    "page": "52657",
+    "Dossier numéro": "2015-07-17/22",
+    "Entrée en vigueur": "14 août 2015",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
