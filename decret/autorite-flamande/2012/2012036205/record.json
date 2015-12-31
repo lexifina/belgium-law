@@ -1,20 +1,24 @@
 {
   "id": "2012036205",
-  "title": "9 novembre 2012. - Décret portant diverses mesures relatives aux finances et au budget",
-  "act": "NUMAC 2012036205",
+  "title": "9 NOVEMBRE 2012. - Décret portant diverses mesures relatives aux finances et au budget",
+  "act": "NUMAC 2012036205, dossier 2012-11-09/03",
   "made": "2012-11-09",
   "published": "2012-11-26",
-  "in_force": "2012-11-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 novembre 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 décembre 2015)",
-  "kind": "enactment",
-  "text_as_of": "2012-11-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2012036205.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2015-12-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 décembre 2015 (En vigueur : 31-12-2015); entrée en vigueur du texte : 27 novembre 2012",
+  "kind": "consolidation",
+  "text_as_of": "2015-12-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2012/11/09/2012036205/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012036205.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2015-12-31"
+    "Source": "Autorité flamande",
+    "Publication": "2012-11-26",
+    "Numéro": "2012036205",
+    "page": "71713",
+    "Dossier numéro": "2012-11-09/03",
+    "Entrée en vigueur": "27 novembre 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
