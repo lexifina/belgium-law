@@ -1,0 +1,490 @@
+# Ministerieel besluit van 21 april 2016 tot bepaling van de diensten voor gezinszorg en aanvullende thuiszorg die in aanmerking komen voor subsidiëring van aanvullende thuiszorg en tot bepaling van het aantal vte per functiecategorie en per dienst voor het jaar 2016
+
+De Vlaamse Minister van Welzijn, Volksgezondheid en Gezin,
+
+Gelet op het Woonzorgdecreet van 13 maart 2009, artikel 60 en 61;
+
+Gelet op bijlage I, gevoegd bij het besluit van de Vlaamse Regering van 24 juli 2009 betreffende de programmatie, de erkenningsvoorwaarden en de subsidieregeling voor woonzorgvoorzieningen en verenigingen van gebruikers en mantelzorgers, artikel 25, § 1;
+
+Gelet op het advies van de Inspectie van Financiën, gegeven op 30 maart 2016,
+
+Besluit :
+
+### Artikel 1.
+
+Vanaf 1 januari 2016 komen de volgende private diensten voor gezinszorg en aanvullende thuiszorg in aanmerking voor subsidiëring van aanvullende thuiszorg en worden aan die diensten 2641,96 voltijds equivalenten (vte) logistiek personeel en 124,08 voltijds equivalenten (vte) doelgroepwerknemers toegewezen, volgens de verdeling in de onderstaande tabel.
+
+Erkennings
+nummer | Private dienst voor gezinszorg en aanvullende thuiszorg | Vte logistiek personeel | Vte doelgroepwerk
+nemers
+|
+002 | Familiehulp | 1208,35 | 70,04
+|
+003 | Familiezorg West-Vlaanderen | 18,89 | 2
+|
+005 | Familiezorg Oost-Vlaanderen | 35,98 | 5
+|
+008 | Gezinszorg Villers | 5,57 | 1,3
+|
+014 | Thuiszorg Vleminckveld | 3,17 | 26,34
+|
+015 | Thuishulp | 689,92 | 13,4
+|
+062 | Landelijke Thuiszorg | 51,58 | 3
+|
+074 | Sociaal Centrum Lier | 12,75 | 0
+|
+152 | Liers Centrum voor Gezinszorg | 13 | 0
+|
+163 | SOWEL | 49,30 | 0
+|
+202 | Solidariteit voor het Gezin | 344,51 | 0
+|
+220 | Joodse Centrale | 4 | 0
+|
+233 | De Regenboog | 44 | 0
+|
+294 | Partena Gezinszorg | 24,63 | 1
+|
+302 | Onafhankelijke Thuiszorg Verenigingen | 107,76 | 0
+|
+308 | Thuisverzorging De Eerste Lijn | 15,75 | 1,5
+|
+312 | Pajottenlands Centrum - LEDA | 11,50 | 0,5
+|
+343 | Wit-Gele Kruis van Vlaanderen | 1,3 | 0
+|
+| TOTAAL | 2641,96 | 124,08
+|
+
+### Artikel 2.
+
+Vanaf 1 januari 2016 komen de volgende openbare diensten voor gezinszorg en aanvullende thuiszorg in aanmerking voor subsidiëring van aanvullende thuiszorg en worden aan die diensten 99,5 voltijds equivalenten (vte) logistiek personeel en 86,94 voltijds equivalenten (vte) doelgroepwerknemers toegewezen, volgens de verdeling in de onderstaande tabel.
+
+Erkennings
+
+nummer |
+Openbare dienst voor gezinszorg en aanvullende thuiszorg |
+Vte logistiek personeel |
+Vte doelgroepwerk
+
+nemers |
+
+34 |
+Leuven |
+1 |
+6,84 |
+
+55 |
+Ronse |
+0,5 |
+0 |
+
+77 |
+Imsir Boom |
+0,5 |
+4,3 |
+
+91 |
+Puurs |
+0,5 |
+0 |
+
+92 |
+Aalst |
+1 |
+0 |
+
+101 |
+Edegem |
+1,5 |
+4 |
+
+104 |
+Schoten |
+2 |
+0 |
+
+105 |
+Sint-Niklaas |
+2 |
+1,5 |
+
+112 |
+Merelbeke |
+1 |
+0 |
+
+114 |
+Eeklo |
+1,5 |
+1,5 |
+
+115 |
+Evergem |
+1 |
+0 |
+
+118 |
+Assenede |
+0,5 |
+0 |
+
+119 |
+Halle |
+1,5 |
+0 |
+
+123 |
+Vilvoorde |
+0,5 |
+0 |
+
+137 |
+Kalmthout |
+1 |
+1,5 |
+
+141 |
+Aarschot |
+1,5 |
+0 |
+
+145 |
+Kapellen |
+0,5 |
+0 |
+
+146 |
+Zorgbedrijf OCMW Antwerpen |
+5,5 |
+13 |
+
+147 |
+Willebroek |
+1 |
+0 |
+
+151 |
+Diest |
+1 |
+0 |
+
+153 |
+Maldegem |
+2 |
+1 |
+
+155 |
+Wetteren |
+2,5 |
+1,5 |
+
+157 |
+Tessenderlo |
+0,5 |
+0 |
+
+169 |
+Beveren |
+1 |
+0 |
+
+170 |
+Temse |
+1,5 |
+1,5 |
+
+171 |
+Beringen |
+0,5 |
+4,8 |
+
+175 |
+Dilsen |
+1,5 |
+1,5 |
+
+182 |
+Heusden-Zolder |
+1 |
+1,5 |
+
+189 |
+Oostende |
+2 |
+2,5 |
+
+190 |
+Sint-Truiden |
+1,5 |
+3 |
+
+203 |
+Zaventem |
+1 |
+0 |
+
+204 |
+Bornem |
+1,5 |
+1,5 |
+
+206 |
+Borsbeek |
+0,5 |
+0 |
+
+210 |
+Scherpenheuvel |
+0,5 |
+0 |
+
+211 |
+Landen |
+0,5 |
+0 |
+
+213 |
+Wuustwezel |
+0,5 |
+1 |
+
+217 |
+Tervuren |
+1,5 |
+1,5 |
+
+219 |
+Sint-Genesius-Rode |
+1 |
+1,5 |
+
+222 |
+Zonhoven |
+2 |
+0 |
+
+230 |
+Heist-op-den-Berg |
+1,5 |
+0 |
+
+235 |
+Lummen |
+1 |
+1 |
+
+236 |
+Waarschoot |
+0,5 |
+0 |
+
+241 |
+Begijnendijk |
+0,5 |
+0 |
+
+242 |
+Dessel |
+0,5 |
+0 |
+
+243 |
+Haaltert |
+0,5 |
+0 |
+
+244 |
+Keerbergen |
+1 |
+0 |
+
+255 |
+Tielt-Winge |
+1 |
+1 |
+
+257 |
+Tremelo |
+1 |
+0 |
+
+258 |
+Kontich |
+0,5 |
+0 |
+
+259 |
+Mortsel |
+0,5 |
+3 |
+
+260 |
+Kortessem |
+1 |
+0 |
+
+262 |
+Boortmeerbeek |
+0,5 |
+1 |
+
+273 |
+Zoersel |
+2 |
+0 |
+
+274 |
+Asse |
+1 |
+0 |
+
+275 |
+Schilde |
+0,5 |
+0 |
+
+276 |
+Ham |
+0,5 |
+0 |
+
+287 |
+Koksijde |
+1,5 |
+0 |
+
+288 |
+Ranst |
+1 |
+0 |
+
+298 |
+Ingelmunster |
+1 |
+1,5 |
+
+303 |
+Beersel |
+0,5 |
+1 |
+
+304 |
+Holsbeek |
+0,5 |
+0 |
+
+305 |
+Kortenaken |
+1 |
+0 |
+
+310 |
+Maaseik |
+0,5 |
+0 |
+
+313 |
+Bierbeek |
+0,5 |
+0 |
+
+316 |
+Zwijndrecht |
+0 |
+1 |
+
+320 |
+Kortenberg |
+0,5 |
+0 |
+
+321 |
+Lubbeek |
+0,5 |
+0 |
+
+324 |
+Erpe-Mere |
+0,5 |
+1 |
+
+325 |
+Diepenbeek |
+0,5 |
+0 |
+
+328 |
+Bekkevoort |
+1 |
+0 |
+
+330 |
+Boutersem |
+0,5 |
+0 |
+
+331 |
+Mechelen |
+0,5 |
+0 |
+
+332 |
+Haacht |
+0,5 |
+0 |
+
+333 |
+Herent |
+1 |
+3 |
+
+335 |
+Welzijnsregio Noord-Limburg |
+5 |
+4,5 |
+
+337 |
+Gingelom |
+0,5 |
+1 |
+
+338 |
+Welzijnszorg Kempen |
+8 |
+4,5 |
+
+339 |
+Welzijnskoepel West-Brabant |
+6 |
+2 |
+
+341 |
+Maasmechelen |
+1,5 |
+4 |
+
+342 |
+Herk-de-Stad |
+1 |
+0 |
+
+350 |
+Dendermonde |
+0,5 |
+0 |
+
+355 |
+KINA p.v. |
+2,5 |
+2 |
+
+|
+TOTAAL |
+99,5 |
+86,94 |
+
+### Artikel 3.
+
+Dit besluit heeft uitwerking met ingang van 1 januari 2016.
