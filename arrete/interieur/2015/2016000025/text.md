@@ -1,0 +1,7 @@
+# 16 décembre 2015. - Arrêté royal modifiant l'arrêté royal du 8 février 2001 portant exécution de la loi du 24 mars 1999 organisant les relations entre les autorités publiques et les organisations syndicales du personnel des services de police
+
+SERVICE PUBLIC FEDERAL INTERIEUR
+
+16 DECEMBRE 1015. - Arrêté royal modifiant l'arrêté royal du 8 février 2001 portant exécution de la loi du 24 mars 1999Documents pertinents retrouvés type loi prom. 24/03/1999 pub. 08/05/1999 numac 1999000340 source ministere de l'interieur Loi organisant les relations entre les autorités publiques et les organisations syndicales du personnel des services de police fermer organisant les relations entre les autorités publiques et les organisations syndicales du personnel des services de police
+
+A l'annexe de l'arrêté royal du 8 février 2001 portant exécution de la loi du 24 mars 1999Documents pertinents retrouvés type loi prom. 24/03/1999 pub. 08/05/1999 numac 1999000340 source ministere de l'interieur Loi organisant les relations entre les autorités publiques et les organisations syndicales du personnel des services de police fermer organisant les relations entre les autorités publiques et les organisations syndicales du personnel des services de police, les modifications suivantes sont apportées sous le titre intitulé « LA PROVINCE D'ANVERS » : 1° le titre est complété par un tiret, rédigé comme suit : « Malines/Willebroek 57 »;2° les treizième et quatorzième tirets sont abrogés. Le ministre qui a l'Intérieur dans ses attributions est chargé de l'exécution du présent arrêté.
