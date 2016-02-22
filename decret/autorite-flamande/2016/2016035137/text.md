@@ -1,0 +1,15 @@
+# 22 JANVIER 2016. - Décret modifiant le décret cadre du 22 juin 2007 relatif à la coopération au développement
+
+Article 1er. Le présent décret règle une matière régionale.
+
+Article 2. L'article 2, 4° du décret cadre du 22 juin 2007 relatif à la coopération au développement est remplacé par ce qui suit :
+
+" 4° Déclaration concernant les Objectifs de Développement durable : la déclaration telle qu'adoptée par la résolution n° 70/L.1 de l'Assemblée générale des Nations Unies du 25 septembre 2015 ; ".
+
+Article 3. Dans le même décret, l'article 2, 5° est remplacé par ce qui suit :
+
+" 5° objectifs de développement durable : les objectifs repris par les Nations Unies dans la Déclaration concernant les Objectifs de Développement durable, par lesquels elles proclament leur volonté de réaliser des progrès tangibles dans ces dix-sept objectifs concrets d'ici 2030 ; ".
+
+Article 4. Dans l'article 3, § 1er, du même décret, les mots " objectifs du millénaire " sont remplacés par les mots " objectifs de développement durable ".
+
+Article 5. Dans l'article 5, 3°, du même décret, les mots " objectifs du millénaire " sont remplacés par les mots " objectifs de développement durable ".
