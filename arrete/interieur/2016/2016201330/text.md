@@ -1,0 +1,19 @@
+# 3 mars 2016. - Arrêté de l'Agence fédérale de Contrôle nucléaire tenant modification de l'arrêté de l'Agence fédérale de Contrôle nucléaire du 1er mars 2012 fixant les activités professionnelles visées à l'article 4 de l'arrêté royal du 20 juillet 2001 portant règlement général de la protection de la population, des travailleurs et de l'environnement contre le danger des rayonnements ionisants
+
+SERVICE PUBLIC FEDERAL INTERIEUR
+
+Agence fédérale de Contrôle nucléaire
+
+3 MARS 2016. - Arrêté de l'Agence fédérale de Contrôle nucléaire tenant modification de l'arrêté de l'Agence fédérale de Contrôle nucléaire du 1er mars 2012 fixant les activités professionnelles visées à l'article 4 de l'arrêté royal du 20 juillet 2001 portant règlement général de la protection de la population, des travailleurs et de l'environnement contre le danger des rayonnements ionisants
+
+Vu la loi du 15 avril 1994Documents pertinents retrouvés type loi prom. 15/04/1994 pub. 14/10/2011 numac 2011000621 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande type loi prom. 15/04/1994 pub. 19/03/2013 numac 2013000145 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Traduction allemande. - Erratum type loi prom. 15/04/1994 pub. 25/08/2017 numac 2017031028 source service public federal interieur Loi relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire. - Coordination officieuse en langue allemande allemande. - Erratum fermer relative à la protection de la population et de l'environnement contre les dangers résultant des rayonnements ionisants et relative à l'Agence fédérale de Contrôle nucléaire;
+
+Vu l'arrêté royal du 20 juillet 2001 portant règlement général de la protection de la population, des travailleurs et de l'environnement contre le danger des rayonnements ionisants, article 4;
+
+Vu l'arrêté de l'Agence fédérale de Contrôle nucléaire du 1er mars 2012 fixant les activités professionnelles visées à l'article 4 de l'arrêté royal du 20 juillet 2001 portant règlement général de la protection de la population, des travailleurs et de l'environnement contre le danger des rayonnements ionisants, article 1er, modifié par l'arrêté de l'Agence fédérale de Contrôle nucléaire du 1er mars 2013;
+
+Considérant que l'Agence fédérale de Contrôle nucléaire peut définir des activités professionnelles qui ne sont pas reprises à l'article 4 de l'arrêté royal du 20 juillet 2001 portant règlement général de la protection de la population, des travailleurs et de l'environnement contre le danger des rayonnements ionisants mais comprennent également un risque d'exposition externe, d'ingestion ou d'inhalation de substances radioactives naturelles, et ce dans des locaux existants ou à construire, lors de circonstances de travail ou d'occupation normale ou pendant l'entretien, Arrête : Article unique. L'article unique de l'arrêté de l'Agence fédérale de Contrôle nucléaire du 1er mars 2012 fixant les activités professionnelles visées à l'article 4 de l'arrêté royal du 20 juillet 2001 portant règlement général de la protection de la population, des travailleurs et de l'environnement contre le danger des rayonnements ionisants est complété par le point 17. rédigé comme suit : « 17. la production d'énergie géothermique, y compris les activités d'exploration et de pompage en vue du développement de cette activité »;
+
+Bruxelles, le 3 mars 2016.
+
+Le Directeur général Jan Bens
