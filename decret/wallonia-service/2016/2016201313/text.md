@@ -1,0 +1,3 @@
+# 3 MARS 2016. - Décret portant assentiment à l'accord de coopération du 3 décembre 2015 entre la Communauté française et la Région wallonne habilitant les Comités d'acquisition wallons à réaliser des opérations patrimoniales pour le compte de la Communauté française et des entités qui en dépendent
+
+Article 1. Article unique. Assentiment est donné à l'accord de coopération du 3 décembre 2015 entre la Communauté française et la Région wallonne habilitant les Comités d'acquisition wallons à réaliser des opérations patrimoniales pour le compte de la Communauté française et des entités qui en dépendent.
