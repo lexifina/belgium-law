@@ -1,20 +1,24 @@
 {
   "id": "2015022177",
-  "title": "21 mai 2015. - Loi portant création d'un Comité national des Pensions, d'un Centre d'Expertise et d'un Conseil académique",
-  "act": "NUMAC 2015022177",
+  "title": "21 MAI 2015. - Loi portant création d'un Comité national des Pensions, d'un Centre d'Expertise et d'un Conseil académique",
+  "act": "NUMAC 2015022177, dossier 2015-05-21/01",
   "made": "2015-05-21",
   "published": "2015-05-22",
-  "in_force": "2015-05-22",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 22 mai 2015; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er avril 2016)",
-  "kind": "enactment",
-  "text_as_of": "2015-05-22",
-  "source_url": "https://etaamb.openjustice.be/fr/2015022177.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2016-04-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er avril 2016 (En vigueur : 01-04-2016); entrée en vigueur du texte : 1 juin 2015",
+  "kind": "consolidation",
+  "text_as_of": "2016-04-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2015/05/21/2015022177/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015022177.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2016-04-01"
+    "Source": "Sécurité sociale",
+    "Publication": "2015-05-22",
+    "Numéro": "2015022177",
+    "page": "29654",
+    "Dossier numéro": "2015-05-21/01",
+    "Entrée en vigueur": "1 juin 2015",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
