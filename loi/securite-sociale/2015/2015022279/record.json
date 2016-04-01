@@ -1,20 +1,24 @@
 {
   "id": "2015022279",
-  "title": "10 août 2015. - [Loi visant à relever l'âge légal de la pension de retraite et portant modification des conditions d'accès à la pension de retraite anticipée et de l'âge minimum de la pension de survie].",
-  "act": "NUMAC 2015022279",
+  "title": "10 AOUT 2015. - [Loi visant à relever l'âge légal de la pension de retraite et portant modification des conditions d'accès à la pension de retraite anticipée et de l'âge minimum de la pension de survie].",
+  "act": "NUMAC 2015022279, dossier 2015-08-10/09",
   "made": "2015-08-10",
   "published": "2015-08-21",
-  "in_force": "2015-08-21",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 21 août 2015; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er avril 2016)",
-  "kind": "enactment",
-  "text_as_of": "2015-08-21",
-  "source_url": "https://etaamb.openjustice.be/fr/2015022279.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2016-04-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er avril 2016 (En vigueur : 01-04-2016); entrée en vigueur du texte : 1 janvier 2014 (Art.28,2°-Art.28,3°) 1 janvier 2015 (Art.21,3°) (Art.21,3°-Art.27) (Art.22) (Art.23) (Art.24) (Art.25) (Art.26) (Art.34,3°) (Art.34,3°-Art.45) (Art.35) (Art.36) (Art.37) (Art.38) (Art.39) (Art.40) (Art.41) (Art.42) (Art.43) (Art.44) (Art.45) (Art.47) (Art.47-Art.50) (Art.49) 31 août 2015 (Art.1) (Art.12) (Art.12-Art.20) (Art.13) (Art.14) (Art.15) (Art.16) (Art.17) (Art.18) (Art.21,1°-Art.21,2°) (Art.28,1°) (Art.28,4°-Art.28,6°) (Art.28,4°-Art.34,2°) (Art.29) (Art.29-Art.34,2°) (Art.30) (Art.31) (Art.34,1°-Art.34,2°) 1 janvier 2017 (Art.10) (Art.2) (Art.2-Art.10) (Art.3) (Art.7) (Art.9)",
+  "kind": "consolidation",
+  "text_as_of": "2016-04-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2015/08/10/2015022279/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015022279.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2016-04-01"
+    "Source": "Sécurité sociale",
+    "Publication": "2015-08-21",
+    "Numéro": "2015022279",
+    "page": "54410",
+    "Dossier numéro": "2015-08-10/09",
+    "Entrée en vigueur": "1 janvier 2014 (Art.28,2°-Art.28,3°) 1 janvier 2015 (Art.21,3°) (Art.21,3°-Art.27) (Art.22) (Art.23) (Art.24) (Art.25) (Art.26) (Art.34,3°) (Art.34,3°-Art.45) (Art.35) (Art.36) (Art.37) (Art.38) (Art.39) (Art.40) (Art.41) (Art.42) (Art.43) (Art.44) (Art.45) (Art.47) (Art.47-Art.50) (Art.49) 31 août 2015 (Art.1) (Art.12) (Art.12-Art.20) (Art.13) (Art.14) (Art.15) (Art.16) (Art.17) (Art.18) (Art.21,1°-Art.21,2°) (Art.28,1°) (Art.28,4°-Art.28,6°) (Art.28,4°-Art.34,2°) (Art.29) (Art.29-Art.34,2°) (Art.30) (Art.31) (Art.34,1°-Art.34,2°) 1 janvier 2017 (Art.10) (Art.2) (Art.2-Art.10) (Art.3) (Art.7) (Art.9)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
