@@ -1,0 +1,3 @@
+# 25 JANVIER 2016. - Décret portant assentiment à l'Accord de coopération du 15 mai 2014 entre la Communauté flamande, la Communauté française et la Communauté germanophone relatif à l'adhésion à l'Accord partiel élargi sur le sport (APES) institué par la résolution CM/RES(2007)8 du Conseil de l'Europe du 11 mai 2007, telle que modifiée le 13 octobre 2010
+
+Article 1. Article unique. Assentiment est donné à l'Accord de coopération du 15 mai 2014 entre la Communauté flamande, la Communauté française et la Communauté germanophone relatif à l'adhésion à l'Accord partiel élargi sur le sport (APES) institué par la résolution CM/RES(2007)8 du Conseil de l'Europe du 11 mai 2007, telle que modifiée le 13 octobre 2010.
