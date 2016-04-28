@@ -1,0 +1,11 @@
+# 3 mars 2016. - Extrait de l'arrêt n° 34/2016 du 3 mars 2016 - (Numéros du rôle : 6146, 6147, 6160, 6161, 6162 et 6163) annulation
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2016201427.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2016-04-28. Justel notes no dated amendment.
+
+Made: 2016-03-03. Published: 2016-04-28.
+
+In-force basis: date de publication au Moniteur belge (28 avril 2016); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
