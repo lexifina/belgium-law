@@ -1,20 +1,24 @@
 {
   "id": "2008012767",
-  "title": "9 mai 2008. - Loi portant des mesures d'accompagnement en ce qui concerne l'institution d'un groupe spécial de négociation, d'un organe de représentation et de procédures relatives à l'implication des travailleurs au sein de la Société coopérative européenne.",
-  "act": "NUMAC 2008012767",
+  "title": "9 MAI 2008. - Loi portant des mesures d'accompagnement en ce qui concerne l'institution d'un groupe spécial de négociation, d'un organe de représentation et de procédures relatives à l'implication des travailleurs au sein de la Société coopérative européenne.",
+  "act": "NUMAC 2008012767, dossier 2008-05-09/81",
   "made": "2008-05-09",
   "published": "2008-07-23",
-  "in_force": "2008-07-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 juillet 2008; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er mai 2016)",
-  "kind": "enactment",
-  "text_as_of": "2008-07-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2008012767.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2016-05-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er mai 2016 (En vigueur : 01-05-2016); entrée en vigueur du texte : 2 août 2008",
+  "kind": "consolidation",
+  "text_as_of": "2016-05-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2008/05/09/2008012767/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2008012767.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal emploi, travail et concertation sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2016-05-01"
+    "Source": "Emploi, Travail et Concertation sociale",
+    "Publication": "2008-07-23",
+    "Numéro": "2008012767",
+    "page": "38407",
+    "Dossier numéro": "2008-05-09/81",
+    "Entrée en vigueur": "2 août 2008",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
