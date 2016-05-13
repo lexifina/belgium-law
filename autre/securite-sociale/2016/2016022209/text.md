@@ -1,0 +1,9 @@
+# 2 mai 2016. - Institut national d'assurance maladie-invalidité. - Règles interprétatives de la nomenclature des prestations de santé (règle interprétative 18)
+
+SERVICE PUBLIC FEDERAL SECURITE SOCIALE
+
+Institut national d'assurance maladie-invalidité. - Règles interprétatives de la nomenclature des prestations de santé Sur propositions de la Commission de remboursement des implants et des dispositifs médicaux du 31 mars 2016, et en application de l'article 22, 4° bis, de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, le Comité de l'assurance soins de santé a ajouté le 2 mai 2016 la règle interprétative suivante: Règles interprétatives relatives à la liste des prestations des implants et des dispositifs médicaux invasifs remboursables: REGLE INTERPRETATIVE 18 QUESTION Peut-on obtenir une intervention dans le cadre de la prestation 161475-161486 pour les cathéters de guidage ("guiding catheters"), les "guiding sheaths", les cathéters d'échange ("exchange catheters"), les micro fils guides ("micro guidewires"), le cathéter de remodelage, les tuteurs, le dispositif de détachement ("detachment device"), les valves rotatives hémostatiques ("rotating hemostatic valves"), les adaptateurs Tuohy-Borst et les robinets d'arrêt ordinaires utilisés lors d'une procédure d'embolisation encéphalique ou médullaire (prestation 589116-589120)? REPONSE Les cathéters et autres dispositifs, à l'exception des adaptateurs Tuohy-Borst et des robinets d'arrêt ordinaires, peuvent être attestés via la prestation 161475-161486. L'utilisation de chacun des dispositifs doit être motivée dans le rapport médical circonstancié joint à la demande.
+
+La règle interprétative 18 produit son effet le 1er juillet 2014.
+
+Le Fonctionnaire dirigeant, H. DE RIDDER Le Président, J. VERSTRAETEN
