@@ -1,0 +1,43 @@
+# 13 mai 2016. - Arrêté du Gouvernement flamand fixant les conditions relatives à l'octroi de subventions aux communes dans le cadre de la problématique des réfugiés
+
+13 MAI 2016. - Arrêté du Gouvernement flamand fixant les conditions relatives à l'octroi de subventions aux communes dans le cadre de la problématique des réfugiés
+
+LE GOUVERNEMENT FLAMAND, Vu la loi du 16 mai 2003Documents pertinents retrouvés type loi prom. 16/05/2003 pub. 25/06/2003 numac 2003003343 source service public federal budget et controle de la gestion et service public federal finances Loi fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, ainsi qu'à l'organisation du contrôle de la Cour des comptes type loi prom. 16/05/2003 pub. 30/07/2015 numac 2015000394 source service public federal interieur Loi fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, ainsi qu'à l'organisation du contrôle de la Cour des comptes. - Coordination officieuse en langue allemande fermer fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, ainsi qu'à l'organisation du contrôle de la Cour des comptes, article 3, alinéa trois ;
+
+Vu le décret du 8 juillet 2011 réglant le budget, la comptabilité, l'attribution de subventions et le contrôle de leur utilisation, et le contrôle par la Cour des Comptes, article 57 ;
+
+Vu le décret du 18 décembre 2015 contenant le budget général des dépenses de la Communauté flamande pour l'année budgétaire 2016, article 11 ;
+
+Vu l'accord du Ministre flamand ayant le budget dans ses attributions, donné le 18 mars 2016 ;
+
+Vu l'avis n° 59.170/3 du Conseil d'Etat, donné le 25 avril 2016 ;
+
+Considérant que les communes sont confrontées en première ligne à des défis considérables quant à l'accompagnement de réfugiés reconnus et de bénéficiaires de la protection subsidiaire ;
+
+Considérant que, en tant que régisseur de la politique locale d'intégration, elles sont les mieux placées pour y offrir une réponse à l'aide d'une approche intégrée, entre autres pour l'accompagnement d'étrangers mineurs non accompagnés, l'accompagnement lors de la recherche d'un logement, l'accompagnement médical ou psychosocial et le soutien aux familles ;
+
+Considérant que, en raison de la pression résultant des entrées importantes de réfugiés, l'Autorité flamande souhaite soutenir les communes où la problématique se présente le plus sérieusement ;
+
+Sur la proposition de la Ministre flamande de l'Administration intérieure, de l'Intégration civique, de l'Egalité des Chances et de la Lutte contre la Pauvreté ;
+
+Après délibération, Arrête :
+
+Article 1er.§ 1er. Un budget de 20 millions d'euros est mis à disposition sur PJO-1P0C2AA-WT du budget de la Communauté flamande pour l'année budgétaire 2016 dans le cadre de la problématique des réfugiés.
+
+Les subventions sont accordées aux communes éligibles à une subvention sur la base des critères visés à l'article 2, § 2.
+
+Les subventions ne peuvent être affectées qu'à la réponse aux besoins résultant de l'augmentation des entrées des réfugiés reconnus et des bénéficiaires de la protection subsidiaire. Elles ne peuvent pas être affectées aux actions qui vont à l'encontre de la politique de l'Autorité flamande. Des missions relevant des compétences de l'autorité fédérale ne sont pas éligibles au financement.
+
+Les communes peuvent porter en compte leurs frais supplémentaires dans le cadre de la problématique des réfugiées à partir du 1er janvier 2016. § 2. Les communes peuvent affecter les subventions, visées au § 1er, à une approche sur mesure dans les priorités suivantes : 1° assumer la régie locale ;2° renforcer l'offre existante. Les communes, à l'exception d'Anvers et de Gand, coopèrent à cet effet avec l'« Agentschap Integratie en Inburgering » (Agence de l'Intégration et de l'intégration civique), visée à l'article 17, § 2, 7°, de l'arrêté du Gouvernement flamand du 3 juin 2005 relatif à l'organisation de l'Administration flamande.
+
+Art. 2. § 1er. Le montant de 20 millions d'euros est accordé aux communes conformément aux critères visés à l'alinéa 2. Les subventions sont accordées en deux tranches de 10 millions d'euros chacune. § 2. Les subventions, visées au § 1er, sont réparties sur la base des critères suivants : 1° 70% pour les entrées dans la commune de réfugiés reconnus et de bénéficiaires de la protection subsidiaire qui appartiendront au groupe-cible de l'intégration civique pendant la période concernée.La première tranche concerne la période du 1er novembre 2015 au 31 mai 2016 inclus. La seconde tranche concerne la période du 1er avril 2016 au 31 octobre 2016 inclus ; 2° 20% pour le nombre de personnes d'origine étrangère en 2014 sur le territoire de la commune.Par personne d'origine étrangère, on entend : des personnes qui séjournent légalement en Belgique et qui ne possédaient pas à leur naissance la nationalité belge ou la nationalité d'un des états-membres de l'UE, complétés par les pays de l'EEE et la Suisse, et dont au moins un des parents n'avait pas la nationalité belge à la naissance, ou la nationalité d'un des états-membres de l'UE, complétés par les pays de l'EEE et la Suisse ; 3° 10% pour des critères sociaux tels que visés à l'article 6, § 1er, 5°, du décret du 5 juillet 2002 réglant la dotation et la répartition du Fonds flamand des Communes : a) 0,66% pour le nombre de personnes bénéficiant d'un règlement préférentiel dans l'assurance maladie en 2013, à l'exception des bénéficiaires du revenu d'intégration ;b) 2,67% pour le nombre de demandeurs d'emploi de courte scolarisation avec une demande d'allocation de chômage en 2014 ;c) 2% pour le nombre moyen de naissances dans une famille défavorisée sur trois ans, à savoir 2012, 2013 et 2014 ;d) 2% pour le nombre d'appartements locatifs sociaux en 2014 ;e) 2,67% pour le nombre moyen de personnes ayant droit à un revenu d'intégration sociale sur trois ans, à savoir 2012, 2013 et 2014. La limite inférieure pour être admissible à la subvention est que les entrées de demandeurs d'asile, de réfugiés reconnus et de bénéficiaires de la protection subsidiaire qui appartiendront au groupe-cible de l'intégration civique dans la période concernée, comprennent au moins 10 personnes. La première tranche concerne la période du 1er novembre 2015 au 31 mai 2016 inclus. La seconde tranche concerne la période du 1er avril 2016 au 31 octobre 2016 inclus. § 3. Les communes font rapport sur l'exécution du projet dans les comptes annuels 2016, 2017 et 2018, indiquant les activités et prestations effectuées ainsi que les résultats obtenus.
+
+Sans préjudice de l'application de l'article 13 de la loi du 16 mai 2003Documents pertinents retrouvés type loi prom. 16/05/2003 pub. 25/06/2003 numac 2003003343 source service public federal budget et controle de la gestion et service public federal finances Loi fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, ainsi qu'à l'organisation du contrôle de la Cour des comptes type loi prom. 16/05/2003 pub. 30/07/2015 numac 2015000394 source service public federal interieur Loi fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, ainsi qu'à l'organisation du contrôle de la Cour des comptes. - Coordination officieuse en langue allemande fermer fixant les dispositions générales qui s'appliquent aux budgets, au contrôle des subventions et à la comptabilité des communautés et régions ainsi qu'à l'organisation du contrôle par la Cour des Comptes, la subvention peut être entièrement ou partiellement recouvrée si les rapports, visés à l'alinéa 1er, démontrent que la subvention n'a pas été affectée à l'objectif pour lequel elle a été octroyée.
+
+Art. 3. Le Ministre flamand ayant la politique en matière d'accueil et d'intégration des immigrés dans ses attributions, octroie des subventions individuelles aux communes éligibles à une subvention conformément à l'article 2.
+
+Art. 4. Le Ministre flamand ayant la politique en matière d'accueil et d'intégration des immigrés dans ses attributions, est chargé de l'exécution du présent arrêté.
+
+Bruxelles, le 13 mai 2016.
+
+Le Ministre-Président du Gouvernement flamand, Geert BOURGEOIS La Ministre flamande de l'Administration intérieure, de l'Intégration civique, du Logement, de l'Egalité des Chances et de la Lutte contre la Pauvreté, Liesbeth HOMANS
