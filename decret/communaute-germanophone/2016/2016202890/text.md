@@ -1,0 +1,3 @@
+# 21 MARS 2016. - Décret portant assentiment au Protocole signé à Bruxelles le 17 mai 2000 modifiant la Convention entre le Royaume de Belgique et la République du Rwanda tendant à éviter la double imposition et à prévenir la fraude et l'évasion fiscales en matière d'impôts sur le revenu et sur la fortune, signée à Kigali le 16 avril 2007
+
+Article 1. Article unique. Le Protocole signé à Bruxelles le 17 mai 2010 modifiant la Convention entre le Royaume de Belgique et la République du Rwanda tendant à éviter la double imposition et à prévenir la fraude et l'évasion fiscales en matière d'impôts sur le revenu et sur la fortune, signée à Kigali le 16 avril 2007, sortira son plein et entier effet.
