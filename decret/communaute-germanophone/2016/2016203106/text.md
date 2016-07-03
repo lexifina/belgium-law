@@ -1,0 +1,3 @@
+# 30 MAI 2016. - Décret portant assentiment à l'accord entre le Royaume de Belgique et "Bioversity International", fait à Bruxelles le 3 décembre 2012, modifiant l'accord de siège entre le Royaume de Belgique et l'"International Plan Genetic Ressources Institute", signé à Bruxelles le 15 octobre 2003
+
+Article 1. Article unique. L'Accord entre le Royaume de Belgique et "Bioversity International", fait à Bruxelles le 3 décembre 2012, modifiant l'Accord de siège entre le Royaume de Belgique et l'"International Plan Genetic Ressources Institute", signé à Bruxelles le 15 octobre 2003, sortira son plein et entier effet.
