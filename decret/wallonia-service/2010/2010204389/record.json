@@ -1,20 +1,24 @@
 {
   "id": "2010204389",
-  "title": "22 juillet 2010. - Décret créant un Conseil de la Fiscalité et des Finances de Wallonie",
-  "act": "NUMAC 2010204389",
+  "title": "22 JUILLET 2010. - Décret créant un Conseil de la Fiscalité et des Finances de Wallonie",
+  "act": "NUMAC 2010204389, dossier 2010-07-22/11",
   "made": "2010-07-22",
   "published": "2010-08-24",
-  "in_force": "2010-08-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 août 2010; première version, avant le texte consolidé Justel déjà publié (en vigueur 20 août 2016)",
-  "kind": "enactment",
-  "text_as_of": "2010-08-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2010204389.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2016-08-20",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 20 août 2016 (En vigueur : 20-08-2016); entrée en vigueur du texte : 3 septembre 2010",
+  "kind": "consolidation",
+  "text_as_of": "2016-08-20",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2010/07/22/2010204389/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2010204389.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2016-08-20"
+    "Source": "Service public de Wallonie",
+    "Publication": "2010-08-24",
+    "Numéro": "2010204389",
+    "page": "54876",
+    "Dossier numéro": "2010-07-22/11",
+    "Entrée en vigueur": "3 septembre 2010",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
