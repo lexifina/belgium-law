@@ -1,20 +1,24 @@
 {
   "id": "2015003459",
-  "title": "18 décembre 2015. - Loi contenant le budget général des dépenses pour l'année budgétaire 2016",
-  "act": "NUMAC 2015003459",
+  "title": "18 DECEMBRE 2015. - Loi contenant le budget général des dépenses pour l'année budgétaire 2016",
+  "act": "NUMAC 2015003459, dossier 2015-12-18/35",
   "made": "2015-12-18",
   "published": "2015-12-30",
-  "in_force": "2015-12-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 décembre 2015; première version, avant le texte consolidé Justel déjà publié (en vigueur 14 septembre 2016)",
-  "kind": "enactment",
-  "text_as_of": "2015-12-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2015003459.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2016-09-14",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 14 septembre 2016 (En vigueur : 14-09-2016); entrée en vigueur du texte : 1 janvier 2016 9 janvier 2016",
+  "kind": "consolidation",
+  "text_as_of": "2016-09-14",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2015/12/18/2015003459/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015003459.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal budget et controle de la gestion",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2016-09-14"
+    "Source": "Budget et Contrôle de la gestion",
+    "Publication": "2015-12-30",
+    "Numéro": "2015003459",
+    "page": "80658",
+    "Dossier numéro": "2015-12-18/35",
+    "Entrée en vigueur": "1 janvier 2016 9 janvier 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
