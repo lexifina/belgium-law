@@ -1,20 +1,24 @@
 {
   "id": "2014031336",
-  "title": "3 avril 2014. - Ordonnance relative à la statistique régionale",
-  "act": "NUMAC 2014031336",
+  "title": "3 AVRIL 2014. - Ordonnance relative à la statistique régionale",
+  "act": "NUMAC 2014031336, dossier 2014-04-03/31",
   "made": "2014-04-03",
   "published": "2014-05-14",
-  "in_force": "2014-05-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 mai 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er octobre 2016)",
-  "kind": "enactment",
-  "text_as_of": "2014-05-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2014031336.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2016-10-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er octobre 2016 (En vigueur : 01-10-2016); entrée en vigueur du texte : 24 mai 2014",
+  "kind": "consolidation",
+  "text_as_of": "2016-10-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2014/04/03/2014031336/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014031336.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2016-10-01"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2014-05-14",
+    "Numéro": "2014031336",
+    "page": "39183",
+    "Dossier numéro": "2014-04-03/31",
+    "Entrée en vigueur": "24 mai 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
