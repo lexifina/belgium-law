@@ -1,0 +1,37 @@
+### Champ d'application
+
+Article 1er. Le présent règlement s'applique aux établissements de crédit de droit belge visés au livre II de la loi du 25 avril 2014, et aux entreprises d'investissement de droit belge visées à l'article 4, paragraphe 1er, 2) du règlement n° 575/2013.
+
+Modifications au règlement de la Banque nationale de Belgique du 4 mars 2014 relatif à la mise en oeuvre du règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013
+
+Art. 2. L'article 2 du règlement de la Banque nationale de Belgique du 4 mars 2014 relatif à la mise en oeuvre du règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 est remplacé par ce qui suit :
+" Le présent règlement s'applique aux établissements de crédit de droit belge visés au livre II de la loi du 25 avril 2014, et aux entreprises d'investissement de droit belge visées à l'article 4, paragraphe 1er, 2) du règlement n° 575/2013.
+Par dérogation au paragraphe 1er, les articles 3, 4, 5, 7, 8, 9, 10, alinéa 1er, 11, 12, 13, 14, 15, 16bis et 19, 35, 36 et 37 ne sont applicables qu'aux établissements de crédit de droit belge qui ne relèvent pas de la surveillance directe de la Banque centrale européenne en vertu de l'article 6, paragraphe 4, du règlement " MSU ", et aux entreprises d'investissement de droit belge visées à l'article 4, paragraphe 1er, 2) du règlement n° 575/2013.
+
+Art. 3. L'article 16 du même règlement est remplacé par ce qui suit :
+" Art. 16. § 1er. En application de l'article 493, paragraphe 3, c) du règlement n° 575/2013, les dispositions qui suivent s'appliquent durant la période de transition visée audit article :
+1° Les expositions, y compris tout type de participation, prises par un établissement sur son entreprise mère ou sur les autres filiales de cette entreprise mère, pour autant que ces entreprises soient incluses dans le contrôle sur base consolidée visé à l'article 493, paragraphe 3, c) dudit règlement, sont soumises à concurrence de 25 % à l'application de l'article 395, paragraphe 1 du même règlement, sans préjudice des prescriptions visées sous le 2° et au paragraphe 3 du présent article.
+2° Sans qu'il soit fait application de la pondération visée sous le 1°, la valeur de l'exposition visée à l'article 395, paragraphe 1, deuxième alinéa du règlement n° 575/2013 n'excède en tout état de cause pas 100 % des fonds propres éligibles de l'établissement de crédit.
+3° Pour l'application des dispositions visées sous les 1° et 2°, seul est pris en compte, pour les expositions visées sous le 1,° l'effet de l'atténuation des risques de crédit conformément aux articles 399, 400, paragraphes 1 et 2, a) et i), 401, 402 et 403, du règlement n° 575/2013.
+§ 2. En application de l'article 493, paragraphe 3, c) du règlement n° 575/2013, durant la période transitoire visée audit paragraphe, les expositions, y compris tout type de participation, prises par un établissement sur ses propres filiales incluses dans le contrôle sur base consolidée visé à l'article 493, paragraphe 3, c) dudit règlement, sont exemptées de l'application de l'article 395, paragraphe 1 du même règlement.
+§ 3. En application de l'article 493, paragraphe 3, c) du règlement n° 575/2013, à condition que l'autorité de contrôle ait préalablement marqué son accord en ce sens, les expositions visées au paragraphe 1er sont exemptées de l'application de l'article 395, paragraphe 1 du règlement n° 575/2013, pour autant qu'il soit au moins satisfait à chacune des conditions suivantes :
+- l'établissement est financé quasi exclusivement par des contreparties professionnelles;
+- les dépôts reçus de contreparties non professionnelles sont limités en volume au sein de l'ensemble du système bancaire belge.
+§ 4. En application de l'article 400, paragraphe 2, c) du règlement n° 575/2013, à l'issue de la période transitoire visée à l'article 493, paragraphe 3 dudit règlement, les paragraphes 1 à 3 du présent article restent seulement applicables aux établissements de crédit de droit belge qui ne relèvent pas de la surveillance directe de la Banque centrale européenne en vertu de l'article 6, paragraphe 4, du règlement " MSU ", et aux entreprises d'investissement de droit belge visées à l'article 4, paragraphe 1er, 2) du règlement n° 575/2013. "
+
+Art. 16bis. § 1er. En application de l'article 400, paragraphe 2 du règlement n° 575/2013, sont exemptées de l'application de l'article 395, paragraphe 1er du même règlement, les expositions suivantes :
+i. les actifs constituant des créances sur des banques centrales sous la forme de réserves obligatoires minimales détenues auprès desdites banques centrales, et qui sont libellés dans leur monnaie nationale;
+ii. les actifs constituant des créances sur des administrations centrales sous la forme d'obligations réglementaires de liquidité, détenues en titres d'Etat, et qui sont libellés et financés dans leur monnaie nationale, à condition que l'évaluation de crédit de ces administrations centrales établie par un OEEC désigné corresponde à l'échelon 3 de qualité du crédit ou à un échelon supérieur.
+§ 2. En application de l'article 400, paragraphe 2 du règlement n° 575/2013, sont soumises à l'application de l'article 395, paragraphe 1 du même règlement à concurrence de 20 %, les expositions suivantes :
+i. les actifs constituant des créances sur des administrations régionales ou locales des Etats membres, dès lors que ces créances recevraient une pondération de risque de 20 % en vertu de la troisième partie, titre II, chapitre 2 du même règlement, et autres expositions sur, ou garanties par, ces administrations régionales ou locales, dès lors que les créances sur ces administrations recevraient une pondération de risque de 20 % en vertu de la troisième partie, titre II, chapitre 2 du même règlement;
+ii. les actifs constituant des créances et autres expositions sur des établissements de crédit encourues par des établissements de crédit, dont l'un fonctionne sur une base non concurrentielle et fournit ou garantit des prêts dans le cadre de programmes législatifs ou de ses statuts en vue de promouvoir des secteurs spécifiques de l'économie, impliquant une certaine forme de contrôle public et imposant des restrictions sur l'utilisation des prêts, à condition que les expositions respectives résultent des seuls prêts qui sont octroyés aux bénéficiaires par le biais d'établissements de crédit ou des garanties de ces prêts.
+§ 3. En application de l'article 400, paragraphe 2 du règlement n° 575/2013, sont soumises à l'application de l'article 395, paragraphe 1 du même règlement à concurrence de 50 %, les expositions suivantes :
+i. les obligations garanties répondant aux conditions énoncées à l'article 129, paragraphes 1er, 3 et 6 du règlement n° 575/2013;
+ii. les crédits documentaires en hors bilan à risque modéré et les facilités de découvert en hors bilan non tirées à risque modéré visés à l'annexe Ire du même règlement.
+§ 4. Les expositions qui sont reprises à l'article 400, paragraphe 2 du règlement n° 575/2013 dont il n'est pas fait mention dans les articles 16 et 16bis sont entièrement soumises à l'application de l'article 395, paragraphe 1er du même règlement. "
+
+### Dispositions finales
+
+Art. 4. Le règlement du 2 juin 2015 de la Banque nationale de Belgique relatif à la liquidité des établissements de crédit cesse d'être en vigueur le 1er octobre 2016.
+
+Art. 5. Le présent règlement entre en vigueur le 1er octobre 2016.
