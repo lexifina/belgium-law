@@ -1,0 +1,3 @@
+# 19 SEPTEMBRE 2016. - Décret portant assentiment au Protocole d'adhésion du Gouvernement de la Fédération de Russie à la Convention du 16 décembre 1988 relative à la construction et à l'exploitation d'une Installation européenne de rayonnement synchrotron, fait à Grenoble le 23 juin 2014 et à Paris le 15 juillet 2014
+
+Article 1. Article unique - Le Protocole d'adhésion du Gouvernement de la Fédération de Russie à la Convention du 16 décembre 1988 relative à la construction et à l'exploitation d'une Installation européenne de rayonnement synchrotron, fait à Grenoble le 23 juin 2014 et à Paris le 15 juillet 2014, sortira son plein et entier effet.
