@@ -1,0 +1,3 @@
+# 26 SEPTEMBRE 2016. - Décret portant assentiment à la Convention entre le Royaume de Belgique et la République orientale de l'Uruguay tendant à éviter la double imposition en matière d'impôts sur le revenu et sur la fortune et à prévenir la fraude fiscale, et au protocole, faits à Montevideo le 23 août 2013
+
+Article 1. Article unique. La Convention entre le Royaume de Belgique et la République orientale de l'Uruguay tendant à éviter la double imposition en matière d'impôts sur le revenu et sur la fortune et à prévenir la fraude fiscale, et le Protocole, faits à Montevideo le 23 août 2013, sortiront leur plein et entier effet.
