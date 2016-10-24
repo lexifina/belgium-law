@@ -1,0 +1,3 @@
+# 26 SEPTEMBRE 2016. - Décret portant assentiment au Protocole, fait à Mexico le 26 août 2013, modifiant la Convention entre le Royaume de Belgique et les Etats-Unis mexicains tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée à Mexico le 24 novembre 1992
+
+Article 1. Article unique. Le Protocole, fait à Mexico le 26 août 2013, modifiant la Convention entre le Royaume de Belgique et les Etats-Unis mexicains tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, signée à Mexico le 24 novembre 1992, sortira son plein et entier effet.
