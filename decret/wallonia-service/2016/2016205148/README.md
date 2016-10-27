@@ -1,0 +1,13 @@
+# 6 OCTOBRE 2016. - Décret modifiant le décret du 26 mai 2016 relatif à la réparation de certains dommages causés par des calamités naturelles publiques
+
+Official issuer: Service public de Wallonie.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/decret/2016/10/06/2016205148/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016205148.md (CC0 copy of Justel))).
+
+Text as Justel publishes it, dated 2016-10-27. Justel notes no dated amendment.
+
+Made: 2016-10-06. Published: 2016-10-17.
+
+In-force basis: Justel: Entrée en vigueur : 27 octobre 2016
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
