@@ -1,0 +1,151 @@
+# 1 octobre 2016. - Arrêté du Comité de gestion fixant le plan du Personnel de la Caisse auxiliaire d'assurance maladie-invalidité
+
+SERVICE PUBLIC FEDERAL SECURITE SOCIALE
+
+Caisse auxiliaire d'assurance maladie-invalidité
+
+1er OCTOBRE 2016. - Arrêté du Comité de gestion fixant le plan du Personnel de la Caisse auxiliaire d'assurance maladie-invalidité
+
+Le Comité de gestion, Vu la loi relative à l'assurance obligatoire soins de santé et indemnités coordonnée le 14 juillet 1994;
+
+Vu l'arrêté royal du 3 avril 1997 portant des mesures en vue de la responsabilisation des institutions publiques de sécurité sociale, en application de l'article 47 de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer portant modernisation de la sécurité sociale et assurant la viabilité des régimes légaux des pensions;
+
+Vu l'avis motivé du Comité de concertation de base donné le 19 avril 2016;
+
+Vu la décision du Comité de gestion en sa séance du 4 mai 2016;
+
+Vu l'avis du commissaire du gouvernement donné le 28 juin 2016, Arrête :
+
+Article 1er.§ 1er. Le Plan de personnel de la Caisse auxiliaire d'assurance maladie-invalidité est fixé conformément aux tableaux annexés. § 2. Les emplois de l'Administration centrale mentionnés ci-après ne peuvent être pourvus qu'en fonction du départ d'un nombre équivalent de titulaires de niveau C et/ou D qui sont en surnombre : NIVEAU B Expert administratif : 6 NIVEAU C Assistant administratif : 3 § 3. Les emplois des Offices régionaux mentionnés ci-après ne peuvent être pourvus qu'en fonction du départ d'un nombre équivalent de titulaires de niveau D qui sont en surnombre : NIVEAU C Assistant administratif : 12
+
+Art. 2. Deux des trois emplois de conseiller général sont réservés aux titulaires des fonctions d'informaticien directeur et de médecin directeur.
+
+Art. 3. Un pourcentage de 3% de personnes handicapées est intégré à l'effectif du personnel.
+
+Art. 4. Dans les limites de l'enveloppe budgétaire fixée dans le contrat d'administration, la Caisse auxiliaire d'assurance maladie-invalidité est autorisée à recruter des médecins-conseils aux fins d'assurer le contrôle médical de l'incapacité primaire et des prestations de santé de ses assurés.
+
+Art. 5. Dans les limites de l'enveloppe budgétaire, fixée dans le contrat d'administration, peuvent être engagés, outre les emplois prévus à l'article 1er, des agents en remplacement de membres du personnel temporairement absent.
+
+Art. 6. L'arrêté du Comité de gestion du 4 mars 2015 fixant le plan du personnel de la Caisse auxiliaire d'assurance maladie-invalidité est abrogé.
+
+Art. 7. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Donné à Bruxelles, le 1er septembre 2016.
+
+Le Président du Comité de gestion, L. GOUTRY L'Administrateur général, C. MICLOTTE
+
+Wervingen
+
+Niveau
+
+Functie
+
+CB/GD
+
+Aanwervingsmethode
+
+Eenheden
+
+B
+
+Verpleegkundige Medische Dienst
+
+CB
+
+(interne) mobiliteit/raadpleging wervingsreserve
+
+1
+
+C
+
+Administratief assistent Debiteurenbeheer
+
+CB
+
+(interne) mobiliteit/raadpleging wervingsreserve
+
+1
+
+C
+
+Administratief assistent (Sankt-Vith)
+
+GD
+
+(interne) mobiliteit/raadpleging wervingsreserve
+
+1
+
+C
+
+Administratief assistent financiële dienst
+
+CB
+
+(interne) mobiliteit/raadpleging wervingsreserve
+
+1
+
+C
+
+Administratief assistent (Namen)
+
+GD
+
+(interne) mobiliteit/raadpleging wervingsreserve
+
+1
+
+Interne promoties
+
+A
+
+Attaché Mediprima (GV)
+
+CB
+
+overgangsexamen naar niveau A
+
+1
+
+A
+
+Attaché Debiteurenbeheer (JUR)
+
+CB
+
+overgangsexamen naar niveau A
+
+1
+
+A
+
+Attaché Financiële Dienst
+
+CB
+
+overgangsexamen naar niveau A
+
+1
+
+B
+
+Administratief deskundige Dienst Communicatie
+
+CB
+
+overgangsexamen naar niveau B
+
+1
+
+C
+
+Administratief assistent
+
+GD
+
+overgangsexamen naar niveau C
+
+11
+
+Pour la consultation du tableau, voir image
