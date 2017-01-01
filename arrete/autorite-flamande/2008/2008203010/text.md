@@ -1,0 +1,13 @@
+# Besluit van de Vlaamse Regering van 13 juni 2008 houdende vastlegging van een model van overeenkomst tussen de Vlaamse Regering en de expertisenetwerken en regionale platformen in het kader van de lerarenopleidingen in Vlaanderen
+
+...
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+...
