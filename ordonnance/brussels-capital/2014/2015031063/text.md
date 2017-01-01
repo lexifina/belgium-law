@@ -1,15 +1,21 @@
-# 15 décembre 2014. - Ordonnance relative à la taxe régionale additionnelle à l'impôt des personnes physiques, que le Parlement de la Région de Bruxelles-Capitale a adopté en sa séance du vendredi 12 décembre 2014
+# 15 DECEMBRE 2014. - Ordonnance relative à la taxe régionale additionnelle à l'impôt des personnes physiques, que le Parlement de la Région de Bruxelles-Capitale a adopté en sa séance du vendredi 12 décembre 2014
 
-REGION DE BRUXELLES-CAPITALE
+Article 1. La présente ordonnance règle une matière visée à 1'article 39 de la Constitution.
 
-15 DECEMBRE 2014. - Ordonnance relative à la taxe régionale additionnelle à l'impôt des personnes physiques, que le Parlement de la Région de Bruxelles-Capitale a adopté en sa séance du vendredi 12 décembre 2014 (1)
+Article 2. [¹ § 1er. Pour l'application du titre III/1 de la loi spéciale du 16 janvier 1989 relative au financement des Communautés et des Régions et sans préjudice de l'application de l'article 54 de la même loi spéciale, le nombre de centimes additionnels établis par la Région de Bruxelles-Capitale sur l'impôt Etat réduit est calculé en appliquant la formule suivante :
 
-Le Parlement de la Région de Bruxelles-Capitale a adopté et Nous, Exécutif, sanctionnons ce qui suit :
+[ 100/(100 - f) ] x [ 99,5 - (100 - f) ]
 
-Pour la consultation du tableau, voir image Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+Le résultat obtenu est arrondi au millième supérieur.
 
-Bruxelles, le 15 décembre 2014.
+§ 2. Pour l'application du paragraphe précédent, la variable f est égale à la valeur du facteur d'autonomie, visé au paragraphe 1er de l'article 5/2 de la loi spéciale du 16 janvier 1989 relative au financement des Communautés et des Régions.
 
-Le Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, du Développement territorial, de la Politique de la ville, des Monuments et Sites, des Affaires étudiantes, du Tourisme, de la Fonction publique, de la Recherche scientifique et de la Propreté publique, R. VERVOORT Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé des Finances, du Budget, des Relations extérieures et de la Coopération au Développement, G. VANHENGEL Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de l'Emploi, de l'Economie et de la Lutte contre l'Incendie et l'Aide médicale urgente, D. GOSUIN Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de la Mobilité et des Travaux publics, P. SMET La Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée du Logement, de la Qualité de Vie, de l'Environnement et de l'Energie, Mme C. FREMAULT _______ Note (1) Session ordinaire 2014-2015. Documents du Parlement. - Projet d'ordonnance, A-65/1. - Rapport, A-65/2.
+Les termes " impôt Etat réduit " et " centimes additionnels " ont, pour l'application de la présente ordonnance, la signification qui leur est donnée dans le titre III/1 de la loi spéciale du 16 janvier 1989 relative au financement des Communautés et des Régions]¹
 
-Compte rendu intégral. - Discussion et adoption. Séance du vendredi 12 décembre 2014.
+----------
+
+(1)<ORD [2016-12-12/13](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2016121213), art. 31, 002; En vigueur : 01-01-2017>
+
+Article 3.
+
+<Abrogé par ORD [2016-12-12/13](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2016121213), art. 32, 002; En vigueur : 01-01-2017>
