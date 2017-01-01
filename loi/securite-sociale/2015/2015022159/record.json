@@ -1,20 +1,24 @@
 {
   "id": "2015022159",
-  "title": "28 avril 2015. - Loi portant des dispositions concernant les pensions du secteur public",
-  "act": "NUMAC 2015022159",
+  "title": "28 AVRIL 2015. - Loi portant des dispositions concernant les pensions du secteur public",
+  "act": "NUMAC 2015022159, dossier 2015-04-28/15",
   "made": "2015-04-28",
   "published": "2015-05-13",
-  "in_force": "2015-05-13",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 13 mai 2015; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2017)",
-  "kind": "enactment",
-  "text_as_of": "2015-05-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2015022159.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2017 (En vigueur : 01-01-2017); entrée en vigueur du texte : 1 janvier 2015 (Art.10) (Art.12) (Art.13) (Art.14) (Art.16) (Art.17) (Art.18) (Art.19) (Art.20) (Art.22) (Art.9-Art.20) 1 janvier 2016 (Art.2) (Art.2-Art.6) (Art.24-Art.25) (Art.3)",
+  "kind": "consolidation",
+  "text_as_of": "2017-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2015/04/28/2015022159/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015022159.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-01-01"
+    "Source": "Sécurité sociale",
+    "Publication": "2015-05-13",
+    "Numéro": "2015022159",
+    "page": "25847",
+    "Dossier numéro": "2015-04-28/15",
+    "Entrée en vigueur": "1 janvier 2015 (Art.10) (Art.12) (Art.13) (Art.14) (Art.16) (Art.17) (Art.18) (Art.19) (Art.20) (Art.22) (Art.9-Art.20) 1 janvier 2016 (Art.2) (Art.2-Art.6) (Art.24-Art.25) (Art.3)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
