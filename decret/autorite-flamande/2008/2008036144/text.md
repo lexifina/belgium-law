@@ -1,0 +1,23 @@
+# Decreet van 10 juli 2008 houdende verlenging van sommige van de tijdelijke projecten die zijn vermeld in het besluit van de Vlaamse Regering van 23 juni 2006 betreffende de organisatie van tijdelijke projecten in het basis- en secundair onderwijs
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+### Artikel 3.
+
+...
+
+### Artikel 4.
+
+...
+
+...
+
+...
+
+...
