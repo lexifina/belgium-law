@@ -1,20 +1,24 @@
 {
   "id": "2014203606",
-  "title": "12 mai 2014. - Loi portant création de l'Office des régimes particuliers de sécurité sociale",
-  "act": "NUMAC 2014203606",
+  "title": "12 MAI 2014. - Loi portant création de l'Office des régimes particuliers de sécurité sociale",
+  "act": "NUMAC 2014203606, dossier 2014-05-12/10",
   "made": "2014-05-12",
   "published": "2014-06-10",
-  "in_force": "2014-06-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 juin 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2017)",
-  "kind": "enactment",
-  "text_as_of": "2014-06-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2014203606.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2017 (En vigueur : 01-01-2017); entrée en vigueur du texte : 1 janvier 2015",
+  "kind": "consolidation",
+  "text_as_of": "2017-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/05/12/2014203606/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014203606.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal securite sociale, service public federal interieur et service public federal emploi, travail et concertation sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-01-01"
+    "Source": "Sécurité sociale - Intérieur - Emploi, Travail et Concertation sociale",
+    "Publication": "2014-06-10",
+    "Numéro": "2014203606",
+    "page": "43810",
+    "Dossier numéro": "2014-05-12/10",
+    "Entrée en vigueur": "1 janvier 2015",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
