@@ -1,20 +1,24 @@
 {
   "id": "2010035634",
-  "title": "9 juillet 2010. - Décret relatif à l'enseignement XX",
-  "act": "NUMAC 2010035634",
+  "title": "9 JUILLET 2010. - Décret relatif à l'enseignement XX",
+  "act": "NUMAC 2010035634, dossier 2010-07-09/26",
   "made": "2010-07-09",
   "published": "2010-08-31",
-  "in_force": "2010-08-31",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 31 août 2010; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2017)",
-  "kind": "enactment",
-  "text_as_of": "2010-08-31",
-  "source_url": "https://etaamb.openjustice.be/fr/2010035634.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2017 (En vigueur : 01-01-2017); entrée en vigueur du texte : 1 septembre 2010",
+  "kind": "consolidation",
+  "text_as_of": "2017-02-13",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2010/07/09/2010035634/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2010035634.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2010-08-31",
+    "Numéro": "2010035634",
+    "page": "55794",
+    "Dossier numéro": "2010-07-09/26",
+    "Entrée en vigueur": "1 septembre 2010",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
