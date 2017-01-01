@@ -1,20 +1,24 @@
 {
   "id": "2013027266",
-  "title": "11 décembre 2013. - Décret contenant le budget des recettes de la Région wallonne pour l'année budgétaire 2014",
-  "act": "NUMAC 2013027266",
+  "title": "11 DECEMBRE 2013. - Décret contenant le budget des recettes de la Région wallonne pour l'année budgétaire 2014",
+  "act": "NUMAC 2013027266, dossier 2013-12-11/08",
   "made": "2013-12-11",
   "published": "2013-12-23",
-  "in_force": "2013-12-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 décembre 2013; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2017)",
-  "kind": "enactment",
-  "text_as_of": "2013-12-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2013027266.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2017 (En vigueur : 01-01-2017); entrée en vigueur du texte : 1 janvier 2014",
+  "kind": "consolidation",
+  "text_as_of": "2017-09-21",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2013/12/11/2013027266/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013027266.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-01-01"
+    "Source": "Service public de Wallonie",
+    "Publication": "2013-12-23",
+    "Numéro": "2013027266",
+    "page": "101743",
+    "Dossier numéro": "2013-12-11/08",
+    "Entrée en vigueur": "1 janvier 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
