@@ -1,20 +1,24 @@
 {
   "id": "2007003027",
-  "title": "9 janvier 2007. - Loi visant à octroyer une allocation pour l'acquisition du gasoil, du gaz propane en vrac, du pétrole lampant et du gaz naturel destinés au chauffage d'une habitation privée",
-  "act": "NUMAC 2007003027",
+  "title": "9 JANVIER 2007. - Loi visant à octroyer une allocation pour l'acquisition du gasoil, du gaz propane en vrac, du pétrole lampant et du gaz naturel destinés au chauffage d'une habitation privée",
+  "act": "NUMAC 2007003027, dossier 2007-01-09/36",
   "made": "2007-01-09",
   "published": "2007-01-23",
-  "in_force": "2007-01-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 janvier 2007; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2017)",
-  "kind": "enactment",
-  "text_as_of": "2007-01-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2007003027.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2017 (En vigueur : 01-01-2017); entrée en vigueur du texte : 1 juin 2005 A16 A19",
+  "kind": "consolidation",
+  "text_as_of": "2017-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2007/01/09/2007003027/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2007003027.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-01-01"
+    "Source": "Finances",
+    "Publication": "2007-01-23",
+    "Numéro": "2007003027",
+    "page": "2694",
+    "Dossier numéro": "2007-01-09/36",
+    "Entrée en vigueur": "1 juin 2005 A16 A19",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
