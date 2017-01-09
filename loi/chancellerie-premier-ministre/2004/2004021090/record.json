@@ -1,20 +1,24 @@
 {
   "id": "2004021090",
-  "title": "9 juillet 2004. - Loi portant des dispositions diverses",
-  "act": "NUMAC 2004021090",
+  "title": "9 JUILLET 2004. - Loi portant des dispositions diverses",
+  "act": "NUMAC 2004021090, dossier 2004-07-09/31",
   "made": "2004-07-09",
   "published": "2004-07-15",
-  "in_force": "2004-07-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 juillet 2004; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 janvier 2017)",
-  "kind": "enactment",
-  "text_as_of": "2004-07-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2004021090.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-01-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 janvier 2017 (En vigueur : 09-01-2017); entrée en vigueur du texte : 15 juillet 2004 (ART. 6) 25 juillet 2004 (ART. 3 - ART. 5) (ART. 8 - ART. 11) indéterminée (ART. 2)",
+  "kind": "consolidation",
+  "text_as_of": "2017-01-09",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2004/07/09/2004021090/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2004021090.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-01-09"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "2004-07-15",
+    "Numéro": "2004021090",
+    "page": "55635",
+    "Dossier numéro": "2004-07-09/31",
+    "Entrée en vigueur": "15 juillet 2004 (ART. 6) 25 juillet 2004 (ART. 3 - ART. 5) (ART. 8 - ART. 11) indéterminée (ART. 2)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
