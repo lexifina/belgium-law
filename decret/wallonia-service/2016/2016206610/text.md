@@ -1,0 +1,7 @@
+# 21 DECEMBRE 2016. - Décret portant assentiment à l'Avenant entre le Royaume de Belgique et la Confédération suisse modifiant la Convention du 28 août 1978 entre le Royaume de Belgique et la Confédération suisse en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune, signé à Bruxelles le 10 avril 2014
+
+Article 1. Article unique. Sortiront leur plein et entier effet :
+
+1° la Convention entre le Royaume de Belgique et la Confédération suisse en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune, signée à Berne le 28 août 1978, telle que modifiée par l'Avenant, signé à Bruxelles le 10 avril 2014;
+
+2° l'Avenant, signé à Bruxelles le 10 avril 2014, modifiant la Convention entre le Royaume de Belgique et la Confédération suisse en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune, signée à Berne le 28 août 1978.
