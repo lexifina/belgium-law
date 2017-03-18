@@ -1,0 +1,5 @@
+# 10 FEVRIER 2017. - Décret portant assentiment au deuxième protocole, signé à Londres le 13 mars 2014, modifiant la Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement du Royaume-Uni de Grande-Bretagne et d'Irlande du Nord tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur les gains en capital, signée à Bruxelles le 1er juin 1987, telle que modifiée par le protocole, signé à Paris le 24 juin 2009
+
+Article 1er. Le présent décret règle une matière communautaire et régionale.
+
+Article 2. Le deuxième protocole, signé à Londres le 13 mars 2014,, modifiant la convention entre le Gouvernement du Royaume de Belgique et le Gouvernement du Royaume de Grande-Bretagne et d'Irlande du Nord tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur les gains de capital, signée à Bruxelles le 1er juin 1987, telle que modifiée par le protocole, signé à Paris le 24 juin 2009, sortira son plein et entier effet.
