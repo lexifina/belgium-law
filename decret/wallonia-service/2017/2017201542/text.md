@@ -1,0 +1,3 @@
+# 16 FEVRIER 2017. - Décret portant assentiment à l'Accord entre le Royaume de Belgique, représenté par son Gouvernement, et l'Etat d'Israël, représenté par son Gouvernement, sur l'exercice d'activités à but lucratif par certains membres de la famille du personnel de missions diplomatiques ou de postes consulaires, fait à Jérusalem le 11 novembre 2013
+
+Article 1. Article unique. L'Accord entre le Royaume de Belgique, représenté par son Gouvernement, et l'Etat d'Israël, représenté par son Gouvernement, sur l'exercice d'activités à but lucratif par certains membres de la famille du personnel de missions diplomatiques ou de postes consulaires, fait à Jérusalem le 11 novembre 2013, sortira son plein et entier effet.
