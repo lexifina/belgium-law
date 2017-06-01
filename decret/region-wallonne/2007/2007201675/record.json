@@ -1,20 +1,24 @@
 {
   "id": "2007201675",
-  "title": "19 avril 2007. - Décret -cadre modifiant le Code wallon de l'Aménagement du Territoire, de l'Urbanisme et du Patrimoine en vue de promouvoir la performance énergétique des bâtiments",
-  "act": "NUMAC 2007201675",
+  "title": "19 AVRIL 2007. - Décret -cadre modifiant le Code wallon de l'Aménagement du Territoire, de l'Urbanisme et du Patrimoine en vue de promouvoir la performance énergétique des bâtiments",
+  "act": "NUMAC 2007201675, dossier 2007-04-19/34",
   "made": "2007-04-19",
   "published": "2007-05-29",
-  "in_force": "2007-05-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 mai 2007; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juin 2017)",
-  "kind": "enactment",
-  "text_as_of": "2007-05-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2007201675.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-06-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juin 2017 (En vigueur : 01-06-2017); entrée en vigueur du texte : 29 mai 2007 (ART. 16) (Art.16) indéterminée (ART. (10)) (ART. (17)) (Art.12)",
+  "kind": "consolidation",
+  "text_as_of": "2017-06-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2007/04/19/2007201675/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2007201675.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-06-01"
+    "Source": "Région Wallonne",
+    "Publication": "2007-05-29",
+    "Numéro": "2007201675",
+    "page": "28444",
+    "Dossier numéro": "2007-04-19/34",
+    "Entrée en vigueur": "29 mai 2007 (ART. 16) (Art.16) indéterminée (ART. (10)) (ART. (17)) (Art.12)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
