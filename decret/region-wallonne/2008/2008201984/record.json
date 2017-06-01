@@ -1,20 +1,24 @@
 {
   "id": "2008201984",
-  "title": "22 mai 2008. - Décret modifiant les articles 35 et 111 du Code wallon de l'Aménagement du Territoire, de l'Urbanisme, du Patrimoine et de l'Energie (CWATUPE)",
-  "act": "NUMAC 2008201984",
+  "title": "22 MAI 2008. - Décret modifiant les articles 35 et 111 du Code wallon de l'Aménagement du Territoire, de l'Urbanisme, du Patrimoine et de l'Energie (CWATUPE)",
+  "act": "NUMAC 2008201984, dossier 2008-05-22/34",
   "made": "2008-05-22",
   "published": "2008-06-05",
-  "in_force": "2008-06-05",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 5 juin 2008; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juin 2017)",
-  "kind": "enactment",
-  "text_as_of": "2008-06-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2008201984.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-06-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juin 2017 (En vigueur : 01-06-2017); entrée en vigueur du texte : 15 juin 2008",
+  "kind": "consolidation",
+  "text_as_of": "2017-06-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2008/05/22/2008201984/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2008201984.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region wallonne",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-06-01"
+    "Source": "Région Wallonne",
+    "Publication": "2008-06-05",
+    "Numéro": "2008201984",
+    "page": "28561",
+    "Dossier numéro": "2008-05-22/34",
+    "Entrée en vigueur": "15 juin 2008",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
