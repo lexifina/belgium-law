@@ -1,0 +1,11 @@
+# 26 DECEMBRE 2015. - Loi portant assentiment à l'Accord entre le Royaume de Belgique, représenté par son Gouvernement, et l'Etat d'Israël, représenté par son Gouvernement, sur l'exercice d'activités à but lucratif par certains membres de la famille du personnel de missions diplomatiques ou de postes consulaires, fait à Jérusalem le 11 novembre 2013
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+Article 2. L'Accord entre le Royaume de Belgique, représenté par son Gouvernement, et l'Etat d'Israël, représenté par son Gouvernement, sur l'exercice d'activités à but lucratif par certains membres de la famille du personnel de missions diplomatiques ou de postes consulaires, fait à Jérusalem le 11 novembre 2013, sortira son plein et entier effet .
+
+### ANNEXE.
+
+Article N. Accord entre le Royaume de Belgique, représenté par son Gouvernement, et l'Etat d'Israël, représenté par son Gouvernement, sur l'exercice d'activités à but lucratif par certains membres de la famille du personnel de missions diplomatiques ou de postes consulaires, fait à Jérusalem le 11 novembre 2013
+
+(Pour l'Accord, voir : [2013-11-11/08](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2013111108))
