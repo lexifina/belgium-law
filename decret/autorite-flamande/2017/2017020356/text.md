@@ -1,0 +1,17 @@
+# 12 MAI 2017. - Décret modifiant le décret du 8 juillet 2011 réglant le budget, la comptabilité, l'attribution de subventions et le contrôle de leur utilisation, et le contrôle par la Cour des Comptes, le décret du 30 mars 1999 portant organisation de l'assurance soins et le décret du 24 juin 2016 relatif à la protection sociale flamande, en ce qui concerne la date de dépôt du budget auprès du Parlement flamand
+
+Article 1er. Le présent décret règle une matière communautaire et régionale.
+
+Article 2. A l'article 15, § 2 du décret du 8 juillet 2011 réglant le budget, la comptabilité, l'attribution de subventions et le contrôle de leur utilisation, et le contrôle par la Cour des Comptes, remplacé par le décret du 9 novembre 2012, sont apportées les modifications suivantes :
+
+1° à l'alinéa 1er, le membre de phrase " 21 octobre " est remplacé par le membre de phrase " 28 octobre " et le membre de phrase " 30 avril " est remplacé par le membre de phrase " 27 avril " ;
+
+2° dans l'alinéa 2, le membre de phrase " 28 octobre " est remplacé par le membre de phrase " 31 octobre " ;
+
+3° il est ajouté un alinéa 3, rédigé comme suit :
+
+" Les délais énoncés à l'alinéa 2 s'appliquent également au dépôt du projet de décret contenant diverses mesures d'accompagnement ou du premier ajustement du budget. ".
+
+Article 3. L'article 21, § 1er du décret du 30 mars 1999 portant organisation de l'assurance soins est abrogé.
+
+Article 4. L'article 26 du décret du 24 juin 2016 relatif à la protection sociale flamande est abrogé.
