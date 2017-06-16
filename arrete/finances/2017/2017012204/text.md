@@ -1,0 +1,13 @@
+# 8 juin 2017. - Arrêté ministériel retirant l'arrêté ministériel du 9 mars 2017 déterminant la date de la première livraison matérielle des enveloppes scellées et de leurs inventaires mentionnée à l'article 32 de la loi du 24 juillet 2008 portant des dispositions diverses (I)
+
+SERVICE PUBLIC FEDERAL FINANCES
+
+8 JUIN 2017. - Arrêté ministériel retirant l'arrêté ministériel du 9 mars 2017 déterminant la date de la première livraison matérielle des enveloppes scellées et de leurs inventaires mentionnée à l'article 32 de la loi du 24 juillet 2008Documents pertinents retrouvés type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202687 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202688 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer portant des dispositions diverses (I)
+
+Le Ministre des Finances, Vu la loi du 24 juillet 2008Documents pertinents retrouvés type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202687 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202688 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer portant des dispositions diverses (I), l'article 32, § 2, alinéa 4, inséré par la loi du 21 décembre 2013;
+
+Vu l'arrêté ministériel du 9 mars 2017 déterminant la date de la première livraison matérielle des enveloppes scellées et de leurs inventaires mentionnée à l'article 32 de la loi du 24 juillet 2008Documents pertinents retrouvés type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202687 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202688 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer portant des dispositions diverses (I), Arrête : Article unique. L'arrêté ministériel du 9 mars 2017 déterminant la date de la première livraison matérielle des enveloppes scellées et de leurs inventaires mentionnée à l'article 32 de la loi du 24 juillet 2008Documents pertinents retrouvés type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202687 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) type loi prom. 24/07/2008 pub. 07/08/2008 numac 2008202688 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer portant des dispositions diverses (I), est retiré.
+
+Bruxelles, le 8 juin 2017.
+
+J. VAN OVERTVELDT
