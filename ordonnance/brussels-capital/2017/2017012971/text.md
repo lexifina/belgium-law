@@ -1,0 +1,9 @@
+# 23 JUIN 2017. - Ordonnance portant assentiment : 1° à la Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de l'Etat du Qatar tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, faite à Doha le 6 novembre 2007; 2° au Protocole, fait à Doha le 22 mars 2015, modifiant la Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de l'Etat du Qatar tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, faite à Doha le 6 novembre 2007
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. Sortiront leur plein et entier effet :
+
+1° la Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de l'Etat du Qatar tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, faite à Doha le 6 novembre 2007 ;
+
+2° le Protocole, fait à Doha le 22 mars 2015, modifiant la Convention entre le Gouvernement du Royaume de Belgique et le Gouvernement de l'Etat du Qatar tendant à éviter la double imposition et à prévenir l'évasion fiscale en matière d'impôts sur le revenu, faite à Doha le 6 novembre 2007.
