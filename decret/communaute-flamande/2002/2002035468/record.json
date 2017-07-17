@@ -1,20 +1,24 @@
 {
   "id": "2002035468",
-  "title": "29 mars 2002. - Décret portant confirmation des autorisations urbanistiques accordées par le Gouvernement flamand le 18 mars 2002 en application du décret du 14 décembre 2001 pour quelques permis de bâtir auxquels s'appliquent des raisons obligatoires de grand intérêt publique (TRADUCTION)",
-  "act": "NUMAC 2002035468",
+  "title": "29 MARS 2002. - Décret portant confirmation des autorisations urbanistiques accordées par le Gouvernement flamand le 18 mars 2002 en application du décret du 14 décembre 2001 pour quelques permis de bâtir auxquels s'appliquent des raisons obligatoires de grand intérêt publique (TRADUCTION)",
+  "act": "NUMAC 2002035468, dossier 2002-03-29/30",
   "made": "2002-03-29",
   "published": "2002-03-30",
-  "in_force": "2002-03-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 mars 2002; première version, avant le texte consolidé Justel déjà publié (en vigueur 17 juillet 2017)",
-  "kind": "enactment",
-  "text_as_of": "2002-03-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2002035468.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-07-17",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 17 juillet 2017 (En vigueur : 17-07-2017); entrée en vigueur du texte : 9 avril 2002",
+  "kind": "consolidation",
+  "text_as_of": "2017-07-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2002/03/29/2002035468/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2002035468.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-07-17"
+    "Source": "Communauté flamande",
+    "Publication": "2002-03-30",
+    "Numéro": "2002035468",
+    "page": "13615",
+    "Dossier numéro": "2002-03-29/30",
+    "Entrée en vigueur": "9 avril 2002",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
