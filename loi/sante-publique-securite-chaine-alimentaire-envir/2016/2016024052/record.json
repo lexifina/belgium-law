@@ -1,20 +1,24 @@
 {
   "id": "2016024052",
-  "title": "15 février 2016. - Loi modifiant la loi du 5 juillet 1994 relative au sang et aux dérivés du sang d'origine humaine en ce qui concerne le caractère altruiste du don de sang par des personnes atteintes d'hémochromatose",
-  "act": "NUMAC 2016024052",
+  "title": "15 FEVRIER 2016. - Loi modifiant la loi du 5 juillet 1994 relative au sang et aux dérivés du sang d'origine humaine en ce qui concerne le caractère altruiste du don de sang par des personnes atteintes d'hémochromatose",
+  "act": "NUMAC 2016024052, dossier 2016-02-15/28",
   "made": "2016-02-15",
   "published": "2016-03-14",
-  "in_force": "2016-03-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 mars 2016; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 septembre 2017)",
-  "kind": "enactment",
-  "text_as_of": "2016-03-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2016024052.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-09-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 septembre 2017 (En vigueur : 07-09-2017); entrée en vigueur du texte : 1 avril 2016",
+  "kind": "consolidation",
+  "text_as_of": "2017-09-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2016/02/15/2016024052/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016024052.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal sante publique, securite de la chaine alimentaire et environnement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-09-07"
+    "Source": "Sante Publique, Sécurité de la Chaine Alimentaire et Environnement",
+    "Publication": "2016-03-14",
+    "Numéro": "2016024052",
+    "page": "16899",
+    "Dossier numéro": "2016-02-15/28",
+    "Entrée en vigueur": "1 avril 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
