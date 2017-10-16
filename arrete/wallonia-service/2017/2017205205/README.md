@@ -1,0 +1,11 @@
+# 21 septembre 2017. - Arrêté du Gouvernement wallon relatif à la mise en oeuvre du programme européen à destination des écoles fondamentales en exécution de l'article 23 du Règlement (UE) n° 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles et abrogeant les Règlements (CEE) n° 922/72, (CEE) n° 234/79, (CE) n° 1037/2001 et (CE) n° 1234/2007 du Conseil
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2017205205.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2017-10-16. Justel notes no dated amendment.
+
+Made: 2017-09-21. Published: 2017-10-16.
+
+In-force basis: date de publication au Moniteur belge (16 octobre 2017); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
