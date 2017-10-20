@@ -1,0 +1,5 @@
+# 12 OCTOBRE 2017. - Décret portant assentiment à l'accord de coopération entre l'Etat fédéral, la Région flamande, la Région wallonne, la Région de Bruxelles-Capitale, la Communauté flamande, la Communauté française et la Communauté germanophone en vue de transposer partiellement la Directive 2014/61/UE du Parlement européen et du Conseil du 15 mai 2014 relative à des mesures visant à réduire le coût du déploiement de réseaux de communications électroniques à haut débit
+
+Article 1er. Assentiment est donné à l'accord de coopération du 28 juin 2017 entre l'Etat fédéral, la Région flamande, la Région wallonne, la Région de Bruxelles-Capitale, la Communauté flamande, la Communauté française et la Communauté germanophone en vue de transposer partiellement la Directive 2014/61/UE du Parlement européen et du Conseil du 15 mai 2014 relative à des mesures visant à réduire le coût du déploiement de réseaux de communications électroniques à haut-débit.
+
+Article 2. Le présent décret entre en vigueur le jour de la publication au Moniteur belge du dernier des actes d'assentiment des parties à cet accord.
