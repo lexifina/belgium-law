@@ -1,0 +1,41 @@
+# 6 octobre 2017. - Arrêté ministériel modifiant l'arrêté ministériel du 23 avril 2014 fixant les critères généraux d'agrément des médecins spécialistes, des maîtres de stage et des services de stage
+
+6 OCTOBRE 2017. - Arrêté ministériel modifiant l'arrêté ministériel du 23 avril 2014 fixant les critères généraux d'agrément des médecins spécialistes, des maîtres de stage et des services de stage
+
+La Ministre de la Santé publique, Vu la loi relative à l'exercice des professions des soins de santé, coordonnée le 10 mai 2015, l'article 88 ;
+
+Vu l'arrêté royal du 21 avril 1983 fixant les modalités de l'agrément des médecins spécialistes et des médecins généralistes ;
+
+Vu l'arrêté ministériel du 23 avril 2014 fixant les critères généraux d'agrément des médecins spécialistes, des maîtres de stage et des services de stage ;
+
+Vu l'avis du Conseil supérieur des médecins spécialistes et des médecins généralistes, donné le 23 février 2017 ;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 31 mai 2017 ;
+
+Vu l'avis 61.762/2/V du Conseil d'Etat, donné le 10 août 2017, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, Arrête :
+
+Article 1er.Dans l'arrêté ministériel du 23 avril 2014 fixant les critères généraux d'agrément des médecins spécialistes, des maîtres de stage et des services de stage, l'article 4 est remplacé comme suit : «
+
+Art. 4. La formation pratique est exercée à temps plein ou à temps partiel. Dans ce dernier cas, le candidat spécialiste a l'autorisation du maître de stage coordinateur et du maître de stage, et la durée de la formation est prolongée proportionnellement.
+
+Une formation pratique à temps partiel peut être autorisée par la commission d'agrément compétente pour autant qu'un taux d'activité minimum de 50% soit atteint. »
+
+Art. 2. A l'article 5 du même arrêté, les mots « conformément aux directives établies par le ministre ayant la Santé publique dans ses attributions » sont supprimés.
+
+Art. 3. L'article 10 du même arrêté, modifié par l'arrêté ministériel du 13 septembre 2016, est remplacé comme suit : «
+
+Art. 10. Par dérogation à l'article 1er du présent arrêté, le présent article ne s'applique pas à l'agrément des médecins spécialistes pour tous les titres de niveau 3.
+
+Le stage peut être accompli pour 40 % au maximum dans un service de stage non établi dans un hôpital.
+
+Concernant le stage dans un service de stage établi dans un hôpital, il est accompli pour minimum douze mois dans un hôpital désigné comme hôpital universitaire ou dans un hôpital dont le service de stage est désigné comme universitaire en application de la loi coordonnée du 10 juillet 2008 sur les hôpitaux et autres établissements de soins.
+
+Concernant le stage dans un service de stage établi dans un hôpital, il est également accompli pour minimum douze mois dans un hôpital qui n'est pas désigné comme hôpital universitaire ou dans un hôpital dont le service de stage n'est pas désigné comme universitaire en application de la loi coordonnée du 10 juillet 2008 sur les hôpitaux et autres établissements de soins.
+
+La durée du stage effectué en application de l'article 11 du présent arrêté, ainsi que du stage remplacé par une étude scientifique en application de l'article 14 du présent arrêté, n'entre pas en ligne de compte. »
+
+Art. 4. A l'article 12, § 1er, du même arrêté, modifié par l'arrêté ministériel du 13 septembre 2016, les mots « six mois » sont remplacés par les mots « douze mois ».
+
+Bruxelles, le 6 octobre 2017.
+
+M. DE BLOCK
