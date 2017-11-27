@@ -1,20 +1,24 @@
 {
   "id": "2017030544",
-  "title": "10 juillet 2017. - Loi contenant le premier ajustement du budget général des dépenses pour l'année budgétaire 2017",
-  "act": "NUMAC 2017030544",
+  "title": "10 JUILLET 2017. - Loi contenant le premier ajustement du budget général des dépenses pour l'année budgétaire 2017",
+  "act": "NUMAC 2017030544, dossier 2017-07-10/09",
   "made": "2017-07-10",
   "published": "2017-07-24",
-  "in_force": "2017-07-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 juillet 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 27 novembre 2017)",
-  "kind": "enactment",
-  "text_as_of": "2017-07-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2017030544.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-11-27",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 27 novembre 2017 (En vigueur : 27-11-2017); entrée en vigueur du texte : 24 juillet 2017",
+  "kind": "consolidation",
+  "text_as_of": "2017-11-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2017/07/10/2017030544/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017030544.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal strategie et appui",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-11-27"
+    "Source": "Stratégie et Appui",
+    "Publication": "2017-07-24",
+    "Numéro": "2017030544",
+    "page": "74787",
+    "Dossier numéro": "2017-07-10/09",
+    "Entrée en vigueur": "24 juillet 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
