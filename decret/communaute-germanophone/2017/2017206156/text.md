@@ -1,0 +1,3 @@
+# 23 OCTOBRE 2017. - Décret portant assentiment à l'Accord de coopération du 14 juillet 2016 entre la Communauté flamande, la Région wallonne, la Commission communautaire commune et la Communauté germanophone concernant les modifications à apporter à la règlementation relative aux allocations familiales
+
+Article 1. Article unique - Assentiment est donné à l'Accord de coopération du 14 juillet 2016 entre la Communauté flamande, la Région wallonne, la Commission communautaire commune et la Communauté germanophone concernant les modifications à apporter à la règlementation relative aux allocations familiales.
