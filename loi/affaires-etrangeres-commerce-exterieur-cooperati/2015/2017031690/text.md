@@ -1,0 +1,11 @@
+# 9 SEPTEMBRE 2015. - Loi portant assentiment à l'Accord euro-méditerranéen relatif aux services aériens entre l'Union européenne et ses Etats membres, d'une part, et le Royaume hachémite de Jordanie, d'autre part, fait à Bruxelles le 15 décembre 2010
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+Article 2. L'Accord euro-méditerranéen relatif aux services aériens entre l'Union européenne et ses Etats membres, d'une part, et le Royaume hachémite de Jordanie, d'autre part, fait à Bruxelles le 15 décembre 2010, sortira son plein et entier effet.
+
+### ANNEXE.
+
+Article N. Accord euro-méditerranéen relatif aux services aériens entre l'Union européenne et ses Etats membres, d'une part, et le Royaume hachémite de Jordanie
+
+(NOTE : pour l'Accord euro-méditerranéen, voir [2010-12-15/17](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2010121517))
