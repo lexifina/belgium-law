@@ -1,20 +1,24 @@
 {
   "id": "2016035830",
-  "title": "4 mai 2016. - Décret modifiant divers décrets en conséquence de l'intégration des tâches de l'agence \" Inspectie RWO \" (Inspection de l'Aménagement du Territoire, de la Politique du Logement et du Patrimoine Immobilier) dans le Département de l'Environnement, de la Nature et de l'Energie et dans l'agence \" Wonen-Vlaanderen \" (Logement - Flandre), ainsi que concernant les fonds budgétaires et d'autres adaptations techniques",
-  "act": "NUMAC 2016035830",
+  "title": "4 MAI 2016. - Décret modifiant divers décrets en conséquence de l'intégration des tâches de l'agence \" Inspectie RWO \" (Inspection de l'Aménagement du Territoire, de la Politique du Logement et du Patrimoine Immobilier) dans le Département de l'Environnement, de la Nature et de l'Energie et dans l'agence \" Wonen-Vlaanderen \" (Logement - Flandre), ainsi que concernant les fonds budgétaires et d'autres adaptations techniques",
+  "act": "NUMAC 2016035830, dossier 2016-05-04/15",
   "made": "2016-05-04",
   "published": "2016-06-02",
-  "in_force": "2016-06-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 juin 2016; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 décembre 2017)",
-  "kind": "enactment",
-  "text_as_of": "2016-06-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2016035830.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2017-12-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 décembre 2017 (En vigueur : 30-12-2017); entrée en vigueur du texte : 1 septembre 2016",
+  "kind": "consolidation",
+  "text_as_of": "2017-12-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2016/05/04/2016035830/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016035830.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2017-12-30"
+    "Source": "Autorité flamande",
+    "Publication": "2016-06-02",
+    "Numéro": "2016035830",
+    "page": "34019",
+    "Dossier numéro": "2016-05-04/15",
+    "Entrée en vigueur": "1 septembre 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
