@@ -1,0 +1,23 @@
+{
+  "id": "1884041550",
+  "title": "15 AVRIL 1884. - Loi sur les prêts agricoles.",
+  "act": "NUMAC 1884041550, dossier 1884-04-15/30",
+  "made": "1884-04-15",
+  "published": "1884-05-11",
+  "in_force": "2018-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2018 (En vigueur : 01-01-2018); entrée en vigueur du texte : 21 mai 1884",
+  "kind": "consolidation",
+  "text_as_of": "2018-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/1884/04/15/1884041550/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1884041550.md (CC0 copy of Justel)",
+  "source_metadata": {
+    "Publication": "1884-05-11",
+    "Numéro": "1884041550",
+    "page": "1805",
+    "Dossier numéro": "1884-04-15/30",
+    "Entrée en vigueur": "21 mai 1884",
+    "Statut": "in_force"
+  },
+  "history": "current-only"
+}
