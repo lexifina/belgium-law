@@ -1,20 +1,24 @@
 {
   "id": "2015205985",
-  "title": "17 décembre 2015. - Décret modifiant le décret du 15 décembre 2011 portant organisation du budget et de la comptabilité des services du Gouvernement wallon, le décret du 5 mars 2008 portant constitution de l'Agence wallonne de l'air et du climat et le Code wallon du Logement et de l'Habitat durable",
-  "act": "NUMAC 2015205985",
+  "title": "17 DECEMBRE 2015. - Décret modifiant le décret du 15 décembre 2011 portant organisation du budget et de la comptabilité des services du Gouvernement wallon, le décret du 5 mars 2008 portant constitution de l'Agence wallonne de l'air et du climat et le Code wallon du Logement et de l'Habitat durable",
+  "act": "NUMAC 2015205985, dossier 2015-12-17/10",
   "made": "2015-12-17",
   "published": "2015-12-29",
-  "in_force": "2015-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2015; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2018)",
-  "kind": "enactment",
-  "text_as_of": "2015-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2015205985.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2018 (En vigueur : 01-01-2018); entrée en vigueur du texte : 8 janvier 2016",
+  "kind": "consolidation",
+  "text_as_of": "2018-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2015/12/17/2015205985/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2015205985.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-01-01"
+    "Source": "Service public de Wallonie",
+    "Publication": "2015-12-29",
+    "Numéro": "2015205985",
+    "page": "80109",
+    "Dossier numéro": "2015-12-17/10",
+    "Entrée en vigueur": "8 janvier 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
