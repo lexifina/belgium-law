@@ -1,0 +1,29 @@
+# 1 février 2018. - Arrêté royal fixant la cotisation annuelle à verser pour l'année 2017 par le Service des soins de santé de l'Institut national d'assurance maladie- invalidité telle qu'elle est prévue par l'arrêté royal du 17 août 2007 instituant un régime d'avantages sociaux pour certains praticiens de l'art dentaire
+
+1er FEVRIER 2018 . - Arrêté royal fixant la cotisation annuelle à verser pour l'année 2017 par le Service des soins de santé de l'Institut national d'assurance maladie- invalidité telle qu'elle est prévue par l'arrêté royal du 17 août 2007 instituant un régime d'avantages sociaux pour certains praticiens de l'art dentaire
+
+PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, notamment l'article 54, remplacé par la loi programme du 22 décembre 2003;
+
+Vu l'arrêté royal du 17 août 2007 instituant un régime d'avantages sociaux pour certains praticiens de l'art dentaire, notamment l'article 2;
+
+Vu l'accord National dento-mutualiste, conclu le 12 avril 2017;
+
+Vu l'avis de la Commission nationale dento-mutualiste du 29 juin 2017;
+
+Vu l'avis de la Commission de contrôle budgétaire, donné le 19 juillet 2017 ;
+
+Vu l'avis du Comité de l'assurance Soins de santé donné le 24 juillet 2017;
+
+Vu l'avis de l'Inspecteur des finances donné le 28 septembre 2017, Vu l'accord du Ministre du Budget donné le 24 janvier 2018;
+
+Sur la proposition de Notre Ministre des Affaires sociales et de la Santé publique, Nous avons arrêté et arrêtons :
+
+Article 1er.La cotisation annuelle, prévue à l'article 2 de l'arrêté royal du 17 août 2007 instituant un régime d'avantages sociaux pour certains praticiens de l'art dentaire est fixée à 2.309,75 euros pour l'année 2017.
+
+Art. 2. Le ministre qui a les Affaires sociales dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 1er février 2018.
+
+PHILIPPE Par le Roi : La Ministre des Affaires sociales et de la Santé publique, M. DE BLOCK
