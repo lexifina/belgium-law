@@ -1,0 +1,3 @@
+# 29 JANVIER 2018. - Décret portant assentiment à l'accord de coopération du 14 juillet 2017 entre l'Etat fédéral, les Communautés et les Régions dans le cadre de la transposition de la directive 2014/61/UE du Parlement européen et du Conseil du 15 mai 2014 relative à des mesures visant à réduire le coût du déploiement de réseaux de communications électroniques à haut débit
+
+Article 1. Article unique - Assentiment est donné à l'accord de coopération du 14 juillet 2017 entre l'Etat fédéral, les Communautés et les Régions dans le cadre de la transposition de la directive 2014/61/UE du Parlement européen et du Conseil du 15 mai 2014 relative à des mesures visant à réduire le coût du déploiement de réseaux de communications électroniques à haut débit.
