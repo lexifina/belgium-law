@@ -1,0 +1,3 @@
+# 1 FEVRIER 2018. - Décret portant assentiment à l'Accord de coopération entre, d'une part, la Communauté française de Belgique et la Région wallonne et, d'autre part, l'Organisation de Libération de la Palestine (O.L.P.) agissant pour le compte de l'Autorité palestinienne, fait à Bruxelles le 29 janvier 2001
+
+Article 1. Article unique. L'Accord de coopération entre, d'une part, la Communauté française de Belgique et la Région wallonne et, d'autre part, l'Organisation de Libération de la Palestine (O.L.P.) agissant pour le compte de l'Autorité palestinienne, fait à Bruxelles le 29 janvier 2001, sortira son plein et entier effet.
