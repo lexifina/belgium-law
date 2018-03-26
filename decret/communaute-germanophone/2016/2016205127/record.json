@@ -1,20 +1,24 @@
 {
   "id": "2016205127",
-  "title": "26 septembre 2016. - Décret relatif à l'aide aux victimes et à l'aide spécialisée aux victimes",
-  "act": "NUMAC 2016205127",
+  "title": "26 SEPTEMBRE 2016. - Décret relatif à l'aide aux victimes et à l'aide spécialisée aux victimes",
+  "act": "NUMAC 2016205127, dossier 2016-09-26/13",
   "made": "2016-09-26",
   "published": "2016-10-19",
-  "in_force": "2016-10-19",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 19 octobre 2016; première version, avant le texte consolidé Justel déjà publié (en vigueur 26 mars 2018)",
-  "kind": "enactment",
-  "text_as_of": "2016-10-19",
-  "source_url": "https://etaamb.openjustice.be/fr/2016205127.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-03-26",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 26 mars 2018 (En vigueur : 26-03-2018); entrée en vigueur du texte : 29 octobre 2016",
+  "kind": "consolidation",
+  "text_as_of": "2018-03-26",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2016/09/26/2016205127/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016205127.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute germanophone",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-03-26"
+    "Source": "Communauté germanophone",
+    "Publication": "2016-10-19",
+    "Numéro": "2016205127",
+    "page": "70592",
+    "Dossier numéro": "2016-09-26/13",
+    "Entrée en vigueur": "29 octobre 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
