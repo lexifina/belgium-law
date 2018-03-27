@@ -1,0 +1,41 @@
+# 21 mars 2018. - Ordonnance relative à l'obligation d'engager des personnes handicapées dans les administrations des CPAS
+
+COMMISSION COMMUNAUTAIRE COMMUNE DE BRUXELLES-CAPITALE
+
+21 MARS 2018. - Ordonnance relative à l'obligation d'engager des personnes handicapées dans les administrations des CPAS (1)
+
+L'Assemblée réunie de la Commission communautaire commune a adopté et Nous, Exécutif, sanctionnons ce qui suit :
+
+Article 1er.La présente ordonnance règle une matière visée à l'article 135 de la Constitution.
+
+Art. 2. Les administrations des centres publics d'action sociale emploient au moins une personne handicapée à mi-temps par tranche de vingt équivalents temps plein prévus au cadre du personnel.
+
+Art. 3. Il y a lieu d'entendre par « organisme de reconnaissance » les six organismes suivants : 1° la Direction Générale Personnes handicapées du Service public fédéral Sécurité sociale;2° le Service bruxellois francophone des personnes handicapées de la Commission communautaire française, dénommé « Service Phare »;3° la « Vlaams Agentschap voor Personen met een Handicap »;4° l'Agence pour une Vie de Qualité, en abrégé AViQ;5° l'Office de la Communauté germanophone pour les personnes handicapées (Dienststelle der Deutschsprachigen Gemeinschaft für Personen mit einer Behinderung);6° le « Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding » (VDAB).Dans ce cas précis, la reconnaissance est limitée aux personnes bénéficiant de « Bijzondere tewerkstellingsondersteunende maatregelen » (BOTM) octroyées par le VDAB pour les travailleurs en situation de handicap.
+
+Art. 4. Peuvent occuper un emploi du quota réservé aux personnes handicapées, les candidats qui remplissent au moment du recrutement au moins l'une des conditions suivantes : 1° avoir été enregistré auprès d'un des organismes de reconnaissance visés à l'article 3 ou avoir fait l'objet d'une décision d'intervention de la part d'un de ceux-ci, et avoir communiqué à un de ceux-ci toute décision relative aux dispositions d'aide ou d'intégration sociale ou professionnelle prise par le pouvoir fédéral ou communautaire;2° avoir été victime d'un accident du travail et fournir une attestation délivrée par l'Agence fédérale des risques professionnels (Fedris) ou par l'Office médico-social de l'Etat certifiant une incapacité d'au moins 66 %;3° avoir été victime d'une maladie professionnelle et fournir une attestation délivrée par l'Agence fédérale des risques professionnels (Fedris) ou par l'Office médico-social de l'Etat certifiant une incapacité d'au moins 66 %;4° avoir été victime d'un accident de droit commun et fournir une copie du jugement délivré par le greffe du tribunal certifiant que le handicap ou l'incapacité est d'au moins 66 %;5° avoir été victime d'un accident domestique et fournir une copie de la décision de l'organe assureur certifiant que l'incapacité permanente est d'au moins 66 %;6° bénéficier d'une allocation de remplacement de revenu ou d'intégration en vertu de la loi du 27 février 1987Documents pertinents retrouvés type loi prom. 27/02/1987 pub. 18/10/2004 numac 2004000528 source service public federal interieur Loi relative aux allocations aux handicapés Traduction allemande fermer relative aux allocations aux personnes handicapées;7° être diplômé de l'enseignement spécialisé;8° avoir été reconnu définitivement inapte à l'exercice de ses activités habituelles par l'Administration de l'Expertise médicale ou par le service interne ou externe auquel l'employeur précédent était affilié, mais apte à certaines fonctions désignées par l'Administration de l'Expertise médicale ou le Service interne de prévention et de protection au travail (SIPP).
+
+Art. 5. La passation de contrats de travaux, de fournitures et de services avec les entreprises de travail adapté est équivalente à l'obligation d'emploi visée à l'article 2. Pour calculer le nombre de travailleurs handicapés exprimé en équivalents temps plein correspondants, on divise le prix des travaux, fournitures et services par la rémunération annuelle accordée à un agent occupé à temps plein bénéficiaire de l'échelle D4 d'employé d'administration avec 10 ans d'ancienneté (100 % indice 138.01).
+
+La formule est la suivante : mP(t,f,s)m/R(a) où : P(t,f,s) est le prix des travaux, fournitures et services figurant au contrat;
+
+R(a) est la rémunération annuelle d'un agent selon l'échelle D4 avec dix ans d'ancienneté (100 % indice 138.01).
+
+Si l'obligation d'emploi visée à l'article 2 est supérieure à un équivalent temps plein, les administrations publiques ont la possibilité d'y satisfaire pour moitié par la passation de contrats de travaux, de fournitures et de services avec les entreprises de travail adapté.
+
+Art. 6. L'application des articles 2 et 5 de la présente ordonnance donne lieu à une évaluation générale annuelle dans un rapport à l'Assemblée réunie de la Commission communautaire commune. Les modalités pratiques relatives à l'évaluation sont fixées par le Collège réuni.
+
+Art. 7. Sur la base de l'évaluation, les membres du conseil de l'action sociale et du conseil communal de la commune du CPAS défaillant et l'Assemblée réunie de la Commission communautaire commune sont informés de la violation des dispositions de la présente ordonnance.
+
+Art. 8. La présente ordonnance entre en vigueur le jour de sa publication au Moniteur belge.
+
+Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
+
+Bruxelles, le 21 mars 2018.
+
+Le Membre du Collège réuni compétent pour la Politique de la Santé, la Fonction publique, les Finances, le Budget et les Relations extérieures, G. VANHENGEL Le Membre du Collège réuni compétent pour la Politique de la Santé, la Fonction publique, les Finances, le Budget et les Relations extérieures, D. GOSUIN Le Membre du Collège réuni compétent pour la Politique d'Aide aux Personnes, les Prestations familiales et le Contrôle des Films, P. SMET La Membre du Collège réuni compétente pour la Politique d'Aide aux Personnes, les Prestations familiales et le Contrôle des Films, C. FREMAULT _______ Note (1) Session ordinaire 2016-2017. Documents de l'Assemblée réunie de la Commission communautaire commune. - Proposition d'ordonnance, B-74/1.
+
+Session ordinaire 2017-2018.
+
+Documents de l'Assemblée réunie de la Commission communautaire commune. - Rapport, B-74/2. - Amendements après rapport, B-74/3.
+
+Compte rendu intégral. - Discussion et adoption. Séance du vendredi 2 mars 2018.
