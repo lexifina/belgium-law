@@ -1,0 +1,13 @@
+# 3 SEPTEMBRE 2017. - Loi modifiant l'arrêté royal du 6 octobre 2005 portant diverses mesures en matière de sélection comparative de recrutement et en matière de stage en vue d'optimiser le quota en matière d'emploi de personnes handicapées dans les services publics fédéraux
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+Article 2. L'article 3, § 1er, de l'arrêté royal du 6 octobre 2005 portant diverses mesures en matière de sélection comparative de recrutement et en matière de stage, modifié par l'arrêté royal du 6 décembre 2012, est complété par l'alinéa suivant :
+
+"La mise au travail visée à l'alinéa 1er est réalisée pour maximum un tiers par la sous-traitance de tâches à des entreprises spécialisées dans l'emploi adapté de personnes handicapées. La part de travail sous-traité est établie soit sur la base du nombre d'heures de travail sous-traitées par rapport au nombre total d'équivalents temps plein de l'autorité sous-traitante, soit par une conversion de la valeur financière du contrat en équivalents temps plein sur la base du coût salarial moyen de l'autorité sous-traitante.".
+
+Article 3. Le Roi peut abroger, compléter, modifier ou remplacer la disposition modifiée par l'article 2.
+
+Article 4. La présente loi entre en vigueur le premier jour du troisième mois qui suit celui de sa publication au Moniteur belge.
+
+Article 5. La présente loi fait l'objet d'une évaluation par le Conseil Supérieur National des Personnes Handicapées un an après son entrée en vigueur.
