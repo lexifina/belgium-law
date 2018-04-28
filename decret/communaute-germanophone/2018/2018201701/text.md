@@ -1,0 +1,3 @@
+# 26 FEVRIER 2018. - Décret portant assentiment au Protocole, fait à Bruxelles le 1er avril 2014, amendant la Convention entre le Royaume de Belgique et le Gouvernement du Canada en vue d'éviter les doubles impositions et de prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, faite à Ottawa le 23 mai 2002
+
+Article 1. Article unique. Le Protocole, fait à Bruxelles le 1er avril 2014, amendant la Convention entre le Royaume de Belgique et le Gouvernement du Canada en vue d'éviter les doubles impositions et de prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, faite à Ottawa le 23 mai 2002, sortira son plein et entier effet.
