@@ -1,0 +1,3 @@
+# 26 AVRIL 2018. - Décret modifiant l'article 24 du décret du 29 mars 2018 modifiant le Code de la démocratie locale et de la décentralisation en vue de renforcer la gouvernance et la transparence dans l'exécution des mandats publics au sein des structures locales et supra-locales et de leurs filiales
+
+Article 1. Article unique. Dans l'article 24, 1°, du décret du 29 mars 2018 modifiant le Code de la démocratie locale et de la décentralisation en vue de renforcer la gouvernance et la transparence dans l'exécution des mandats publics au sein des structures locales et supra-locales et de leurs filiales, les mots " qui sont considérés comme indépendants. " sont remplacés par les mots " , soit sont considérés comme indépendants. ".
