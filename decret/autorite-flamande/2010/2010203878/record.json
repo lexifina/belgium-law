@@ -1,20 +1,24 @@
 {
   "id": "2010203878",
-  "title": "25 juin 2010. - Décret portant la transposition partielle de la Directive 2006/123/CE du Parlement européen et du Conseil du 12 décembre 2006 relative aux services dans le marché intérieur",
-  "act": "NUMAC 2010203878",
+  "title": "25 JUIN 2010. - Décret portant la transposition partielle de la Directive 2006/123/CE du Parlement européen et du Conseil du 12 décembre 2006 relative aux services dans le marché intérieur",
+  "act": "NUMAC 2010203878, dossier 2010-06-25/18",
   "made": "2010-06-25",
   "published": "2010-08-02",
-  "in_force": "2010-08-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 août 2010; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 mai 2018)",
-  "kind": "enactment",
-  "text_as_of": "2010-08-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2010203878.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-05-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 mai 2018 (En vigueur : 25-05-2018); entrée en vigueur du texte : 28 décembre 2009",
+  "kind": "consolidation",
+  "text_as_of": "2018-06-26",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2010/06/25/2010203878/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2010203878.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-05-25"
+    "Source": "Autorité flamande",
+    "Publication": "2010-08-02",
+    "Numéro": "2010203878",
+    "page": "49570",
+    "Dossier numéro": "2010-06-25/18",
+    "Entrée en vigueur": "28 décembre 2009",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
