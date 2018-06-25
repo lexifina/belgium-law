@@ -1,20 +1,24 @@
 {
   "id": "2018012107",
-  "title": "4 mai 2018. - Décret relatif à la fusion volontaire des communes de Neerpelt et Overpelt et modifiant l'annexe au décret du 5 juillet 2002 réglant la dotation et la répartition du Fonds flamand des Communes et l'annexe au Décret portant organisation des élections locales et provinciales du 8 juillet 2011",
-  "act": "NUMAC 2018012107",
+  "title": "4 MAI 2018. - Décret relatif à la fusion volontaire des communes de Neerpelt et Overpelt et modifiant l'annexe au décret du 5 juillet 2002 réglant la dotation et la répartition du Fonds flamand des Communes et l'annexe au Décret portant organisation des élections locales et provinciales du 8 juillet 2011",
+  "act": "NUMAC 2018012107, dossier 2018-05-04/18",
   "made": "2018-05-04",
   "published": "2018-06-01",
-  "in_force": "2018-06-01",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 1er juin 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 juin 2018)",
-  "kind": "enactment",
-  "text_as_of": "2018-06-01",
-  "source_url": "https://etaamb.openjustice.be/fr/2018012107.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-06-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 juin 2018 (En vigueur : 25-06-2018); entrée en vigueur du texte : 11 juin 2018",
+  "kind": "consolidation",
+  "text_as_of": "2018-06-25",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2018/05/04/2018012107/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018012107.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-06-25"
+    "Source": "Autorité flamande",
+    "Publication": "2018-06-01",
+    "Numéro": "2018012107",
+    "page": "45724",
+    "Dossier numéro": "2018-05-04/18",
+    "Entrée en vigueur": "11 juin 2018",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
