@@ -1,0 +1,627 @@
+# 20 juin 2018. - Arrêté ministériel modifiant l'arrêté ministériel du [9] octobre 2017 fixant la répartition des subsides accordés aux communes qui ont un centre ouvert pour l'accueil des demandeurs d'asile sur leur territoire en 2016
+
+SERVICE PUBLIC FEDERAL INTERIEUR
+
+20 JUIN 2018. - Arrêté ministériel modifiant l'arrêté ministériel du 23 octobre 2017 fixant la répartition des subsides accordés aux communes qui ont un centre ouvert pour l'accueil des demandeurs d'asile sur leur territoire en 2016
+
+Le Secrétaire d'Etat à l'Asile et le Migration chargé de la Simplification administrative, Le Vice-Premier Ministre et Ministre de la Sécurité et de l'Intérieur, Vu la loi du 12 janvier 2007Documents pertinents retrouvés type loi prom. 12/01/2007 pub. 07/05/2007 numac 2007002066 source service public federal de programmation integration sociale, lutte contre la pauvrete et economie sociale Loi sur l'accueil des demandeurs d'asile et de certaines autres catégories d'étrangers type loi prom. 12/01/2007 pub. 19/10/2007 numac 2007000860 source service public federal interieur Loi sur l'accueil des demandeurs d'asile et de certaines autres catégories d'étrangers fermer sur l'accueil des demandeurs d'asile et de certaines autres catégories d'étrangers en particulier son article 53;
+
+Vu la loi du 25 décembre 2016Documents pertinents retrouvés type loi prom. 25/12/2016 pub. 29/12/2016 numac 2016003483 source service public federal budget et controle de la gestion Loi contenant le budget général des dépenses pour l'année budgétaire 2017 fermer contenant le budget général des dépenses pour 2017 et les moyens attribués au Agence Fédérale pour l'Accueil des Demandeurs d'Asile par la Provision Interdépartementale ;
+
+Vu la loi du 22 décembre 2017Documents pertinents retrouvés type loi prom. 22/12/2017 pub. 28/12/2017 numac 2017031994 source service public federal strategie et appui Loi contenant le budget général des dépenses pour l'année budgétaire 2018 fermer contenant le budget général des dépenses pour 2018 ;
+
+Vu l'avis de l'Inspection des Finances, donné le 24 avril 2018, Arrête : Article unique. L'article unique de l'arrêté ministériel du 23 octobre 2017 fixant la répartition des subsides accordés aux communes qui ont un centre ouvert pour l'accueil des demandeurs d'asile sur leur territoire en 2016 est remplacé comme suit : Article unique. En application de l'article 53 de la loi du 12 janvier 2007Documents pertinents retrouvés type loi prom. 12/01/2007 pub. 07/05/2007 numac 2007002066 source service public federal de programmation integration sociale, lutte contre la pauvrete et economie sociale Loi sur l'accueil des demandeurs d'asile et de certaines autres catégories d'étrangers type loi prom. 12/01/2007 pub. 19/10/2007 numac 2007000860 source service public federal interieur Loi sur l'accueil des demandeurs d'asile et de certaines autres catégories d'étrangers fermer sur l'accueil des demandeurs d'asile et de certaines autres catégories d'étrangers le montant total de la subvention à répartir s'élève à : -> 7.215.414,40 euros à imputer sur l'article budgétaire 533.05 du budget de l'Agence fédérale pour l'Accueil des Demandeurs d'Asile pour l'année budgétaire 2017. -> 250.483,16 euros à imputer sur l'article budgétaire 533.05 du budget de l'Agence fédérale pour l'Accueil des Demandeurs d'Asile pour l'année budgétaire 2018.
+
+Montants à répartir pour 2016 Subvention de € 330,78 par an par place d'accueil effective
+
+Gemeente/Commune
+
+Centrum/Centre
+
+Bedrag/Montant
+
+Antwerpen
+
+OC Linkeroever
+
+€ 79.387,20
+
+Arendonk
+
+OC Arendonk
+
+€ 187.938,17
+
+Arlon
+
+CA Arlon
+
+€ 222.725,20
+
+Aywaille
+
+CA Aywaille
+
+€ 72.110,04
+
+Beauraing
+
+CA Pondrôme (+Chalets)
+
+€ 82.309,09
+
+Beersel
+
+OC Alsemberg
+
+€ 64.502,10
+
+Berchem-Sainte-Agathe
+
+CA Sint-Agatha-Berchem
+
+€ 33.078,00
+
+Binche
+
+CA Binche
+
+€ 41.347,50
+
+Bredene
+
+OC Bredene
+
+€ 16.539,00
+
+Brugge
+
+OC Brugge
+
+€ 19.846,80
+
+Brussel-Bruxelles
+
+OC KK-PC
+
+€ 271.708,21
+
+Brussel-Bruxelles
+
+Young Transit
+
+€ 13.782,50
+
+Brussel-Bruxelles
+
+OOC Neder-Over-Heembeek
+
+€ 21.500,70
+
+Brussel-Bruxelles
+
+OC De Foyer
+
+€ 7.938,72
+
+Brussel
+
+WTC III Young Transit
+
+€ 8.600,28
+
+Bruxelles
+
+WTC III Young Transit
+
+€ 137,83
+
+Bruxelles
+
+OC Foyer Selah
+
+€ 33.739,56
+
+Bruxelles
+
+CA Samu Bejar
+
+€ 107.503,50
+
+Bruxelles (Jette)
+
+CA Bruxelles (Jette)
+
+€ 29.108,64
+
+Bruxelles (Uccle)
+
+CA Bruxelles (Uccle)
+
+€ 25.249,54
+
+Bullange
+
+CA Manderfeld
+
+€ 71.448,48
+
+Bütgenbach
+
+CA Elsenborn
+
+€ 122.939,90
+
+Charleroi
+
+CA Charleroi
+
+€ 73.102,38
+
+Couvin
+
+CA Couvin
+
+€ 78.835,90
+
+Damme
+
+OC Sijsele
+
+€ 114.174,23
+
+Deinze
+
+OC Deinze
+
+€ 19.846,80
+
+Dendermonde
+
+OC Dendermonde NBMV
+
+€ 34.318,43
+
+Durbuy
+
+CA Barvaux
+
+€ 28.116,30
+
+Eeklo
+
+OC Eeklo
+
+€ 36.055,02
+
+Erezée
+
+Erezée
+
+€ 15.546,66
+
+Eupen
+
+CA Eupen
+
+€ 33.629,30
+
+Florennes
+
+CA Florennes
+
+€ 191.521,62
+
+Gent
+
+SOI Gent
+
+€ 20.563,49
+
+Gent
+
+OC Gent Reno
+
+€ 59.264,75
+
+Gouvy
+
+CA Bovigny
+
+€ 133.414,60
+
+Gouvy
+
+CA Beho
+
+€ 20.949,40
+
+Grâce-Hollogne
+
+CA Bierset/ Carda
+
+€ 210.320,95
+
+Hamois
+
+CA Natoye
+
+€ 84.734,81
+
+Hechtel-Eksel
+
+OC Hechtel-Eksel
+
+€ 85.479,07
+
+Herbeumont
+
+CA Herbeumont
+
+€ 141.243,06
+
+Herentals
+
+OC Herentals (scouts)
+
+€ 1.653,90
+
+Heusden-Zolder
+
+OC Heusden-Zolder
+
+€ 33.078,00
+
+Holsbeek
+
+OC Holsbeek Young Transit
+
+€ 9.923,40
+
+Hotton
+
+CA Hotton
+
+€ 120.652,01
+
+Houthalen-Helchteren
+
+OC Houthalen-Helchteren
+
+€ 231.546,00
+
+Ixelles
+
+CA Samu Ixelles
+
+€ 82.695,00
+
+Jalhay
+
+Camping Jalhay
+
+€ 144.716,25
+
+Jalhay
+
+OC Jalhay
+
+€ 6.615,60
+
+Jodoigne
+
+CA Jodoigne
+
+€ 127.681,08
+
+Kapellen
+
+OC Kapellen
+
+€ 182.700,82
+
+Knesselare
+
+OC Knesselare
+
+€ 22.741,13
+
+Koksijde
+
+OC Koksijde
+
+€ 79.883,37
+
+Lanaken
+
+OC Lanaken
+
+€ 105.077,78
+
+Langemark-Poelkapelle
+
+OC Poelkapelle
+
+€ 98.241,66
+
+Leopoldsburg
+
+OC Leopoldsburg
+
+€ 120.927,66
+
+Liège
+
+CA Rocourt (Ans)
+
+€ 145.543,20
+
+Lint
+
+OC Lint
+
+€ 48.293,88
+
+Lombardsijde
+
+OC Lombardsijde
+
+€ 16.539,00
+
+Lommel
+
+OC Lommel
+
+€ 50.884,99
+
+Lubbeek
+
+OC Lubbeek
+
+€ 61.745,60
+
+Malmedy
+
+CA Ligneuville-Malmedy
+
+€ 15.215,88
+
+Manhay
+
+CA Manhay
+
+€ 56.232,60
+
+Mechelen
+
+OC Mechelen
+
+€ 34.263,30
+
+Menen
+
+OC Menen
+
+€ 28.116,30
+
+Mol
+
+OC Mol
+
+€ 7.166,90
+
+Morlanwelz
+
+CA Morlanwelz
+
+€ 67.809,90
+
+Mouscron
+
+CA Mouscron
+
+€ 181.929,00
+
+Namur
+
+CA Namur (Belgrade)
+
+€ 132.312,00
+
+Overijse
+
+OC Overijse NBMV
+
+€ 7.828,46
+
+Overpelt
+
+OC Overpelt
+
+€ 31.093,32
+
+Ranst
+
+OC Broechem
+
+€ 155.135,82
+
+Ravels
+
+OC Weelde
+
+€ 141.711,67
+
+Rendeux
+
+CA Rendeux/Campo
+
+€ 83.687,34
+
+Retie
+
+OC Retie
+
+€ 34.456,25
+
+Rixensart
+
+CA Rixensart
+
+€ 59.209,62
+
+Sainte-Ode
+
+CA Sainte-Ode
+
+€ 151.607,50
+
+Saint-Hubert
+
+CA Saint-Hubert
+
+€ 7.828,46
+
+Scherpenheuvel-Zichem
+
+OC Scherpenheuvel
+
+€ 57.555,72
+
+Sint-Niklaas
+
+OC Sint-Niklaas/ Westakkers
+
+€ 237.885,95
+
+Spa
+
+CA Mambaye
+
+€ 22.052,00
+
+Spa
+
+CA Spa Barisart
+
+€ 11.577,30
+
+Spa
+
+CA SPA
+
+€ 6.615,60
+
+Sprimont
+
+CA Banneux
+
+€ 51.932,46
+
+Steenokkerzeel
+
+OOC Steenokkerzeel
+
+€ 20.811,58
+
+Stoumont
+
+CA Stoumont (MENA)
+
+€ 3.307,80
+
+St-Truiden
+
+OC Sint-Truiden (Bevingen)/ Time-out
+
+€ 203.870,74
+
+Tournai
+
+CA Tournai
+
+€ 217.763,50
+
+Trooz
+
+CA Fraipont
+
+€ 125.696,40
+
+Turnhout
+
+OC Turnhout
+
+€ 103.920,05
+
+Vielsalm
+
+CA Vielsalm
+
+€ 30.321,50
+
+Vilvoorde
+
+OC Vilvoorde
+
+€ 28.171,43
+
+Viroinval
+
+CA Oignies-en-Thiérache
+
+€ 54.247,92
+
+Vresse-Sur-Semois
+
+CA Sugny+COO Sugny
+
+€ 60.615,44
+
+Walcourt
+
+CA Chastrès/Thy-le-Château
+
+€ 63.675,15
+
+Wingene
+
+OC Wingene
+
+€ 39.693,60
+
+Woluwé-Saint-Pierre
+
+CA WSP
+
+€ 23.154,60
+
+Yvoir
+
+CA Yvoir/Yvoir PB
+
+€ 148.024,05
+
+Zaventem
+
+OC Zaventem
+
+€ 48.459,27
+
+Zwijndrecht
+
+OC Zwijndrecht (RK)
+
+€ 63.895,67
+
+Zwijndrecht
+
+OC Zwijndrecht (Senior Assist)
+
+€ 41.347,50
+
+€ 7.465.897,56
+
+Bruxelles, le 20 juin 2018.
+
+Le Secrétaire d'Etat à l'Asile et la Migration chargé de la Simplification administrative Th. FRANCKEN Le Vice-Premier Ministre et Ministre de la Sécurité et de l'Intérieur J. JAMBON
