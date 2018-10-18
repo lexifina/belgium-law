@@ -1,20 +1,24 @@
 {
   "id": "2011200519",
-  "title": "22 décembre 2010. - Décret relatif à l'infrastructure d'information géographique wallonne",
-  "act": "NUMAC 2011200519",
+  "title": "22 DECEMBRE 2010. - Décret relatif à l'infrastructure d'information géographique wallonne",
+  "act": "NUMAC 2011200519, dossier 2010-12-22/46",
   "made": "2010-12-22",
   "published": "2011-02-03",
-  "in_force": "2011-02-03",
-  "in_force_basis": "publication tardive au Moniteur belge le 3 février 2011 (acte du 22 décembre 2010); texte tel que publié au Moniteur belge le 3 février 2011; première version, avant le texte consolidé Justel déjà publié (en vigueur 18 octobre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2011-02-03",
-  "source_url": "https://etaamb.openjustice.be/fr/2011200519.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-10-18",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 18 octobre 2018 (En vigueur : 18-10-2018); entrée en vigueur du texte : 13 février 2011",
+  "kind": "consolidation",
+  "text_as_of": "2018-10-18",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2010/12/22/2011200519/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2011200519.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-10-18"
+    "Source": "Service public de Wallonie",
+    "Publication": "2011-02-03",
+    "Numéro": "2011200519",
+    "page": "9155",
+    "Dossier numéro": "2010-12-22/46",
+    "Entrée en vigueur": "13 février 2011",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
