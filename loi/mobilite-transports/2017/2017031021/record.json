@@ -1,20 +1,24 @@
 {
   "id": "2017031021",
-  "title": "31 juillet 2017. - Loi instituant une procédure de recours contre une décision relative a la procédure de sélection pour les catégories limitées de services d'assistance en escale à l'aéroport de Bruxelles-National",
-  "act": "NUMAC 2017031021",
+  "title": "31 JUILLET 2017. - Loi instituant une procédure de recours contre une décision relative a la procédure de sélection pour les catégories limitées de services d'assistance en escale à l'aéroport de Bruxelles-National",
+  "act": "NUMAC 2017031021, dossier 2017-07-31/21",
   "made": "2017-07-31",
   "published": "2017-08-24",
-  "in_force": "2017-08-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 août 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er novembre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2017-08-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2017031021.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-11-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er novembre 2018 (En vigueur : 01-11-2018); entrée en vigueur du texte : 3 septembre 2017",
+  "kind": "consolidation",
+  "text_as_of": "2018-11-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2017/07/31/2017031021/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017031021.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal mobilite et transports",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-11-01"
+    "Source": "Mobilité et Transports",
+    "Publication": "2017-08-24",
+    "Numéro": "2017031021",
+    "page": "80820",
+    "Dossier numéro": "2017-07-31/21",
+    "Entrée en vigueur": "3 septembre 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
