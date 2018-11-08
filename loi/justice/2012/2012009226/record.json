@@ -1,20 +1,24 @@
 {
   "id": "2012009226",
-  "title": "15 mai 2012. - Loi relative à l'application du principe de reconnaissance mutuelle aux peines ou mesures privatives de liberté prononcées dans un Etat membre de l'Union européenne",
-  "act": "NUMAC 2012009226",
+  "title": "15 MAI 2012. - Loi relative à l'application du principe de reconnaissance mutuelle aux peines ou mesures privatives de liberté prononcées dans un Etat membre de l'Union européenne",
+  "act": "NUMAC 2012009226, dossier 2012-05-15/03",
   "made": "2012-05-15",
   "published": "2012-06-08",
-  "in_force": "2012-06-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 juin 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 8 novembre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2012-06-08",
-  "source_url": "https://etaamb.openjustice.be/fr/2012009226.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-11-08",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 8 novembre 2018 (En vigueur : 08-11-2018); entrée en vigueur du texte : 5 décembre 2011",
+  "kind": "consolidation",
+  "text_as_of": "2018-11-08",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2012/05/15/2012009226/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012009226.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-11-08"
+    "Source": "Justice",
+    "Publication": "2012-06-08",
+    "Numéro": "2012009226",
+    "page": "32117",
+    "Dossier numéro": "2012-05-15/03",
+    "Entrée en vigueur": "5 décembre 2011",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
