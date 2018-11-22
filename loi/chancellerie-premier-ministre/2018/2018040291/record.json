@@ -1,20 +1,24 @@
 {
   "id": "2018040291",
-  "title": "18 juillet 2018. - Loi relative à la relance économique et au renforcement de la cohésion sociale",
-  "act": "NUMAC 2018040291",
+  "title": "18 JUILLET 2018. - Loi relative à la relance économique et au renforcement de la cohésion sociale",
+  "act": "NUMAC 2018040291, dossier 2018-07-18/03",
   "made": "2018-07-18",
   "published": "2018-07-26",
-  "in_force": "2018-07-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 juillet 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 22 novembre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2018-07-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2018040291.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-11-22",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 22 novembre 2018 (En vigueur : 22-11-2018); entrée en vigueur du texte : 1 janvier 2018 (Art.45-Art.53) (Art.54) 20 février 2018 (Art.15) (Art.16) (Art.2-Art.44) (Art.28) (Art.29) (Art.30) (Art.31) (Art.32) (Art.33) (Art.34) (Art.35) (Art.36) (Art.37) (Art.40) (Art.8)",
+  "kind": "consolidation",
+  "text_as_of": "2018-11-22",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/18/2018040291/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018040291.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-11-22"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "2018-07-26",
+    "Numéro": "2018040291",
+    "page": "59203",
+    "Dossier numéro": "2018-07-18/03",
+    "Entrée en vigueur": "1 janvier 2018 (Art.45-Art.53) (Art.54) 20 février 2018 (Art.15) (Art.16) (Art.2-Art.44) (Art.28) (Art.29) (Art.30) (Art.31) (Art.32) (Art.33) (Art.34) (Art.35) (Art.36) (Art.37) (Art.40) (Art.8)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
