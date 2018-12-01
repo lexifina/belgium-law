@@ -1,20 +1,24 @@
 {
   "id": "2017012335",
-  "title": "31 mai 2017. - Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs",
-  "act": "NUMAC 2017012335",
+  "title": "31 MAI 2017. - Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs",
+  "act": "NUMAC 2017012335, dossier 2017-05-31/04",
   "made": "2017-05-31",
   "published": "2017-06-12",
-  "in_force": "2017-06-12",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 12 juin 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er décembre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2017-06-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2017012335.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-12-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er décembre 2018 (En vigueur : 01-12-2018); entrée en vigueur du texte : 22 juin 2017",
+  "kind": "consolidation",
+  "text_as_of": "2019-05-22",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2017/05/31/2017012335/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017012335.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-12-01"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2017-06-12",
+    "Numéro": "2017012335",
+    "page": "63593",
+    "Dossier numéro": "2017-05-31/04",
+    "Entrée en vigueur": "22 juin 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
