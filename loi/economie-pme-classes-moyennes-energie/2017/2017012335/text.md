@@ -1,66 +1,112 @@
-# 31 mai 2017. - Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs
+# 31 MAI 2017. - Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs
 
-31 MAI 2017. - Loi modifiant la loi du 21 novembre 1989Documents pertinents retrouvés type loi prom. 21/11/1989 pub. 23/12/2009 numac 2009000839 source service public federal interieur Loi relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs. - Coordination officieuse en langue allemande fermer relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs (1)
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
 
-PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+Article 2. A l'article 1er de la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs, les modifications suivantes sont apportées :
 
-La Chambre des représentants a adopté et Nous sanctionnons ce qui suit :
+1° la définition de "cyclomoteurs" est abrogée;
 
-Article 1er.La présente loi règle une matière visée à l'article 74 de la Constitution.
+2° la phrase "Sont assimilées aux véhicules automoteurs, les remorques construites spécialement pour être attelées à un véhicule automoteur en vue du transport de personnes ou de choses et qui sont déterminées par le Roi." est complétée par la phrase suivante :
 
-Art. 2. A l'article 1er de la loi du 21 novembre 1989Documents pertinents retrouvés type loi prom. 21/11/1989 pub. 23/12/2009 numac 2009000839 source service public federal interieur Loi relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs. - Coordination officieuse en langue allemande fermer relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs, les modifications suivantes sont apportées : 1° la définition de "cyclomoteurs" est abrogée; 2° la phrase "Sont assimilées aux véhicules automoteurs, les remorques construites spécialement pour être attelées à un véhicule automoteur en vue du transport de personnes ou de choses et qui sont déterminées par le Roi." est complétée par la phrase suivante : "Le Roi peut, par arrêté délibéré en Conseil des ministres, préciser quels sont les moyens de transport relevant de la définition de véhicule automoteur.".
+"Le Roi peut, par arrêté délibéré en Conseil des ministres, préciser quels sont les moyens de transport relevant de la définition de véhicule automoteur.".
 
-Art. 3. A l'article 2, § 2, de la même loi, les mots "la loi du 9 juillet 1975Documents pertinents retrouvés type loi prom. 09/07/1975 pub. 24/12/2014 numac 2014000890 source service public federal interieur Loi relative au contrôle des entreprises d'assurances. - Coordination officieuse en langue allemande fermer relative au contrôle des entreprises d'assurances" sont remplacés par les mots "l'article 19bis-1".
+Article 3. A l'article 2, § 2, de la même loi, les mots "la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurances" sont remplacés par les mots "l'article 19bis-1".
 
-Art. 4. A l'article 3 de la même loi, les modifications suivantes sont apportées : 1° dans le paragraphe 1er, alinéa 1er, modifié par la loi du 3 juillet 2005Documents pertinents retrouvés type loi prom. 03/07/2005 pub. 29/08/2005 numac 2005022674 source service public federal securite sociale Loi relative aux droits des volontaires type loi prom. 03/07/2005 pub. 19/07/2005 numac 2005012166 source service public federal emploi, travail et concertation sociale Loi portant des dispositions diverses relatives à la concertation sociale fermer, les mots "de l'employeur des personnes précitées lorsque celles-ci sont exonérées de toute responsabilité en vertu de l'article 18 de la loi du 3 juillet 1978 relative aux contrats de travail, et de l'organisation qui les emploie comme volontaires lorsqu'elles sont exonérées de toute responsabilité en vertu de l'article 5 de la loi du 3 juillet 2005Documents pertinents retrouvés type loi prom. 03/07/2005 pub. 29/08/2005 numac 2005022674 source service public federal securite sociale Loi relative aux droits des volontaires type loi prom. 03/07/2005 pub. 19/07/2005 numac 2005012166 source service public federal emploi, travail et concertation sociale Loi portant des dispositions diverses relatives à la concertation sociale fermer relative aux droits des volontaires," sont remplacés par les mots "et des personnes qui sont civilement responsables des personnes précitées,"; 2° dans le paragraphe 1er, alinéa 4, le 2° est remplacé par ce qui suit : "2° aux biens transportés à titre professionnel et onéreux par ce véhicule à l'exception des vêtements et bagages appartenant personnellement aux personnes transportées.".
+Article 4. A l'article 3 de la même loi, les modifications suivantes sont apportées :
 
-Art. 5. Dans l'article 4 de la même loi, le paragraphe 1er, modifié par la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 17/09/2002 numac 2002011312 source ministere des affaires economiques Loi portant diverses dispositions relatives à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs fermer, est abrogé.
+1° dans le paragraphe 1er, alinéa 1er, modifié par la loi du 3 juillet 2005, les mots "de l'employeur des personnes précitées lorsque celles-ci sont exonérées de toute responsabilité en vertu de l'article 18 de la loi du 3 juillet 1978 relative aux contrats de travail, et de l'organisation qui les emploie comme volontaires lorsqu'elles sont exonérées de toute responsabilité en vertu de l'article 5 de la loi du 3 juillet 2005 relative aux droits des volontaires," sont remplacés par les mots "et des personnes qui sont civilement responsables des personnes précitées,";
 
-Art. 6. Dans l'article 6, § 2, de la même loi, le 2° est abrogé.
+2° dans le paragraphe 1er, alinéa 4, le 2° est remplacé par ce qui suit :
 
-Art. 7. Dans l'article 8 de la même loi, l'alinéa 3 est abrogé.
+"2° aux biens transportés à titre professionnel et onéreux par ce véhicule à l'exception des vêtements et bagages appartenant personnellement aux personnes transportées.".
 
-Art. 8. A l'article 9bis de la même loi, inséré par la loi du 2 août 2002Documents pertinents retrouvés type loi prom. 02/08/2002 pub. 30/08/2002 numac 2002011274 source ministere des affaires economiques Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs et modifiant les articles 29 et 31 de la loi du 25 juin 1992 sur le contrat d'assurance terrestre fermer, les modifications suivantes sont apportées : 1° au paragraphe 1er, alinéa 1er, les mots "article 79, § 2, de la loi du 9 juillet 1975Documents pertinents retrouvés type loi prom. 09/07/1975 pub. 24/12/2014 numac 2014000890 source service public federal interieur Loi relative au contrôle des entreprises d'assurances. - Coordination officieuse en langue allemande fermer relative au contrôle des entreprises d'assurance" sont remplacés par les mots "article 19bis-2";2° au paragraphe 1er, alinéa 2, inséré par la loi du 27 décembre 2005Documents pertinents retrouvés type loi prom. 27/12/2005 pub. 30/12/2005 numac 2005021183 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses fermer, les mots "loi du 27 mars 1995 relative à l'intermédiation en assurances et à la distribution d'assurances" sont remplacés par les mots "loi du 4 avril 2014 relative aux assurances, Partie 6";3° l'article est complété par un paragraphe 4, rédigé comme suit: " § 4.Le Bureau de Tarification rédige, tous les trois ans, un rapport sur son fonctionnement et les problématiques rencontrées qui est publié sur son site et transmis sans délai aux Chambres législatives fédérales.".
+Article 5. Dans l'article 4 de la même loi, le paragraphe 1er, modifié par la loi du 22 août 2002, est abrogé.
 
-Art. 9. L'article 9ter, § 1er, de la même loi, inséré par la loi du 2 août 2002Documents pertinents retrouvés type loi prom. 02/08/2002 pub. 30/08/2002 numac 2002011274 source ministere des affaires economiques Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs et modifiant les articles 29 et 31 de la loi du 25 juin 1992 sur le contrat d'assurance terrestre fermer, est complété par la phrase suivante : "Après avis de la Commission des assurances et sur proposition du Bureau de tarification, le Roi peut réduire le nombre de refus requis en fonction de la catégorie spécifique de risque de la personne concernée.".
+Article 6. Dans l'article 6, § 2, de la même loi, le 2° est abrogé.
 
-Art. 10. Dans l'article 9quinquies, § 1er, de la même loi, inséré par la loi du 2 août 2002Documents pertinents retrouvés type loi prom. 02/08/2002 pub. 30/08/2002 numac 2002011274 source ministere des affaires economiques Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs et modifiant les articles 29 et 31 de la loi du 25 juin 1992 sur le contrat d'assurance terrestre fermer, les mots "article 79, § 2, de la loi du 9 juillet 1975Documents pertinents retrouvés type loi prom. 09/07/1975 pub. 24/12/2014 numac 2014000890 source service public federal interieur Loi relative au contrôle des entreprises d'assurances. - Coordination officieuse en langue allemande fermer précitée" sont remplacés par les mots "article 19bis-2".
+Article 7. Dans l'article 8 de la même loi, l'alinéa 3 est abrogé.
 
-Art. 11. L'article 10 de la même loi, modifiée en dernier lieu par la loi du 10 août 2015Documents pertinents retrouvés type loi prom. 10/08/2015 pub. 26/08/2015 numac 2015009431 source service public federal justice Loi modifiant la loi du 13 janvier 1977 portant approbation de la Convention relative à l'établissement d'un système d'inscription des testaments, faite à Bâle le 16 mai 1972 et portant introduction d'un registre central des contrats de mariage type loi prom. 10/08/2015 pub. 17/08/2015 numac 2015009390 source service public federal justice Loi modifiant l'article 51 de la loi du 17 mai 2006 instaurant des tribunaux de l'application des peines et modifiant l'article 109 de la loi du 17 mai 2006 relative au statut juridique externe des personnes condamnées à une peine privative de liberté et aux droits reconnus à la victime dans le cadre des modalités d'exécution de la peine, en ce qui concerne l'entrée en vigueur type loi prom. 10/08/2015 pub. 31/08/2015 numac 2015000398 source service public federal interieur Loi modifiant la loi du 19 juillet 1991 relative aux registres de la population, aux cartes d'identité, aux cartes d'étranger et aux documents de séjour et modifiant la loi du 8 août 1983 organisant un Registre national des personnes physiques type loi prom. 10/08/2015 pub. 24/08/2015 numac 2015000440 source service public federal interieur Loi modifiant la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers en vue d'une meilleure prise en compte des menaces contre la société et la sécurité nationale dans les demandes de protection internationale type loi prom. 10/08/2015 pub. 21/08/2015 numac 2015022279 source service public federal securite sociale Loi visant à relever l'âge légal de la pension de retraite, les conditions d'accès à la pension de retraite anticipée et l'âge minimum de la pension de survie fermer, est complété par un paragraphe 3, rédigé comme suit : " § 3. Lorsqu'un véhicule automoteur tombant sous l'application de la loi du 9 janvier 1953 portant approbation de la Convention entre les Etats parties au Traité de l'Atlantique nord sur le statut de leurs forces et de l'annexe, signées à Londres le 19 juin 1951 et qui est habituellement stationné à l'étranger, cause des dommages en Belgique, l'Etat paie l'indemnisation conformément au § 1er et sans préjudice de l'application de l'article 2, § 2.".
+Article 8. A l'article 9bis de la même loi, inséré par la loi du 2 août 2002, les modifications suivantes sont apportées :
 
-Art. 12. Dans le Chapitre IV, Section 2, de la même loi, il est inséré un article 16bis rédigé comme suit : "
+1° au paragraphe 1er, alinéa 1er, les mots "article 79, § 2, de la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurance" sont remplacés par les mots "article 19bis-2";
 
-Art. 16bis. L'assureur peut se réserver un droit de recours contre le preneur d'assurance et, s'il y a lieu, contre l'assuré autre que le preneur d'assurance, lorsqu'il prouve qu'au moment du sinistre, le véhicule automoteur assuré est conduit : 1° par une personne n'ayant pas atteint l'âge minimum légalement requis en Belgique pour conduire ce véhicule automoteur;2° par une personne n'étant pas titulaire d'un permis de conduire valable pour conduire ce véhicule automoteur;3° par une personne qui a enfreint les restrictions spécifiques pour conduire le véhicule automoteur mentionnées sur son permis de conduire;4° par une personne qui a une interdiction de conduire en cours en Belgique, même si le sinistre se produit à l'étranger. Il n'y a pas de droit de recours pour les cas visés à l'alinéa 1er, 1°, 2° et 3° si la personne qui conduit le véhicule automoteur à l'étranger a respecté les conditions prescrites par la loi et les règlements locaux pour conduire le véhicule automoteur.
+2° au paragraphe 1er, alinéa 2, inséré par la loi du 27 décembre 2005, les mots "loi du 27 mars 1995 relative à l'intermédiation en assurances et à la distribution d'assurances" sont remplacés par les mots "loi du 4 avril 2014 relative aux assurances, Partie 6";
+
+3° l'article est complété par un paragraphe 4, rédigé comme suit:
+
+" § 4. Le Bureau de Tarification rédige, tous les trois ans, un rapport sur son fonctionnement et les problématiques rencontrées qui est publié sur son site et transmis sans délai aux Chambres législatives fédérales.".
+
+Article 9. L'article 9ter, § 1er, de la même loi, inséré par la loi du 2 août 2002, est complété par la phrase suivante :
+
+"Après avis de la Commission des assurances et sur proposition du Bureau de tarification, le Roi peut réduire le nombre de refus requis en fonction de la catégorie spécifique de risque de la personne concernée.".
+
+Article 10. Dans l'article 9quinquies, § 1er, de la même loi, inséré par la loi du 2 août 2002, les mots "article 79, § 2, de la loi du 9 juillet 1975 précitée" sont remplacés par les mots "article 19bis-2".
+
+Article 11. L'article 10 de la même loi, modifiée en dernier lieu par la loi du 10 août 2015, est complété par un paragraphe 3, rédigé comme suit :
+
+" § 3. Lorsqu'un véhicule automoteur tombant sous l'application de la loi du 9 janvier 1953 portant approbation de la Convention entre les Etats parties au Traité de l'Atlantique nord sur le statut de leurs forces et de l'annexe, signées à Londres le 19 juin 1951 et qui est habituellement stationné à l'étranger, cause des dommages en Belgique, l'Etat paie l'indemnisation conformément au § 1er et sans préjudice de l'application de l'article 2, § 2.".
+
+Article 12. Dans le Chapitre IV, Section 2, de la même loi, il est inséré un article 16bis rédigé comme suit :
+
+"Art. 16bis. L'assureur peut se réserver un droit de recours contre le preneur d'assurance et, s'il y a lieu, contre l'assuré autre que le preneur d'assurance, lorsqu'il prouve qu'au moment du sinistre, le véhicule automoteur assuré est conduit :
+
+1° par une personne n'ayant pas atteint l'âge minimum légalement requis en Belgique pour conduire ce véhicule automoteur;
+
+2° par une personne n'étant pas titulaire d'un permis de conduire valable pour conduire ce véhicule automoteur;
+
+3° par une personne qui a enfreint les restrictions spécifiques pour conduire le véhicule automoteur mentionnées sur son permis de conduire;
+
+4° par une personne qui a une interdiction de conduire en cours en Belgique, même si le sinistre se produit à l'étranger.
+
+Il n'y a pas de droit de recours pour les cas visés à l'alinéa 1er, 1°, 2° et 3° si la personne qui conduit le véhicule automoteur à l'étranger a respecté les conditions prescrites par la loi et les règlements locaux pour conduire le véhicule automoteur.
 
 Il n'y a pas de droit de recours pour les cas visés à l'alinéa 1er, 2°, 3° et 4° lorsque le preneur d'assurance, ou l'assuré autre que le preneur d'assurance, démontre que cette situation résulte uniquement du non-respect d'une formalité purement administrative.
 
 Toutefois, l'assureur ne peut exercer le recours pour les cas visés à l'alinéa 1er, 1°, 2°, 3° et 4° contre le preneur d'assurance, ou l'assuré autre que le preneur d'assurance, qui établit que les manquements ou faits générateurs du recours sont imputables à un autre assuré ou se sont produits à l'encontre de ses instructions ou à son insu.".
 
-Art. 13. Dans l'article 18 de la même loi, remplacé par la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 17/09/2002 numac 2002011312 source ministere des affaires economiques Loi portant diverses dispositions relatives à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs fermer, le mot "cyclomoteurs" est remplacé par les mots "véhicules automoteurs non soumis à l'immatriculation".
+Article 13. Dans l'article 18 de la même loi, remplacé par la loi du 22 août 2002, le mot "cyclomoteurs" est remplacé par les mots "véhicules automoteurs non soumis à l'immatriculation".
 
-Art. 14. Dans l'article 19bis-6, § 1er,1°, b), de la même loi, inséré par la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 17/09/2002 numac 2002011312 source ministere des affaires economiques Loi portant diverses dispositions relatives à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs fermer, le mot "actualisée" est inséré entre les mots "et l'adresse" et les mots "du détenteur".
+Article 14. Dans l'article 19bis-6, § 1er,1°, b), de la même loi, inséré par la loi du 22 août 2002, le mot "actualisée" est inséré entre les mots "et l'adresse" et les mots "du détenteur".
 
-Art. 15. Dans l'article 19bis-11 de la même loi, inséré par la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 17/09/2002 numac 2002011312 source ministere des affaires economiques Loi portant diverses dispositions relatives à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs fermer, le paragraphe 2 est abrogé.
+Article 15. Dans l'article 19bis-11 de la même loi, inséré par la loi du 22 août 2002, le paragraphe 2 est abrogé.
 
-Art. 16. Dans l'article 19bis-12 de la même loi, inséré par la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 17/09/2002 numac 2002011312 source ministere des affaires economiques Loi portant diverses dispositions relatives à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs fermer, les modifications suivantes sont apportées : 1° au point 2°, les mots "un Etat membre de l'Union européenne" sont remplacés par les mots "un Etat de l'Espace économique européen" et les mots "5° ), 6° ) et 8° )" sont remplacés par les mots "5° ) et 6° )"; 2° un 6° ) est inséré, rédigé comme suit : "6° ) l'accident s'est produit sur le territoire d'un Etat de l'Espace économique européen, en ce qui concerne les cas visés au 8° ) de l'article 19bis-11, § 1er.".
+Article 16. Dans l'article 19bis-12 de la même loi, inséré par la loi du 22 août 2002, les modifications suivantes sont apportées :
 
-Art. 17. A l'article 19bis-14 de la même loi, inséré par la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 17/09/2002 numac 2002011312 source ministere des affaires economiques Loi portant diverses dispositions relatives à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs fermer, les modifications suivantes sont apportées : 1° il est inséré un paragraphe 1/1, rédigé comme suit : " § 1/1.S'il a indemnisé la personne lésée en application de l'article 19bis-11, § 1er, 4° ), le Fonds n'a le droit de réclamer la somme payée à titre d'indemnisation qu'à l'auteur de vol, de violence ou de recel."; 2° l'article est complété par un paragraphe 5, rédigé comme suit : " § 5.Par dérogation au paragraphe 1er et dans le cas de l'article 19bis-11, § 1er, 8° ), le Fonds a un droit de recours à concurrence du montant de l'indemnité contre le propriétaire du véhicule automoteur et le cas échéant, contre son assureur. Le propriétaire ne dispose d'aucun droit en vue de récupérer le montant de l'indemnisation.
+1° au point 2°, les mots "un Etat membre de l'Union européenne" sont remplacés par les mots "un Etat de l'Espace économique européen" et les mots "5° ), 6° ) et 8° )" sont remplacés par les mots "5° ) et 6° )";
+
+2° un 6° ) est inséré, rédigé comme suit :
+
+"6° ) l'accident s'est produit sur le territoire d'un Etat de l'Espace économique européen, en ce qui concerne les cas visés au 8° ) de l'article 19bis-11, § 1er.".
+
+Article 17. A l'article 19bis-14 de la même loi, inséré par la loi du 22 août 2002, les modifications suivantes sont apportées :
+
+1° il est inséré un paragraphe 1/1, rédigé comme suit :
+
+" § 1/1. S'il a indemnisé la personne lésée en application de l'article 19bis-11, § 1er, 4° ), le Fonds n'a le droit de réclamer la somme payée à titre d'indemnisation qu'à l'auteur de vol, de violence ou de recel.";
+
+2° l'article est complété par un paragraphe 5, rédigé comme suit :
+
+" § 5. Par dérogation au paragraphe 1er et dans le cas de l'article 19bis-11, § 1er, 8° ), le Fonds a un droit de recours à concurrence du montant de l'indemnité contre le propriétaire du véhicule automoteur et le cas échéant, contre son assureur. Le propriétaire ne dispose d'aucun droit en vue de récupérer le montant de l'indemnisation.
 
 Par dérogation à l'alinéa précédent, le paragraphe 1er reste d'application si l'accident et les dommages ont été causés intentionnellement.".
 
-Art. 18. Dans l'article 19bis-17 de la même loi, inséré par la loi du 22 août 2002Documents pertinents retrouvés type loi prom. 22/08/2002 pub. 17/09/2002 numac 2002011312 source ministere des affaires economiques Loi portant diverses dispositions relatives à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs fermer, l'alinéa 1er est complété par les mots "pour autant qu'il s'agisse du propriétaire du véhicule ou la personne qui a intentionnellement causé l'accident et les dommages.".
+Article 18. Dans l'article 19bis-17 de la même loi, inséré par la loi du 22 août 2002, l'alinéa 1er est complété par les mots "pour autant qu'il s'agisse du propriétaire du véhicule ou la personne qui a intentionnellement causé l'accident et les dommages.".
 
-Art. 19. Dans l'article 19bis de la même loi, inséré par la loi du 2 août 2002Documents pertinents retrouvés type loi prom. 02/08/2002 pub. 30/08/2002 numac 2002011274 source ministere des affaires economiques Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs et modifiant les articles 29 et 31 de la loi du 25 juin 1992 sur le contrat d'assurance terrestre fermer, les modifications suivantes sont apportées : 1° à l'alinéa 1er, les mots "article 79, § 2, de la loi du 9 juillet 1975Documents pertinents retrouvés type loi prom. 09/07/1975 pub. 24/12/2014 numac 2014000890 source service public federal interieur Loi relative au contrôle des entreprises d'assurances. - Coordination officieuse en langue allemande fermer relative au contrôle des entreprises d'assurance" sont remplacés par les mots "article 19bis-2";2° à l'alinéa 2, les mots "article 80, § 6, de la même loi" sont remplacés par les mots "article 19bis-6".
+Article 19. Dans l'article 19bis de la même loi, inséré par la loi du 2 août 2002, les modifications suivantes sont apportées :
 
-Art. 20. Dans l'article 20, alinéa 1er, de la même loi, remplacé par la loi du 2 août 2002Documents pertinents retrouvés type loi prom. 02/08/2002 pub. 30/08/2002 numac 2002011274 source ministere des affaires economiques Loi modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs et modifiant les articles 29 et 31 de la loi du 25 juin 1992 sur le contrat d'assurance terrestre fermer, les mots "l'immobilisation ou" sont insérés entre les mots "procéder à" et les mots "la saisie du véhicule".
+1° à l'alinéa 1er, les mots "article 79, § 2, de la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurance" sont remplacés par les mots "article 19bis-2";
 
-Art. 21. Dans l'article 21, § 4, alinéa 6, de la même loi, remplacé par la loi du 27 décembre 2006Documents pertinents retrouvés type loi prom. 27/12/2006 pub. 28/12/2006 numac 2006021363 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) type loi prom. 27/12/2006 pub. 28/12/2006 numac 2006021365 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer, les mots "lettre recommandée à la poste" sont remplacés par les mots "envoi recommandé".
+2° à l'alinéa 2, les mots "article 80, § 6, de la même loi" sont remplacés par les mots "article 19bis-6".
 
-Art. 22. Dans l'article 29bis, § 1er, alinéa 4, de la même loi, remplacé par la loi du 13 avril 1995Documents pertinents retrouvés type loi prom. 13/04/1995 pub. 02/07/2009 numac 2009000438 source service public federal interieur Loi contenant des dispositions en vue de la répression de la traite et du trafic des êtres humains. - Coordination officieuse en langue allemande fermer et modifié par la loi du 19 janvier 2001, les mots "article 80 de la loi du 9 juillet 1975Documents pertinents retrouvés type loi prom. 09/07/1975 pub. 24/12/2014 numac 2014000890 source service public federal interieur Loi relative au contrôle des entreprises d'assurances. - Coordination officieuse en langue allemande fermer relative au contrôle des entreprises d'assurances" sont remplacés par les mots "article 19bis-11, § 1er".
+Article 20. Dans l'article 20, alinéa 1er, de la même loi, remplacé par la loi du 2 août 2002, les mots "l'immobilisation ou" sont insérés entre les mots "procéder à" et les mots "la saisie du véhicule".
 
-Art. 23. L'article 29ter de la même loi, abrogé par la loi du 13 avril 1995Documents pertinents retrouvés type loi prom. 13/04/1995 pub. 02/07/2009 numac 2009000438 source service public federal interieur Loi contenant des dispositions en vue de la répression de la traite et du trafic des êtres humains. - Coordination officieuse en langue allemande fermer, est rétabli dans la rédaction suivante : "
+Article 21. Dans l'article 21, § 4, alinéa 6, de la même loi, remplacé par la loi du 27 décembre 2006, les mots "lettre recommandée à la poste" sont remplacés par les mots "envoi recommandé".
 
-Art. 29ter. § 1er. Lorsque deux ou plusieurs véhicules sont impliqués dans un accident de circulation en Belgique et s'il n'est pas possible de déterminer quel véhicule a causé l'accident, tous les dommages subis par les victimes innocentes et leurs ayants droit, c'est-à-dire les personnes sur lesquelles ne pèse manifestement aucune responsabilité, sont pris en charge conformément aux dispositions de cet article.
+Article 22. Dans l'article 29bis, § 1er, alinéa 4, de la même loi, remplacé par la loi du 13 avril 1995 et modifié par la loi du 19 janvier 2001, les mots "article 80 de la loi du 9 juillet 1975 relative au contrôle des entreprises d'assurances" sont remplacés par les mots "article 19bis-11, § 1er".
+
+Article 23. L'article 29ter de la même loi, abrogé par la loi du 13 avril 1995, est rétabli dans la rédaction suivante :
+
+"Art. 29ter. § 1er. Lorsque deux ou plusieurs véhicules sont impliqués dans un accident de circulation en Belgique et s'il n'est pas possible de déterminer quel véhicule a causé l'accident, tous les dommages subis par les victimes innocentes et leurs ayants droit, c'est-à-dire les personnes sur lesquelles ne pèse manifestement aucune responsabilité, sont pris en charge conformément aux dispositions de cet article.
 
 Pour l'application de cet article, il faut entendre par véhicule tous les véhicules automoteurs, tels que définis à l'article 1er, ainsi que les véhicules motorisés qui sont liés à une voie ferrée.
 
@@ -68,28 +114,32 @@ Le dommage pour lequel une indemnisation peut être allouée en exécution de l'
 
 Les dommages subis par les véhicules qui n'ont manifestement pas causé l'accident, sont indemnisables en application du présent article. Les dommages aux autres véhicules impliqués sont exclus de l'application du présent article.
 
-Pour les véhicules automoteurs, visés à l'article 1er, le présent article est d'application quand l'accident se produit dans les lieux visés à l'article 2, § 1er. § 2. Pour les véhicules automoteurs, visés à l'article 1er, l'obligation d'indemnisation repose sur les assureurs qui couvrent leur responsabilité civile. Le Fonds indemnise les victimes innocentes et leurs ayants droit dans les cas visés par l'article 19bis-11, § 1er, 1° ), 2° ), 4° ), 7° ) et 8° ). Pour les véhicules automoteurs qui sont exemptés de l'obligation d'assurance en exécution de l'article 10, l'obligation d'indemnisation repose sur celui à qui ils appartiennent ou au nom duquel ils sont immatriculés.
+Pour les véhicules automoteurs, visés à l'article 1er, le présent article est d'application quand l'accident se produit dans les lieux visés à l'article 2, § 1er.
+
+§ 2. Pour les véhicules automoteurs, visés à l'article 1er, l'obligation d'indemnisation repose sur les assureurs qui couvrent leur responsabilité civile. Le Fonds indemnise les victimes innocentes et leurs ayants droit dans les cas visés par l'article 19bis-11, § 1er, 1° ), 2° ), 4° ), 7° ) et 8° ).
+
+Pour les véhicules automoteurs qui sont exemptés de l'obligation d'assurance en exécution de l'article 10, l'obligation d'indemnisation repose sur celui à qui ils appartiennent ou au nom duquel ils sont immatriculés.
 
 Pour les véhicules automoteurs qui sont liés à une voie ferrée, l'obligation d'indemnisation repose sur le propriétaire de ces véhicules automoteurs.
 
-Tous ceux qui donnent leur garantie à des véhicules qui n'ont certainement pas causé l'accident, ne sont pas tenus à l'indemnisation. § 3. Les personnes mentionnées au paragraphe 2 et sur lesquelles pèse l'obligation d'indemnisation sont tenues solidairement à l'égard des victimes innocentes et de leurs ayants droit. La contribution à la charge de l'indemnisation du dommage se répartit par parts égales entre ces débiteurs de l'indemnisation.
+Tous ceux qui donnent leur garantie à des véhicules qui n'ont certainement pas causé l'accident, ne sont pas tenus à l'indemnisation.
 
-Art. 24. Dans la même loi, le chapitre VI, comprenant l'article 30, est abrogé.
+§ 3. Les personnes mentionnées au paragraphe 2 et sur lesquelles pèse l'obligation d'indemnisation sont tenues solidairement à l'égard des victimes innocentes et de leurs ayants droit. La contribution à la charge de l'indemnisation du dommage se répartit par parts égales entre ces débiteurs de l'indemnisation.
 
-Art. 25. Dans la même loi, il est inséré un article 33bis, rédigé comme suit : "
+Article 24. Dans la même loi, le chapitre VI, comprenant l'article 30, est abrogé.
 
-Art. 33bis. Les modifications à la présente loi sont applicables aux accidents de la circulation qui sont survenus à partir de l'entrée en vigueur de ces modifications.".
+Article 25. Dans la même loi, il est inséré un article 33bis, rédigé comme suit :
 
-Art. 26. Dans la même loi, il est inséré un article 33ter, rédigé comme suit : "
+"Art. 33bis. Les modifications à la présente loi sont applicables aux accidents de la circulation qui sont survenus à partir de l'entrée en vigueur de ces modifications.".
 
-Art. 33ter. L'entrée en vigueur de la loi du 31 mai 2017 modifiant la loi du 21 novembre 1989Documents pertinents retrouvés type loi prom. 21/11/1989 pub. 23/12/2009 numac 2009000839 source service public federal interieur Loi relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs. - Coordination officieuse en langue allemande fermer relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs, les modifications ultérieures de la loi du 21 novembre 1989Documents pertinents retrouvés type loi prom. 21/11/1989 pub. 23/12/2009 numac 2009000839 source service public federal interieur Loi relative à l'assurance obligatoire de la responsabilité civile en matière de véhicules automoteurs. - Coordination officieuse en langue allemande fermer précitée ainsi que les arrêtés d'exécution ultérieurs de cette dernière ont pour effet de modifier de plein droit, dans les limites fixées par ses dispositions, les obligations des assureurs telles qu'elles résultent des conditions générales des contrats en cours.
+Article 26. Dans la même loi, il est inséré un article 33ter, rédigé comme suit :
+
+"Art. 33ter. L'entrée en vigueur de la loi du 31 mai 2017 modifiant la loi du 21 novembre 1989 relative à l'assurance obligatoire de la responsabilité en matière de véhicules automoteurs, les modifications ultérieures de la loi du 21 novembre 1989 précitée ainsi que les arrêtés d'exécution ultérieurs de cette dernière ont pour effet de modifier de plein droit, dans les limites fixées par ses dispositions, les obligations des assureurs telles qu'elles résultent des conditions générales des contrats en cours.
 
 A l'exception des augmentations de prime, ces modifications ne peuvent justifier la résiliation du contrat en cours.".
 
-Art. 27. Les assureurs procèdent à l'adaptation formelle des contrats d'assurance et autres documents d'assurance aux dispositions de la présente loi au plus tard le premier jour du 18e mois suivant celui de sa publication. Jusqu'à cette date, les contrats d'assurance existants et nouveaux peuvent ne pas être conformes quant à la forme aux dispositions de la présente loi.
+Article 27. Les assureurs procèdent à l'adaptation formelle des contrats d'assurance et autres documents d'assurance aux dispositions de la présente loi [¹ au plus tard le 1er novembre 2019]¹. Jusqu'à cette date, les contrats d'assurance existants et nouveaux peuvent ne pas être conformes quant à la forme aux dispositions de la présente loi.
 
-Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
+----------
 
-Donné à Bruxelles, le 31 mai 2017.
-
-PHILIPPE Par le Roi : Le ministre de l'Economie et des Consommateurs, K. PEETERS Scellé du sceau de l'Etat : Le Ministre de la Justice, K. GEENS _______ Note Chambre des représentants : (www.lachambre.be) Documents : 54-2414 (2016/2017) Compte rendu intégral : 18 mai 2017.
+(1)<L [2019-05-02/28](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2019050228), art. 104, 002; En vigueur : 01-12-2018>
