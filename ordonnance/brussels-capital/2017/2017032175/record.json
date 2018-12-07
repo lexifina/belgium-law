@@ -1,20 +1,24 @@
 {
   "id": "2017032175",
-  "title": "15 décembre 2017. - Ordonnance contenant le Budget général des Dépenses de la Région de Bruxelles-Capitale pour l'année budgétaire 2018",
-  "act": "NUMAC 2017032175",
+  "title": "15 DECEMBRE 2017. - Ordonnance contenant le Budget général des Dépenses de la Région de Bruxelles-Capitale pour l'année budgétaire 2018",
+  "act": "NUMAC 2017032175, dossier 2017-12-15/30",
   "made": "2017-12-15",
   "published": "2018-03-14",
-  "in_force": "2018-03-14",
-  "in_force_basis": "publication tardive au Moniteur belge le 14 mars 2018 (acte du 15 décembre 2017); texte tel que publié au Moniteur belge le 14 mars 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 décembre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2018-03-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2017032175.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-12-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 décembre 2018 (En vigueur : 07-12-2018); entrée en vigueur du texte : 1 janvier 2018",
+  "kind": "consolidation",
+  "text_as_of": "2019-01-11",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2017/12/15/2017032175/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017032175.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-12-07"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2018-03-14",
+    "Numéro": "2017032175",
+    "page": "21434",
+    "Dossier numéro": "2017-12-15/30",
+    "Entrée en vigueur": "1 janvier 2018",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
