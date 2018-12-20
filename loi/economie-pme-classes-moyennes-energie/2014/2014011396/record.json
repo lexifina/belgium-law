@@ -1,20 +1,24 @@
 {
   "id": "2014011396",
-  "title": "22 mai 2014. - Loi relative au chiffrage par le Bureau fédéral du Plan des programmes électoraux présentés par les partis politiques lors de l'élection pour la Chambre des représentants",
-  "act": "NUMAC 2014011396",
+  "title": "22 MAI 2014. - Loi relative au chiffrage par le Bureau fédéral du Plan des programmes électoraux présentés par les partis politiques lors de l'élection pour la Chambre des représentants",
+  "act": "NUMAC 2014011396, dossier 2014-05-22/37",
   "made": "2014-05-22",
   "published": "2014-07-22",
-  "in_force": "2014-07-22",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 22 juillet 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 20 décembre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2014-07-22",
-  "source_url": "https://etaamb.openjustice.be/fr/2014011396.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-12-20",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 20 décembre 2018 (En vigueur : 20-12-2018); entrée en vigueur du texte : 26 mai 2014",
+  "kind": "consolidation",
+  "text_as_of": "2018-12-20",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/05/22/2014011396/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014011396.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-12-20"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2014-07-22",
+    "Numéro": "2014011396",
+    "page": "54830",
+    "Dossier numéro": "2014-05-22/37",
+    "Entrée en vigueur": "26 mai 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
