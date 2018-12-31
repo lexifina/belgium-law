@@ -1,20 +1,24 @@
 {
   "id": "2011202019",
-  "title": "13 avril 2011. - Loi visant à supprimer les limites relatives à l'âge de l'enfant handicapé en matière de congé parental",
-  "act": "NUMAC 2011202019",
+  "title": "13 AVRIL 2011. - Loi visant à supprimer les limites relatives à l'âge de l'enfant handicapé en matière de congé parental",
+  "act": "NUMAC 2011202019, dossier 2011-04-13/08",
   "made": "2011-04-13",
   "published": "2011-05-10",
-  "in_force": "2011-05-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 mai 2011; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 décembre 2018)",
-  "kind": "enactment",
-  "text_as_of": "2011-05-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2011202019.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2018-12-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 décembre 2018 (En vigueur : 31-12-2018); entrée en vigueur du texte : 20 mai 2011",
+  "kind": "consolidation",
+  "text_as_of": "2018-12-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2011/04/13/2011202019/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2011202019.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal emploi, travail et concertation sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2018-12-31"
+    "Source": "Emploi, Travail et Concertation sociale",
+    "Publication": "2011-05-10",
+    "Numéro": "2011202019",
+    "page": "27182",
+    "Dossier numéro": "2011-04-13/08",
+    "Entrée en vigueur": "20 mai 2011",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
