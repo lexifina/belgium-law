@@ -1,0 +1,11 @@
+# 2 MAI 2019. - Arrêté 2018/2676 du Collège de la Commission communautaire française modifiant l'arrêté du Collège de la Commission communautaire française du 13 avril 1995 portant le statut des fonctionnaires des services du Collège de la Commission communautaire française
+
+Article 1er. Le présent arrêté règle, en application de l'article 138 de la Constitution, une matière visée aux articles 127 et 128 de celle-ci.
+
+Art. 2. L'article 179, alinéa 1er, de l'arrêté du Collège de la Commission communautaire française du 13 avril 1995 portant le statut des fonctionnaires des services du Collège de la Commission communautaire française inséré par l'arrêté du Collège de la Commission communautaire française du 1er mars 2012 et modifié par l'arrêté du Collège de la Commission communautaire française du 18 décembre 2014, est complété par un 10° et 11° rédigés comme suit :
+" 10° la naissance d'un petit-enfant, soit du fonctionnaire, soit du conjoint ou de la personne avec laquelle le fonctionnaire vit en couple : un jour ouvrable ;
+11° l'accueil d'un enfant de moins de deux ans adopté par l'enfant, soit du fonctionnaire, soit du conjoint ou de la personne avec laquelle le fonctionnaire vit en couple : un jour ouvrable ".
+
+Art. 3. Le présent arrêté produit ses effets le 1er janvier 2019.
+
+Art. 4. Le Membre du Collège ayant la Fonction publique dans ses attributions est chargé de l'exécution du présent arrêté.
