@@ -1,0 +1,4 @@
+# 12 NOVEMBRE 1987. - Arrêté royal fixant les conditions dans lesquelles les allocations familiales sont octroyées en faveur de l'enfant handicapé, visé à l'article 63 des lois coordonnées relatives aux allocations familiales pour travailleurs salariés.
+
+(abrogé) <AR 1991-05-03/38, art. 19, 002; En vigueur : 01-04-1991>
+<L'arrêté royal AR 1991-05-03/38, art. 19, dispose que le présent arrêté royal AR 1987-11-12/32 reste toutefois d'application pour les enfants handicapés qui bénéficiaient des allocations familiales visées à l'article 63 des lois coordonnées tel que modifié par la loi du 27 février 1987 relative aux allocations aux handicapés et tel qu'il existait avant d'avoir été modifié par la loi du 29 décembre 1990, jusqu'à ce que, à l'occasion d'une demande en révision ou d'une révision d'office, une nouvelle décision soit prise à leur égard.>
