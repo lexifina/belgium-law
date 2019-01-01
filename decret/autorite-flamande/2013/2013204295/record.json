@@ -1,20 +1,24 @@
 {
   "id": "2013204295",
-  "title": "5 juillet 2013. - Décret portant l'organisation de tâches d'audit auprès de l'Administration flamande et des pouvoirs locaux et portant modification du décret-cadre sur la politique administrative du 18 juillet 2003, du décret communal du 15 juillet 2005, du décret provincial du 9 décembre 2005, du décret du 19 décembre 2008 relatif à l'organisation des centres publics d'aide sociale, du décret du 27 mars 2009 relatif à la radiodiffusion et à la télévision, du décret du 8 juillet 2011 réglant le budget, la comptabilité, l'attribution de subventions et le contrôle de leur utilisation, et le contrôle par la Cour des Comptes, et du décret du 13 juillet 2012 contenant diverses mesures d'accompagnement du deuxième ajustement du budget 2012 (cité comme : Décret d'audit)",
-  "act": "NUMAC 2013204295",
+  "title": "5 JUILLET 2013. - Décret portant l'organisation de tâches d'audit auprès de l'Administration flamande et des pouvoirs locaux et portant modification du décret-cadre sur la politique administrative du 18 juillet 2003, du décret communal du 15 juillet 2005, du décret provincial du 9 décembre 2005, du décret du 19 décembre 2008 relatif à l'organisation des centres publics d'aide sociale, du décret du 27 mars 2009 relatif à la radiodiffusion et à la télévision, du décret du 8 juillet 2011 réglant le budget, la comptabilité, l'attribution de subventions et le contrôle de leur utilisation, et le contrôle par la Cour des Comptes, et du décret du 13 juillet 2012 contenant diverses mesures d'accompagnement du deuxième ajustement du budget 2012 (cité comme : Décret d'audit)",
+  "act": "NUMAC 2013204295, dossier 2013-07-05/10",
   "made": "2013-07-05",
   "published": "2013-08-02",
-  "in_force": "2013-08-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 août 2013; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2019)",
-  "kind": "enactment",
-  "text_as_of": "2013-08-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2013204295.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2019 (En vigueur : 01-01-2019); entrée en vigueur du texte : 1 janvier 2014",
+  "kind": "consolidation",
+  "text_as_of": "2019-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2013/07/05/2013204295/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013204295.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2013-08-02",
+    "Numéro": "2013204295",
+    "page": "48516",
+    "Dossier numéro": "2013-07-05/10",
+    "Entrée en vigueur": "1 janvier 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
