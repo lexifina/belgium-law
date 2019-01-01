@@ -1,0 +1,7 @@
+# 29 MARS 2019. - Décret portant assentiment à l'accord de coopération du 31 décembre 2018 entre la Communauté flamande, la Commission communautaire française et la Commission communautaire commune relatif au guichet unique pour les aides à la mobilité dans la région bilingue de Bruxelles-Capitale
+
+Article 1er. Le présent décret règle une matière communautaire.
+
+Article 2. Assentiment est accordé à l'accord de coopération du 31 décembre 2018 entre la Communauté flamande, la Commission communautaire française et la Commission communautaire commune relatif au guichet unique pour les aides à la mobilité dans la région bilingue de Bruxelles-Capitale.
+
+Article 3. Le présent décret produit ses effets le 1 janvier 2019.
