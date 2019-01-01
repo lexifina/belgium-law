@@ -1,0 +1,21 @@
+### CHAPITRE 1er. - Disposition générale
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+### CHAPITRE 2. - Dispositions relatives au Selor
+
+Article 2. Chaque fois qu'une disposition légale ou réglementaire mentionne ou vise le Selor ou le Secrétariat permanent de recrutement, il y a lieu de lire cette disposition comme mentionnant ou visant la direction générale Recrutement et Développement du Service public fédéral Stratégie et Appui.
+
+Article 3. Chaque fois qu'une disposition légale ou réglementaire mentionne ou vise l'administrateur délégué de Selor ou le secrétaire permanent au recrutement, il y a lieu de lire cette disposition comme mentionnant ou visant le directeur général de la direction générale Recrutement et Développement du Service public fédéral Stratégie et Appui.
+
+Article 4. Le Roi règle la manière dont les Communautés et les Régions sont impliquées dans la gestion de la Direction Générale du Recrutement et du Développement du Service public fédéral Stratégie et Appui pour répondre à leurs besoins spécifiques de recrutement.
+
+Article 5. L'article 159 de la loi du 20 juillet 1991 portant des dispositions sociales et diverses, modifié par les lois du 21 décembre 1994 et du 14 décembre 2000, est abrogé.
+
+### CHAPITRE 3. - Disposition relative à Fed+
+
+Article 6. L'article 103 de la loi-programme du 30 décembre 2001 est abrogé.
+
+### CHAPITRE 4. - Entrée en vigueur
+
+Article 7. La présente loi entre en vigueur le premier jour du mois qui suit sa publication au Moniteur belge.
