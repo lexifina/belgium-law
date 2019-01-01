@@ -1,0 +1,8 @@
+# 3 MAI 2019. - Arrêté du Gouvernement flamand insérant l'article 53/2 dans l'annexe IX de l'arrêté du Gouvernement flamand du 24 juillet 2009 relatif à la programmation, aux conditions d'agrément et au régime de subventionnement de structures de services de soins et de logement et d' associations d'usagers et d'intervenants de proximité, en ce qui concerne le montant de subvention destiné aux centres de soins de jour, visés à l'article 51
+
+Article 1er. Dans l'annexe IX de l'arrêté du Gouvernement flamand du 24 juillet 2009 relatif à la programmation, aux conditions d'agrément et au régime de subventionnement de structures de services de soins et de logement et d'associations d'usagers et d'intervenants de proximité, modifié par les arrêtés du Gouvernement flamand des 14 septembre 2012, 16 mai 2014, et 30 novembre 2018, il est inséré un article 53/2, rédigé comme suit :
+" Art. 53/2. Les montants de subvention, visés à l'article 53/1, sont augmentés de 34,28 euros pour les centres de soins de jour visés à l'article 51 ayant un statut d'association sans but lucratif, afin de mettre en oeuvre la mesure de la prime de fin d'année prévue dans le cinquième accord intersectoriel flamand du 8 juin 2018 pour les secteurs à profit social et non marchand pour la période 2018-2020. ".
+
+Art. 2. Le présent arrêté produit ses effets le 1er janvier 2019.
+
+Art. 3. Le Ministre flamand, qui a l'assistance aux personnes dans ses attributions, est chargé de l'exécution du présent arrêté.
