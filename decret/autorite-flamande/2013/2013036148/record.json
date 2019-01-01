@@ -1,20 +1,24 @@
 {
   "id": "2013036148",
-  "title": "6 décembre 2013. - Décret portant création de l'agence autonomisée externe de droit public \"Agentschap Plantentuin Meise\" (Agence Jardin botanique de Meise)",
-  "act": "NUMAC 2013036148",
+  "title": "6 DECEMBRE 2013. - Décret portant création de l'agence autonomisée externe de droit public \"Agentschap Plantentuin Meise\" (Agence Jardin botanique de Meise)",
+  "act": "NUMAC 2013036148, dossier 2013-12-06/08",
   "made": "2013-12-06",
   "published": "2013-12-17",
-  "in_force": "2013-12-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 décembre 2013; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2019)",
-  "kind": "enactment",
-  "text_as_of": "2013-12-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2013036148.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2019 (En vigueur : 01-01-2019); entrée en vigueur du texte : 1 janvier 2014",
+  "kind": "consolidation",
+  "text_as_of": "2019-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2013/12/06/2013036148/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013036148.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2013-12-17",
+    "Numéro": "2013036148",
+    "page": "99140",
+    "Dossier numéro": "2013-12-06/08",
+    "Entrée en vigueur": "1 janvier 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
