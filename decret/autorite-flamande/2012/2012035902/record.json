@@ -1,20 +1,24 @@
 {
   "id": "2012035902",
-  "title": "6 juillet 2012. - Décret concernant l'autorisation à créer une association flamande pour le personnel TIC",
-  "act": "NUMAC 2012035902",
+  "title": "6 JUILLET 2012. - Décret concernant l'autorisation à créer une association flamande pour le personnel TIC",
+  "act": "NUMAC 2012035902, dossier 2012-07-06/11",
   "made": "2012-07-06",
   "published": "2012-08-08",
-  "in_force": "2012-08-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 août 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2019)",
-  "kind": "enactment",
-  "text_as_of": "2012-08-08",
-  "source_url": "https://etaamb.openjustice.be/fr/2012035902.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2019 (En vigueur : 01-01-2019); entrée en vigueur du texte : 18 août 2012",
+  "kind": "consolidation",
+  "text_as_of": "2019-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2012/07/06/2012035902/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012035902.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2012-08-08",
+    "Numéro": "2012035902",
+    "page": "46383",
+    "Dossier numéro": "2012-07-06/11",
+    "Entrée en vigueur": "18 août 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
