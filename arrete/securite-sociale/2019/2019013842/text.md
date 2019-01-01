@@ -1,0 +1,12 @@
+# 12 JUILLET 2019. - Arrêté royal portant approbation de la première adaptation du cinquième contrat d'administration entre l'Etat belge et l'Institut national d'assurance maladie-invalidité
+
+Article 1er. La première adaptation du cinquième contrat d'administration entre l'Etat belge et l'Institut national d'assurance maladie-invalidité est approuvée.
+
+Art. 2. Le présent arrêté et l'adaptation du contrat d'administration ci-annexé produisent leurs effets le 1er janvier 2019.
+
+Art. 3. Le ministre qui a les Affaires sociales dans ses attributions, le ministre qui a le Budget dans ses attributions et le ministre qui a la Fonction publique dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+### ANNEXE.
+
+Art. N.
+(Image non reprise pour des raisons techniques, voir M.B. du 20-08-2019, p. 79123)
