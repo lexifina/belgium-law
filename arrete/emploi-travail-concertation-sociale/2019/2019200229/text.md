@@ -1,0 +1,7 @@
+# 7 FEVRIER 2019. - Arrêté royal portant application de l'article 2bis, dernier alinéa, de la loi du 12 avril 1960 portant création d'un Fonds de compensation interne pour le secteur du diamant pour les années 2019, 2020 et 2021
+
+Article 1er. - L'obligation de cotisation, visée à l'article 2bis, dernier alinéa, de la loi du 12 avril 1960 portant création d'un Fonds de compensation interne pour le secteur du diamant est suspendue.
+
+Art. 2. - Le présent arrêté entre en vigueur le 1er janvier 2019 et cessera d'être en vigueur le 31 décembre 2021.
+
+Art. 3. - Le ministre qui a l'Emploi dans ses attributions est chargé de l'exécution du présent arrêté.
