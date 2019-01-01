@@ -1,0 +1,8 @@
+# 5 FEVRIER 2019. - Arrêté royal modifiant l'arrêté royal du 21 novembre 1960 portant les statuts du Fonds de compensation interne pour le secteur du diamant
+
+Article 1er. - L'article 12, § 1er, de l'arrêté royal du 21 novembre 1960 portant les statuts du Fonds de compensation interne pour le secteur du diamant, remplacé complètement par l'arrêté royal du 16 mars 2007 et modifié par les arrêtés royaux du 20 décembre 2007, 30 juin 2008, 24 décembre 2008, 22 décembre 2009, 28 septembre 2010, 29 décembre 2010, 21 décembre 2011, 20 décembre 2012, 26 décembre 2013, 8 janvier 2015, 4 janvier 2016, 20 janvier 2017, 18 janvier 2018 et 30 juillet 2018, est modifié comme suit :
+" Le montant de la cotisation de compensation à payer au Fonds, visé à l'article 3bis, alinéa 1er, de la loi, est annuellement ou par semestre fixé par Nous, après avis du comité de gestion 2 et approuvé par l'organe de gestion. Ce montant est pour le premier, le deuxième, le troisième et le quatrième trimestre de 2019 égal à 0,010 % de la valeur de chaque transaction diamantaire. "
+
+Art. 2. - Le présent arrêté entre en vigueur le 1er janvier 2019.
+
+Art. 3. - Le ministre qui a l'Emploi dans ses attributions est chargé de l'exécution du présent arrêté.
