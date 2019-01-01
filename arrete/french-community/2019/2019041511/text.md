@@ -1,0 +1,9 @@
+# 15 MAI 2019. - Arrêté du Gouvernement de la Communauté française modifiant l'arrêté du Gouvernement de la Communauté française du 9 juin 2004 portant réforme des consultations pour enfants
+
+Article 1er. L'article 81, § 1er, alinéa 4, de l'arrêté du Gouvernement de la Communauté française du 9 juin 2004 portant réforme des consultations pour enfants, modifié par l'arrêté du 28 janvier 2015, est complété par les tirets suivants :
+" - à partir du 1er janvier 2019, le montant indexé de la rétribution horaire octroyée en 2018 est majoré de 0,94 euro et 1,12 euros ;
+- à partir du 1er janvier 2020, le montant indexé de la rétribution horaire octroyée en 2019 est majoré de 0,94 euro et 1,12 euros. ".
+
+Art. 2. Le présent arrêté produit ses effets le 1er janvier 2019.
+
+Art. 3. La Ministre ayant l'Enfance dans ses attributions est chargée de l'exécution du présent arrêté.
