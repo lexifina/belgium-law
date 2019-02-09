@@ -1,0 +1,11 @@
+# Decreet van 7 juli 2006 houdende de oprichting van de Mobiliteitsraad van Vlaanderen
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1014920&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2019-02-09), dated 2019-02-09, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2006-07-07. Published: 2006-09-05.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 9 februari 2019; inwerkingtreding van het document: 1 oktober 2006
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
