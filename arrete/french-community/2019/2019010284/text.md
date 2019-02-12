@@ -1,0 +1,12 @@
+# 9 JANVIER 2019. - Arrêté du Gouvernement de la Communauté française portant approbation de la convention tripartite définissant les modalités du contrôle administratif et budgétaire de l'Inspection des Finances vis-à-vis de l'Entreprise publique des technologies numériques de l'information et de la communication (ETNIC)
+
+Article 1er. La convention visée à l'article 22, § 6, du décret du 25 octobre 2018 relatif à l'Entreprise publique des technologies Numériques de l'information et de la communication (ETNIC), reprise en annexe au présent arrêté, est approuvée.
+
+Art. 2. Le Ministre qui a l'informatique administrative dans ses attributions est chargé de l'exécution du présent arrêté.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+### ANNEXE.
+
+Art. N. Convention tripartite définissant les modalités du contrôle administratif et budgétaire de l'Inspection des Finances vis-à-vis de l'Entreprise publique des technologies numériques de l'information et de la communication
+(NOTE : pour la convention tripartite, voir 2019-01-17/19)
