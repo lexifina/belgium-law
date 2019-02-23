@@ -1,0 +1,8 @@
+# 7 FEVRIER 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale modifiant l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 9 juin 2016 déterminant les autorités chargées de la surveillance et du contrôle en matière d'emploi et portant des modalités relatives au fonctionnement de ces autorités
+
+Article 1er. Dans le Titre II de l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 9 juin 2016 déterminant les autorités chargées de la surveillance et du contrôle en matière d'emploi et portant des modalités relatives au fonctionnement de ces autorités, un chapitre VIII. est introduit qui contient l'article 15bis, rédigé comme suit:
+" CHAPITRE VIII. - Le Règlement (UE) 2016/589 du Parlement européen et du Conseil du 13 avril 2016 relatif à un réseau européen (EURES), à l'accès des travailleurs aux services de mobilité et à la poursuite de l'intégration des marchés du travail et modifiant les règlements (UE) n° 492/2011 et (UE) n° 1296/2013
+
+Art. 15bis. Les inspecteurs de l'emploi de l'Administration sont chargés de la surveillance du respect du règlement (UE) 2016/589 du Parlement européen et du Conseil du 13 avril 2016 relatif à un réseau européen (EURES), à l'accès des travailleurs aux services de mobilité et à la poursuite de l'intégration des marchés du travail et modifiant les règlements (UE) n° 492/2011 et (UE) n° 1296/2013 et de ses mesures d'exécution. ".
+
+Art. 2. Le Ministre chargé de l'Emploi est chargé de l'exécution du présent arrêté.
