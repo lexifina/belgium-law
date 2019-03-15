@@ -1,20 +1,24 @@
 {
   "id": "2003031361",
-  "title": "26 juin 2003. - Ordonnance portant création [d'Innoviris]. (ORD 2017-07-27/08 , art. 34, 002; En vigueur : 15-03-2019)",
-  "act": "NUMAC 2003031361",
+  "title": "26 JUIN 2003. - Ordonnance portant création [d'Innoviris]. (ORD 2017-07-27/08, art. 34, 002; En vigueur : 15-03-2019)",
+  "act": "NUMAC 2003031361, dossier 2003-06-26/45",
   "made": "2003-06-26",
   "published": "2003-07-29",
-  "in_force": "2003-07-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 juillet 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 15 mars 2019)",
-  "kind": "enactment",
-  "text_as_of": "2003-07-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2003031361.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-03-15",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 15 mars 2019 (En vigueur : 15-03-2019); entrée en vigueur du texte : 1 janvier 2004 (ART. (16)) A15",
+  "kind": "consolidation",
+  "text_as_of": "2019-03-15",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2003/06/26/2003031361/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003031361.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-03-15"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2003-07-29",
+    "Numéro": "2003031361",
+    "page": "39638",
+    "Dossier numéro": "2003-06-26/45",
+    "Entrée en vigueur": "1 janvier 2004 (ART. (16)) A15",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
