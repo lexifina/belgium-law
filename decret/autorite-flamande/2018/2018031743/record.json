@@ -1,20 +1,24 @@
 {
   "id": "2018031743",
-  "title": "13 juillet 2018. - Décret portant modification du décret relatif au patrimoine immobilier du 12 juillet 2013 à la suite de l'évaluation ex-post",
-  "act": "NUMAC 2018031743",
+  "title": "13 JUILLET 2018. - Décret portant modification du décret relatif au patrimoine immobilier du 12 juillet 2013 à la suite de l'évaluation ex-post",
+  "act": "NUMAC 2018031743, dossier 2018-07-13/09",
   "made": "2018-07-13",
   "published": "2018-08-27",
-  "in_force": "2018-08-27",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 27 août 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 mars 2019)",
-  "kind": "enactment",
-  "text_as_of": "2018-08-27",
-  "source_url": "https://etaamb.openjustice.be/fr/2018031743.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-03-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 mars 2019 (En vigueur : 31-03-2019); entrée en vigueur du texte : 1 janvier 2019",
+  "kind": "consolidation",
+  "text_as_of": "2019-06-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2018/07/13/2018031743/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018031743.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-03-31"
+    "Source": "Autorité flamande",
+    "Publication": "2018-08-27",
+    "Numéro": "2018031743",
+    "page": "66467",
+    "Dossier numéro": "2018-07-13/09",
+    "Entrée en vigueur": "1 janvier 2019",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
