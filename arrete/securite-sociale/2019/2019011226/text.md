@@ -1,0 +1,25 @@
+# 2 AVRIL 2019. - Arrêté ministériel modifiant la liste jointe à l'arrêté royal du 1er février 2018 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des spécialités pharmaceutiques
+
+Article 1er. A l'annexe I de l'arrêté royal du 1er février 2018 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des spécialités pharmaceutiques, tel qu'il a été modifié à ce jour, sont apportées les modifications suivantes :
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33545)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33546)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33547)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33548)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33549)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33550)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33551)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33552)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33553)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33554)
+
+Art. 2. Le présent arrêté produit ses effets le 1er avril 2019.
