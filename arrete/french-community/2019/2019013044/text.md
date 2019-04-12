@@ -1,0 +1,16 @@
+# 12 AVRIL 2019. - Arrêté du Gouvernement de la Communauté française fixant le modèle du rapport sur la manière de servir des membres du personnel visés à l'article 29bis de l'arrêté royal du 22 mars 1969 fixant le statut des membres du personnel directeur et enseignant, du personnel auxiliaire d'éducation, du personnel paramédical des établissements d'enseignement, gardien, primaire, spécialisé, moyen, technique, de promotion sociale et artistique de l'Etat, des internats dépendant de ces établissements et des membres du personnel du service d'inspection chargé de la surveillance de ces établissements
+
+Article 1er. Le rapport sur la manière de servir des membres du personnel visés à l'article 29bis de l'arrêté royal du 22 mars 1969 fixant le statut des membres du personnel directeur et enseignant, du personnel auxiliaire d'éducation, du personnel paramédical des établissements d'enseignement, gardien, primaire, spécialisé, moyen, technique, de promotion sociale et artistique de l'Etat, des internats dépendant de ces établissements et des membres du personnel du service d'inspection chargé de la surveillance de ces établissements est établi selon les modèles annexés au présent arrêté.
+
+Art. 2. L'annexe fixant le modèle de rapport sur la manière de servir d'un membre du personnel temporaire ou temporaire prioritaire, contenue dans l'arrêté royal du 22 mars 1969 précité, est abrogée.
+
+Art. 3. L'arrêté du Gouvernement de la Communauté française du 10 juin 1993 modifiant la réglementation relative au statut administratif des membres du personnel directeur et enseignant, du personnel auxiliaire d'éducation, du personnel paramédical, du personnel psychologique et du personnel social des établissements d'enseignement gardien, primaire, spécial, moyen, technique artistique et normal de la Communauté française, des internats dépendant de ces établissements et des membres du service d'inspection chargé de la surveillance de ces établissements, est abrogé.
+
+Art. 4. Le Ministre ayant le statut des membres du personnel directeur et enseignant, du personnel auxiliaire d'éducation, du personnel paramédical des établissements d'enseignement gardien, primaire, spécial, moyen, technique, artistique et normal de l'Etat, des internats dépendant de ces établissements est chargé de l'exécution du présent arrêté.
+
+Art. 5. Le présent arrêté entre en vigueur le jour de sa signature.
+
+### ANNEXE.
+
+Art. N.
+(Image non reprise pour des raisons techniques, voir M.B. du 14-06-2019, p. 61286)
