@@ -1,0 +1,3 @@
+# 29 MARS 2019. - Arrêté ministériel fixant la date à laquelle les personnes physiques mentionnées sur un acte de l'état civil belge établi par un officier de l'Etat civil mais qui ne font pas l'objet d'une inscription ou d'une mention dans le Registre national des personnes physiques à un autre titre sont mentionnées dans le registre visé à l'article 2ter de la loi du 8 août 1983 organisant un Registre national des personnes physiques
+
+Article 1. Article unique. Les personnes physiques mentionnées sur un acte de l'état civil belge établi par un officier de l'Etat civil mais qui ne font pas l'objet d'une inscription ou d'une mention dans le Registre national des personnes physiques à un autre titre sont mentionnées au Registre national à partir du 31 mars 2019.
