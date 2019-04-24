@@ -1,0 +1,10 @@
+# 17 AVRIL 2019. - Arrêté ministériel désignant les bureaux de vote dans lesquels les électeurs ayant leur domicile électoral dans les communes de Fourons et de Comines-Warneton ont la faculté de voter pour les élections du Parlement européen et de la Chambre des représentants du 26 mai 2019, respectivement à Aubel et à Heuvelland
+
+Article 1er. Les électeurs pour les élections du Parlement européen et de la Chambre des représentants inscrits sur la liste des électeurs de la commune de Fourons ont la faculté de voter pour ces élections dans la commune d'Aubel dans les bureaux suivants :
+- bureau de vote n° 5 : les électeurs dont le numéro est compris entre 1 et 1300 inclusivement ;
+- bureau de vote n° 6 : les électeurs dont le numéro est compris entre 1301 et 2601.
+Ces bureaux de vote sont situés à l'adresse suivante : Hall Omnisports, ruelle de la Kan 1, à 4880 Aubel.
+
+Art. 2. Les électeurs pour les élections du Parlement européen et de la Chambre des représentants inscrits sur la liste des électeurs de la commune de Comines-Warneton ont la faculté de voter pour ces élections dans la commune de Heuvelland, dans le bureau n° 12, salle " De Walvis ", Hooghofstraat 2/A, à 8952 Wulvergem.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
