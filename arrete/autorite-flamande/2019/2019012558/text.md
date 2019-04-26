@@ -1,0 +1,14 @@
+# 25 AVRIL 2019. - Arrêté ministériel modifiant l'arrêté ministériel du 15 mars 2018 portant exécution de l'article 12 de l'arrêté du Gouvernement flamand du 23 février 2018 portant exécution du décret du 22 décembre 2017 portant une prime destinée à favoriser la transition des demandeurs d'emploi à l'entrepreneuriat
+
+Article 1er. L'annexe à l'arrêté ministériel du 15 mars 2018 portant exécution de l'article 12 de l'arrêté du Gouvernement flamand du 23 février 2018 portant exécution du décret du 22 décembre 2017 portant une prime destinée à favoriser la transition des demandeurs d'emploi à l'entrepreneuriat est remplacée par l'annexe jointe au présent arrêté.
+
+Art. 2. Le présent arrêté entre en vigueur le premier jour après la signature.
+
+### ANNEXE.
+
+Art. N. Les parcours d'entrepreneuriat sont :
+
+Parcours Prestataire de servicesGo4Business UnizoStart! StarterslaboConnaissances de base en gestion d'entreprise* les 5 centres pour la formation des indépendants et des petites et moyennes entreprises, visés à l'article 36 du décret du 7 mai 2004 portant création de l'agence autonomisée externe de droit public " Vlaams Agentschap voor Ondernemersvorming - Syntra Vlaanderen " (Agence flamande pour la formation d'entrepreneurs - Syntra Flandre), notamment Syntra AB, Syntra Brussel, Syntra Limburg, Syntra Midden Vlaanderen et Syntra WestE-connaissances de base en gestion d'entreprise* les 5 centres pour la formation des indépendants et des petites et moyennes entreprises, visés à l'article 36 du décret du 7 mai 2004 portant création de l'agence autonomisée externe de droit public " Vlaams Agentschap voor Ondernemersvorming - Syntra Vlaanderen " (Agence flamande pour la formation d'entrepreneurs - Syntra Flandre), notamment Syntra AB, Syntra Brussel, Syntra Limburg, Syntra Midden Vlaanderen et Syntra WestFormation en gestion d'entreprise* Centre d'Education des AdultesTransition des demandeurs d'emploi à l'entrepreneuriat
+(Maak Werk van je Zaak) les centres de formation suivants des indépendants et des petites et moyennes entreprises, tels que visés à l'article 36 du décret du 7 mai 2004 portant création de l'agence autonomisée externe de droit public " Vlaams Agentschap voor Ondernemersvorming - Syntra Vlaanderen " : Syntra Limburg en partenariat avec Syntra Midden-Vlaanderen, Syntra West et Syntra ABAccompagnement de parcours en vue de la promotion de l'entrepreneuriat Activiteitencoöperatie CVBA CO-ACTIEFAccompagnement de parcours en vue de la promotion de l'entrepreneuriat Activiteitencoöperatie CVBA STARTPUNTAccompagnement de parcours en vue de la promotion de l'entrepreneuriat Activiteitencoöperatie CVBA GUSTOAccompagnement de parcours en vue de la promotion de l'entrepreneuriat Activiteitencoöperatie CVBA ONDERNEMERSATELIERAccompagnement de parcours en vue de la promotion de l'entrepreneuriat Activiteitencoöperatie CVBA CO&GO!START 45+ Liantis
+
+*d'une durée d'exécution d'au moins 6 semaines.
