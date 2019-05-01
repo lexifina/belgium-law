@@ -1,20 +1,22 @@
 {
   "id": "2019011529",
-  "title": "3 avril 2019. - Arrêté royal déterminant le modèle de formulaire de déclaration en matière d'impôt des personnes physiques pour l'exercice d'imposition 2019",
-  "act": "NUMAC 2019011529",
+  "title": "3 AVRIL 2019. - Arrêté royal déterminant le modèle de formulaire de déclaration en matière d'impôt des personnes physiques pour l'exercice d'imposition 2019",
+  "act": "NUMAC 2019011529, dossier 2019-04-03/01",
   "made": "2019-04-03",
   "published": "2019-04-08",
-  "in_force": "2019-04-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er mai 2019)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-08",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011529.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-05-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er mai 2019 (<Abrogé par AR 2019-05-12/06 , art. 1, 002; En vigueur : 01-05-2019); entrée en vigueur du texte : 18 avril 2019",
+  "kind": "consolidation",
+  "text_as_of": "2019-05-27",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019011529&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-05-01"
+    "Source": "Finances",
+    "Publication": "8 avril 2019",
+    "Numéro": "2019011529",
+    "page": "35701",
+    "Dossier numéro": "2019-04-03/01",
+    "Entrée en vigueur": "18 avril 2019"
   },
   "history": "current-only"
 }
