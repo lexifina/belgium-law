@@ -1,0 +1,11 @@
+# 14 MARS 2019. - Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 27 juin 2013 fixant le statut administratif et pécuniaire du personnel du Centre régional de soins psychiatriques " Les Marronniers "
+
+Article 1er. Le présent arrêté règle, en application de l'article 138 de la Constitution, une matière visée à l'article 128 de celle-ci.
+
+Art. 2. A l'article 9 de l'arrêté du Gouvernement wallon du 27 juin 2013 fixant le statut administratif et pécuniaire du personnel du Centre régional de soins psychiatriques " Les Marronniers ", les modifications suivantes sont apportées :
+1° dans le paragraphe 3, le 1° est abrogé;
+2° dans le paragraphe 4, le 1° est abrogé.
+
+Art. 3. Le présent arrêté entre en vigueur le premier jour du mois qui suit l'expiration d'un délai de dix jours prenant cours le jour suivant sa publication au Moniteur belge.
+
+Art. 4. La Ministre de la Fonction publique est chargée de l'exécution du présent arrêté.
