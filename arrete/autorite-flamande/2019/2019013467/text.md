@@ -1,0 +1,7 @@
+# 6 MAI 2019. - Arrêté ministériel modifiant l'arrêté ministériel du 5 février 2019 relatif à la répartition de la Garantie régionale accordée dans la période du 1er janvier 2019 au 30 juin 2019 aux sociétés de crédit agréées pour le remboursement du principal et des intérêts des crédits destinés au financement des prêts sociaux
+
+Article 1er. En application de l'article 4 de l'arrêté ministériel du 5 février 2019 relatif à la répartition de la Garantie régionale accordée dans la période du 1er juillet 2019 au 30 juin 2019 aux sociétés de crédit agréées pour le remboursement du principal et des intérêts des crédits destinés au financement des prêts sociaux, le tableau à l'annexe Ire de l'arrêté précité est remplacé par le tableau suivant :
+
+N° d'agrément Nom SCA Arrondi au millier1 Mijn Huis -2 Kempische Heerd 2.485.0003 Onesto Kredietmaatschappij 13.841.0004 Sociaal Woonkrediet voor Vlaanderen 4.838.0005 Elk Zijn Huis 7.491.00011 West-Vlaams Woonkrediet 1.268.00016 De Meiboom-Voor Ons Volk 1.447.00022 Kredietmaatschappij Onze Thuis 4.373.00023 Indomi NV 1.204.00024 Landwaarts Sociaal Woonkrediet 1.744.00026 HypoStart 4.372.00030 Ons eigen Huis 1.201.00040 Demer en Dijle 2.017.00046 Volkskrediet De Toren 3.719.00047 Krediet Voor Sociale Woningen -
+
+Art. 2. Le présent arrêté entre en vigueur à la date de sa signature.
