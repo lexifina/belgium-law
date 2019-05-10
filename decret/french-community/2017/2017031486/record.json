@@ -1,20 +1,24 @@
 {
   "id": "2017031486",
-  "title": "19 octobre 2017. - Décret relatif à la protection culturelle du livre",
-  "act": "NUMAC 2017031486",
+  "title": "19 OCTOBRE 2017. - Décret relatif à la protection culturelle du livre",
+  "act": "NUMAC 2017031486, dossier 2017-10-19/13",
   "made": "2017-10-19",
   "published": "2017-11-16",
-  "in_force": "2017-11-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 novembre 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 mai 2019)",
-  "kind": "enactment",
-  "text_as_of": "2017-11-16",
-  "source_url": "https://etaamb.openjustice.be/fr/2017031486.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-05-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 mai 2019 (En vigueur : 10-05-2019); entrée en vigueur du texte : 1 janvier 2018",
+  "kind": "consolidation",
+  "text_as_of": "2019-05-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2017/10/19/2017031486/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017031486.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-05-10"
+    "Source": "Communauté française",
+    "Publication": "2017-11-16",
+    "Numéro": "2017031486",
+    "page": "99053",
+    "Dossier numéro": "2017-10-19/13",
+    "Entrée en vigueur": "1 janvier 2018",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
