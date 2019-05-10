@@ -1,20 +1,24 @@
 {
   "id": "2014029351",
-  "title": "3 avril 2014. - Décret visant à promouvoir une représentation équilibrée des hommes et des femmes dans les organes consultatifs",
-  "act": "NUMAC 2014029351",
+  "title": "3 AVRIL 2014. - Décret visant à promouvoir une représentation équilibrée des hommes et des femmes dans les organes consultatifs",
+  "act": "NUMAC 2014029351, dossier 2014-04-03/51",
   "made": "2014-04-03",
   "published": "2014-06-18",
-  "in_force": "2014-06-18",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 18 juin 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 mai 2019)",
-  "kind": "enactment",
-  "text_as_of": "2014-06-18",
-  "source_url": "https://etaamb.openjustice.be/fr/2014029351.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-05-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 mai 2019 (En vigueur : 10-05-2019); entrée en vigueur du texte : 1 juillet 2014",
+  "kind": "consolidation",
+  "text_as_of": "2019-05-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2014/04/03/2014029351/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014029351.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-05-10"
+    "Source": "Communauté française",
+    "Publication": "2014-06-18",
+    "Numéro": "2014029351",
+    "page": "45928",
+    "Dossier numéro": "2014-04-03/51",
+    "Entrée en vigueur": "1 juillet 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
