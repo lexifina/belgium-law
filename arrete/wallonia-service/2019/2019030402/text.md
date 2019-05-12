@@ -1,0 +1,51 @@
+# 28 MARS 2019. - Arrêté du Gouvernement wallon étendant le périmètre et modifiant les conditions de gestion de la réserve naturelle agréée du " Marais de la Cussignière " à Musson
+
+Article 1er. Sont constitués en tant qu'extension de la réserve naturelle agréée du " Marais de la Cussignière ", les terrains cadastrés ou l'ayant été comme suit :
+
+Commune Division Section Parcelle Surface (ares)MUSSON 1 C 1353 18,20MUSSON 1 C 1511 7,70MUSSON 1 C 1512 5,80MUSSON 1 C 1513 13,60MUSSON 1 C 1514 6,00MUSSON 1 C 1554 7,60MUSSON 1 C 1555 7,60MUSSON 1 C 1556 11,40MUSSON 1 C 1559 13,30MUSSON 1 C 1560 13,30MUSSON 1 C 1561 8,20MUSSON 1 C 1580 15,10MUSSON 1 C 1592 11,70MUSSON 1 C 1990 4,70MUSSON 1 C 1994 26,60MUSSON 1 C 1345 A 20,70MUSSON 1 C 1458 B 9,40MUSSON 1 C 1518 A 14,60MUSSON 1 C 1526 C 33,80MUSSON 1 C 1540 A 82,70MUSSON 1 C 1576 A 15,00MUSSON 1 C 1576 B 20,60MUSSON 1 C 1579 C 31,60MUSSON 1 C 1581 A 14,60MUSSON 1 C 1583 A 12,80MUSSON 1 C 1584 A 5,80MUSSON 1 C 1585 A 3,90MUSSON 1 C 1586 B 14,30MUSSON 1 C 1991 A 7,70MUSSON 1 C 1997 A 34,80MUSSON 1 C 2007 C 63,52MUSSON 1 C 2008 A 1,20MUSSON 2 A 1970 D 99,87MUSSON 2 A 1974 A 105,00MUSSON 2 A 1974 B 5,30MUSSON 2 C 1654 D 3,80 TOTAL 771,79
+
+dont Natagora est propriétaire et l'unique occupant.
+Ces terrains sont figurés sur le plan repris en annexe. La superficie totale présumée de l'extension est de 7,7717 hectares, en totalité situés sur la commune de Musson.
+
+Art. 2. Bénéficient d'une modification des conditions de gestion et d'une mise à jour du cadastre, les terrains cadastrés ou l'ayant été comme suit :
+
+Commune Division Section Parcelle Surface (ares)MUSSON 1 C 1315 31,40MUSSON 1 C 1320 28,70MUSSON 1 C 1322 31,70MUSSON 1 C 1323 19,80MUSSON 1 C 1324 10,10MUSSON 1 C 1325 10,40MUSSON 1 C 1333 23,60MUSSON 1 C 1334 15,80MUSSON 1 C 1340 27,80MUSSON 1 C 1341 15,50MUSSON 1 C 1342 16,40MUSSON 1 C 1343 9,80MUSSON 1 C 1344 11,40MUSSON 1 C 1347 14,50MUSSON 1 C 1348 15,20MUSSON 1 C 1349 23,00MUSSON 1 C 1350 23,00MUSSON 1 C 1351 23,00MUSSON 1 C 1352 21,70MUSSON 1 C 1436 14,90MUSSON 1 C 1440 8,00MUSSON 1 C 1443 8,60MUSSON 1 C 1444 8,50MUSSON 1 C 1446 18,70MUSSON 1 C 1447 19,60MUSSON 1 C 1448 11,00MUSSON 1 C 1449 15,70MUSSON 1 C 1461 11,60MUSSON 1 C 1464 21,70MUSSON 1 C 1467 14,50MUSSON 1 C 1472 13,30MUSSON 1 C 1473 11,20MUSSON 1 C 1476 8,70MUSSON 1 C 1477 8,40MUSSON 1 C 1478 20,10MUSSON 1 C 1479 20,90MUSSON 1 C 1480 16,20MUSSON 1 C 1481 8,80MUSSON 1 C 1482 23,80MUSSON 1 C 1484 52,30MUSSON 1 C 1485 18,40MUSSON 1 C 1486 19,30MUSSON 1 C 1487 14,60MUSSON 1 C 1492 24,90MUSSON 1 C 1493 21,90MUSSON 1 C 1494 14,60MUSSON 1 C 1495 21,00MUSSON 1 C 1503 19,30MUSSON 1 C 1515 7,80MUSSON 1 C 1550 35,00MUSSON 1 C 1553 7,10MUSSON 1 C 1557 9,80MUSSON 1 C 1995 11,80MUSSON 1 C 2006 19,80MUSSON 1 C 1313 A 23,90MUSSON 1 C 1313 B 23,80MUSSON 1 C 1314 A 24,20MUSSON 1 C 1321 A 14,90MUSSON 1 C 1321 B 15,30MUSSON 1 C 1326 A 22,10MUSSON 1 C 1327 B 29,70MUSSON 1 C 1327 C 6,30MUSSON 1 C 1329 A 11,10MUSSON 1 C 1329 B 11,10MUSSON 1 C 1330 C 4,20MUSSON 1 C 1332 A 14,60MUSSON 1 C 1338 A 74,30MUSSON 1 C 1339 A 31,50MUSSON 1 C 1355 A 46,90MUSSON 1 C 1356 A 7,10MUSSON 1 C 1356 B 5,40MUSSON 1 C 1356 E 7,00MUSSON 1 C 1356 F 5,50MUSSON 1 C 1356 G 12,50MUSSON 1 C 1357 A 14,00MUSSON 1 C 1435 F 50,40MUSSON 1 C 1438 A 6,80MUSSON 1 C 1442 A 7,30MUSSON 1 C 1445 A 8,90MUSSON 1 C 1445 B 8,70MUSSON 1 C 1450 C 33,50MUSSON 1 C 1454 A 29,80MUSSON 1 C 1455 B 11,80MUSSON 1 C 1456 C 11,80MUSSON 1 C 1460 A 12,90MUSSON 1 C 1462 A 14,20MUSSON 1 C 1463 B 16,80MUSSON 1 C 1465 A 14,70MUSSON 1 C 1468 A 15,70MUSSON 1 C 1470 A 46,70MUSSON 1 C 1475 A 21,40MUSSON 1 C 1483 A 68,40MUSSON 1 C 1483 B 54,00MUSSON 1 C 1488 A 24,20MUSSON 1 C 1490 A 16,10MUSSON 1 C 1496 C 22,60MUSSON 1 C 1496 D 15,50MUSSON 1 C 1500 C 10,00MUSSON 1 C 1500 D 10,00MUSSON 1 C 1501 A 48,40MUSSON 1 C 1501 C 21,60MUSSON 1 C 1504 A 14,50MUSSON 1 C 1505 B 6,90MUSSON 1 C 1506 B 18,50MUSSON 1 C 1508 B 11,00MUSSON 1 C 1510 A 29,00MUSSON 1 C 1517 A 5,10MUSSON 1 C 1522 A 13,50MUSSON 1 C 1525 A 7,90MUSSON 1 C 1534 G 11,90MUSSON 1 C 1534 H 79,20MUSSON 1 C 1535 A 14,80MUSSON 1 C 1545 A 4,70MUSSON 1 C 1545 B 8,50MUSSON 1 C 1548 B 12,50MUSSON 1 C 1548 C 23,30MUSSON 1 C 1549 C 6,80MUSSON 1 C 1549 D 5,90MUSSON 1 C 1549 F 5,30MUSSON 1 C 1552 A 17,40MUSSON 1 C 1558 D 7,20MUSSON 1 C 1558 E 17,40MUSSON 1 C 1586 C 21,70MUSSON 1 C 1587 A 23,50MUSSON 1 C 1588 A 72,00MUSSON 1 C 1982 D 26,00MUSSON 1 C 1998 A 24,40MUSSON 1 C 1999 C 15,90MUSSON 1 C 2002 E 11,00MUSSON 1 C 2003 D 0,69MUSSON 1 C 2004 F 10,90MUSSON 1 C 2004 G 5,12MUSSON 1 C 2005 K 2,99MUSSON 1 C 2005 L 7,30MUSSON 1 C 2005 M 7,20MUSSON 1 C 2009 L 1,62MUSSON 1 C 2009 N 6,50MUSSON 1 C 2018 E 47,80MUSSON 1 C 2021 E 31,27MUSSON 1 C 2022 E 8,66MUSSON 1 C 2029 G 17,80MUSSON 1 C 2029 H 17,60MUSSON 1 C 2029 K 15,50MUSSON 2 A 1973 A 31,60MUSSON 2 C 1655 K 2,20 TOTAL 2692,75
+
+dont NATAGORA est propriétaire et l'unique occupant.
+Les limites du périmètre de la réserve sont figurées sur le plan repris en annexe, qui fait partie intégrante de l'arrêté. Ces terrains sont repris en grande partie dans le périmètre Natura 2000 BE34067 "Forêts et Marais bajociens de Barancy à Athus ".
+La superficie totale de la réserve est de 34,6454 hectares. La superficie agrée en 2004 était de 27,1500 hectares, mais elle doit être réduite de 0,22 hectares compte tenu d'erreurs de superficie du dossier de demande précédent. L'extension réelle porte donc sur une surface présumée de 7,5869 hectares.
+
+Art. 3. Le fonctionnaire du Département de la Nature et des Forêts chargé de la surveillance de la réserve naturelle agréée de "Marais de la Cussignière" est le chef de cantonnement de Virton.
+
+Art. 4. Par dérogation à l'article 11 de la loi du 12 juillet 1973, il est permis à l'occupant et à ses délégués de réaliser les opérations suivantes, strictement indispensables à la mise en oeuvre du plan de gestion :
+1° enlever, couper, déraciner ou mutiler des arbres et arbustes, détruire ou endommager le tapis végétal ;
+2° placer des clôtures pour le bétail ;
+3° faire pâturer des animaux domestiques ;
+4° creuser et entretenir des mares ;
+5° placer des panneaux didactiques ;
+6° brûler des débris végétaux ;
+7° extraire ou remuer des pierres ;
+8° prendre des mesures de limitation, voire d'élimination, d'espèces animales ou végétales exotiques envahissantes ;
+9° réguler si nécessaire les populations de gibiers des catégories " grand gibier " et " autre gibier " reprises à l'article 1bis de la loi du 28 février 1882 sur la chasse, ainsi que la bernache du Canada, sur avis du fonctionnaire désigné à l'article 3.
+
+Art. 5. Par dérogation à l'article 5 de l'arrêté ministériel du 23 octobre 1975 établissant le règlement relatif à la surveillance, la police et la circulation dans les réserves naturelles domaniales en dehors des chemins ouverts à la circulation publique, tel que modifié par l'arrêté de l'Exécutif régional wallon du 18 juillet 1991, applicable dans les réserves naturelles agréées en vertu de l'article 1er de l'arrêté de l'Exécutif régional wallon du 17 juillet 1986 susmentionné ; il est permis à l'occupant, et à ses délégués, pour la mise en oeuvre du plan de gestion, du suivi scientifique et de la sensibilisation du public :
+- de circuler avec des engins mécaniques ou motorisés, en dehors des chemins publics ;
+- d'autoriser les visiteurs du site, accompagnés par les délégués de l'occupant, à circuler sur les itinéraires balisés à cet effet ;
+- d'être porteur d'instruments de coupe, de terrassement ou d'extraction ;
+- d'être porteurs d'armes de chasse, d'engins de pêche ou de capture ;
+- d'être accompagnés de chiens et de furets.
+
+Art. 6. Les délégations prévues aux articles 4 et 5 font l'objet d'un écrit daté et signé par l'occupant et leurs délégués. Elles sont personnelles et doivent pouvoir être présentées à tout moment aux agents de surveillance. Leur durée ne peut dépasser un an. L'occupant est tenu d'en transmettre une copie dans les 24 heures au fonctionnaire chargé de la surveillance, désigné à l'article 3.
+
+Art. 7. Dans l'intérêt de la protection de la faune et de la flore sauvages ainsi que de la conservation des habitats naturels, l'inspecteur général du Département de la Nature et des Forêts peut autoriser de déroger aux interdictions de l'article 11 de la loi du 12 juillet 1973 dans le cadre d'études et de suivis scientifiques et sur avis de la section " Nature " du pôle " Ruralité " du Conseil économique, social et environnemental de Wallonie. Le directeur de la Direction extérieure du Département de la Nature et des Forêts territorialement compétente, peut dans le respect des modalités définies par celui-ci et d'une façon qui ne nuit pas aux objectifs de conservation de la nature, autoriser le survol de la réserve par des aéronefs pilotés dans le même cadre ou dans un but de sensibilisation du public.
+
+Art. 8. L'agrément est accepté pour un terme de 30 ans prenant cours à la date de signature du présent arrêté.
+
+Art. 9. L'arrêté du Gouvernement wallon du 11 mars 2004 est abrogé.
+
+Art. 10. Le Ministre de la Nature est chargé de l'exécution du présent arrêté.
+
+### ANNEXE.
+
+Art. N.
+(Image non reprise pour des raisons techniques, voir M.B. du 02-05-2019, p. 42751)
