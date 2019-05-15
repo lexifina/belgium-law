@@ -1,0 +1,67 @@
+### CHAPITRE 1er. - Dispositions générales
+
+Article 1er. Pour l'application du présent arrêté, on entend par :
+1° ministre : le ministre du Gouvernement de la Région de Bruxelles-Capitale ayant l'Economie dans ses attributions ;
+2° Zone d'Economie Urbaine Stimulée : la zone délimité par le Gouvernement de la Région de Bruxelles-Capitale en vertu de l'article 23 de l'ordonnance du 3 mai 2018 relative aux aides pour le développement économique des entreprises ;
+3° règlement : le règlement (UE) n° 1407/2013 de la commission du 18 décembre 2013 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis, publié au Journal officiel de l'Union européenne L352 du 24 décembre 2013 ;
+4° BEE : Bruxelles Economie et Emploi du Service public régional de Bruxelles.
+Les montants visés au présent arrêté s'entendent hors T.V.A. et hors impôts de quelque nature que ce soit.
+
+Art. 2. Le ministre octroie une aide aux entreprises ayant une unité d'établissement dans une Zone d'Economie Urbaine Stimulée, pour le recrutement d'un nouveau travailleur ayant son domicile dans une Zone d'Economie Urbaine Stimulée depuis six mois au moins au moment du recrutement, aux conditions visées au règlement.
+
+Art. 3. Les secteurs exclus de l'aide figurent à l'annexe.
+
+### CHAPITRE 2. - Conditions pour bénéficier de et maintenir l'aide
+
+Art. 4. Le bénéficiaire emploie le travailleur à temps plein dans une unité d'établissement située dans une Zone d'Economie Urbaine Stimulée, avec un contrat de travail à durée indéterminée ou à durée déterminée de minimum deux ans.
+Le bénéficiaire emploie le travailleur pendant au moins deux ans.
+
+Art. 5. Si après l'introduction de la demande d'aide au recrutement le bénéficiaire est appelé à remplacer la personne recrutée, ce remplacement se fait conformément au droit du travail. Il dispose d'un délai de six mois à partir du départ du travailleur pour recruter une autre personne aux conditions visées à l'article 2.
+Dans ce cas, en ce qui concerne le déroulement ultérieur de la procédure et la liquidation proportionnelle de l'aide, le travailleur remplaçant est assimilé à la personne ayant quitté le bénéficiaire.
+Le bénéficiaire ne peut bénéficier de l'avantage du présent article qu'une seule fois par dossier d'aide.
+
+Art. 6. Le bénéficiaire avertit BEE du départ et de toute diminution du régime de travail de la personne recrutée dans le mois du changement de situation.
+En cas de départ, si le bénéficiaire ne remplace pas la personne recrutée conformément à l'article 5, le montant de l'aide est réduit proportionnellement à la durée de la relation de travail.
+En cas de diminution du régime de travail, le montant de l'aide est réduit proportionnellement à la diminution à partir du changement. Une diminution en dessous d'un emploi à mi-temps conduit à la perte totale de l'aide.
+Le bénéficiaire rembourse le montant de l'aide à laquelle il n'a plus droit. S'il omet d'avertir BEE conformément à l'alinéa 1er, il rembourse la totalité l'aide.
+
+### CHAPITRE 3. - Forme et montant de l'aide
+
+Art. 7. L'aide au recrutement consiste en un subside forfaitaire de 3.000 euros pour la première année d'emploi et de 6.000 euros pour la seconde année.
+
+Art. 8. Le bénéficiaire ne peut bénéficier que d'une aide par travailleur.
+Le nombre de recrutements subventionnés par BEE est limité à trois par bénéficiaire, par année civile.
+Le nombre de recrutements maximum est calculé sur base des décisions de BEE telles que notifiées au bénéficiaire.
+
+### CHAPITRE 4. - Procédure d'instruction des dossiers de demande d'aide et de liquidation de l'aide
+
+Art. 9. Le bénéficiaire introduit la demande d'aide auprès de BEE sur un formulaire-type. BEE détermine le formulaire-type et le rend disponible sur son site internet. Le formulaire-type énumère les annexes que le bénéficiaire joint à la demande d'aide.
+BEE réceptionne la demande d'aide dans les deux mois de la date de signature du contrat de travail.
+Le bénéficiaire déclare les autres aides relevant du règlement ou d'autres règlements de minimis que l'entreprise a reçu au cours des deux exercices fiscaux précédents et de l'exercice fiscal en cours.
+
+Art. 10. § 1er. BEE adresse au bénéficiaire un accusé de réception reprenant les références du dossier et le nom de l'agent traitant dans le mois de la réception de la demande d'aide.
+§ 2. Si le dossier de demande est complet, la décision d'octroi est notifiée au bénéficiaire dans les trois mois de la date de l'accusé de réception.
+§ 3. Si le dossier de demande n'est pas complet, l'accusé de réception énumère les éléments manquants.
+Le bénéficiaire dispose d'un mois à compter de la date de l'accusé de réception pour compléter son dossier.
+Si le bénéficiaire complète totalement son dossier, la décision d'octroi est notifiée au bénéficiaire dans les trois mois de la réception de tous les éléments manquants.
+Si le bénéficiaire ne complète pas totalement son dossier dans le délai prévu à l'alinéa 2, la décision d'octroi est notifiée au bénéficiaire dans les trois mois de l'expiration du délai en tenant compte des éléments disponibles.
+§ 4. BEE avertit le bénéficiaire que l'aide est octroyée sous le régime du règlement.
+§ 5. Le ministre peut prolonger les délais de décision si les crédits budgétaires disponibles sont épuisés.
+
+Art. 11. Les modalités de liquidation de l'aide sont déterminées dans la décision d'octroi de l'aide.
+L'aide est liquidée en deux tranches. La première tranche est liquidée après la fin de la première année d'emploi. La deuxième tranche est liquidée après la fin de la deuxième année d'emploi.
+BEE réceptionne les pièces justificatives pour les tranches dans les trois mois de la fin de l'année d'emploi concernée.
+
+### CHAPITRE 5. - Dispositions finales
+
+Art. 12. Entrent en vigueur le 15 mai 2019 :
+1° l'article 25 de l'ordonnance du 3 mai 2018 relative aux aides pour le développement économique des entreprises ;
+2° le présent arrêté.
+
+Art. 13. Le ministre est chargé de l'exécution du présent arrêté.
+
+### ANNEXE.
+
+Art. N. - Secteurs exclus de l'aide au recrutement dans les Zones d'Economie Urbaine Stimulée
+
+Code NACE BEL 2008 Description NACE BEL 2008 Code BeschrijvingA, à l'exception de : Agriculture, sylviculture et pêche, à l'exception de : A, uitgezonderd: Landbouw, bosbouw en visserij, uitgezonderd:01.610 Activités de soutien aux cultures 01.610 Ondersteunende activiteiten in verband met de teelt van gewassen01.620 Activités de soutien à la production animale 01.620 Ondersteunende activiteiten in verband met de veeteeltB Industries extractives B Winning van delfstoffenDans C : Dans industrie manufacturière : In C: In industrie:19.100 Cokéfaction 19.100 Vervaardiging van cokesovenproducten20.600 Fabrication de fibres artificielles ou synthétiques 20.600 Vervaardiging van synthetische en kunstmatige vezels24.100 Sidérurgie 24.100 Vervaardiging van ijzer en staal en van ferrolegeringen301 Construction navale 301 Scheepsbouw33.150 Réparation et maintenance navale 33.150 Reparatie en onderhoud van schepenDans G : Dans commerce de gros et de détail ; réparation de véhicules automobiles et de motocycles : In G: In groot- en detailhandel; reparatie van auto's en motorfietsen:47.730 Commerce de détail de produits pharmaceutiques en magasin spécialisé 47.730 ApothekenDans H : Dans transports et entreposage : In H: In vervoer en opslag:49.410 Transports routiers de fret, sauf services de déménagement 49.410 Goederenvervoer over de weg, m.u.v. verhuisbedrijvenDans M : Dans activités spécialisées, scientifiques et techniques : In M: In vrije beroepen en wetenschappelijke en technische activiteiten:69.102 Activités des notaires 69.102 Activiteiten van notarissen69.103 Activités des huissiers de justice 69.103 Activiteiten van deurwaardersO Administration publique et défense ; sécurité sociale obligatoire O Openbaar bestuur en defensie; verplichte sociale verzekeringenP Enseignement P OnderwijsQ, à l'exception de : Santé humaine et action sociale, à l'exception de : Q, uitgezonderd: Menselijke gezondheidszorg en maatschappelijke dienstverlening, uitgezonderd:88.104 Activités des centres de jour pour adultes avec un handicap moteur, y compris les services ambulatoires 88.104 Activiteiten van dagcentra voor volwassenen met een lichamelijke handicap, met inbegrip van ambulante hulpverlening88.109 Autre action sociale sans hébergement pour personnes âgées et pour personnes avec un handicap moteur 88.109 Overige maatschappelijke dienstverlening zonder huisvesting voor ouderen en lichamelijk gehandicapten8891 Action sociale sans hébergement pour jeunes enfants 8891 Kinderopvang88.992 Activités des centres de jour pour adultes avec un handicap mental, y compris les services ambulatoires 88.992 Activiteiten van dagcentra voor volwassenen met een mentale handicap, met inbegrip van ambulante hulpverlening88.995 Activités des entreprises de travail adapté et de services de proximité 88.995 Beschutte en sociale werkplaatsen en buurt- en nabijheidsdienstenDans S : Dans autres activités de services : In S: In overige diensten:94 Activités des organisations associatives 94 VerenigingenT Activités des ménages en tant qu'employeurs ; activités indifférenciées des ménages en tant que producteurs de biens et services pour usage propre T Huishoudens als werkgever; niet-gedifferentieerde productie van goederen en diensten door huishoudens voor eigen gebruikU Activités des organismes extra-territoriaux U Extraterritoriale organisaties en lichamen
