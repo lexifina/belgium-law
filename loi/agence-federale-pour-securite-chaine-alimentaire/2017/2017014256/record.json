@@ -1,20 +1,24 @@
 {
   "id": "2017014256",
-  "title": "21 novembre 2017. - Loi relative à des compensations en faveur d'entreprises touchées par la crise du fipronil",
-  "act": "NUMAC 2017014256",
+  "title": "21 NOVEMBRE 2017. - Loi relative à des compensations en faveur d'entreprises touchées par la crise du fipronil",
+  "act": "NUMAC 2017014256, dossier 2017-11-21/11",
   "made": "2017-11-21",
   "published": "2017-12-15",
-  "in_force": "2017-12-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 décembre 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 17 mai 2019)",
-  "kind": "enactment",
-  "text_as_of": "2017-12-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2017014256.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-05-17",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 17 mai 2019 (En vigueur : 17-05-2019); entrée en vigueur du texte : 15 décembre 2017",
+  "kind": "consolidation",
+  "text_as_of": "2019-05-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2017/11/21/2017014256/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017014256.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "agence federale pour la securite de la chaine alimentaire",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-05-17"
+    "Source": "Agence Fédérale pour la Sécurité de la Chaine Alimentaire",
+    "Publication": "2017-12-15",
+    "Numéro": "2017014256",
+    "page": "112418",
+    "Dossier numéro": "2017-11-21/11",
+    "Entrée en vigueur": "15 décembre 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
