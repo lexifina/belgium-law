@@ -1,0 +1,7 @@
+# 2 MAI 2019. - Arrêté 2019/250 du Collège de la Commission communautaire française modifiant l'arrêté du Collège de la Commission communautaire française du 1er mars 2012 rendant applicable aux membres du personnel contractuel des services du Collège de la Commission communautaire française certains congés prévus par l'arrêté du Collège de la Commission communautaire française du 13 avril 1995 portant le statut des fonctionnaires des services du Collège de la Commission
+
+Article 1er. Le présent arrêté règle, en application de l'article 138 de la Constitution, une matière visée aux articles 127 et 128 de celle-ci.
+
+Art. 2. Dans l'article 3 de l'arrêté 2011/90 du Collège de la Commission communautaire française du 1er mars 2012 rendant applicable aux membres du personnel contractuel des services du Collège de la Commission communautaire française certains congés prévus par l'arrêté du Collège de la Commission communautaire française du 13 avril 1995 portant le statut des fonctionnaires des services du Collège de la Commission communautaire française, modifié par l'arrêté du Collège de la Commission communautaire française du 18 décembre 2014, les mots " , au chapitre VI, section 5 (Du congé pour détachement d'un expert national auprès de la Commission européenne) " sont insérés entre les mots " au chapitre V (Des congés de courte durée) " et les mots " et au chapitre VIII (Des congés pour raisons politiques) ".
+
+Art. 3. Le Membre du Collège ayant la Fonction publique dans ses attributions est chargé de l'exécution du présent arrêté.
