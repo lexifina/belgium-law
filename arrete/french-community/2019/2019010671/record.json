@@ -1,20 +1,22 @@
 {
   "id": "2019010671",
-  "title": "16 janvier 2019. - Arrêté du Gouvernement de la Communauté française portant exécution des articles 3, § 3quater, alinéa 4, et 32, § 7, alinéa 4, de la loi du 29 mai 1959 modifiant certaines dispositions de la législation de l'enseignement",
-  "act": "NUMAC 2019010671",
+  "title": "16 JANVIER 2019. - Arrêté du Gouvernement de la Communauté française portant exécution des articles 3, § 3quater, alinéa 4, et 32, § 7, alinéa 4, de la loi du 29 mai 1959 modifiant certaines dispositions de la législation de l'enseignement",
+  "act": "NUMAC 2019010671, dossier 2019-01-16/03",
   "made": "2019-01-16",
   "published": "2019-02-01",
-  "in_force": "2019-02-01",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 1er février 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 26 mai 2019)",
-  "kind": "enactment",
-  "text_as_of": "2019-02-01",
-  "source_url": "https://etaamb.openjustice.be/fr/2019010671.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-05-26",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 26 mai 2019 (En vigueur : 26-05-2019); entrée en vigueur du texte : 11 février 2019",
+  "kind": "consolidation",
+  "text_as_of": "2019-05-26",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019010671&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-05-26"
+    "Source": "Communauté française",
+    "Publication": "1 février 2019",
+    "Numéro": "2019010671",
+    "page": "10558",
+    "Dossier numéro": "2019-01-16/03",
+    "Entrée en vigueur": "11 février 2019"
   },
   "history": "current-only"
 }
