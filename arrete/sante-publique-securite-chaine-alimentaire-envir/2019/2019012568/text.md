@@ -1,0 +1,9 @@
+# 5 MAI 2019. - Arrêté royal portant modification de l'arrêté royal du 12 juin 2008 relatif à la planification de l'offre médicale
+
+Article 1er. Dans l'arrêté royal du 12 juin 2008 relatif à la planification de l'offre médicale, il est inséré un article 13/3 rédigé comme suit :
+" Art. 13/3. Pour l'année 2019, par communauté, à côté des candidats visés à l'article 3, des candidats supplémentaires reçoivent l'accès à une formation menant à l'un des titres professionnels précités à condition de respecter l'article 2.
+Le nombre de ces candidats supplémentaires est identique à la différence entre le nombre de diplômés qui disposent d'une attestation universitaire pour l'année 2019 et le nombre de candidats visés à l'article 3. "
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Le ministre qui a les Affaires sociales dans ses attributions et le ministre qui a la Santé publique dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
