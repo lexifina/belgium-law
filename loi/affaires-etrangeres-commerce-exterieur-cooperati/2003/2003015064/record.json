@@ -1,20 +1,24 @@
 {
   "id": "2003015064",
-  "title": "13 mai 2003. - Loi relative à la mise en oeuvre des mesures restrictives adoptées par le Conseil de l'Union européenne à l'encontre d'Etats, de certaines personnes et entités",
-  "act": "NUMAC 2003015064",
+  "title": "13 MAI 2003. - Loi relative à la mise en oeuvre des mesures restrictives adoptées par le Conseil de l'Union européenne à l'encontre d'Etats, de certaines personnes et entités",
+  "act": "NUMAC 2003015064, dossier 2003-05-13/34",
   "made": "2003-05-13",
   "published": "2003-06-13",
-  "in_force": "2003-06-13",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 13 juin 2003; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 mai 2019)",
-  "kind": "enactment",
-  "text_as_of": "2003-06-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2003015064.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-05-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 mai 2019 (En vigueur : 31-05-2019); entrée en vigueur du texte : 23 juin 2003",
+  "kind": "consolidation",
+  "text_as_of": "2019-05-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2003/05/13/2003015064/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2003015064.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal affaires etrangeres, commerce exterieur et cooperation au developpement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-05-31"
+    "Source": "Affaires étrangères, Commerce extérieur et Coopération au développement",
+    "Publication": "2003-06-13",
+    "Numéro": "2003015064",
+    "page": "31923",
+    "Dossier numéro": "2003-05-13/34",
+    "Entrée en vigueur": "23 juin 2003",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
