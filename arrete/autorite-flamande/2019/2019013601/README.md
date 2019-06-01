@@ -1,0 +1,11 @@
+# Ministerieel besluit van 16 mei 2019 houdende de aanpassing van het ministerieel besluit van 15 januari 2019 betreffende de benoeming van de leden van de Bijzondere Technische Commissie en van het ministerieel besluit van 30 januari 2019 betreffende de benoeming van de leden van de Adviescommissie Mobiliteitshulpmiddelen
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1031894&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2019-06-01), dated 2019-06-01, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2019-05-16. Published: 2019-07-09.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 1 juni 2019; inwerkingtreding van het document: 1 januari 2019
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
