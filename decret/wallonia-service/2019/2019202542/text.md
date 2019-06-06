@@ -1,0 +1,3 @@
+# 31 JANVIER 2019. - Décret portant assentiment à l'Accord entre le Royaume de Belgique et la République argentine concernant l'autorisation pour les membres de la famille à charge du personnel des missions diplomatiques et des postes consulaires d'effectuer des activités rémunérées, fait à Bruxelles le 20 avril 2017
+
+Article 1. Article unique. L'Accord entre le Royaume de Belgique et la République argentine concernant l'autorisation pour les membres de la famille à charge du personnel des missions diplomatiques et des postes consulaires d'effectuer des activités rémunérées, fait à Bruxelles le 20 avril 2017, sortira son plein et entier effet.
