@@ -1,20 +1,24 @@
 {
   "id": "1997031268",
-  "title": "26 juin 1997. - Ordonnance relative à la publication de l'administration",
-  "act": "NUMAC 1997031268",
+  "title": "26 JUIN 1997. - Ordonnance relative à la publication de l'administration",
+  "act": "NUMAC 1997031268, dossier 1997-06-26/39",
   "made": "1997-06-26",
   "published": "1997-09-20",
-  "in_force": "1997-09-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 septembre 1997; première version, avant le texte consolidé Justel déjà publié (en vigueur 17 juin 2019)",
-  "kind": "enactment",
-  "text_as_of": "1997-09-20",
-  "source_url": "https://etaamb.openjustice.be/fr/1997031268.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-06-17",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 17 juin 2019 (En vigueur : 17-06-2019); entrée en vigueur du texte : 30 septembre 2000",
+  "kind": "consolidation",
+  "text_as_of": "2019-06-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/1997/06/26/1997031268/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/1997031268.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "commission communautaire commune de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-06-17"
+    "Source": "Commission communautaire commune",
+    "Publication": "1997-09-20",
+    "Numéro": "1997031268",
+    "page": "24510",
+    "Dossier numéro": "1997-06-26/39",
+    "Entrée en vigueur": "30 septembre 2000",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
