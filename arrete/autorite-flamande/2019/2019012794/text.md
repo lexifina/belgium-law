@@ -1,0 +1,65 @@
+# Besluit van de Vlaamse Regering van 5 april 2019 houdende de herverdeling van begrotingsartikelen van de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2019
+
+DE VLAAMSE REGERING,
+
+Gelet op het decreet van 8 juli 2011 houdende regeling van de begroting, de boekhouding, de toekenning van subsidies en de controle op de aanwending ervan, en de controle door het Rekenhof;
+
+Gelet op het decreet van 21 december 2018 houdende de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2019, artikel 71;
+
+Gelet op het akkoord van de Vlaamse minister, bevoegd voor de begroting, gegeven op 1 april 2019;
+
+Op voorstel van de Vlaamse minister van Werk, Economie, Innovatie en Sport;
+
+Na beraadslaging,
+
+Besluit :
+
+### Artikel 1.
+
+De kredieten, ingeschreven onder de begrotingsartikelen van de algemene uitgavenbegroting van de Vlaamse Gemeenschap voor het begrotingsjaar 2019, worden herverdeeld overeenkomstig de onderstaande tabel:
+
+(in duizend EUR)
+
+begrotingsartikel |
+basisallocatie |
+Kredietsoort |
+van |
+naar |
+
+|
+|
+|
+VAK |
+VEK |
+VAK |
+VEK |
+
+EB0-1EBG2AH-PR |
+EB0 1EE104 0100 |
+VAK/VEK |
+1.000 |
+1.000 |
+|
+|
+
+EBO-1EGG2OA-WT |
+EBO 1EG101 3300 |
+VAK/VEK |
+|
+|
+1.000 |
+1.000 |
+
+TOTAAL |
+1.000 |
+1.000 |
+1.000 |
+1.000 |
+
+### Artikel 2.
+
+Een afschrift van dit besluit wordt ter kennisgeving toegestuurd aan het Vlaams Parlement, het Rekenhof en het Departement Financiën en Begroting.
+
+### Artikel 3.
+
+De Vlaamse minister, bevoegd voor het wetenschapsbeleid en het technologisch innovatiebeleid, is belast met de uitvoering van dit besluit.
