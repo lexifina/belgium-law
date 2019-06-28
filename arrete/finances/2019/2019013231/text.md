@@ -1,0 +1,6 @@
+# 28 MAI 2019. - Arrêté royal modifiant l'article 4, § 2, de l'arrêté royal du 17 février 2019 exécutant diverses lois et adaptant divers arrêtés royaux en vue notamment de l'harmonisation des modalités de paiement au sein de l'administration du Service public fédéral Finances en charge de la perception et du recouvrement des créances fiscales et non fiscales
+
+Article 1er. Dans l'article 4 de l'arrêté royal du 17 février 2019 exécutant diverses lois et adaptant divers arrêtés royaux en vue notamment de l'harmonisation des modalités de paiement au sein de l'administration du Service public fédéral Finances en charge de la perception et du recouvrement des créances fiscales et non fiscales, le paragraphe 2 est remplacé par ce qui suit :
+" § 2. Le compte financier "Perception et Recouvrement" visé à l'article 152 de la loi-programme (I) du 25 décembre 2017 est le compte financier du service de l'administration générale du Service public fédéral Finances en charge de la perception et du recouvrement des créances fiscales et non fiscales, chargé de la centralisation des paiements visés à l'article 152, §§ 1er et 2 de la loi-programme (I) du 25 décembre 2017."
+
+Art. 2. Le ministre qui a les Finances dans ses attributions est chargé de l'exécution du présent arrêté.
