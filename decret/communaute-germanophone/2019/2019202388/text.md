@@ -1,0 +1,3 @@
+# 29 AVRIL 2019. - Décret portant assentiment à l'Accord de coopération du 15 février 2019 entre la Communauté flamande, la Communauté française, la Communauté germanophone et la Commission communautaire commune de la Région de Bruxelles-Capitale relatif à la classification des films diffusés dans les salles de cinéma belges
+
+Article 1. Article unique - Assentiment est donné à l'Accord de coopération du 15 février 2019 entre la Communauté flamande, la Communauté française, la Communauté germanophone et la Commission communautaire commune de la Région de Bruxelles-Capitale relatif à la classification des films diffusés dans les salles de cinéma belges.
