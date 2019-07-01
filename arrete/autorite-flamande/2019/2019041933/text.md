@@ -1,0 +1,6 @@
+# 28 MAI 2019. - Arrêté ministériel modifiant l'arrêté ministériel du 30 avril 2019 fixant les exigences de qualité minimales pour les équipes multidisciplinaires reconnues par l'" Agence flamande pour les Personnes Handicapées " (Vlaams Agentschap voor Personen met een Handicap)
+
+Article 1er. Dans l'article 2, 1er alinéa, de l'arrêté ministériel du 30 avril 2019 fixant les exigences de qualité minimales pour les équipes multidisciplinaires reconnues par l'Agence flamande pour les Personnes Handicapées, il est inséré un point 2° entre le point 1° et le point 2°, qui devient le point 3°, rédigé comme suit :
+" 2° expert en dispositifs : une personne titulaire d'un diplôme de bachelor en ergothérapie ou une personne titulaire d'un autre diplôme de bachelor qui était déjà employée comme expert en dispositifs auprès de l'équipe avant l'entrée en vigueur du présent arrêté ministériel sur la base de l'expérience qu'il a acquise en matière d'assistance matérielle individuelle ; ".
+
+Art. 2. Le présent arrêté entre en vigueur le 1er juillet 2019.
