@@ -1,0 +1,9 @@
+# 28 janvier 2019. - Protocole d'accord - Plan d'actions e-Santé 2019-2021
+
+SERVICE PUBLIC FEDERAL SANTE PUBLIQUE, SECURITE DE LA CHAINE ALIMENTAIRE ET ENVIRONNEMENT
+
+28 JANVIER 2019. - Protocole d'accord Plan d'actions e-Santé 2019-2021
+
+Pour la consultation du tableau, voir image Ainsi conclu à Bruxelles, le 28 janvier 2019.
+
+Pour l'Etat fédéral : Voor de Federale Staat : M. DE BLOCK, Ministre des Affaires sociales et de la Santé publique, et de l'Asile et la MigrationMinister van Sociale Zaken en Volkensgezondheid, en Asiel en Migratie Voor de Vlaamse Gemeenschap en het Vlaams Gewest : J. VANDEURZEN Pour la Région wallonne : A. GREOLI, Vice-Présidente, Ministre de l'Action sociale, de la Santé, de l'Egalité des chances, de la Fonction publique et de la Simplification administrative Pour la Communauté française : R. DEMOTTE, Ministre-Président de la Fédération Wallonie-Bruxelles Pour la Commission communautaire commune de Bruxelles-Capitale : Voor de Gemeenschappelijke Gemeenschapscommissie van Brussel-Hoofdstad : D. GOSUIN, Membre du Collège réuni, compétent pour la politique de la Santé, les Finances, le Budget, la Fonction publique, le Patrimoine et les Relations extérieures G. VANHENGEL, Lid van het Verenigd college, bevoegd voor het Gezondheidsbeleid, de Financiën, de Begroting, het Openbaar Ambt, het Patrimonium en de Externe Betrekkingen Pour le Collège de la Commission communautaire française de Bruxelles-Capitale : Voor het College van de Franse Gemeenschapscommissie van het Brussels Hoofdstedelijk Gewest : C. JODOGNE, Membre du Collège de la Commission communautaire française, compétente pour la Politique de Santé Für die Deutschsprachige Gemeinschaft : Pour la Communauté germanophone : A. ANTONIADIS, Minister der Deutschsprachigen Gemeinschaft für Familie, Gesundheit und Soziales.
