@@ -1,0 +1,3 @@
+# 24 JUIN 2019. - Arrêté ministériel déterminant les modalités de la communication par voie électronique visée à l'article 46quater de l'arrêté royal d'exécution du Code des impôts sur les revenus 1992
+
+Article 1. Article unique. Les données visées à l'article 46quater, AR/CIR 92, que les employeurs doivent communiquer annuellement à l'administration pour chacun des travailleurs concernés seront transmises via l'application électronique que le Service public fédéral Finances met à la disposition du contribuable dans le cadre de l'introduction des fiches individuelles visées à l'article 57, 2°, du Code des impôts sur les revenus 1992.
