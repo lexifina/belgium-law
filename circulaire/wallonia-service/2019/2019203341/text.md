@@ -1,0 +1,5 @@
+# 8 JUILLET 2019. - Circulaire relative à l'amende administrative due en cas de non-respect des quotas en raison d'une attestation de réduction tardive
+
+Article 1er. L'Administration tient compte de la circonstance atténuante que le droit à bénéficier de la réduction n'est pas contesté et accorde, conformément et dans les conditions de l'article 54/7 du décret du 12 avril 2001 relatif à l'organisation du marché régional de l'électricité, un sursis partiel d'au moins 90 % à l'exécution du paiement de l'amende infligée conformément à l'article 30, alinéa 2, de l'arrêté du Gouvernement wallon du 30 novembre 2006 relatif à la promotion de l'électricité produite au moyen de sources d'énergie renouvelables ou de cogénération, lorsque le non-respect des quotas visés à l'article 25 de l'arrêté du 30 novembre 2006 est dû à une transmission tardive par le fournisseur de l'attestation de réduction visée à l'article 25, § 5, alinéas 7 et 8 de l'arrêté du 30 novembre 2006.
+
+Art. 2. La présente circulaire entre en vigueur le jour de sa publication au Moniteur belge.
