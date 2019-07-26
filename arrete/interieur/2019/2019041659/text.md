@@ -1,0 +1,7 @@
+# 16 JUILLET 2019. - Arrêté royal déterminant un lieu situé à l'intérieur du Royaume, qui est assimilé au lieu visé à l'article 74/5, § 1er, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers
+
+Article 1er. Le bâtiment " Centre fermé ", sis De Vunt 19, à 3220 Holsbeek, est assimilé au lieu visé à l'article 74/5, § 1er, de la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Le ministre qui a l'accès au territoire, le séjour, l'établissement et l'éloignement des étrangers dans ses attributions, est chargé de l'exécution du présent arrêté.
