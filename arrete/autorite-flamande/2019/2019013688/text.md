@@ -1,0 +1,9 @@
+# 28 JUIN 2019. - Arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 12 décembre 2003 fixant les titres et les échelles de traitement des membres du personnel des centres d'encadrement des élèves et l'arrêté du Gouvernement flamand du 30 septembre 2005 relatif à l'octroi d'une échelle de traitement non acquise aux membres du personnel qui sont porteurs d'un certificat ou diplôme de l'enseignement spécial, en ce qui concerne des modalités d'exécution
+
+Article 1er. Dans l'annexe à l'arrêté du Gouvernement flamand du 12 décembre 2003 fixant les titres et les échelles de traitement des membres du personnel des centres d'encadrement des élèves, remplacé par l'arrêté du Gouvernement flamand du 15 juin 2018, dans le point 2.2 Coordinateur, le membre de phrase " le détenteur d'un agrément d'un titre ou d'une compétence comme médecin spécialiste, délivré par l'Agence des Soins et de la Santé " est remplacé par le membre de phrase " le porteur d'un titre requis ou jugé suffisant pour la fonction de médecin dans un CLB ".
+
+Art. 2. Dans l'article 1er, § 4, de l'arrêté du Gouvernement flamand du 30 septembre 2005 relatif à l'octroi d'une échelle de traitement non acquise aux membres du personnel qui sont porteurs d'un certificat ou diplôme de l'enseignement spécial, inséré par l'arrêté du Gouvernement flamand du 15 juin 2018, dans l'alinéa 1er, le membre de phrase " selon l'article 31, § 4bis, du décret relatif au statut des membres du personnel de l'enseignement communautaire du 27 mars 1991 ou l'article 45, § 4bis du décret relatif au statut des membres du personnel de l'enseignement subventionné du 27 mars 1991, par le biais d'une affectation ou d'une mutation " est abrogé.
+
+Art. 3. Le présent arrêté produit ses effets le 1er septembre 2018.
+
+Art. 4. Le Ministre flamand ayant l'enseignement dans ses attributions est chargé de l'exécution du présent arrêté.
