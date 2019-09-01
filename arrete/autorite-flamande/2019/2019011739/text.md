@@ -1,0 +1,13 @@
+# 15 MARS 2019. - Arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 19 juillet 2007 relatif à la validation des études dans l'éducation des adultes, pour ce qui concerne l'enseignement supérieur professionnel hbo5 et la formation spécifique des enseignants
+
+Article 1er. A l'article 1er, alinéa 1er, de l'arrêté du Gouvernement flamand du 19 juillet 2007 relatif à la validation des études dans l'éducation des adultes, modifié par l'arrêté du Gouvernement flamand du 25 septembre 2015, le membre de phrase " annexes Ire " à V et l'annexe VII " est remplacé par le membre de phrase " annexes Ire " à IV ".
+
+Art. 2. A l'article 2 du même arrêté, modifié par les arrêtés du Gouvernement flamand des 25 avril 2008, 4 septembre 2009 et 25 septembre 2015, les alinéas 2 et 3 sont abrogés.
+
+Art. 3. L'annexe V au même arrêté, remplacée par l'arrêté du Gouvernement flamand du 11 juin 2010, est abrogée.
+
+Art. 4. L'annexe VII au même arrêté est abrogée.
+
+Art. 5. Le présent arrêté entre en vigueur le 1er septembre 2019.
+
+Art. 6. Le Ministre flamand ayant l'enseignement dans ses attributions est chargé de l'exécution du présent arrêté.
