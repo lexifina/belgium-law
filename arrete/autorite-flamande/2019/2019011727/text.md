@@ -1,0 +1,9 @@
+# 15 FEVRIER 2019. - Arrêté du Gouvernement flamand modifiant l'article 2 de l'arrêté du Gouvernement flamand du 3 juillet 2009 relatif au congé de circonstance, au congé pour cas de force majeure, au congé parental non rémunéré et au congé de naissance en cas de décès ou hospitalisation de la mère pour certains membres du personnel de l'enseignement et des centres d'encadrement des élèves et modifiant l'arrêté du Gouvernement flamand du 26 avril 1990 relatif aux congés pour prestations réduites justifiés par des raisons sociales ou familiales et aux absences pour prestations réduites justifiées par des raisons personnelles, accordés aux membres du personnel de l'enseignement et des centres d'encadrement des élèves
+
+Article 1er. A l'article 2, § 1er, de l'arrêté du Gouvernement flamand du 3 juillet 2009 relatif au congé de circonstance, au congé pour cas de force majeure, au congé parental non rémunéré et au congé de naissance en cas de décès ou hospitalisation de la mère pour certains membres du personnel de l'enseignement et des centres d'encadrement des élèves et modifiant l'arrêté du Gouvernement flamand du 26 avril 1990 relatif aux congés pour prestations réduites justifiés par des raisons sociales ou familiales et aux absences pour prestations réduites justifiées par des raisons personnelles, accordés aux membres du personnel de l'enseignement et des centres d'encadrement des élèves, les modifications suivantes sont apportées:
+1° au point 1°, le membre de phrase " un jour ouvrable " est remplacé par le membre de phrase " deux jours ouvrables " ;
+2° au point 4°, le membre de phrase " ou déclaration de cohabitation légale " est inséré entre le mot " mariage " et le mot " d' ".
+
+Art. 2. Le présent arrêté entre en vigueur le 1er septembre 2019.
+
+Art. 3. Le Ministre flamand ayant l'enseignement dans ses attributions est chargé de l'exécution du présent arrêté.
