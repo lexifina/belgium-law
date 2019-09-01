@@ -1,20 +1,24 @@
 {
   "id": "2014031464",
-  "title": "8 mai 2014. - Ordonnance modifiant le Code bruxellois de l'aménagement du territoire",
-  "act": "NUMAC 2014031464",
+  "title": "8 MAI 2014. - Ordonnance modifiant le Code bruxellois de l'aménagement du territoire",
+  "act": "NUMAC 2014031464, dossier 2014-05-08/48",
   "made": "2014-05-08",
   "published": "2014-06-17",
-  "in_force": "2014-06-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 juin 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2019)",
-  "kind": "enactment",
-  "text_as_of": "2014-06-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2014031464.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2019 (En vigueur : 01-09-2019); entrée en vigueur du texte : 1 juillet 2014",
+  "kind": "consolidation",
+  "text_as_of": "2019-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2014/05/08/2014031464/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014031464.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-09-01"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2014-06-17",
+    "Numéro": "2014031464",
+    "page": "45688",
+    "Dossier numéro": "2014-05-08/48",
+    "Entrée en vigueur": "1 juillet 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
