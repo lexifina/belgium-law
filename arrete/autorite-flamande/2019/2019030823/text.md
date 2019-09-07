@@ -1,0 +1,3 @@
+# 21 MAI 2019. - Arrêté ministériel portant modification de l'arrêté ministériel du 28 décembre 2018 contenant des dispositions générales sur la réglementation de la performance énergétique, les certificats de performance énergétique et la certification d'entrepreneurs et d'installateurs, pour ce qui est de l'octroi d'une dispense générale des exigences PEB pour les installations de chauffage en cas de rénovations en maintenant la chaudière existante
+
+Article 1er. Dans l'article 55 de l'arrêté ministériel du 28 décembre 2018 contenant des dispositions générales sur la réglementation de la performance énergétique, les certificats de performance énergétique et la certification d'entrepreneurs et d'installateurs, " 10 ans " est remplacé par " 15 ans ".
