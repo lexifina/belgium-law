@@ -1,0 +1,8 @@
+# 22 MAI 2019. - Arrêté du Gouvernement de la Communauté française modifiant l'arrêté du Gouvernement de la Communauté française du 25 mai 2016 autorisant l'organisation de masters en langue anglaise
+
+Article 1er. A l'article 1er de l'arrêté du Gouvernement de la Communauté française du 25 mai 2016 autorisant l'organisation de masters en langue anglaise, tel que modifié par l'arrêté du Gouvernement de la Communauté française du 8 mai 2019, il est inséré un 29°, redigé comme suit:
+" 29° Master one health - gestion de la santé publique et animale (120 crédits) pour l'ULg ".
+
+Art. 2. Le présent arrêté entre en vigueur à partir de l'année académique 2019-2020.
+
+Art. 3. Le Ministre ayant l'Enseignement supérieur dans ses attributions est chargé de l'exécution du présent arrêté.
