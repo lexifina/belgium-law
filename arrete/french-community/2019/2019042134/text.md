@@ -1,0 +1,18 @@
+# 22 MAI 2019. - Arrêté du Gouvernement de la Communauté française définissant les profils de certification du/de la " Maçon/Maçonne " et du/de la " Peintre Décorateur/Peintre Décoratrice " dans le dispositif de la certification par unité d'acquis d'apprentissage (CPU) en 4e, 5e et 6e années dans l'enseignement ordinaire ou spécialisé de formes 3 et 4 en plein exercice ou en alternance
+
+Article 1er. En application des articles 39 et 49 du décret du 24 juillet 1997 définissant les missions prioritaires de l'enseignement fondamental et de l'enseignement secondaire et organisant les structures propres à les atteindre et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 organisant, à titre expérimental, dans le régime de la certification par unités d'acquis d'apprentissage (CPU), des options de base groupées en 4ème, 5ème et 6ème années de l'enseignement secondaire qualifiant, le profil de certification du/de la " Maçon/Maçonne " est défini à l'annexe 1.
+
+Art. 2. En application de l'article 47 du décret du 24 juillet 1997 définissant les missions prioritaires de l'enseignement fondamental et de l'enseignement secondaire et organisant les structures propres à les atteindre et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 organisant, à titre expérimental, dans le régime de la certification par unités d'acquis d'apprentissage (CPU), des options de base groupées en 4ème, 5ème et 6ème années de l'enseignement secondaire qualifiant, le profil de certification du/de la " Maçon/Maçonne " est défini à l'annexe 2.
+
+Art. 3. En application des articles 39 et 49 du décret du 24 juillet 1997 définissant les missions prioritaires de l'enseignement fondamental et de l'enseignement secondaire et organisant les structures propres à les atteindre et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 organisant, à titre expérimental, dans le régime de la certification par unités d'acquis d'apprentissage (CPU), des options de base groupées en 4ème, 5ème et 6ème années de l'enseignement secondaire qualifiant, le profil de certification du/de la " Peintre Décorateur/Peintre Décoratrice " est défini à l'annexe 3.
+
+Art. 4. En application de l'article 47 du décret du 24 juillet 1997 définissant les missions prioritaires de l'enseignement fondamental et de l'enseignement secondaire et organisant les structures propres à les atteindre et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 organisant, à titre expérimental, dans le régime de la certification par unités d'acquis d'apprentissage (CPU), des options de base groupées en 4ème, 5ème et 6ème années de l'enseignement secondaire qualifiant, le profil de certification du/de la " Peintre Décorateur/Peintre Décoratrice " est défini à l'annexe 4.
+
+Art. 5. Le présent arrêté produit ses effets le 1er septembre 2018, excepté l'article 4 qui entre en vigueur le 1er septembre 2019.
+
+Art. 6. La Ministre qui a l'enseignement obligatoire dans ses attributions est chargée de l'exécution du présent arrêté.
+
+### ANNEXE.
+
+Art. N.
+(Image non reprise pour des raisons techniques, voir M.B. du 15-10-2019, p. 94923)
