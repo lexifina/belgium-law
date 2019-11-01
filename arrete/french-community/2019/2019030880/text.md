@@ -1,0 +1,20 @@
+# 22 MAI 2019. - Arrêté du Gouvernement de la Communauté française définissant les profils de certification de l'" Esthéticien/Esthéticienne ", du/de la " Coiffeur/Coiffeuse ", du/de la " Mécanicien/Mécanicienne d'entretien automobile ", du/de la " Mécanicien polyvalent/Mécanicienne polyvalente automobile " et du/de la " Couvreur Etancheur/Couvreuse Etancheuse " dans le dispositif de la certification par unité d'acquis d'apprentissage (CPU) en 4e, 5e et 6e années dans l'enseignement ordinaire et spécialisé de forme 4 de plein exercice ou en alternance
+
+Article 1er. En application des articles 39 et 49 du décret du 24 juillet 1997 et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 précités, le profil de certification de l' " Esthéticien/Esthéticienne " est défini à l'annexe 1.
+
+Art. 2. En application des articles 39 et 49 du décret du 24 juillet 1997 et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 précités, le profil de certification du/de la " Coiffeur/Coiffeuse " est défini à l'annexe 2.
+
+Art. 3. En application des articles 39 et 49 du décret du 24 juillet 1997 et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 précités, le profil de certification du/de la " Mécanicien/Mécanicienne d'entretien automobile " est défini à l'annexe 3.
+
+Art. 4. En application des articles 39 et 49 du décret du 24 juillet 1997 et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 précités, le profil de certification du/de la " Mécanicien polyvalent/Mécanicienne polyvalente automobile " est défini à l'annexe 4.
+
+Art. 5. En application des articles 39 et 49 du décret du 24 juillet 1997 et de l'arrêté du Gouvernement de la Communauté française du 29 août 2018 précités, le profil de certification du/de la " Couvreur-Etancheur/Couvreuse-Etancheuse " est défini à l'annexe 5.
+
+Art. 6. L'arrêté du Gouvernement de la Communauté française du 08 mai 2014 définissant les profils de certification du/de la " Coiffeur/Coiffeuse ", de l' " Esthéticien/Esthéticienne ", du/de la " Mécanicien/Mécanicienne d'entretien automobile " et du/de la " Mécanicien polyvalent/Mécanicienne polyvalente automobile " et l'arrêté du Gouvernement de la Communauté française du 17 juillet 2015 définissant le profil de certification du/de la " Couvreur-Etancheur/Couvreuse-Etancheuse " sont abrogés.
+
+Art. 7. La Ministre qui a l'enseignement obligatoire dans ses attributions est chargée de l'exécution du présent arrêté.
+
+### ANNEXE.
+
+Art. N.
+(Image non reprise pour des raisons techniques, voir M.B. du 22-10-2019, p. 99390)
