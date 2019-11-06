@@ -1,0 +1,7 @@
+# 17 OCTOBRE 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale désignant le fonctionnaire délégué compétent pour connaître des recours introduits à l'encontre des amendes administratives prises en exécution de l'article 214ter du Code bruxellois du Logement
+
+Article 1er. Le Gouvernement désigne le Directeur général de Bruxelles Logement du Service public régional de Bruxelles comme fonctionnaire délégué compétent pour connaître des recours contre des décisions du fonctionnaire dirigeant du Service d'inspection régionale de Bruxelles Logement imposant une amende administrative sur la base de l'article 214ter du Code bruxellois du Logement.
+
+Art. 2. Sont habilités à traiter les recours introduits contre les décisions prises par le Service d'inspection régionale de Bruxelles de Bruxelles Logement en cas d'absence ou d'empêchement du fonctionnaire délégué : le Secrétaire général du Service public régional de Bruxelles, le Secrétaire général adjoint du Service public régional de Bruxelles, le Directeur général de Bruxelles Economie et Emploi du Service public régional de Bruxelles, le Directeur général de Bruxelles Finances et Budget du Service public régional de Bruxelles, le Directeur général de Bruxelles Mobilité du Service public régional de Bruxelles et le Directeur général de Bruxelles Pouvoirs Locaux du Service public régional de Bruxelles.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
