@@ -1,0 +1,11 @@
+# 14 OCTOBRE 2019. - Arrêté ministériel modifiant le chapitre " G. Chirurgie vasculaire " de la liste jointe comme annexe 1re à l'arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs
+
+Article 1er. Au chapitre " G. Chirurgie vasculaire " de la Liste, jointe comme annexe 1re à l'arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, modifié en dernier lieu par l'arrêté ministériel du 5 septembre 2019, les modifications suivantes sont apportées à la condition de remboursement G- § 04 :
+1° le " 4.1. Première implantation " est remplacé par ce qui suit :
+" 4.1. Première implantation
+Les résultats d'imagerie médicale qui ont servi à établir l'indication ainsi que les documents de suivi doivent être conservés dans le dossier médical du bénéficiaire. " ;
+2° le " 6. Résultats et statistiques " est remplacé par ce qui suit :
+" 6. Résultats et statistiques
+Pas d'application. ".
+
+Art. 2. Le présent arrêté entre en vigueur le premier jour du mois qui suit celui au cours duquel il aura été publié au Moniteur belge.
