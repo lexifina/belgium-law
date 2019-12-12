@@ -1,0 +1,3 @@
+# 25 NOVEMBRE 2019. - Arrêté ministériel désignant les fonctionnaires chargés de proposer aux auteurs d'infractions à la loi du 6 juillet 1976 sur la répression du travail frauduleux à caractère commercial ou artisanal, la transaction visée à l'article 4/2, de la loi précitée
+
+Article 1. Article unique. Le directeur général et, en cas d'absence ou d'empêchement, un conseiller général de la Direction générale de l'inspection économique du Service public fédéral Economie, P.M.E., Classes Moyennes et Energie, sont désignés pour proposer aux auteurs d'infractions à la loi du 6 juillet 1976 sur la répression du travail frauduleux à caractère commercial ou artisanal, la transaction visée à l'article 4/2 de la loi précitée.
