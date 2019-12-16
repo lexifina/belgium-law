@@ -1,0 +1,11 @@
+# 25 janvier 2008. - Décret contenant le règlement définitif du budget de la Communauté française pour l'année budgétaire 1992
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2019015472.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2019-12-16. Justel notes no dated amendment.
+
+Made: 2008-01-25. Published: 2019-12-16.
+
+In-force basis: publication tardive au Moniteur belge le 16 décembre 2019 (acte du 25 janvier 2008); daté par la publication au Moniteur belge; texte tel que publié
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
