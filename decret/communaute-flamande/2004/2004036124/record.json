@@ -1,20 +1,24 @@
 {
   "id": "2004036124",
-  "title": "7 mai 2004. - Décret portant assentiment au Protocole à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique, avec annexes, signés à Göteborg le 30 novembre 1999 (TRADUCTION)",
-  "act": "NUMAC 2004036124",
+  "title": "7 MAI 2004. - Décret portant assentiment au Protocole à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique, avec annexes, signés à Göteborg le 30 novembre 1999 (TRADUCTION)",
+  "act": "NUMAC 2004036124, dossier 2004-05-07/78",
   "made": "2004-05-07",
   "published": "2004-07-13",
-  "in_force": "2004-07-13",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 13 juillet 2004; première version, avant le texte consolidé Justel déjà publié (en vigueur 19 décembre 2019)",
-  "kind": "enactment",
-  "text_as_of": "2004-07-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2004036124.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2019-12-19",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 19 décembre 2019 (En vigueur : 19-12-2019); entrée en vigueur du texte : 23 juillet 2004",
+  "kind": "consolidation",
+  "text_as_of": "2019-12-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2004/05/07/2004036124/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2004036124.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2019-12-19"
+    "Source": "Communauté flamande",
+    "Publication": "2004-07-13",
+    "Numéro": "2004036124",
+    "page": "55097",
+    "Dossier numéro": "2004-05-07/78",
+    "Entrée en vigueur": "23 juillet 2004",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
