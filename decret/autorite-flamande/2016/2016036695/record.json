@@ -1,20 +1,24 @@
 {
   "id": "2016036695",
-  "title": "23 décembre 2016. - Décret contenant diverses mesures d'accompagnement du budget 2017",
-  "act": "NUMAC 2016036695",
+  "title": "23 DECEMBRE 2016. - Décret contenant diverses mesures d'accompagnement du budget 2017",
+  "act": "NUMAC 2016036695, dossier 2016-12-23/02",
   "made": "2016-12-23",
   "published": "2016-12-29",
-  "in_force": "2016-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2016; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2020)",
-  "kind": "enactment",
-  "text_as_of": "2016-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2016036695.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2020 (En vigueur : 01-01-2020); entrée en vigueur du texte : 1 janvier 2017",
+  "kind": "consolidation",
+  "text_as_of": "2020-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2016/12/23/2016036695/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016036695.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2016-12-29",
+    "Numéro": "2016036695",
+    "page": "91063",
+    "Dossier numéro": "2016-12-23/02",
+    "Entrée en vigueur": "1 janvier 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
