@@ -1,23 +1,13 @@
-# 25 avril 2019. - Ordonnance instaurant une fiction fiscale transitoire dans le cadre du Brexit
+# 25 AVRIL 2019. - Ordonnance instaurant une fiction fiscale transitoire dans le cadre du Brexit
 
-REGION DE BRUXELLES-CAPITALE
+Article 1er. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
 
-25 AVRIL 2019. - Ordonnance instaurant une fiction fiscale transitoire dans le cadre du Brexit (1)
+Article 2. Pour l'application de la règlementation relative aux impôts qui sont perçus par ou pour la Région de Bruxelles-Capitale, le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord est réputé faire partie de l'Union européenne jusqu'au [¹ 31 décembre 2020]¹ inclus.
 
-Le Parlement de la Région de Bruxelles-Capitale a adopté et Nous, Gouvernement, sanctionnons ce qui suit :
+----------
 
-Article 1er.La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+(1)<ARR [2020-05-14/05](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2020051405), art. 1, 002; En vigueur : 01-01-2020>
 
-Art. 2. Pour l'application de la règlementation relative aux impôts qui sont perçus par ou pour la Région de Bruxelles-Capitale, le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord est réputé faire partie de l'Union européenne jusqu'au 31 décembre 2019 inclus.
+Article 3. Le Gouvernement peut raccourcir ou prolonger le délai visé à l'article 2 ainsi que prendre les mesures d'exécution nécessaires.
 
-Art. 3. Le Gouvernement peut raccourcir ou prolonger le délai visé à l'article 2 ainsi que prendre les mesures d'exécution nécessaires.
-
-Art. 4. La présente ordonnance entre en vigueur à la date à laquelle le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord quitte l'Union européenne conformément à l'article 50, § 3, du traité sur l'Union européenne sans qu'un accord tel que mentionné à l'article 50, § 2, du traité sur l'Union européenne ait été conclu.
-
-Promulguons la présente ordonnance, ordonnons qu'elle soit publiée au Moniteur belge.
-
-Bruxelles, le 25 avril 2019.
-
-Le Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, du Développement territorial, de la Politique de la ville, des Monuments et Sites, des Affaires étudiantes, du Tourisme, de la Fonction publique, de la Recherche scientifique et de la Propreté publique, R. VERVOORT Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé des Finances, du Budget, des Relations extérieures et de la Coopération au Développement, G. VANHENGEL Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de l'Emploi, de l'Economie et de la Lutte contre l'Incendie et l'Aide médicale urgente, D. GOSUIN Le Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de la Mobilité et des Travaux publics, P. SMET La Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargée du Logement, de la Qualité de Vie, de l'Environnement et de l'Energie, C. FREMAULT _______ Note (1) Session ordinaire 2018-2019. Documents du Parlement. - Proposition d'ordonnance, A-850/1. - Rapport, A-850/2.
-
-Compte rendu intégral. - Discussion et adoption. Séance du vendredi 5 avril 2019.
+Article 4. La présente ordonnance entre en vigueur à la date à laquelle le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord quitte l'Union européenne conformément à l'article 50, § 3, du traité sur l'Union européenne sans qu'un accord tel que mentionné à l'article 50, § 2, du traité sur l'Union européenne ait été conclu.
