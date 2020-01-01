@@ -1,20 +1,22 @@
 {
   "id": "2019031117",
-  "title": "13 décembre 2019. - Arrêté Ministériel portant l'établissement d'une indemnité vestimentaire au personnel de sécurité des centres fermés, chauffeurs du Bureau T et les agents affectés à la surveillance de la salle d'attente de l'Office des Etrangers",
-  "act": "NUMAC 2019031117",
+  "title": "13 DECEMBRE 2019. - Arrêté Ministériel portant l'établissement d'une indemnité vestimentaire au personnel de sécurité des centres fermés, chauffeurs du Bureau T et les agents affectés à la surveillance de la salle d'attente de l'Office des Etrangers",
+  "act": "NUMAC 2019031117, dossier 2019-12-13/02",
   "made": "2019-12-13",
   "published": "2019-12-20",
-  "in_force": "2019-12-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 décembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2020)",
-  "kind": "enactment",
-  "text_as_of": "2019-12-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2019031117.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2020 (En vigueur : 01-01-2020); entrée en vigueur du texte : 30 décembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2023-01-12",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019031117&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-01-01"
+    "Source": "Intérieur",
+    "Publication": "20 décembre 2019",
+    "Numéro": "2019031117",
+    "page": "115542",
+    "Dossier numéro": "2019-12-13/02",
+    "Entrée en vigueur": "30 décembre 2019"
   },
   "history": "current-only"
 }
