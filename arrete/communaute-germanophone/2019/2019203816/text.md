@@ -1,0 +1,50 @@
+# 23 MAI 2019. - Arrêté du Gouvernement fixant le cadre du personnel du Centre belge pour la Radiodiffusion-Télévision de la Communauté germanophone
+
+Article 1er. Le cadre du personnel du Centre belge pour la Radiodiffusion-Télévision de la Communauté germanophone est fixé comme suit :
+Niveau I
+Directeur . . . . . 1
+Informaticien dirigeant . . . . .
+Informaticien ou informaticien principal (*) . . . . . 1
+Journaliste dirigeant . . . . .
+Journaliste ou journaliste principal (*) . . . . . 23
+Conseiller-Technicien . . . . .
+Adjoint-technicien ou conseiller adjoint-technicien (*) . . . . . 1
+Conseiller . . . . .
+Adjoint ou conseiller adjoint (*) . . . . . 2
+Niveau II+
+Assistant technique dirigeant . . . . . 1
+Premier assistant technique . . . . . ....................................
+Assistant technique ou assistant technique principal (*) . . . . . 4
+Premier assistant . . . . .
+Assistant ou assistant principal (*) . . . . . 2
+Niveau II
+Technicien dirigeant . . . . . 1
+Rédacteur dirigeant . . . . . 1
+Premier technicien . . . . .
+Technicien ou technicien principal (*) . . . . . 8
+Premier rédacteur . . . . . .................................................
+Rédacteur ou rédacteur principal (*) . . . . . 19
+Niveau III
+Premier ouvrier qualifié . . . . .
+Ouvrier qualifié ou ouvrier qualifié principal (*) . . . . . 1
+(*) Application du principe de la carrière plane
+
+Art. 2. Les grades suivants peuvent être attribués par recrutement :
+Niveau I
+Directeur
+Adjoint
+Adjoint-Technicien
+Journaliste
+Informaticien
+Niveau II+
+Assistant technique
+Assistant
+Niveau II
+Technicien
+Rédacteur
+Niveau III
+Ouvrier qualifié
+
+Art. 3. Le présent arrêté entre en vigueur le 1er janvier 2020.
+
+Art. 4. Le Ministre compétent en matière de Médias est chargé de l'exécution du présent arrêté.
