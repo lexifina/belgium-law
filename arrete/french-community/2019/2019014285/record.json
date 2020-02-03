@@ -1,20 +1,22 @@
 {
   "id": "2019014285",
-  "title": "26 juin 2019. - Arrêté du Gouvernement de la Communauté française déterminant les modalités de liquidation au bénéfice des organismes assureurs de la Communauté française d'une première avance de neuf douzièmes des frais d'administration liées aux missions relatives aux conventions de revalidation dépendant des hôpitaux universitaires réalisées pour la Communauté française",
-  "act": "NUMAC 2019014285",
+  "title": "26 JUIN 2019. - Arrêté du Gouvernement de la Communauté française déterminant les modalités de liquidation au bénéfice des organismes assureurs de la Communauté française d'une première avance de neuf douzièmes des frais d'administration liées aux missions relatives aux conventions de revalidation dépendant des hôpitaux universitaires réalisées pour la Communauté française",
+  "act": "NUMAC 2019014285, dossier 2019-06-26/15",
   "made": "2019-06-26",
   "published": "2019-09-05",
-  "in_force": "2019-09-05",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 5 septembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 3 février 2020)",
-  "kind": "enactment",
-  "text_as_of": "2019-09-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2019014285.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-02-03",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 3 février 2020 (En vigueur : 03-02-2020); entrée en vigueur du texte : 15 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2020-02-03",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019014285&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-02-03"
+    "Source": "Communauté française",
+    "Publication": "5 septembre 2019",
+    "Numéro": "2019014285",
+    "page": "84410",
+    "Dossier numéro": "2019-06-26/15",
+    "Entrée en vigueur": "15 septembre 2019"
   },
   "history": "current-only"
 }
