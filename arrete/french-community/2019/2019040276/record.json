@@ -1,20 +1,22 @@
 {
   "id": "2019040276",
-  "title": "23 janvier 2019. - Arrêté du Gouvernement de la Communauté française déterminant les modalités de liquidation au bénéfice des organismes assureurs de la Communauté française d'une première avance de neuf douzièmes des charges financières liées aux conventions de revalidation dépendant des hôpitaux universitaires",
-  "act": "NUMAC 2019040276",
+  "title": "23 JANVIER 2019. - Arrêté du Gouvernement de la Communauté française déterminant les modalités de liquidation au bénéfice des organismes assureurs de la Communauté française d'une première avance de neuf douzièmes des charges financières liées aux conventions de revalidation dépendant des hôpitaux universitaires",
+  "act": "NUMAC 2019040276, dossier 2019-01-23/08",
   "made": "2019-01-23",
   "published": "2019-02-27",
-  "in_force": "2019-02-27",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 27 février 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 3 février 2020)",
-  "kind": "enactment",
-  "text_as_of": "2019-02-27",
-  "source_url": "https://etaamb.openjustice.be/fr/2019040276.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-02-03",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 3 février 2020 (En vigueur : 03-02-2020); entrée en vigueur du texte : 9 mars 2019",
+  "kind": "consolidation",
+  "text_as_of": "2020-02-03",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019040276&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-02-03"
+    "Source": "Communauté française",
+    "Publication": "27 février 2019",
+    "Numéro": "2019040276",
+    "page": "19695",
+    "Dossier numéro": "2019-01-23/08",
+    "Entrée en vigueur": "9 mars 2019"
   },
   "history": "current-only"
 }
