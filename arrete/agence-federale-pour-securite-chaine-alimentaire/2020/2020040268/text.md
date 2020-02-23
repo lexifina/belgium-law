@@ -1,0 +1,3 @@
+# 27 JANVIER 2020. - Arrêté ministériel modifiant l'arrêté ministériel du 23 juillet 2014 déterminant les zones visées à l'article 5, § 2 de l'arrêté royal du 26 janvier 2014 relatif à la lutte contre la pourriture brune de la pomme de terre (Ralstonia solanacearum (Smith) Yabuuchi et al.)
+
+Article 1. Article unique. A l'annexe de l'arrêté ministériel du 23 juillet 2014 déterminant les zones visées à l'article 5, § 2 de l'arrêté royal du 26 janvier 2014 relatif à la lutte contre la pourriture brune de la pomme de terre (Ralstonia solanacearum (Smith) Yabuuchi et al.), le mot " Bocholt, " est inséré entre les mots " Berlaar, " et " Brecht ".
