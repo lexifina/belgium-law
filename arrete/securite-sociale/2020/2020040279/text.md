@@ -1,0 +1,9 @@
+# 4 FEVRIER 2020. - Arrêté royal modifiant la liste annexée à l'arrêté royal du 24 octobre 2002 fixant les procédures, délais et conditions dans lesquelles l'assurance obligatoire soins de santé et indemnités intervient dans le coût des fournitures visées à l'article 34, alinéa 1er, 20° de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994
+
+Article 1er. Au chapitre 3, section 2, sous-section 3 de la partie 1 de l'annexe jointe à l'arrêté royal du 24 octobre 2002 fixant les procédures, délais et conditions dans lesquelles l'assurance obligatoire soins de santé et indemnités intervient dans le coût des fournitures visées à l'article 34, alinéa 1er, 20°, de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, insérée par l'arrêté royal du 17 octobre 2011, et modifiée en dernier lieu par l'arrêté royal du 17 janvier 2019, les modifications suivantes sont apportées :
+
+(Image non reprise pour des raisons techniques, voir M.B. du 18-02-2020, p. 9415)
+
+Art. 2. Le présent arrêté entre en vigueur le premier jour du mois qui suit l'expiration d'un délai de dix jours prenant cours le jour suivant sa publication au Moniteur belge à l'exception de l'article 1, 2° qui entre en vigueur le 1er jour du mois après la publication au Moniteur belge.
+
+Art. 3. Le ministre qui a les Affaires sociales dans ses attributions est chargé de l'exécution du présent arrêté.
