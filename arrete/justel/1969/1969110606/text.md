@@ -1,0 +1,125 @@
+### CHAPITRE Ier. _ Dispositions liminaires.
+
+Article 1.Dans le présent arrêté, il faut entendre par :
+1° la commission : les commissions ou sous-commissions paritaires instituées en vertu des articles 35 ou 37 de la loi du 5 décembre 1968 sur les conventions collectives de travail et les commissions paritaires;
+2° [¹ le service : la Direction générale des relations collectives de travail du Service Public Fédéral Emploi, Travail et Concertation sociale.]¹
+
+----------
+(1)<AR 2013-10-18/15, art. 1, 002; En vigueur : 10-11-2013>
+
+### CHAPITRE II. _ Fonctionnement.
+
+Art. 2. La commission se réunit à l'initiative du président ou à la demande d'une organisation qui y est représentée.
+Cette demande mentionne les points que l'organisation désire voir porter à l'ordre du jour et est accompagnée d'une note explicative.
+
+Art. 3. Le président fixe la date de la réunion et en arrête l'ordre du jour.
+
+Art. 4.[¹ Les membres sont convoqués par voie électronique à l'intervention du président ou à défaut par le directeur général du service ou par le fonctionnaire que ce dernier désigne.]¹
+La convocation indique la date, le lieu et l'ordre du jour de la réunion et est accompagnée de la note explicative visée à l'article 2.
+
+----------
+(1)<AR 2013-10-18/15, art. 2, 002; En vigueur : 10-11-2013>
+
+Art. 4/1. [¹ Les membres des commissions et sous-commissions paritaires peuvent exceptionnellement également délibérer et décider valablement à distance par tout moyen de télécommunication permettant une délibération collective, à condition que la raison impérieuse de le faire soit établie au début de la réunion. Par raison impérieuse, il faut entendre tout événement qui rend impossible de se réunir physiquement, conformément à l'article 47, § 1, de la loi, visée à l'article 1er, 1°.]¹
+
+----------
+(1)<Inséré par AR 2020-11-08/05, art. 1, 003; En vigueur : 01-03-2020>
+
+Art. 5. Le membre effectif empêché pourvoit à sa suppléance.
+Lorsqu'un membre suppléant remplace un membre effectif, il en prévient le président au début de la séance.
+
+Art. 6.Le président vérifie si les conditions fixées pour délibérer [¹ et décider]¹ valablement sont réunies.
+Il dirige les débats et assure le bon fonctionnement de la commission.
+
+----------
+(1)<AR 2013-10-18/15, art. 3, 002; En vigueur : 10-11-2013>
+
+Art. 7.Le président [¹ ou en cas d'empêchement le vice-président,]¹ représente la commission dans les rapports de celle-ci avec des tiers.
+
+----------
+(1)<AR 2013-10-18/15, art. 4, 002; En vigueur : 10-11-2013>
+
+Art. 8.[¹ Le président ou en cas d'empêchement le vice-président signe la correspondance de la commission.
+Sauf dispositions réglementaires contraires, cette compétence ne peut pas être déléguée aux secrétaires.]¹
+
+----------
+(1)<AR 2013-10-18/15, art. 5, 002; En vigueur : 10-11-2013>
+
+Art. 9. Les secrétaires exercent leur mission sous l'autorité et la direction du président.
+
+Art. 10. Un secrétaire au moins assiste aux réunions de la commission.
+
+Art. 11.Le secrétaire établit le procès-verbal de chaque réunion.
+Le procès-verbal mentionne :
+- la dénomination de l'organe paritaire;
+- le lieu et la date de la réunion et les heures d'ouverture et de clôture;
+- le nom des membres présents, excusés ou absents et l'organisation qui a présenté ces membres;
+- [¹ ...]¹
+- les points portés à l'ordre du jour;
+- la constatation par le président que les conditions légales pour délibérer [¹ et décider]¹ valablement sont réunies.
+Le procès-verbal doit être [¹ une reproduction fidèle]¹ des débats et reprendre point par point les conclusions arrêtées.
+
+----------
+(1)<AR 2013-10-18/15, art. 6, 002; En vigueur : 10-11-2013>
+
+Art. 12.Le secrétaire transmet le procès-verbal au président dans le délai de [¹ quatorze]¹ jours.
+Le président signe le procès-verbal de réunion [¹ et le dépose au service dans le délai de quatorze jours]¹.
+
+----------
+(1)<AR 2013-10-18/15, art. 7, 002; En vigueur : 10-11-2013>
+
+Art. 13. Les avis, propositions, demandes, décisions et conventions ainsi que les autres actes de la commission sont approuvés au cours de la réunion pendant laquelle ils ont été formulés, pris ou conclus et font chacun l'objet de documents séparés qui sont annexés au procès-verbal de la réunion.
+
+Art. 14.[¹ Le procès-verbal est adressé aux membres effectifs et suppléants par voie électronique au terme des deux délais mentionné à l'article 12.]¹
+A défaut de demande de rectification adressée par écrit au président dans les huit jours de la réception du procès-verbal, celui-ci est censé approuvé par la commission.
+Le président soumet la demande de rectification à l'accord des membres qui ont assisté à la réunion. En cas de désaccord sur cette demande, l'approbation du procès-verbal a lieu au début de la [¹ ...]¹ réunion de la commission paritaire [¹ la plus proche]¹.
+
+----------
+(1)<AR 2013-10-18/15, art. 8, 002; En vigueur : 10-11-2013>
+
+Art. 15.[¹ Le règlement d'ordre intérieur qui est rédigé par la commission, conformément à l'article 50 de la loi du 5 décembre 1968 sur les conventions collectives de travail et les commissions paritaires, est déposé auprès du service.]¹
+Le règlement peut prévoir la constitution, au sein de la commission, de groupes de travail.
+[¹ L'objet, la composition et les règles de fonctionnement de ces groupes de travail doivent être inscrites dans le procès-verbal de la réunion au sein de laquelle elles ont été instaurées ou dans une convention collective de travail.]¹
+
+----------
+(1)<AR 2013-10-18/15, art. 9, 002; En vigueur : 10-11-2013>
+
+Art. 16. Les réunions des commissions ne sont pas publiques.
+
+Art. 17.
+<Abrogé par AR 2013-10-18/15, art. 10, 002; En vigueur : 10-11-2013>
+
+Art. 18. Les archives des commissions sont conservées au service.
+
+### CHAPITRE III. _ Conciliation.
+
+Art. 19. La commission peut créer en son sein un bureau de conciliation pour prévenir ou concilier tout litige entre employeurs et travailleurs.
+
+Art. 20.Le bureau de conciliation se compose du président, d'un secrétaire et de membres désignés pour moitié parmi les membres représentant les organisations des employeurs et pour moitié parmi les membres représentant les organisations des travailleurs.
+Ces membres sont désignés selon les modalités déterminées par le règlement d'ordre intérieur de la commission [¹ et à défaut de cela, dans une convention collective de travail]¹.
+
+----------
+(1)<AR 2013-10-18/15, art. 11, 002; En vigueur : 10-11-2013>
+
+Art. 21. En cas de conflit ou de menace de conflit, le président est saisi du différend à l'initiative de la partie la plus diligente.
+
+Art. 22.Le bureau de conciliation se réunit à l'initiative du président ou à la demande d'une organisation représentée au sein de la commission.
+A défaut de disposition particulière dans le règlement d'ordre intérieur, [¹ ou dans une convention collective de travail]¹ le président est tenu de réunir le bureau de conciliation dans les sept jours à partir de la demande.
+
+----------
+(1)<AR 2013-10-18/15, art. 12, 002; En vigueur : 10-11-2013>
+
+Art. 23. Il est dressé un procès-verbal pour toute réunion de conciliation. Les actes résultant de la conciliation font l'objet de documents séparés qui sont annexés au procès-verbal.
+
+Art. 24.[¹ La commission pourra demander d'être informée au moins une fois par an, de l'activité et des résultats de l'action du bureau de conciliation.]¹
+
+----------
+(1)<AR 2013-10-18/15, art. 13, 002; En vigueur : 10-11-2013>
+
+### CHAPITRE IV. _ Dispositions finales.
+
+Art. 25. L'arrêté du Régent du 15 octobre 1945 déterminant les modalités générales de fonctionnement des commissions paritaires, est abrogé.
+
+Art. 26. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 27. Notre Ministre de l'Emploi et du Travail est chargé de l'exécution du présent arrêté.
