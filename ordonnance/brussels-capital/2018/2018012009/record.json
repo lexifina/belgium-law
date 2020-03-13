@@ -1,20 +1,24 @@
 {
   "id": "2018012009",
-  "title": "3 mai 2018. - Ordonnance relative aux aides pour le développement économique des entreprises",
-  "act": "NUMAC 2018012009",
+  "title": "3 MAI 2018. - Ordonnance relative aux aides pour le développement économique des entreprises",
+  "act": "NUMAC 2018012009, dossier 2018-05-03/14",
   "made": "2018-05-03",
   "published": "2018-05-22",
-  "in_force": "2018-05-22",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 22 mai 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 13 mars 2020)",
-  "kind": "enactment",
-  "text_as_of": "2018-05-22",
-  "source_url": "https://etaamb.openjustice.be/fr/2018012009.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-03-13",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 13 mars 2020 (En vigueur : 13-03-2020); entrée en vigueur du texte : 1 décembre 2018",
+  "kind": "consolidation",
+  "text_as_of": "2021-07-20",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2018/05/03/2018012009/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018012009.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-03-13"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2018-05-22",
+    "Numéro": "2018012009",
+    "page": "42213",
+    "Dossier numéro": "2018-05-03/14",
+    "Entrée en vigueur": "1 décembre 2018",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
