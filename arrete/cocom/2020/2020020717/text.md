@@ -1,0 +1,7 @@
+# 2 AVRIL 2020. - Arrêté n° 2020/001 du Collège réuni de la Commission communautaire commune de pouvoirs spéciaux relatif à la suspension temporaire des délais de rigueur et de recours fixés dans l'ensemble de la législation et de la réglementation de la Commission communautaire commune ou adoptés en vertu de celle-ci
+
+Article 1er. Les délais de rigueur, les délais de recours et tous les délais dont l'échéance a un effet juridique fixés par les ordonnances et les arrêtés de la Commission communautaire commune ou fixés dans les actes pris en vertu de ceux-ci, ainsi que les délais de rigueur, les délais de recours et tous les délais dont l'échéance a un effet juridique fixés par les lois et arrêtés royaux relevant de la compétence de la Commission communautaire commune, sont suspendus à partir du 16 mars 2020 pour une durée d'un mois prorogeable deux fois pour une même durée par un arrêté par lequel ledit gouvernement en justifie la nécessité au regard de l'évolution des conditions sanitaires.
+Les actes et décisions pris durant cette période de suspension sont pleinement valides.
+Les actes et décisions dont la durée de validité échoit durant la période énoncée au premier alinéa ou dont la prolongation dépend d'une formalité devant être accomplie durant la période énoncée audit alinéa, sont réputés prolongés d'une durée équivalente à la durée de suspension.
+
+Art. 2. Le présent arrêté produit ses effets le 16 mars 2020.
