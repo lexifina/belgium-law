@@ -1,0 +1,48 @@
+# 19 FEVRIER 2020. - Arrêté ministériel portant approbation d'itinéraires de raccord tels que visés à l'article 7, alinéa 4, 2°, de l'arrêté du Gouvernement flamand du 19 janvier 2018 relatif à la protection de l'infrastructure routière en cas de transport par trains de véhicules plus longs et plus lourds dans le cadre d'un deuxième projet-pilote
+
+Article 1er. Le Ministre approuve les itinéraires de raccord suivants :
+1° commune d'Aalter :
+a) complexe Aalter (A10 ; 11) - N44 - N499 (Brugstraat) - Vencolaan (complète) - Nijverheidslaan (complète) - Ambachtenlaan (complète) - Leon Bekaertlaan (jusqu'à 70 mètres avant le carrefour avec la Oostmolenstraat) - Durmelaan (complète) ;
+b) Durmelaan (complète) - Leon Bekaertlaan (à partir de 70 mètres au-delà du carrefour avec la Oostmolenstraat) - Ambachtenlaan (complète) - Nijverheidslaan (complète) - Vencolaan (complète) - N499 (Brugstraat) - N44 - complexe Aalter (A10 ; 11) ;
+2° commune de Dilsen-Stokkem :
+a) complexe Genk-Oost (A2 ; 32) - N75 - Siemenslaan ;
+b) Siemenslaan - N75 - complexe Genk-Oost (A2 ; 32) ;
+3° commune d'Evergem :
+a) complexe Merelbeke (R4 ; 7) - R4 - N9 - Westbekesluis - Durmakker ;
+b) Durmakker - Westbekesluis - N9 - R4 - complexe Merelbeke (R4 ; 7) ;
+4° commune de Grimbergen :
+a) complexe Vilvorde-Luchthavenlaan (A1 ; 12) - N211 (à l'exclusion de la bretelle de la N211, en provenance de l'ouest, en direction d'Anvers ; il faut tourner au rond-point à l'Aéroport) - R22 - Cokeriestraat ;
+b) Cokeriestraat - R22 - N211 (à l'exclusion de la bretelle de la N211, en provenance de l'ouest, en direction d'Anvers ; il faut tourner au rond-point à l'Aéroport) - complexe Vilvorde-Luchthavenlaan (A1 ; 12) ;
+5° commune de Hoogstraten :
+a) complexe Transportzone Meer (A1 ; 1a) - De Mosten (y compris la voie parallèle à l'est de la A1 entre les Pays Bas et le rond-point) - Amsterdamstraat, Londenstraat, Brusselstraat (à l'exclusion de la partie à limitation de masse), Riyadhstraat, Europastraat, Luxemburgstraat, Parijsstraat, Wenenstraat, Seoulstraat, Romestraat, Madridstraat et Lissabonstraat ;
+b) Amsterdamstraat, Londenstraat, Brusselstraat (à l'exclusion de la partie à limitation de masse), Riyadhstraat, Europastraat, Luxemburgstraat, Parijsstraat, Wenenstraat, Seoulstraat, Romestraat, Madridstraat et Lissabonstraat - De Mosten (y compris la voie parallèle entre le rond-point et les Pays-Bas) - complexe Transportzone Meer (A1 ; 1a) ;
+6° commune de Laakdal :
+a) complexe Geel-Oost (A13 ; 24) - N174 - Nijverheidslaan - Steenweg op Meerhout - Eindhoutseheide (complète) ;
+b) Eindhoutseheide (complète) - Steenweg op Meerhout - Nijverheidslaan - N174 - complexe Geel-Oost (A13 ; 24) ;
+7° commune de Machelen :
+a) complexe Vilvorde-Luchthavenlaan (A1 ; 12) - N211 (à l'exclusion de la bretelle de la N211, en provenance de l'ouest, en direction d'Anvers, il faut tourner au rond-point à l'Aéroport) - R22 - Budasteenweg - Emmanuellaan (complète) ;
+b) Emmanuellaan (complète) - Budasteenweg - R22 - N211 (à l'exclusion de la bretelle de la N211, en provenance de l'ouest, en direction d'Anvers, il faut tourner au rond-point à l'Aéroport) - complexe Vilvorde-Luchthavenlaan (A1 ; 12) ;
+8° commune d'Olen :
+a) N19 - N13 - Twee-Molenstraat - Lammerdries - Lammerdries-Oost - Hagelberg jusqu'au carrefour T ;
+b) Hagelberg à partir du carrefour T - Lammerdries-Oost - Lammerdries - Twee-Molenstraat - N13 - N19 ;
+9° commune d'Ostende :
+a) N358 - Stationstraat - Zandvoordestraat jusqu'au numéro 362 inclus ;
+b) Zandvoordestraat à partir du numéro 362 - Stationstraat - N358 ;
+10° commune d'Oostrozebeke :
+a) complexe Waregem (A14 ; 5) - N382 - Nieuwehovestraat 5 ;
+b) Nieuwehovenstraat - N382 - complexe Waregem (A14 ; 5) ;
+11° commune d'Opglabeek :
+a) complexe Genk-Centrum (A2 ; 31) - N76 - Bedrijfsstraat numéro 1208 ;
+b) Bedrijfsstraat numéro 1208 - N76 - complexe Genk-Centrum (A2 ; 31) ;
+12° commune de Turnhout :
+a) complexe Turnhout-Centrum (A21 ; 24) - N19 - Evendongenlaan numéro 23 ;
+b) Everdongenlaan numéro 23 - N19 - complexe Turnhout-Centrum (A21 ; 24) ;
+13° commune de Wielsbeke :
+a) complexe Waregem (A14 ; 5) - N382 - Ridder Ghellinckstraat - Breestraat 18 ;
+b) Breestraat 18 - Ridder Ghellinckstraat - N382 - complexe Waregem (A14 ; 5) ;
+14° commune de Zellik :
+a) complexe Zellik (R0 ; 10) - N9 - Z.4. Broekooi (complète) ;
+b) Z.4 Broekooi (complète) - N9 - complexe Zellik (R0 ; 10) ;
+15° commune de Zwijnaarde :
+a) complexe Gent-Centrum (A14 ; 9) - Corneel Heymanslaan - Ottergemsesteenweg-Zuid - Ottergembrug - R4 - Jozef Schellstraat (complète) ;
+b) Jozef Schellstraat (complète) - R4 - Noeud routier Merelbeke.
