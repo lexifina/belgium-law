@@ -1,0 +1,27 @@
+# 14 FEVRIER 2020. - Arrêté ministériel relatif à l'établissement des zones de prévention rapprochée et éloignée des ouvrages de prise d'eau souterraine dénommés " Bahou drain n° 1, 2 et 3 " sis sur le territoire de la commune de Manhay
+
+Article 1er. Les zones de prévention rapprochée et éloignée en vue de protéger les ouvrages de prise d'eau souterraine potabilisable définis ci-après sont établies dans les limites fixées à l'article 2 du présent arrêté.
+
+Commune Nom de l'ouvrage Code ouvrage Parcelle cadastrée ou l'ayant étéManhay Bahou drain n° 1 55/3/7/001 div. 5 sect. B n° 13FManhay Bahou drain n° 2 55/3/7/006 div. 5 sect. B n° 13LManhay Bahou drain n° 3 55/3/7/007 div. 5 sect. B n° 13K
+
+Art. 2. § 1er. Les zones de prévention rapprochées (zones IIa) des ouvrages de prise d'eau sont délimitées par les périmètres tracés sur le plan dénommé " commune de Manhay - Captage : Bahou - Limite des zones de prévention (ZIIA) et (ZIIB) " consultables à l'Administration.
+Cette délimitation est établie conformément à l'article R.152, § 1er, alinéas 1 et 2, du Code de l'Eau, sur base de la distance forfaitaire et adaptée aux limites des parcelles cadastrales conformément à l'article R.153 dudit Code.
+§ 2. La zone de prévention éloignée (zone IIb) des ouvrages de prise d'eau est délimitée par le périmètre tracé le plan dénommé " commune de Manhay - Captage : Bahou - Limite des zones de prévention (ZIIA) et (ZIIB) " consultables à l'Administration.
+Cette délimitation est établie conformément à l'article R.152, § 1er, alinéas 1 et 4, du Code de l'Eau, sur base de la distance forfaitaire et adaptée au bassin d'alimentation présumé des prises d'eau, ainsi qu'aux limites des parcelles cadastrales conformément à l'article R.153 dudit Code.
+§ 3. Le tracé des zones de prévention rapprochées et éloignée est présenté sur l'extrait de carte de l'annexe I du présent arrêté.
+
+Art. 3. § 1er. Sans préjudice des dispositions prévues aux articles R.168 à R.170 du Code de l'Eau, les mesures de protection complémentaires suivantes sont prescrites dans les zones de prévention rapprochée : à moins de 10 mètres de la projection en surface de l'axe longitudinal des drains, aucune activité autre que celles en rapport direct avec la production d'eau n'est permise ; l'emploi de pesticides et d'engrais y est notamment interdit. L'exploitant des prises d'eau place, là où il est possible de pénétrer dans l'aire ainsi définie, une enceinte visant à en interdire l'accès pour autant que cette zone ne soit pas incluse dans une enceinte plus large protégée contre les intrusions. La zone est aménagée de façon à ce que les eaux de ruissellement puissent s'en échapper et que les eaux de toute nature provenant de l'extérieur ne puissent y pénétrer ni s'accumuler à sa périphérie.
+§ 2. Les délais maximum endéans lesquels les mesures prescrites au paragraphe précédent doivent être prises sont fixés dans le tableau de l'annexe II du présent arrêté. Ils commencent à courir dès l'entrée en vigueur du présent arrêté.
+
+Art. 4. Sans préjudice des dispositions prévues aux articles R.168 à R.170 du Code de l'Eau, les actions à mener en ce qui concerne les ouvrages, constructions ou installations existants dans les zones de prévention rapprochée et éloignée délimitées à l'article 2, à la date d'entrée en vigueur du présent arrêté, sont synthétisées dans le tableau de l'annexe III du présent arrêté. Y sont fixés les délais maximum endéans lesquels ces actions doivent être menées. Ils commencent à courir dès l'entrée en vigueur du présent arrêté.
+
+Art. 5. Le présent arrêté entre en vigueur le jour de sa parution au Moniteur belge.
+
+Art. 6. L'Administration est chargée de transmettre un exemplaire du présent arrêté :
+- à l'exploitant des prises d'eau à savoir l'Administration communale de Manhay également concernée par l'enquête publique ;
+- à la Société publique de Gestion de l'Eau (SPGE) ;
+- au SPW - Aménagement du Territoire, Logement, Patrimoine et de Energie, Direction d'Arlon.
+
+### ANNEXE.
+
+Art. N.(Image non reprise pour des raisons techniques, voir M.B. du 23-03-2020, p. 17496)
