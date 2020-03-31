@@ -1,20 +1,22 @@
 {
   "id": "2019202187",
-  "title": "6 mai 2019. - Arrêté royal modifiant les articles 27, 51, 52bis, 58, 58/3 et 63 de l'arrêté royal du 25 novembre 1991 portant réglementation du chômage et insérant les articles 36sexies, 63bis et 124bis dans le même arrêté",
-  "act": "NUMAC 2019202187",
+  "title": "6 MAI 2019. - Arrêté royal modifiant les articles 27, 51, 52bis, 58, 58/3 et 63 de l'arrêté royal du 25 novembre 1991 portant réglementation du chômage et insérant les articles 36sexies, 63bis et 124bis dans le même arrêté",
+  "act": "NUMAC 2019202187, dossier 2019-05-06/04",
   "made": "2019-05-06",
   "published": "2019-05-20",
-  "in_force": "2019-05-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 mars 2020)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2019202187.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-03-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 mars 2020 (En vigueur : 31-03-2020); entrée en vigueur du texte : 1 juillet 2019",
+  "kind": "consolidation",
+  "text_as_of": "2020-04-02",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019202187&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal emploi, travail et concertation sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-03-31"
+    "Source": "Emploi, Travail et Concertation sociale",
+    "Publication": "20 mai 2019",
+    "Numéro": "2019202187",
+    "page": "47962",
+    "Dossier numéro": "2019-05-06/04",
+    "Entrée en vigueur": "1 juillet 2019"
   },
   "history": "current-only"
 }
