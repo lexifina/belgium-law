@@ -1,0 +1,11 @@
+# 30 avril 2020. - [Arrêté du Gouvernement de la Région de Bruxelles-Capitale de pouvoirs spéciaux n° 2020/010 concernant une mission déléguée à la S.A. Société Régionale d'Investissement de Bruxelles (SRIB) d'octroi de crédits aux entreprises bruxelloises et aux fournisseurs du secteur HORECA en raison de la crise sanitaire du COVID-19] <ARR 2020-12-23/07 , art. 1, 003; En vigueur : 04-01-2021>
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2020041161.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2020-05-06. Justel notes no dated amendment.
+
+Made: 2020-04-30. Published: 2020-05-06.
+
+In-force basis: texte tel que publié au Moniteur belge le 6 mai 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 15 décembre 2022)
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
