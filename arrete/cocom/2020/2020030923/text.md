@@ -1,0 +1,9 @@
+# 14 MAI 2020. - Arrêté du Collège réuni de la Commission communautaire commune prévoyant une seconde prolongation des délais prévus à l'article 1er de l'arrêté n° 2020/001 de pouvoirs spéciaux du Collège réuni de la Commission communautaire commune relatif à la suspension temporaire des délais de rigueur et de recours fixés dans l'ensemble de la législation et la réglementation bruxelloise ou adoptés en vertu de celle-ci
+
+Article 1er. Les délais de rigueur, les délais de recours et tous les délais dont l'échéance a un effet juridique fixés par les ordonnances et les arrêtés de la Région de Bruxelles-Capitale ou fixés dans les actes pris en vertu de ceux-ci, ainsi que les délais de rigueur, les délais de recours et tous les délais dont l'échéance a un effet juridique fixés par les lois et arrêtés royaux relevant de la compétence de la Région de Bruxelles-Capitale visés à l'article 1er de de l'arrêté 2020/001 de pouvoirs spéciaux du Collège réuni de la Commission communautaire commune relatif à la suspension temporaire des délais de rigueur et de recours fixés dans l'ensemble de la législation et la réglementation bruxelloise ou adoptés en vertu de celle-ci sont prolongés pour la seconde fois d'un mois, soit jusqu'au 15 juin 2020.
+Les actes et décisions pris durant cette période de suspension sont pleinement valides.
+Les actes et décisions dont la durée de validité échoit durant la période énoncée au premier alinéa ou dont la prolongation dépend d'une formalité devant être accomplie durant la période énoncée audit alinéa, sont réputés prolongés d'une durée équivalente à la durée de suspension.
+
+Art. 2. La prolongation de tous les délais visés à l'article 1 ne s'applique pas pour les procédures de sélection des membres du personnel des services publics de la Commission communautaire commune et des organismes d'intérêt public de la de la Commission communautaire commune.
+
+Art. 3. Le présent arrêté produit ses effets le 16 mai 2020.
