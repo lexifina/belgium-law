@@ -1,0 +1,9 @@
+# 18 MAI 2020. - Arrêté royal suspendant temporairement, suite à la pandémie COVID-19, l'application de la condition selon laquelle la période d'incapacité de travail dans l'assurance indemnités en faveur des travailleurs indépendants et des conjoints aidants peut débuter, au plus tôt, à la date de signature du certificat d'incapacité de travail
+
+Article 1er. Le prescrit visé à l'article 53, alinéa 2, de l'arrêté royal du 20 juillet 1971 instituant une assurance indemnités et une assurance maternité en faveur des travailleurs indépendants et des conjoints aidants, comme déterminé avant l'entrée en vigueur de l'arrêté royal du 18 mars 2020 modifiant les articles 53 et 58 de l'arrêté royal du 20 juillet 1971 instituant une assurance indemnités et une assurance maternité en faveur des travailleurs indépendants et des conjoints aidants, n'est pas d'application pour chaque période d'incapacité de travail qui débute durant la période à partir du 1er mars 2020 jusqu'au 15 avril 2020 inclus.
+
+Art. 2. Le prescrit visé à l'article 58, alinéa 2, de l'arrêté royal du 20 juillet 1971 instituant une assurance indemnités et une assurance maternité en faveur des travailleurs indépendants et des conjoints aidants, inséré par l'arrêté royal du 18 mars 2020 modifiant les articles 53 et 58 de l'arrêté royal du 20 juillet 1971 instituant une assurance indemnités et une assurance maternité en faveur des travailleurs indépendants et des conjoints aidants, n'est pas d'application pour chaque période d'incapacité de travail qui débute durant la période du 16 avril 2020 au 30 septembre 2020 inclus.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 4. La ministre qui a les Affaires sociales dans ses attributions et le Ministre qui a les Indépendants dans ses attributions sont chargés, chacun en ce qui les concerne, de l'exécution du présent arrêté.
