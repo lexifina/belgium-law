@@ -1,20 +1,24 @@
 {
   "id": "2018011626",
-  "title": "21 mars 2018. - Loi modifiant la loi sur la fonction de police, en vue de régler l'utilisation de caméras par les services de police, et modifiant la loi du 21 mars 2007 réglant l'installation et l'utilisation de caméras de surveillance, la loi du 30 novembre 1998 organique des services de renseignement et de sécurité et la loi du 2 octobre 2017 réglementant la sécurité privée et particulière",
-  "act": "NUMAC 2018011626",
+  "title": "21 MARS 2018. - Loi modifiant la loi sur la fonction de police, en vue de régler l'utilisation de caméras par les services de police, et modifiant la loi du 21 mars 2007 réglant l'installation et l'utilisation de caméras de surveillance, la loi du 30 novembre 1998 organique des services de renseignement et de sécurité et la loi du 2 octobre 2017 réglementant la sécurité privée et particulière",
+  "act": "NUMAC 2018011626, dossier 2018-03-21/21",
   "made": "2018-03-21",
   "published": "2018-04-16",
-  "in_force": "2018-04-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 avril 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 24 mai 2020)",
-  "kind": "enactment",
-  "text_as_of": "2018-04-16",
-  "source_url": "https://etaamb.openjustice.be/fr/2018011626.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-05-24",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 24 mai 2020 (En vigueur : 24-05-2020); entrée en vigueur du texte : 25 mai 2018",
+  "kind": "consolidation",
+  "text_as_of": "2020-07-15",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2018/03/21/2018011626/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018011626.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-05-24"
+    "Source": "Intérieur",
+    "Publication": "2018-04-16",
+    "Numéro": "2018011626",
+    "page": "33691",
+    "Dossier numéro": "2018-03-21/21",
+    "Entrée en vigueur": "25 mai 2018",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
