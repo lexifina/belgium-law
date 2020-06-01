@@ -1,0 +1,28 @@
+# 9 JUILLET 2020. - Arrêté du Collège réuni déterminant, en ce qui concerne les Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale, les grades qui constituent un même degré de la hiérarchie
+
+Article 1er. En vue de l'application aux fonctionnaires des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale, de l'article 43 des lois sur l'emploi des langues en matière administrative, les divers grades constituant un degré de la hiérarchie sont déterminés comme suit :
+au degré 1 :
+les grades répartis dans les rangs A5 et A4+, à savoir respectivement les grades de fonctionnaire dirigeant et fonctionnaire dirigeant adjoint;
+au degré 2 :
+le grade du rang A3, à savoir le grade de directeur;
+au degré 3 :
+les grades du rang A2 et A1, à savoir les grades de :
+- premier attaché;
+- premier ingénieur expert;
+- premier médecin expert;
+- premier attaché expert;
+- attaché;
+- médecin;
+- Ingénieur;
+au degré 4 :
+le grade du rang B, à savoir le grade d'assistant;
+au degré 5 :
+le grade du rang C, à savoir le grade d'adjoint;
+au degré 6 :
+le grade du rang D, à savoir le grade de commis.
+
+Art. 2. L'arrêté du Collège réuni du 18 juin 2014 déterminant, en ce qui concerne les Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale, les grades qui constituent un même degré de la hiérarchie est abrogé.
+
+Art. 3. Le présent arrêté produit ses effet le 1er juin 2020.
+
+Art. 4. Les Membres du Collège réuni, compétents pour la Fonction publique, sont chargés de l'exécution du présent arrêté.
