@@ -1,20 +1,24 @@
 {
   "id": "2019011404",
-  "title": "4 avril 2019. - Loi modifiant le Code de droit économique en ce qui concerne les abus de dépendance économique, les clauses abusives et les pratiques du marché déloyales entre entreprises",
-  "act": "NUMAC 2019011404",
+  "title": "4 AVRIL 2019. - Loi modifiant le Code de droit économique en ce qui concerne les abus de dépendance économique, les clauses abusives et les pratiques du marché déloyales entre entreprises",
+  "act": "NUMAC 2019011404, dossier 2019-04-04/53",
   "made": "2019-04-04",
   "published": "2019-05-24",
-  "in_force": "2019-05-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 8 juin 2020)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011404.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-06-08",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 8 juin 2020 (En vigueur : 08-06-2020); entrée en vigueur du texte : 3 juin 2019 (Art.38NL) 1 septembre 2019 (Art.24-Art.35) (Art.25) (Art.27) (Art.29) (Art.30) (Art.31) (Art.33) (Art.34) (Art.35) (Art.36,a);c)) 1 juin 2020 (Art.10) (Art.11) (Art.2) (Art.2-Art.11) (Art.3) (Art.4) (Art.5) (Art.6) (Art.7) (Art.8) (Art.9) 1 décembre 2020 (Art.12) (Art.12-Art.23) (Art.14) (Art.15) (Art.16) (Art.17) (Art.18) (Art.19) (Art.20) (Art.21) (Art.22) (Art.23) (Art.36,b)) (Art.36,b);37) (Art.37) (Art.38FR)",
+  "kind": "consolidation",
+  "text_as_of": "2020-06-08",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2019/04/04/2019011404/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019011404.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-06-08"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2019-05-24",
+    "Numéro": "2019011404",
+    "page": "50066",
+    "Dossier numéro": "2019-04-04/53",
+    "Entrée en vigueur": "3 juin 2019 (Art.38NL) 1 septembre 2019 (Art.24-Art.35) (Art.25) (Art.27) (Art.29) (Art.30) (Art.31) (Art.33) (Art.34) (Art.35) (Art.36,a);c)) 1 juin 2020 (Art.10) (Art.11) (Art.2) (Art.2-Art.11) (Art.3) (Art.4) (Art.5) (Art.6) (Art.7) (Art.8) (Art.9) 1 décembre 2020 (Art.12) (Art.12-Art.23) (Art.14) (Art.15) (Art.16) (Art.17) (Art.18) (Art.19) (Art.20) (Art.21) (Art.22) (Art.23) (Art.36,b)) (Art.36,b);37) (Art.37) (Art.38FR)",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
