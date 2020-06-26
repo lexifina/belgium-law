@@ -1,20 +1,23 @@
 {
   "id": "2020040550",
-  "title": "18 décembre 2019. - Décret contenant le Budget des dépenses de la Communauté française pour l'année Budgétaire 2020",
-  "act": "NUMAC 2020040550",
+  "title": "18 DECEMBRE 2019. - Décret contenant le Budget des dépenses de la Communauté française pour l'année Budgétaire 2020",
+  "act": "NUMAC 2020040550, dossier 2019-12-18/20",
   "made": "2019-12-18",
   "published": "2020-03-23",
-  "in_force": "2020-03-23",
-  "in_force_basis": "publication tardive au Moniteur belge le 23 mars 2020 (acte du 18 décembre 2019); texte tel que publié au Moniteur belge le 23 mars 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 26 juin 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-03-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2020040550.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-06-26",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 26 juin 2020 (En vigueur : 26-06-2020); entrée en vigueur du texte : 1 janvier 2019 2 avril 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-08-23",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020040550&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-06-26"
+    "Source": "Communauté française",
+    "Publication": "23 mars 2020",
+    "Numéro": "2020040550",
+    "page": "17034",
+    "Dossier numéro": "2019-12-18/20",
+    "Entrée en vigueur": "1 janvier 2019 2 avril 2020",
+    "Fin de validité": "31 décembre 2019"
   },
   "history": "current-only"
 }
