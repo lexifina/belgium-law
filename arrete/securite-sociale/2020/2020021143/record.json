@@ -1,20 +1,22 @@
 {
   "id": "2020021143",
-  "title": "4 juin 2020. - Arrêté royal accordant une allocation parentale en faveur du travailleur indépendant qui interrompt partiellement son activité indépendante dans le cadre des mesures de lutte contre la propagation du coronavirus COVID-19",
-  "act": "NUMAC 2020021143",
+  "title": "4 JUIN 2020. - Arrêté royal accordant une allocation parentale en faveur du travailleur indépendant qui interrompt partiellement son activité indépendante dans le cadre des mesures de lutte contre la propagation du coronavirus COVID-19",
+  "act": "NUMAC 2020021143, dossier 2020-06-04/06",
   "made": "2020-06-04",
   "published": "2020-06-10",
-  "in_force": "2020-06-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 juin 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 juin 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-06-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2020021143.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-06-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 juin 2020 (En vigueur : 30-06-2020); entrée en vigueur du texte : 1 mai 2020",
+  "kind": "consolidation",
+  "text_as_of": "2020-07-28",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020021143&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-06-30"
+    "Source": "Sécurité sociale",
+    "Publication": "10 juin 2020",
+    "Numéro": "2020021143",
+    "page": "41987",
+    "Dossier numéro": "2020-06-04/06",
+    "Entrée en vigueur": "1 mai 2020"
   },
   "history": "current-only"
 }
