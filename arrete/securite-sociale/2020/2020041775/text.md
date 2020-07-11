@@ -1,0 +1,24 @@
+# 24 JUIN 2020. - Arrêté royal fixant le montant destiné au paiement des indemnités prévues dans l'accord social qui a trait au secteur des soins de santé, qui a été conclu par le gouvernement fédéral en 2005 avec les organisations concernées représentatives des employeurs et des travailleurs, pour autant qu'il concerne le parrainage et la mesure de congé supplémentaire à partir de l'année calendrier 2020
+
+Article 1er. En vue du paiement des indemnités prévues dans l'accord social qui a trait au secteur des soins de santé, qui a été conclu par le gouvernement fédéral en 2005 avec les organisations concernées représentatives des employeurs et des travailleurs, pour autant qu'il concerne les mesures relatives au parrainage dans les hôpitaux et le congé supplémentaire pour les membres du personnel d'au moins 50 ans qui ne bénéficient pas des mesures dans le cadre de la fin de carrière, un montant de 19.688.058 euros est fixé pour l'année 2020.
+
+Art. 2. § 1er. Le montant visé à l'article 1er est ventilé comme suit :
+a) mesure parrainage : 8.522.969 euros
+b) mesure congé supplémentaire pour les membres du personnel d'au moins 50 ans qui ne bénéficient pas des mesures dans le cadre de la fin de carrière: 11.165.089 euros
+§ 2. Les montants visé au § 1er sont ventilés comme suit :
+1°. le montant de 8.522.969 euros visé au § 1er a), est ventilé comme suit :
+a) pour les hôpitaux publics : 3.196.113 euros. Ce montant peut aussi être consacré dans le cadre du financement du projet de formation 600.
+b) pour les hôpitaux privés : 5.326.856 euros
+2°. le montant de 11.165.089 euros visé au § 1er, b), est ventilé comme suit :
+a) pour les établissements et services publics : 4.261.484 euros;
+b) pour les établissements et services privés : 6.903.605 euros.
+
+Art. 3. Le montant visé à l'article 1er est versé comme suit par l'Institut national d'assurance maladie-invalidité :
+a) pour le secteur privé, 12.230.460 euros à destination du Fonds Maribel Social 330;
+b) pour le secteur public, 7.457.598 euros à destination du Fonds Maribel Social du secteur public.
+
+Art. 4. Les paiements effectués par les Fonds aux employeurs concernés sont fonction de l'application, par ces employeurs, des mesures visées à l'article 1er et qui font l'objet de conventions collectives ou de protocoles d'accord.
+
+Art. 5. Le montant visé à l'article 1er est mis en charge du budget des frais d'administration de l'Institut national d'assurance maladie-invalidité.
+
+Art. 6. Le ministre qui a les Affaires sociales dans ses attributions est chargé de l'exécution du présent arrêté.
