@@ -1,20 +1,22 @@
 {
   "id": "2019031103",
-  "title": "20 décembre 2019. - Circulaire n° 676. - Information relative au monitoring fédéral du risque de dépassement des crédits de personnel en 2020 et 2021 et aux enveloppes de personnel 2020 et 2021",
-  "act": "NUMAC 2019031103",
+  "title": "20 DECEMBRE 2019. - Circulaire n° 676. - Information relative au monitoring fédéral du risque de dépassement des crédits de personnel en 2020 et 2021 et aux enveloppes de personnel 2020 et 2021",
+  "act": "NUMAC 2019031103, dossier 2019-12-20/28",
   "made": "2019-12-20",
   "published": "2020-01-15",
-  "in_force": "2020-01-15",
-  "in_force_basis": "publication tardive au Moniteur belge le 15 janvier 2020 (acte du 20 décembre 2019); texte tel que publié au Moniteur belge le 15 janvier 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 19 juillet 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-01-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2019031103.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-07-19",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 19 juillet 2020 (En vigueur : 19-07-2020); entrée en vigueur du texte : 15 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2020-07-19",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019031103&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal strategie et appui",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-07-19"
+    "Source": "Stratégie et Appui",
+    "Publication": "15 janvier 2020",
+    "Numéro": "2019031103",
+    "page": "1203",
+    "Dossier numéro": "2019-12-20/28",
+    "Entrée en vigueur": "15 janvier 2020"
   },
   "history": "current-only"
 }
