@@ -1,20 +1,24 @@
 {
   "id": "2016031599",
-  "title": "20 juillet 2016. - Ordonnance relative au droit d'être entendu dans le cadre d'une pétition adressée au Parlement",
-  "act": "NUMAC 2016031599",
+  "title": "20 JUILLET 2016. - Ordonnance relative au droit d'être entendu dans le cadre d'une pétition adressée au Parlement",
+  "act": "NUMAC 2016031599, dossier 2016-07-20/30",
   "made": "2016-07-20",
   "published": "2016-09-14",
-  "in_force": "2016-09-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 septembre 2016; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 août 2020)",
-  "kind": "enactment",
-  "text_as_of": "2016-09-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2016031599.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-08-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 août 2020 (En vigueur : 10-08-2020); entrée en vigueur du texte : 24 septembre 2016",
+  "kind": "consolidation",
+  "text_as_of": "2020-08-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2016/07/20/2016031599/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016031599.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-08-10"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2016-09-14",
+    "Numéro": "2016031599",
+    "page": "62247",
+    "Dossier numéro": "2016-07-20/30",
+    "Entrée en vigueur": "24 septembre 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
