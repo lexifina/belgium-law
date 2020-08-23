@@ -1,20 +1,22 @@
 {
   "id": "2020042699",
-  "title": "8 avril 2019. - Arrêté de la secrétaire générale fixant les délais de dépôt des demandes d'admission au catalogue des variétés des espèces de plantes agricoles et les délais de remise du matériel d'essai accompagnant la demande",
-  "act": "NUMAC 2020042699",
+  "title": "8 AVRIL 2019. - Arrêté de la secrétaire générale fixant les délais de dépôt des demandes d'admission au catalogue des variétés des espèces de plantes agricoles et les délais de remise du matériel d'essai accompagnant la demande",
+  "act": "NUMAC 2020042699, dossier 2019-04-08/02",
   "made": "2019-04-08",
   "published": "2020-08-13",
-  "in_force": "2020-08-13",
-  "in_force_basis": "publication tardive au Moniteur belge le 13 août 2020 (acte du 8 avril 2019); texte tel que publié au Moniteur belge le 13 août 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 23 août 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-08-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2020042699.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-08-23",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 23 août 2020 (En vigueur : 23-08-2020); entrée en vigueur du texte : 8 avril 2019",
+  "kind": "consolidation",
+  "text_as_of": "2020-08-23",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020042699&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-08-23"
+    "Source": "Autorité flamande",
+    "Publication": "13 août 2020",
+    "Numéro": "2020042699",
+    "page": "60742",
+    "Dossier numéro": "2019-04-08/02",
+    "Entrée en vigueur": "8 avril 2019"
   },
   "history": "current-only"
 }
