@@ -1,0 +1,8 @@
+# 27 AOUT 2020. - Arrêté du Gouvernement portant modification de l'arrêté du Gouvernement du 25 juin 2020 fixant les programmes d'apprentissage pour les métiers de boucher-charcutier (A01/2020), cuisinier de collectivité (A20/2020), ébéniste (C02/2020), facteur d'orgues (T02/2020) et entrepreneur de jardins (R08/2020)
+
+Article 1er. A l'article 2, alinéa 1er, de l'arrêté du Gouvernement du 25 juin 2020 fixant les programmes d'apprentissage pour les métiers de boucher-charcutier (A01/2020), cuisinier de collectivité (A20/2020), ébéniste (C02/2020), facteur d'orgues (T02/2020) et entrepreneur de jardins (R08/2020), les modifications suivantes sont apportées :
+" Les programmes mentionnés à l'article 1er, 1° et 3° à 5°, seront introduits successivement à partir de l'année de formation 2020-2021 en commençant par la première année d'apprentissage. Le programme mentionné à l'article 1er, 2°, sera introduit simultanément pour toutes les années de formation à partir de l'année de formation 2020-2021. "
+
+Art. 2. Le présent arrêté entre en vigueur le jour de son adoption.
+
+Art. 3. Le Ministre compétent en matière de Formation est chargé de l'exécution du présent arrêté.
