@@ -1,0 +1,7 @@
+# 4 SEPTEMBRE 2020. - Arrêté ministériel portant octroi d'une subvention en 2020 au CIRB dans le cadre au CIRB dans le cadre de la plateforme digitale de services de la Silver Tower
+
+Article 1er. Pour 2020, la Région de Bruxelles-Capitale octroie une subvention d'un montant de 3.752.211,75 € au CIRB pour l'exécution de tous les travaux IT liés à la construction de la Silver Tower, imputée sur l'allocation de base 03.005.16.01.6141 (Dotation d'investissement au CIRB pour l'infrastructure IT - be connected SPRB) du budget administratif de la Région de Bruxelles-Capitale.
+Cette dotation d'investissement est octroyée pour couvrir les dépenses liées aux prestations pour l'exécution des travaux d'infrastructure IT dans la Silver Tower.
+Ce montant engagé est mis à disposition du Centre d'Informatique pour la Région bruxelloise au n° de compte BE58 0910 1163 5379. Les liquidations auront lieu après présentation des pièces justificatives par le CIRB.
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa signature.
