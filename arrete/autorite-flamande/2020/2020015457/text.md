@@ -1,0 +1,5 @@
+# 10 JUILLET 2020. - Arrêté du Gouvernement flamand fixant le thème 'élaboration de tests standardisés, normés et validés pour tous les réseaux et organismes coordinateurs en Flandre' en tant que thème pour l'agrément et le subventionnement d'une antenne universitaire
+
+Article 1er. En exécution de l'article 4 de l'arrêté du 6 juillet 1999 réglementant la procédure et les conditions d'agrément et de subventionnement des antennes universitaires, le thème 'élaboration de tests standardisés, normés et validés pour tous les réseaux et organismes coordinateurs en Flandre' est fixé en tant que thème pour l'agrément et le subventionnement d'une antenne universitaire.
+
+Art. 2. Le Ministre flamand ayant l'enseignement dans ses attributions est chargé de l'exécution du présent arrêté.
