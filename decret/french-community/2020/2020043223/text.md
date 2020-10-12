@@ -1,0 +1,3 @@
+# 24 SEPTEMBRE 2020. - Décret portant confirmation de l'arrêté de pouvoirs spéciaux n° 39 du Gouvernement de la Communauté française du 20 juin 2020 visant à relancer les tournages en garantissant les risques liés à la crise du COVID-19
+
+Article 1. Article unique. L'arrêté de pouvoirs spéciaux n° 39 du Gouvernement de la Communauté française du 20 juin 2020 visant à relancer les tournages en garantissant les risques liés à la crise du COVID-19 est confirmé avec effet à la date de son entrée en vigueur conformément à l'article 4 du décret du 17 mars 2020 octroyant des pouvoirs spéciaux au Gouvernement dans le cadre de la crise sanitaire du COVID-19.
