@@ -1,20 +1,22 @@
 {
   "id": "2020202186",
-  "title": "4 mai 2020. - Loi visant à réglementer la suspension de la procédure des élections sociales de l'année 2020 suite à la pandémie du coronavirus COVID-19",
-  "act": "NUMAC 2020202186",
+  "title": "4 MAI 2020. - Loi visant à réglementer la suspension de la procédure des élections sociales de l'année 2020 suite à la pandémie du coronavirus COVID-19",
+  "act": "NUMAC 2020202186, dossier 2020-05-04/13",
   "made": "2020-05-04",
   "published": "2020-05-13",
-  "in_force": "2020-05-13",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 13 mai 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 14 octobre 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-05-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2020202186.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-10-14",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 14 octobre 2020 (En vigueur : 14-10-2020); entrée en vigueur du texte : 17 mars 2020",
+  "kind": "consolidation",
+  "text_as_of": "2020-11-17",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020202186&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal emploi, travail et concertation sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-10-14"
+    "Source": "Emploi, Travail et Concertation sociale",
+    "Publication": "13 mai 2020",
+    "Numéro": "2020202186",
+    "page": "33954",
+    "Dossier numéro": "2020-05-04/13",
+    "Entrée en vigueur": "17 mars 2020"
   },
   "history": "current-only"
 }
