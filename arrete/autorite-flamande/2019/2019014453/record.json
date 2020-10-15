@@ -1,20 +1,22 @@
 {
   "id": "2019014453",
-  "title": "17 mai 2019. - Arrêté du Gouvernement flamand relatif aux spécifications techniques d'alimentation électrique à quai pour des navires de mer et des bateaux de navigation intérieure",
-  "act": "NUMAC 2019014453",
+  "title": "17 MAI 2019. - Arrêté du Gouvernement flamand relatif aux spécifications techniques d'alimentation électrique à quai pour des navires de mer et des bateaux de navigation intérieure",
+  "act": "NUMAC 2019014453, dossier 2019-05-17/77",
   "made": "2019-05-17",
   "published": "2019-09-19",
-  "in_force": "2019-09-19",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 19 septembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 15 octobre 2020)",
-  "kind": "enactment",
-  "text_as_of": "2019-09-19",
-  "source_url": "https://etaamb.openjustice.be/fr/2019014453.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-10-15",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 15 octobre 2020 (En vigueur : 15-10-2020); entrée en vigueur du texte : 29 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2020-10-15",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019014453&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-10-15"
+    "Source": "Autorité flamande",
+    "Publication": "19 septembre 2019",
+    "Numéro": "2019014453",
+    "page": "87034",
+    "Dossier numéro": "2019-05-17/77",
+    "Entrée en vigueur": "29 septembre 2019"
   },
   "history": "current-only"
 }
