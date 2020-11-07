@@ -1,0 +1,3 @@
+# 25 SEPTEMBRE 2020. - Arrêté ministériel portant abrogation de l'arrêté ministériel du 21 mars 2006 relatif au détachement d'intervention en cas de calamité ou de catastrophe à l'étranger (DICa-DIR) et à la cellule de coordination du détachement d'intervention en cas de calamité ou de catastrophe à l'étranger (cellule de coordination du DICa-DIR)
+
+Article 1. Article unique. L'arrêté ministériel du 21 mars 2006 relatif au détachement d'intervention en cas de calamité ou de catastrophe à l'étranger (DICa-DIR) et à la cellule de coordination du détachement d'intervention en cas de calamité ou de catastrophe à l'étranger (cellule de coordination du DICa-DIR) est abrogé.
