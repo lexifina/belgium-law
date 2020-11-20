@@ -1,20 +1,24 @@
 {
   "id": "2020043485",
-  "title": "29 octobre 2020. - Décret octroyant des pouvoirs spéciaux au Gouvernement wallon en vue de faire face à la deuxième vague de la crise sanitaire de la COVID-19 pour les matières réglées par l'article 138 de la Constitution",
-  "act": "NUMAC 2020043485",
+  "title": "29 OCTOBRE 2020. - Décret octroyant des pouvoirs spéciaux au Gouvernement wallon en vue de faire face à la deuxième vague de la crise sanitaire de la COVID-19 pour les matières réglées par l'article 138 de la Constitution",
+  "act": "NUMAC 2020043485, dossier 2020-10-29/03",
   "made": "2020-10-29",
   "published": "2020-11-03",
-  "in_force": "2020-11-03",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 3 novembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 20 novembre 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-11-03",
-  "source_url": "https://etaamb.openjustice.be/fr/2020043485.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-11-20",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 20 novembre 2020 (En vigueur : 20-11-2020); entrée en vigueur du texte : 30 octobre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2020-11-23",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2020/10/29/2020043485/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020043485.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-11-20"
+    "Source": "Service public de Wallonie",
+    "Publication": "2020-11-03",
+    "Numéro": "2020043485",
+    "page": "78990",
+    "Dossier numéro": "2020-10-29/03",
+    "Entrée en vigueur": "30 octobre 2020",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
