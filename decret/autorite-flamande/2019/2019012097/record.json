@@ -1,20 +1,24 @@
 {
   "id": "2019012097",
-  "title": "29 mars 2019. - Décret relatif au transport particulier rémunéré",
-  "act": "NUMAC 2019012097",
+  "title": "29 MARS 2019. - Décret relatif au transport particulier rémunéré",
+  "act": "NUMAC 2019012097, dossier 2019-03-29/38",
   "made": "2019-03-29",
   "published": "2019-05-14",
-  "in_force": "2019-05-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 décembre 2020)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2019012097.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-12-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 décembre 2020 (En vigueur : 07-12-2020); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2020-12-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2019/03/29/2019012097/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019012097.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-12-07"
+    "Source": "Autorité flamande",
+    "Publication": "2019-05-14",
+    "Numéro": "2019012097",
+    "page": "46421",
+    "Dossier numéro": "2019-03-29/38",
+    "Entrée en vigueur": "1 janvier 2020",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
