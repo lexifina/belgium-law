@@ -1,0 +1,10 @@
+# 9 NOVEMBRE 2020. - Arrêté royal déterminant le périmètre du stade du KVK Wellen en matière de sécurité lors des matches de football
+
+Article 1er. Pour l'application du présent arrêté, on entend par " périmètre ", le périmètre tel que visé à l'article 2, 9°, de la loi du 21 décembre 1998 relative à la sécurité lors des matches de football, modifiée par la loi du 10 mars 2003, la loi du 27 décembre 2004, la loi du 25 avril 2007, la loi du 14 avril 2011, la loi du 27 juin 2016, la loi du 21 juillet 2016 et la loi du 3 juin 2018, inséré par la loi du 10 mars 2003.
+
+Art. 2. Pour le stade de KVK Wellen, situé à la Houtstraat 35 à 3830 Wellen, le périmètre est délimité par : la Houtstraat à partir du croisement avec la Plattestraat, qui devient la Langenakker, la Langenakker à partir de la Houtstaat jusqu'au croisement avec la Loystraat, la Langenakker à partir du croisement avec la Loystraat jusqu'au croisement avec la Platteststraat, la Platteststraat à partir du croisement avec la Langenakker jusqu'au croisement avec la Houtstraat.
+Tous les croisements du périmètre susmentionné avec les autres voies publiques et privées sont compris dans ce périmètre.
+
+Art. 3. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 4. Notre Ministre de l'Intérieur, des Réformes institutionnelles et du Renouveau démocratique est chargée de l'exécution du présent arrêté.
