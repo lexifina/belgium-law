@@ -1,20 +1,22 @@
 {
   "id": "2020015236",
-  "title": "10 juillet 2020. - Arrêté du Gouvernement flamand accordant une aide aux auberges de jeunesse soumises à des restrictions d'exploitation par suite des mesures urgentes du Conseil national de sécurité visant à limiter la propagation du coronavirus COVID-19",
-  "act": "NUMAC 2020015236",
+  "title": "10 JUILLET 2020. - Arrêté du Gouvernement flamand accordant une aide aux auberges de jeunesse soumises à des restrictions d'exploitation par suite des mesures urgentes du Conseil national de sécurité visant à limiter la propagation du coronavirus COVID-19",
+  "act": "NUMAC 2020015236, dossier 2020-07-10/18",
   "made": "2020-07-10",
   "published": "2020-07-24",
-  "in_force": "2020-07-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 juillet 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 11 décembre 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-07-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2020015236.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-12-11",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 11 décembre 2020 (En vigueur : 11-12-2020); entrée en vigueur du texte : 10 juillet 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-15",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020015236&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-12-11"
+    "Source": "Autorité flamande",
+    "Publication": "24 juillet 2020",
+    "Numéro": "2020015236",
+    "page": "55417",
+    "Dossier numéro": "2020-07-10/18",
+    "Entrée en vigueur": "10 juillet 2020"
   },
   "history": "current-only"
 }
