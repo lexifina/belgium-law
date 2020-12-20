@@ -1,20 +1,22 @@
 {
   "id": "2020041907",
-  "title": "16 juin 2020. - Arrêté du Gouvernement wallon de pouvoirs spéciaux n° 51 relatif aux mesures de déconfinement COVID-19, en matière d'emploi et d'insertion socioprofessionnelle, en ce compris dans le secteur de l'économie sociale",
-  "act": "NUMAC 2020041907",
+  "title": "16 JUIN 2020. - Arrêté du Gouvernement wallon de pouvoirs spéciaux n° 51 relatif aux mesures de déconfinement COVID-19, en matière d'emploi et d'insertion socioprofessionnelle, en ce compris dans le secteur de l'économie sociale",
+  "act": "NUMAC 2020041907, dossier 2020-06-16/09",
   "made": "2020-06-16",
   "published": "2020-06-26",
-  "in_force": "2020-06-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 juin 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 20 décembre 2020)",
-  "kind": "enactment",
-  "text_as_of": "2020-06-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2020041907.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2020-12-20",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 20 décembre 2020 (<Abrogé par ARW 58 2020-12-01/04 , art. 12, 002; En vigueur : 20-12-2020); entrée en vigueur du texte : 1 juin 2020",
+  "kind": "consolidation",
+  "text_as_of": "2020-12-20",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020041907&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2020-12-20"
+    "Source": "Service public de Wallonie",
+    "Publication": "26 juin 2020",
+    "Numéro": "2020041907",
+    "page": "47455",
+    "Dossier numéro": "2020-06-16/09",
+    "Entrée en vigueur": "1 juin 2020"
   },
   "history": "current-only"
 }
