@@ -1,0 +1,15 @@
+# 15 NOVEMBRE 2020. - Arrêté Royal déterminant les degrés linguistiques du" War Heritage Institute"
+
+Article 1er. Pour l'application de l'article 43 des lois sur l'emploi des langues en matière administrative, coordonnées le 18 juillet 1966, aux agents du War Heritage Institute, les divers emplois constituant un même degré de la hiérarchie sont déterminés de la manière suivante :
+Premier degré:
+les emplois correspondant à des fonctions de management et à d'encadrement visées à l'arrêté royal du 16 novembre 2006 relatif à la désignation et à l'exercice des fonctions de management et d'encadrement dans certaines organismes d'intérêt public et l'arrêté royal du 13 avril 2008 relatif à la désignation et à l'exercice des fonctions de management, d' encadrement et dirigeantes au sein des établissements scientifiques fédéraux;
+Deuxième degré:
+a) les emplois des fonctionnaires correspondant aux fonctions SW3 et SW4 de la carrière du personnel scientifique visés par l'arrêté royal du 25 février 2008 fixant le statut du personnel scientifique des établissements scientifiques fédéraux;
+b) les emplois des fonctionnaires correspondant aux fonctions des classes A3 et A4 du niveau A; conformément à l'arrêté royal du 8 janvier 1973 fixant le statut du personnel de certains organismes d'intérêt public et l'arrêté royal du 30 avril 1999 fixant le statut du personnel administratif et du personnel technique des établissements scientifiques de l'Etat;
+Troisième degré:
+a) les emplois des fonctionnaires correspondant aux fonctions SW1 et SW2 de la carrière du personnel scientifique; visés à l'arrêté royal précité du 25 février 2008;
+b) les emplois des fonctionnaires correspondant à des fonctions des classes A1 et A2 et des grades appartenant au niveau B visés aux arrêtés royaux précités du 8 janvier 1973 et du 30 avril 1999;
+Quatrième degré: les grades appartenant au niveau C visés aux arrêtés royaux précités du 8 janvier 1973 et du 30 avril 1999;
+Cinquième degré: les grades appartenant au niveau D visés aux arrêtés royaux précités du 8 janvier 1973 et du 30 avril 1999;
+
+Art. 2. Le ministre qui a la Défense dans ses attributions est chargé de l'exécution du présent arrêté.
