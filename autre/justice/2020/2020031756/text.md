@@ -1,0 +1,4 @@
+# 26 NOVEMBRE 2020. - Conseil d'Etat. - Par arrêt n° 249.048 du 26 novembre 2020 le Conseil d'Etat, section du contentieux administratif, a annulé l'arrêté royal du 11 octobre 2018
+
+Article M. Conseil d'Etat. - Annulation (publication prescrite par l'article 39 du règlement de procédure). - 11 OCTOBRE 2018. - Arrêté royal portant modification de l'arrêté royal du 22 décembre 2000 relatif au fonctionnement et à l'administration des établissements de jeux de hasard de classe III, aux modalités des demandes et à la forme de licence de classe C
+Par arrêt n° 249.048 du 26 novembre 2020 le Conseil d'Etat, section du contentieux administratif, a annulé l'arrêté royal du 11 octobre 2018 portant modification de l'arrêté royal du 22 décembre 2000 relatif au fonctionnement et à l'administration des établissements de jeux de hasard de classe III, aux modalités des demandes et à la forme de la licence de classe C.
