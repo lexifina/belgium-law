@@ -1,0 +1,10 @@
+# 13 SEPTEMBRE 2020. - Arrêté royal fixant l'attribution d'une dotation à la S.A. A.S.T.R.I.D. pour des investissements des centres d'appels urgents de la plate-forme de concertation CAD 112 pour l'année budgétaire 2020
+
+Article 1er. A charge de l'allocation de base 63 20 41.40.04 du budget 2020 du Service public fédéral Intérieur, une dotation pour des investissements des centres d'appels urgents de la plate-forme de concertation CAD 112 est octroyée à la S.A. A.S.T.R.I.D. dans la limite des crédits disponibles et limitée à 4.136.000 euros.
+Le paiement de la dotation sera fait suivant l'article 172 du troisième contrat de gestion d' A.S.T.R.I.D..
+
+Art. 2. La comptabilité de la S.A. A.S.T.R.I.D. permet le suivi de l'affectation de cette dotation.
+
+Art. 3. A la clôture de chaque exercice, en préparation du contrôle de l'affectation de la dotation, une synthèse sera envoyée aux commissaires du gouvernement, avec mention de la dotation octroyée et de son affectation.
+
+Art. 4. Le ministre qui a l'Intérieur dans ses attributions est chargé de l'exécution du présent arrêté.
