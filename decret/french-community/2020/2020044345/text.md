@@ -1,0 +1,3 @@
+# 9 DECEMBRE 2020. - Décret portant confirmation de l'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 26 du 11 juin 2020 relatif à l'introduction des demandes d'inscription des étudiants non-résidents en vue de l'année académique 2020-2021
+
+Article 1. Article unique - L'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 26 du 11 juin 2020 relatif à l'introduction des demandes d'inscription des étudiants non-résidents en vue de l'année académique 2020-2021 est confirmé, conformément à l'article 4 du décret du 17 mars 2020 octroyant des pouvoirs spéciaux au Gouvernement dans le cadre de la crise sanitaire du Covid-19.
