@@ -1,11 +1,13 @@
-# 29 septembre 2019. - Arrêté royal relatif aux indemnisations des volailles mises à mort ou abattues dans le cadre de la lutte contre le virus de l'influenza de type H3
+# 29 SEPTEMBRE 2019. - Arrêté royal relatif aux indemnisations des volailles mises à mort ou abattues dans le cadre de la lutte contre le virus de l'influenza de type H3
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2019014901.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Sante Publique, Sécurité de la Chaine Alimentaire et Environnement - Agence Fédérale pour la Sécurité de la Chaine Alimentaire.
 
-Text as Justel publishes it, dated 2019-10-08. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019014901&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2021-04-01), dated 2020-12-31, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2019-09-29. Published: 2019-10-08.
 
-In-force basis: texte tel que publié au Moniteur belge le 8 octobre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 décembre 2020)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 décembre 2020 (En vigueur : 31-12-2020); entrée en vigueur du texte : 8 octobre 2019
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
