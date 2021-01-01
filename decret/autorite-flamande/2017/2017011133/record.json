@@ -1,20 +1,24 @@
 {
   "id": "2017011133",
-  "title": "24 février 2017. - Décret instaurant un environnement pilote pour des formes d'habitat expérimentales et autorisant une coordination de la réglementation concernant la législation relative à la location d'habitations",
-  "act": "NUMAC 2017011133",
+  "title": "24 FEVRIER 2017. - Décret instaurant un environnement pilote pour des formes d'habitat expérimentales et autorisant une coordination de la réglementation concernant la législation relative à la location d'habitations",
+  "act": "NUMAC 2017011133, dossier 2017-02-24/12",
   "made": "2017-02-24",
   "published": "2017-03-20",
-  "in_force": "2017-03-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 mars 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2021)",
-  "kind": "enactment",
-  "text_as_of": "2017-03-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2017011133.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2021 (En vigueur : 01-01-2021); entrée en vigueur du texte : 30 mars 2017",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2017/02/24/2017011133/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017011133.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2017-03-20",
+    "Numéro": "2017011133",
+    "page": "37858",
+    "Dossier numéro": "2017-02-24/12",
+    "Entrée en vigueur": "30 mars 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
