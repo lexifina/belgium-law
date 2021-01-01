@@ -1,20 +1,24 @@
 {
   "id": "2017040327",
-  "title": "5 mai 2017. - Loi concernant le soutien au trafic diffus pour la période de 2017-2020 et portant prolongement du soutien au transport combiné pour la période 2017-2020",
-  "act": "NUMAC 2017040327",
+  "title": "5 MAI 2017. - Loi concernant le soutien au trafic diffus pour la période de 2017-2020 et portant prolongement du soutien au transport combiné pour la période 2017-2020",
+  "act": "NUMAC 2017040327, dossier 2017-05-05/14",
   "made": "2017-05-05",
   "published": "2017-06-15",
-  "in_force": "2017-06-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 juin 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2021)",
-  "kind": "enactment",
-  "text_as_of": "2017-06-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2017040327.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2021 (En vigueur : 01-01-2021); entrée en vigueur du texte : 1 janvier 2017",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2017/05/05/2017040327/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017040327.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal mobilite et transports",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-01-01"
+    "Source": "Mobilité et Transports",
+    "Publication": "2017-06-15",
+    "Numéro": "2017040327",
+    "page": "64683",
+    "Dossier numéro": "2017-05-05/14",
+    "Entrée en vigueur": "1 janvier 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
