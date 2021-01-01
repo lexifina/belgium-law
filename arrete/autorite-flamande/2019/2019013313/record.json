@@ -1,20 +1,22 @@
 {
   "id": "2019013313",
-  "title": "29 mars 2019. - Arrêté du Gouvernement flamand modifiant divers arrêtés en vue de leur adaptation à l'arrêté du Gouvernement flamand du 5 octobre 2018 portant les échelles de traitement de certains membres du personnel de l'enseignement et octroyant une augmentation linéaire supplémentaire des salaires et une augmentation barémique supplémentaire en exécution de la CCT XI enseignement, de la CCT IV éducation de base et de la CCT V enseignement supérieur",
-  "act": "NUMAC 2019013313",
+  "title": "29 MARS 2019. - Arrêté du Gouvernement flamand modifiant divers arrêtés en vue de leur adaptation à l'arrêté du Gouvernement flamand du 5 octobre 2018 portant les échelles de traitement de certains membres du personnel de l'enseignement et octroyant une augmentation linéaire supplémentaire des salaires et une augmentation barémique supplémentaire en exécution de la CCT XI enseignement, de la CCT IV éducation de base et de la CCT V enseignement supérieur",
+  "act": "NUMAC 2019013313, dossier 2019-03-29/47",
   "made": "2019-03-29",
   "published": "2019-06-26",
-  "in_force": "2019-06-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 juin 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-06-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2019013313.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2021 (<Abrogé par AGF 2020-10-30/23 , art. 7, 002; En vigueur : 01-01-2021); entrée en vigueur du texte : 1 septembre 2018",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019013313&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "26 juin 2019",
+    "Numéro": "2019013313",
+    "page": "65691",
+    "Dossier numéro": "2019-03-29/47",
+    "Entrée en vigueur": "1 septembre 2018"
   },
   "history": "current-only"
 }
