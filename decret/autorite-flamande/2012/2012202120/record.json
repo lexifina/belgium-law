@@ -1,20 +1,24 @@
 {
   "id": "2012202120",
-  "title": "23 mars 2012. - Décret portant reprise par la VMSW et l'\" Agentschap Wonen-Vlaanderen \" de membres du personnel de l'asbl \" Vlaams Overleg Bewonersbelangen \" et portant modification du décret du 15 juillet 1997 contenant le Code flamand du Logement, en ce qui concerne les services de location",
-  "act": "NUMAC 2012202120",
+  "title": "23 MARS 2012. - Décret portant reprise par la VMSW et l'\" Agentschap Wonen-Vlaanderen \" de membres du personnel de l'asbl \" Vlaams Overleg Bewonersbelangen \" et portant modification du décret du 15 juillet 1997 contenant le Code flamand du Logement, en ce qui concerne les services de location",
+  "act": "NUMAC 2012202120, dossier 2012-03-23/20",
   "made": "2012-03-23",
   "published": "2012-04-20",
-  "in_force": "2012-04-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 avril 2012; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2021)",
-  "kind": "enactment",
-  "text_as_of": "2012-04-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2012202120.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2021 (En vigueur : 01-01-2021); entrée en vigueur du texte : 1 juillet 2012",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2012/03/23/2012202120/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2012202120.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2012-04-20",
+    "Numéro": "2012202120",
+    "page": "24541",
+    "Dossier numéro": "2012-03-23/20",
+    "Entrée en vigueur": "1 juillet 2012",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
