@@ -1,20 +1,24 @@
 {
   "id": "2020020502",
-  "title": "21 février 2020. - Loi introduisant diverses dispositions fiscales transitoires en ce qui concerne le retrait du Royaume-Uni de Grande-Bretagne et d'Irlande du Nord de l'Union européenne",
-  "act": "NUMAC 2020020502",
+  "title": "21 FEVRIER 2020. - Loi introduisant diverses dispositions fiscales transitoires en ce qui concerne le retrait du Royaume-Uni de Grande-Bretagne et d'Irlande du Nord de l'Union européenne",
+  "act": "NUMAC 2020020502, dossier 2020-02-21/02",
   "made": "2020-02-21",
   "published": "2020-03-12",
-  "in_force": "2020-03-12",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 12 mars 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-03-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2020020502.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2021 (En vigueur : 01-01-2021); entrée en vigueur du texte : 22 mars 2020 1 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2020/02/21/2020020502/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020020502.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-01-01"
+    "Source": "Finances",
+    "Publication": "2020-03-12",
+    "Numéro": "2020020502",
+    "page": "14923",
+    "Dossier numéro": "2020-02-21/02",
+    "Entrée en vigueur": "22 mars 2020 1 janvier 2021",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
