@@ -1,20 +1,24 @@
 {
   "id": "2020201506",
-  "title": "6 mars 2020. - Loi visant à maintenir l'emploi après le retrait du Royaume-Uni de l'Union européenne",
-  "act": "NUMAC 2020201506",
+  "title": "6 MARS 2020. - Loi visant à maintenir l'emploi après le retrait du Royaume-Uni de l'Union européenne",
+  "act": "NUMAC 2020201506, dossier 2020-03-06/04",
   "made": "2020-03-06",
   "published": "2020-03-25",
-  "in_force": "2020-03-25",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 25 mars 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-03-25",
-  "source_url": "https://etaamb.openjustice.be/fr/2020201506.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2021 (En vigueur : 01-01-2021); entrée en vigueur du texte : 4 avril 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2020/03/06/2020201506/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020201506.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal emploi, travail et concertation sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-01-01"
+    "Source": "Emploi, Travail et Concertation sociale",
+    "Publication": "2020-03-25",
+    "Numéro": "2020201506",
+    "page": "17834",
+    "Dossier numéro": "2020-03-06/04",
+    "Entrée en vigueur": "4 avril 2020",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
