@@ -1,0 +1,5 @@
+# 22 DECEMBRE 2020. - Arrêté royal visant à assimiler les journées d'interruption de travail résultant du chômage temporaire pour cause de force majeure suite à la pandémie due au virus corona, dans le régime des vacances annuelles des travailleurs salariés, pour la période du 1er septembre 2020 au 31 décembre 2020 inclus
+
+Article 1er. Pour le calcul du montant du pécule de vacances et de la durée des vacances des personnes mentionnées à l'article 1er, alinéa 1er, 1°, des lois relatives aux vacances annuelles des travailleurs salariés, coordonnées le 28 juin 1971, sont assimilées à des journées de travail effectif, pour la période du 1er septembre 2020 au 31 décembre 2020 inclus, les journées d'interruption de travail résultant du chômage temporaire pour cause de force majeure à la suite de la pandémie due au coronavirus pour les travailleurs qui ont bénéficié d'une reconnaissance de chômage temporaire pour cause de force majeure.
+
+Art. 2. Le ministre qui a l'Emploi dans ses attributions, est chargé de l'exécution du présent arrêté.
