@@ -1,35 +1,25 @@
-# 25 janvier 2019. - Arrêté royal fixant le montant de la dotation d'équilibre dans le régime des travailleurs salariés et dans le régime des travailleurs indépendants pour l'année 2019
+# 25 JANVIER 2019. - Arrêté royal fixant le montant de la dotation d'équilibre dans le régime des travailleurs salariés et dans le régime des travailleurs indépendants pour l'année 2019
 
-25 JANVIER 2019. - Arrêté royal fixant le montant de la dotation d'équilibre dans le régime des travailleurs salariés et dans le régime des travailleurs indépendants pour l'année 2019
+Article 1er.[¹ [² Le montant de la dotation d'équilibre de la sécurité sociale versé à l'ONSS-gestion globale, visé à l'article 5, alinéa 1er, 2°, de la loi du 27 juin 1969 révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs est, pour l'année 2019, fixé définitivement à 2.473.585 milliers d'euros.]²
+Ce montant tient compte de l'ajout du montant de 216.953 milliers d'euros, visé à l'article 1/1 de l'arrêté royal du 30 mars 2018 fixant le montant de la dotation d'équilibre dans le régime des travailleurs salariés et dans le régime des travailleurs indépendants pour l'année 2018, modifié en dernier lieu par l'arrêté royal du (à compléter avec la date de l'AR en vigueur).]¹
 
-PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+----------
+(1)<AR 2019-09-29/01, art. 5, 002; En vigueur : 01-01-2019>
+(2)<AR 2021-01-14/03, art. 1, 003; En vigueur : 21-01-2021>
 
-Vu la loi du 29 juin 1981Documents pertinents retrouvés type loi prom. 29/06/1981 pub. 31/05/2011 numac 2011000295 source service public federal interieur Loi établissant les principes généraux de la sécurité sociale des travailleurs salariés. - Coordination officieuse en langue allemande fermer établissant les principes généraux de la sécurité sociale des travailleurs salariés, l'article 22, § 2, modifié en dernier lieu par la loi du 11 décembre 2016;
+Art. 1/1. [¹ Un montant de 581.764 milliers d'euros correspondant à la différence entre le montant fixé à l'article 1er de cet arrêté royal et le montant de la dotation d'équilibre qui a été liquidé au cours de l'exercice 2019 en faveur de l'ONSS-gestion globale, est déduit du montant de la dotation d'équilibre 2020 versé à l'ONSS-gestion globale.]¹
 
-Vu la loi de 18 avril 2017 portant réforme du financement de la sécurité sociale, les articles 23, § 2 et 24, §§ 2 en 7;
+----------
+(1)<Inséré par AR 2021-01-14/03, art. 3, 003; En vigueur : 21-01-2021>
 
-Vu l'arrêté royal du 18 novembre 1996 visant l'introduction d'une gestion financière globale dans le statut social des travailleurs indépendants, en application du chapitre Ier du titre VI de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer portant modernisation de la sécurité sociale et assurant la viabilité des régimes légaux des pensions, l'article 3, modifié en dernier lieu par la loi du 18 avril 2017;
+Art. 2.- Le montant de la dotation d'équilibre de la sécurité sociale versé à la gestion financière globale dans le statut social des travailleurs indépendants, visée à l'article 2 de l'arrêté royal du 18 novembre 1996 visant l'introduction d'une gestion financière globale dans le statut social des travailleurs indépendants, en application du chapitre Ier du titre VI de la loi du 26 juillet 1996 portant modernisation de la sécurité sociale et assurant la viabilité des régimes légaux des pensions est, pour l'année 2019, fixé [¹ définitivement]¹ à 0 euros.
 
-Vu l'avis de l'Inspecteur général des Finances, donné le 9 novembre 2018;
+----------
+(1)<AR 2021-01-14/03, art. 2, 003; En vigueur : 21-01-2021>
 
-Vu l'avis du Comité de gestion de la sécurité sociale donné le 7 décembre 2018;
+Art. 3.- Le présent arrêté produit ses effets le 1er janvier 2019 [¹ , à l'exception de l'article 1/1 qui entre en vigueur le 1er janvier 2020]¹.
 
-Vu l'accord du Ministre du Budget, donné le 10 décembre 2018;
-
-Considérant qu'il est nécessaire d'assurer l'équilibre financier de la sécurité sociale et de garantir la continuité du paiement des prestations sociales;
-
-Vu l'article 8 de la loi du 15 décembre 2013Documents pertinents retrouvés type loi prom. 15/12/2013 pub. 31/12/2013 numac 2013021138 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses concernant la simplification administrative type loi prom. 15/12/2013 pub. 24/12/2013 numac 2013024436 source service public federal sante publique, securite de la chaine alimentaire et environnement Loi portant dispositions diverses en matière d'agriculture fermer portant des dispositions diverses en matière de simplification administrative, le présent arrêté est dispensé d'analyse d'impact de la réglementation, s'agissant d'une décision formelle.
-
-Sur la proposition de la Ministre des Affaires sociales et du Ministre des Indépendants et de l'avis des Ministres qui en ont délibéré en Conseil, Nous avons arrêté et arrêtons :
-
-Article 1er.- Le montant de la dotation d'équilibre de la sécurité sociale versé à l'ONSS-gestion globale, visé à l'article 5, alinéa 1er, 2°, de la loi du 27 juin 1969Documents pertinents retrouvés type loi prom. 27/06/1969 pub. 24/01/2011 numac 2010000730 source service public federal interieur Loi révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs. - Coordination officieuse en langue allemande fermer révisant l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs est, pour l'année 2019, fixé à 1.396.775 milliers d'euros.
-
-Art. 2. - Le montant de la dotation d'équilibre de la sécurité sociale versé à la gestion financière globale dans le statut social des travailleurs indépendants, visée à l'article 2 de l'arrêté royal du 18 novembre 1996 visant l'introduction d'une gestion financière globale dans le statut social des travailleurs indépendants, en application du chapitre Ier du titre VI de la loi du 26 juillet 1996Documents pertinents retrouvés type loi prom. 26/07/1996 pub. 05/10/2012 numac 2012205395 source service public federal interieur Loi relative à la promotion de l'emploi et à la sauvegarde préventive de la compétitivité. - Coordination officieuse en langue allemande fermer portant modernisation de la sécurité sociale et assurant la viabilité des régimes légaux des pensions est, pour l'année 2019, fixé à 0 euros.
-
-Art. 3. - Le présent arrêté produit ses effets le 1er janvier 2019.
+----------
+(1)<AR 2021-01-14/03, art. 4, 003; En vigueur : 21-01-2021>
 
 Art. 4. - Le ministre qui a les affaires sociales dans ses attributions et le ministre qui a les indépendants dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
-
-Bruxelles, le 25 janvier 2019.
-
-PHILIPPE Par le Roi : La Ministre des Affaires sociales, M. DE BLOCK Le Ministre des Indépendants D. DUCARME
