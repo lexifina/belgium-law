@@ -1,20 +1,22 @@
 {
   "id": "2018206419",
-  "title": "25 janvier 2019. - Arrêté royal fixant le montant de la dotation d'équilibre dans le régime des travailleurs salariés et dans le régime des travailleurs indépendants pour l'année 2019",
-  "act": "NUMAC 2018206419",
+  "title": "25 JANVIER 2019. - Arrêté royal fixant le montant de la dotation d'équilibre dans le régime des travailleurs salariés et dans le régime des travailleurs indépendants pour l'année 2019",
+  "act": "NUMAC 2018206419, dossier 2019-01-25/01",
   "made": "2019-01-25",
   "published": "2019-02-01",
-  "in_force": "2019-02-01",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 1er février 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 janvier 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-02-01",
-  "source_url": "https://etaamb.openjustice.be/fr/2018206419.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-01-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 janvier 2021 (En vigueur : 21-01-2021); entrée en vigueur du texte : 1 janvier 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-01-21",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2018206419&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-01-21"
+    "Source": "Sécurité sociale",
+    "Publication": "1 février 2019",
+    "Numéro": "2018206419",
+    "page": "10516",
+    "Dossier numéro": "2019-01-25/01",
+    "Entrée en vigueur": "1 janvier 2019"
   },
   "history": "current-only"
 }
