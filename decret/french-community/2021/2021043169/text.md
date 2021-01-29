@@ -1,0 +1,3 @@
+# 28 OCTOBRE 2021. - Décret portant confirmation de l'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 44 du 21 janvier 2021 modifiant l'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 4 du 23 avril 2020 relatif au soutien du secteur culturel et du cinéma dans le cadre de la crise sanitaire du COVID-19
+
+Article 1. Article unique. L'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 44 du 21 janvier 2021 modifiant l'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 4 du 23 avril 2020 relatif au soutien du secteur culturel et du cinéma dans le cadre de la crise sanitaire du COVID-19 est confirmé avec effet au 29 janvier 2021.
