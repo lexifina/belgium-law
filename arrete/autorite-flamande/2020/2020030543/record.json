@@ -1,20 +1,22 @@
 {
   "id": "2020030543",
-  "title": "27 mars 2020. - Arrêté du Gouvernement flamand instaurant certaines mesures temporaires dans le sport dans le cadre de l'urgence civile de santé publique en raison du coronavirus COVID-19",
-  "act": "NUMAC 2020030543",
+  "title": "27 MARS 2020. - Arrêté du Gouvernement flamand instaurant certaines mesures temporaires dans le sport dans le cadre de l'urgence civile de santé publique en raison du coronavirus COVID-19",
+  "act": "NUMAC 2020030543, dossier 2020-03-27/17",
   "made": "2020-03-27",
   "published": "2020-04-06",
-  "in_force": "2020-04-06",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 6 avril 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er février 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-04-06",
-  "source_url": "https://etaamb.openjustice.be/fr/2020030543.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-02-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er février 2021 (En vigueur : 01-02-2021); entrée en vigueur du texte : 27 mars 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-02-11",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020030543&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-02-01"
+    "Source": "Autorité flamande",
+    "Publication": "6 avril 2020",
+    "Numéro": "2020030543",
+    "page": "24691",
+    "Dossier numéro": "2020-03-27/17",
+    "Entrée en vigueur": "27 mars 2020"
   },
   "history": "current-only"
 }
