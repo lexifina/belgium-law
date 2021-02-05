@@ -1,11 +1,13 @@
-# 1 avril 2020. - Arrêté du Gouvernement flamand relatif à la lutte contre les effets négatifs du virus Covid-19 pour les familles et les organisateurs de l'accueil extrascolaire, de l'accueil d'enfants malades et du soutien préventif aux familles
+# 1 AVRIL 2020. - Arrêté du Gouvernement flamand relatif à la lutte contre les effets négatifs du virus Covid-19 pour les familles et les organisateurs de l'accueil extrascolaire, de l'accueil d'enfants malades et du soutien préventif aux familles
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2020020668.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Autorité flamande.
 
-Text as Justel publishes it, dated 2020-04-03. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020020668&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2021-02-05), dated 2021-02-05, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2020-04-01. Published: 2020-04-03.
 
-In-force basis: texte tel que publié au Moniteur belge le 3 avril 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 5 février 2021)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 5 février 2021 (En vigueur : 05-02-2021); entrée en vigueur du texte : 14 mars 2020
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
