@@ -1,20 +1,22 @@
 {
   "id": "2019030597",
-  "title": "19 juin 2019. - Arrêté du Gouvernement flamand relatif à la répartition du travail des commissaires du gouvernement dans le cadre du contrôle de l'enseignement supérieur et à certaines questions relatives au statut des commissaires du gouvernement",
-  "act": "NUMAC 2019030597",
+  "title": "19 JUIN 2019. - Arrêté du Gouvernement flamand relatif à la répartition du travail des commissaires du gouvernement dans le cadre du contrôle de l'enseignement supérieur et à certaines questions relatives au statut des commissaires du gouvernement",
+  "act": "NUMAC 2019030597, dossier 2019-06-19/01",
   "made": "2019-06-19",
   "published": "2019-07-05",
-  "in_force": "2019-07-05",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 5 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 14 février 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2019030597.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-02-14",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 14 février 2021 (En vigueur : 14-02-2021); entrée en vigueur du texte : 5 juillet 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-02-14",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019030597&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-02-14"
+    "Source": "Autorité flamande",
+    "Publication": "5 juillet 2019",
+    "Numéro": "2019030597",
+    "page": "68605",
+    "Dossier numéro": "2019-06-19/01",
+    "Entrée en vigueur": "5 juillet 2019"
   },
   "history": "current-only"
 }
