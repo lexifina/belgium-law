@@ -1,20 +1,24 @@
 {
   "id": "2018040258",
-  "title": "8 juillet 2018. - Loi portant des dispositions diverses sur le banc d'épreuves des armes à feu",
-  "act": "NUMAC 2018040258",
+  "title": "8 JUILLET 2018. - Loi portant des dispositions diverses sur le banc d'épreuves des armes à feu",
+  "act": "NUMAC 2018040258, dossier 2018-07-08/04",
   "made": "2018-07-08",
   "published": "2018-07-17",
-  "in_force": "2018-07-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 juillet 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 février 2021)",
-  "kind": "enactment",
-  "text_as_of": "2018-07-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2018040258.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-02-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 février 2021 (En vigueur : 21-02-2021); entrée en vigueur du texte : 1 janvier 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-02-21",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/08/2018040258/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018040258.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-02-21"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2018-07-17",
+    "Numéro": "2018040258",
+    "page": "56958",
+    "Dossier numéro": "2018-07-08/04",
+    "Entrée en vigueur": "1 janvier 2019",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
