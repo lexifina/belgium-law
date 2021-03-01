@@ -1,20 +1,24 @@
 {
   "id": "2020044629",
-  "title": "22 décembre 2020. - Loi instituant des mesures diverses en faveur des travailleurs indépendants dans le cadre de la crise du COVID-19",
-  "act": "NUMAC 2020044629",
+  "title": "22 DECEMBRE 2020. - Loi instituant des mesures diverses en faveur des travailleurs indépendants dans le cadre de la crise du COVID-19",
+  "act": "NUMAC 2020044629, dossier 2020-12-22/25",
   "made": "2020-12-22",
   "published": "2020-12-31",
-  "in_force": "2020-12-31",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 31 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er mars 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-31",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044629.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-03-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er mars 2021 (En vigueur : 01-03-2021); entrée en vigueur du texte : 10 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2021-04-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2020/12/22/2020044629/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020044629.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-03-01"
+    "Source": "Sécurité sociale",
+    "Publication": "2020-12-31",
+    "Numéro": "2020044629",
+    "page": "98039",
+    "Dossier numéro": "2020-12-22/25",
+    "Entrée en vigueur": "10 janvier 2021",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
