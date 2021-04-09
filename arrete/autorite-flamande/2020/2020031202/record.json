@@ -1,20 +1,22 @@
 {
   "id": "2020031202",
-  "title": "29 mai 2020. - Arrêté du Gouvernement flamand établissant les règles d'octroi d'une subvention aux structures [...] dans le domaine politique Bien-être, Santé publique et Famille pour le remboursement de certains frais par suite de l'épidémie de COVID-19 <AGF 2021-03-19/07 , art. 1, 002; En vigueur : 09-04-2021>",
-  "act": "NUMAC 2020031202",
+  "title": "29 MAI 2020. - Arrêté du Gouvernement flamand établissant les règles d'octroi d'une subvention aux structures [...] dans le domaine politique Bien-être, Santé publique et Famille pour le remboursement de certains frais par suite de l'épidémie de COVID-19 <AGF 2021-03-19/07 , art. 1, 002; En vigueur : 09-04-2021>",
+  "act": "NUMAC 2020031202, dossier 2020-05-29/35",
   "made": "2020-05-29",
   "published": "2020-08-24",
-  "in_force": "2020-08-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 août 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 avril 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-08-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2020031202.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-04-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 avril 2021 (En vigueur : 09-04-2021); entrée en vigueur du texte : 29 mai 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-04-09",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020031202&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-04-09"
+    "Source": "Autorité flamande",
+    "Publication": "24 août 2020",
+    "Numéro": "2020031202",
+    "page": "63741",
+    "Dossier numéro": "2020-05-29/35",
+    "Entrée en vigueur": "29 mai 2020"
   },
   "history": "current-only"
 }
