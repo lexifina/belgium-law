@@ -1,0 +1,13 @@
+### CHAPITRE 1er. - Dispositions générales
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+### CHAPITRE 2. - Modification de la loi coordonnée du 10 juillet 2008 sur les hôpitaux et autres établissements de soins
+
+Article 2. L'article 2 de la loi coordonnée du 10 juillet 2008 sur les hôpitaux et autres établissements de soins, modifié par la loi du 28 février 2019, est complété par un paragraphe 3 rédigé comme suit :
+
+" § 3. Sans préjudice de la compétence de l'Union européenne et, en particulier, du règlement n° 139/2004 du Conseil du 20 janvier 2004 relatif au contrôle des concentrations entre entreprises, la constitution d'un réseau hospitalier clinique locorégional ainsi que toute modification ultérieure de sa composition ne sont pas soumises au contrôle préalable des concentrations institué par le titre IV, titre 1er, chapitre 2 du Code de droit économique. "
+
+### CHAPITRE 3. - Entrée en vigueur
+
+Article 3. La présente loi produit ses effets le 28 février 2019.
