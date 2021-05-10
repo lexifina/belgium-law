@@ -1,20 +1,24 @@
 {
   "id": "2017040792",
-  "title": "10 novembre 2017. - Décret relatif à des mesures visant à réduire le coût du déploiement de réseaux de communications électroniques à haut débit et modifiant divers décrets",
-  "act": "NUMAC 2017040792",
+  "title": "10 NOVEMBRE 2017. - Décret relatif à des mesures visant à réduire le coût du déploiement de réseaux de communications électroniques à haut débit et modifiant divers décrets",
+  "act": "NUMAC 2017040792, dossier 2017-11-10/01",
   "made": "2017-11-10",
   "published": "2017-11-14",
-  "in_force": "2017-11-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 novembre 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 mai 2021)",
-  "kind": "enactment",
-  "text_as_of": "2017-11-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2017040792.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-05-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 mai 2021 (En vigueur : 10-05-2021); entrée en vigueur du texte : 24 novembre 2017",
+  "kind": "consolidation",
+  "text_as_of": "2021-05-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2017/11/10/2017040792/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017040792.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-05-10"
+    "Source": "Autorité flamande",
+    "Publication": "2017-11-14",
+    "Numéro": "2017040792",
+    "page": "98832",
+    "Dossier numéro": "2017-11-10/01",
+    "Entrée en vigueur": "24 novembre 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
