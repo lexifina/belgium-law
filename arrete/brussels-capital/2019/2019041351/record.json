@@ -1,20 +1,22 @@
 {
   "id": "2019041351",
-  "title": "4 juillet 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale déterminant les formulaires de réception des demandes de permis et de certificats d'urbanisme ainsi que, pour les projets mixtes, des demandes de permis et de certificats d'environnement",
-  "act": "NUMAC 2019041351",
+  "title": "4 JUILLET 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale déterminant les formulaires de réception des demandes de permis et de certificats d'urbanisme ainsi que, pour les projets mixtes, des demandes de permis et de certificats d'environnement",
+  "act": "NUMAC 2019041351, dossier 2019-07-04/08",
   "made": "2019-07-04",
   "published": "2019-07-15",
-  "in_force": "2019-07-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 13 mai 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2019041351.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-05-13",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 13 mai 2021 (<ARR 2021-04-01/23 , art. 1-2, 002; En vigueur : 13-05-2021); entrée en vigueur du texte : 1 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-05-13",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019041351&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-05-13"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "15 juillet 2019",
+    "Numéro": "2019041351",
+    "page": "71109",
+    "Dossier numéro": "2019-07-04/08",
+    "Entrée en vigueur": "1 septembre 2019"
   },
   "history": "current-only"
 }
