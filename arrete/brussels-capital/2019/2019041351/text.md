@@ -1,41 +1,28 @@
-# 4 juillet 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale déterminant les formulaires de réception des demandes de permis et de certificats d'urbanisme ainsi que, pour les projets mixtes, des demandes de permis et de certificats d'environnement
+# 4 JUILLET 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale déterminant les formulaires de réception des demandes de permis et de certificats d'urbanisme ainsi que, pour les projets mixtes, des demandes de permis et de certificats d'environnement
 
-REGION DE BRUXELLES-CAPITALE
-
-4 JUILLET 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale déterminant les formulaires de réception des demandes de permis et de certificats d'urbanisme ainsi que, pour les projets mixtes, des demandes de permis et de certificats d'environnement
-
-Le Gouvernement de la Région de Bruxelles-Capitale, Vu l'article 39 de la Constitution;
-
-Vu la loi spéciale de réformes institutionnelles du 8 août 1980, notamment ses articles 6, § 1er, I, 1°, et 20;
-
-Vu la loi spéciale relative aux institutions bruxelloises du 12 janvier 1989, notamment son article 8;
-
-Vu le Code bruxellois de l'Aménagement du Territoire, modifié par l' ordonnance du 30 novembre 2017Documents pertinents retrouvés type ordonnance prom. 30/11/2017 pub. 20/04/2018 numac 2017031697 source region de bruxelles-capitale Ordonnance réformant le Code bruxellois de l'aménagement du territoire et l'ordonnance du 5 juin 1997 relative aux permis d'environnement et modifiant certaines législations connexes fermer réformant le Code bruxellois de l'Aménagement du Territoire et l' ordonnance du 5 juin 1997Documents pertinents retrouvés type ordonnance prom. 05/06/1997 pub. 26/06/1997 numac 1997031238 source ministere de la region de bruxelles-capitale Ordonnance relative aux permis d'environnement type ordonnance prom. 05/06/1997 pub. 26/06/1997 numac 1997031239 source ministere de la region de bruxelles-capitale Ordonnance modifiant l'ordonnance du 29 août 1991 organique de la planification et de l'urbanisme et abrogeant l'ordonnance du 30 juillet 1992 relative à l'évaluation préalable des incidences de certains projets en Région de Bruxelles-Capitale fermer relative aux permis d'environnement et modifiant certaines législations connexes (ci-après, l' ordonnance du 30 novembre 2017Documents pertinents retrouvés type ordonnance prom. 30/11/2017 pub. 20/04/2018 numac 2017031697 source region de bruxelles-capitale Ordonnance réformant le Code bruxellois de l'aménagement du territoire et l'ordonnance du 5 juin 1997 relative aux permis d'environnement et modifiant certaines législations connexes fermer), notamment ses articles 125, 126/1, 175/12, 176, 176/1, 177/1, 178/2, 188/4, 191, 197/2, 197/16, 200 et 201;
-
-Vu l' ordonnance du 5 juin 1997Documents pertinents retrouvés type ordonnance prom. 05/06/1997 pub. 26/06/1997 numac 1997031238 source ministere de la region de bruxelles-capitale Ordonnance relative aux permis d'environnement type ordonnance prom. 05/06/1997 pub. 26/06/1997 numac 1997031239 source ministere de la region de bruxelles-capitale Ordonnance modifiant l'ordonnance du 29 août 1991 organique de la planification et de l'urbanisme et abrogeant l'ordonnance du 30 juillet 1992 relative à l'évaluation préalable des incidences de certains projets en Région de Bruxelles-Capitale fermer relative aux permis d'environnement, modifiée par l' ordonnance du 30 novembre 2017Documents pertinents retrouvés type ordonnance prom. 30/11/2017 pub. 20/04/2018 numac 2017031697 source region de bruxelles-capitale Ordonnance réformant le Code bruxellois de l'aménagement du territoire et l'ordonnance du 5 juin 1997 relative aux permis d'environnement et modifiant certaines législations connexes fermer, notamment ses articles 12, 57bis et 57ter;
-
-Vu les arrêtés suivants : 1° l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 23 novembre 1993 déterminant les formulaires de réception des demandes de permis et de certificats en matière d'urbanisme et d'environnement;2° l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 23 novembre 1993 déterminant les formulaires de réception par le fonctionnaire délégué des demandes de permis d'urbanisme et de lotir et de certificats d'urbanisme et des demandes de permis et de certificats relatives à des projets mixtes. Vu le rapport d'évaluation sur l'égalité des chances, appelé « test d'égalité des chances », requis par l'article 2, § 1er, de l' ordonnance du 4 octobre 2018Documents pertinents retrouvés type ordonnance prom. 04/10/2018 pub. 18/10/2018 numac 2018031953 source region de bruxelles-capitale Ordonnance tendant à l'introduction du test d'égalité des chances fermer tendant à l'introduction du test d'égalité des chances et par l'article 1er, § 1er, de l'arrêté du 22 novembre 2018 portant exécution de cette ordonnance, dont le Gouvernement de la Région de Bruxelles-Capitale a pris connaissance en date du 4 juillet 2019;
-
-Considérant que, le présent arrêté n'ayant pas d'incidence notable sur le développement de la Région au sens de l'article 7 du CoBAT, son projet n'a pas été soumis à l'avis de la Commission régionale de développement; que le présent arrêté se concentre sur l'aspect formel des procédures d'instruction des demandes de permis et de certificats que constituent les formulaires de réception des demandes;
-
-Sur la proposition du Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé du Développement territorial;
-
-Après délibération, Arrête :
-
-Article 1er.Les attestations de dépôt visées aux articles 125, alinéa 1er, 176, alinéa 1er, 197/2, alinéa 1er, du Code bruxellois de l'aménagement du territoire sont délivrées conformément au modèle joint en annexe 1.
+Article 1er. Les attestations de dépôt visées aux articles 125, alinéa 1er, 176, alinéa 1er, 197/2, alinéa 1er, du Code bruxellois de l'aménagement du territoire sont délivrées conformément au modèle joint en annexe 1.
 
 Art. 2. Les accusés de réception de dossier complet visés aux articles 125, alinéa 3, 176, alinéa 3, 188/4, § 4, 197/2, alinéa 3, du Code bruxellois de l'aménagement du territoire sont délivrés conformément au modèle joint en annexe 2.
 
 Art. 3. Les avis de réception de dossier incomplet visés aux articles 125, alinéa 3, 176, alinéa 3, 188/4, § 4, 197/2, alinéa 3, du Code bruxellois de l'aménagement du territoire sont délivrés conformément au modèle joint en annexe 3.
 
-Art. 4. L'administration en charge de l'Urbanisme : 1° met les modèles visés aux articles 1er à 3 à la disposition des autorités délivrantes, en ligne;2° est habilitée à modifier la forme de ces modèles, sans en modifier le contenu.
+Art. 4. L'administration en charge de l'Urbanisme :
+1° met les modèles visés aux articles 1er à 3 à la disposition des autorités délivrantes, en ligne;
+2° est habilitée à modifier la forme de ces modèles, sans en modifier le contenu.
 
-Art. 5. Sont abrogés : 1° l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 23 novembre 1993 déterminant les formulaires de réception des demandes de permis et de certificats en matière d'urbanisme et d'environnement;2° l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 23 novembre 1993 déterminant les formulaires de réception par le fonctionnaire délégué des demandes de permis d'urbanisme et de lotir et de certificats d'urbanisme et des demandes de permis et de certificats relatives à des projets mixtes.
+Art. 5. Sont abrogés :
+1° l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 23 novembre 1993 déterminant les formulaires de réception des demandes de permis et de certificats en matière d'urbanisme et d'environnement;
+2° l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 23 novembre 1993 déterminant les formulaires de réception par le fonctionnaire délégué des demandes de permis d'urbanisme et de lotir et de certificats d'urbanisme et des demandes de permis et de certificats relatives à des projets mixtes.
 
-Art. 6. Le présent arrêté entre en vigueur le même jour que les dispositions modifiant le titre IV du CoBAT contenues dans l' ordonnance du 30 novembre 2017Documents pertinents retrouvés type ordonnance prom. 30/11/2017 pub. 20/04/2018 numac 2017031697 source region de bruxelles-capitale Ordonnance réformant le Code bruxellois de l'aménagement du territoire et l'ordonnance du 5 juin 1997 relative aux permis d'environnement et modifiant certaines législations connexes fermer réformant le Code bruxellois de l'aménagement du territoire et l' ordonnance du 5 juin 1997Documents pertinents retrouvés type ordonnance prom. 05/06/1997 pub. 26/06/1997 numac 1997031238 source ministere de la region de bruxelles-capitale Ordonnance relative aux permis d'environnement type ordonnance prom. 05/06/1997 pub. 26/06/1997 numac 1997031239 source ministere de la region de bruxelles-capitale Ordonnance modifiant l'ordonnance du 29 août 1991 organique de la planification et de l'urbanisme et abrogeant l'ordonnance du 30 juillet 1992 relative à l'évaluation préalable des incidences de certains projets en Région de Bruxelles-Capitale fermer relative aux permis d'environnement et modifiant certaines législations connexes.
+Art. 6. Le présent arrêté entre en vigueur le même jour que les dispositions modifiant le titre IV du CoBAT contenues dans l'ordonnance du 30 novembre 2017 réformant le Code bruxellois de l'aménagement du territoire et l'ordonnance du 5 juin 1997 relative aux permis d'environnement et modifiant certaines législations connexes.
 
 Art. 7. Le Ministre qui a le Développement territorial et l'Environnement dans ses attributions sont chargés de l'exécution du présent arrêté, chacun pour ce qui le concerne.
 
-Bruxelles, le 4 juillet 2019.
+### ANNEXES.
 
-Pour le Gouvernement de la Région de Bruxelles-Capitale : Le Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale, chargé des Pouvoirs locaux, du Développement territorial, de la Politique de la Ville, des Monuments et Sites, des Affaires étudiantes, du Tourisme, de la Fonction publique, de la Recherche scientifique et de la Propreté publique, R. VERVOORT
+Art. N. Annexes
+(Image non reprise pour des raisons techniques, voir M.B. du 15-07-2019, p. 71111)
+
+Modifiée par:
+
+<ARR 2021-04-01/23, art. 1-2, 002; En vigueur : 13-05-2021>
