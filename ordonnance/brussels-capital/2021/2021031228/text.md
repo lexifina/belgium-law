@@ -1,0 +1,5 @@
+# 16 FEVRIER 2021. - Ordonnance portant assentiment à l'accord de coopération du 24 avril 2020 entre l'Etat fédéral, la Région flamande, la Région wallonne et la Région de Bruxelles-Capitale relatif à l'exécution de plusieurs dispositions de la directive 2016/2284 du Parlement européen et du Conseil du 14 décembre 2016 concernant la réduction des émissions nationales de certains polluants atmosphériques, modifiant la directive 2003/35/CE et abrogeant la directive 2001/81/CE
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. Assentiment est donné à l'accord de coopération du 24 avril 2020 entre l'Etat fédéral, la Région flamande, la Région wallonne et la Région de Bruxelles-Capitale relatif à l'exécution de plusieurs dispositions de la directive 2016/2284 du Parlement européen et du Conseil du 14 décembre 2016 concernant la réduction des émissions nationales de certains polluants atmosphériques, modifiant la directive 2003/35/CE et abrogeant la directive 2001/81/CE.
