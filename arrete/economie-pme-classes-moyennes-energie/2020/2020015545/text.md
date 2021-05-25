@@ -1,0 +1,25 @@
+# 14 SEPTEMBRE 2020. - Arrêté ministériel relatif aux activités à caractère privé ou public, de nature culturelle, sociale, festive, folklorique, sportive et récréative
+
+Article 1er.§ 1er. Lorsqu'une activité de nature culturelle, sociale, festive, folklorique, sportive ou récréative ne peut avoir lieu en raison de la crise du coronavirus, la personne qui organise cette activité est en droit de délivrer au détenteur d'un titre d'accès payant pour cette activité, au lieu d'un remboursement, un bon à valoir correspondant à la valeur du montant payé.
+Ce bon à valoir peut être délivré lorsque les conditions suivantes sont remplies :
+1° une activité ayant les mêmes caractéristiques essentielles est organisée ultérieurement au même endroit ou à proximité de celui-ci ;
+2° l'activité est réorganisée dans un délai de [¹ trois ans et deux mois]¹ qui suit la date de l'événement initial ;
+3° le bon à valoir représente la valeur totale du montant payé pour le titre d'accès original ;
+4° aucun coût ne sera mis en compte au détenteur du titre d'accès pour la délivrance du bon à valoir ;
+5° le bon à valoir indique explicitement qu'il a été délivré à la suite de la crise du coronavirus ;
+6° aucun supplément ne peut être demandé au détenteur du bon à valoir pour assister au nouvel événement.
+Le bon à valoir peut octroyer le droit d'acheter d'autres produits de son émetteur pendant le délai visé au 2° de l'alinéa précédent.
+§ 2. Par dérogation au paragraphe 1er, le détenteur du titre d'accès a droit au remboursement lorsqu'il prouve qu'il est empêché d'assister à l'activité à la nouvelle date.
+[¹ § 3. Les bons à valoir qui ont déjà été valablement émis dans le cadre d'une activité qui n'a pas pu avoir lieu en raison de la crise du coronavirus restent valables si les conditions énoncées au paragraphe 1er sont respectées.]¹
+
+----------
+(1)<AM 2021-05-12/08, art. 1, 003; En vigueur : 25-05-2021>
+
+Art. 2. Lorsque l'activité n'est pas réorganisée dans les conditions visées à l'article 1er, le détenteur du titre d'accès ou du bon à valoir a droit au remboursement du prix du titre d'accès original.
+Dans ce cas, la personne qui organise l'activité dispose d'un délai de trois mois à compter de la date à laquelle le présent arrêté cesse d'être en vigueur pour rembourser le détenteur du titre d'accès.
+
+Art. 3.Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge et cesse d'être en vigueur le [² 1er octobre 2021]².
+
+----------
+(1)<AM 2020-12-15/01, art. 1, 002; En vigueur : 21-12-2020>
+(2)<AM 2021-05-12/08, art. 2, 003; En vigueur : 25-05-2021>
