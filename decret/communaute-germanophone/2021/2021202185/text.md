@@ -1,0 +1,3 @@
+# 26 AVRIL 2021. - Décret portant assentiment à l'Accord de coopération du 22 décembre 2020 entre l'Etat fédéral, la Communauté flamande, la Région flamande, la Région wallonne, la Région de Bruxelles-Capitale, la Communauté française et la Communauté germanophone concernant l'utilisation de SURE
+
+Article 1. Article unique - Assentiment est donné à l'Accord de coopération du 22 décembre 2020 entre l'Etat fédéral, la Communauté flamande, la Région flamande, la Région wallonne, la Région de Bruxelles-Capitale, la Communauté française et la Communauté germanophone concernant l'utilisation de SURE.
