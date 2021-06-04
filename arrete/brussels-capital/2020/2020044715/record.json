@@ -1,20 +1,22 @@
 {
   "id": "2020044715",
-  "title": "17 décembre 2020. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale de pouvoirs spéciaux n° 2020/047 concernant l'octroi aux locataires d'un prêt sur le loyer commercial dans le cadre de la crise sanitaire du COVID-19",
-  "act": "NUMAC 2020044715",
+  "title": "17 DECEMBRE 2020. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale de pouvoirs spéciaux n° 2020/047 concernant l'octroi aux locataires d'un prêt sur le loyer commercial dans le cadre de la crise sanitaire du COVID-19",
+  "act": "NUMAC 2020044715, dossier 2020-12-17/28",
   "made": "2020-12-17",
   "published": "2021-01-05",
-  "in_force": "2021-01-05",
-  "in_force_basis": "publication tardive au Moniteur belge le 5 janvier 2021 (acte du 17 décembre 2020); texte tel que publié au Moniteur belge le 5 janvier 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 4 juin 2021)",
-  "kind": "enactment",
-  "text_as_of": "2021-01-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044715.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-06-04",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 4 juin 2021 (En vigueur : 04-06-2021); entrée en vigueur du texte : 15 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2021-06-04",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020044715&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-06-04"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "5 janvier 2021",
+    "Numéro": "2020044715",
+    "page": "117",
+    "Dossier numéro": "2020-12-17/28",
+    "Entrée en vigueur": "15 janvier 2021"
   },
   "history": "current-only"
 }
