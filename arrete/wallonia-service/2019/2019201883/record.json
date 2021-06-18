@@ -1,20 +1,22 @@
 {
   "id": "2019201883",
-  "title": "14 mars 2019. - Arrêté du Gouvernement wallon déterminant la liste des données complémentaires à notifier [...] et les modalités de notification à l'observatoire du foncier agricole conformément aux articles D.54 et D.357 du Code wallon de l'Agriculture. <ARW 2021-05-27/09 , art. 1, 003; En vigueur : 18-06-2021>",
-  "act": "NUMAC 2019201883",
+  "title": "14 MARS 2019. - Arrêté du Gouvernement wallon déterminant la liste des données complémentaires à notifier [...] et les modalités de notification à l'observatoire du foncier agricole conformément aux articles D.54 et D.357 du Code wallon de l'Agriculture. <ARW 2021-05-27/09 , art. 1, 003; En vigueur : 18-06-2021>",
+  "act": "NUMAC 2019201883, dossier 2019-03-14/22",
   "made": "2019-03-14",
   "published": "2019-04-19",
-  "in_force": "2019-04-19",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 19 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 18 juin 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-19",
-  "source_url": "https://etaamb.openjustice.be/fr/2019201883.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-06-18",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 18 juin 2021 (En vigueur : 18-06-2021); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-06-18",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019201883&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-06-18"
+    "Source": "Service public de Wallonie",
+    "Publication": "19 avril 2019",
+    "Numéro": "2019201883",
+    "page": "39659",
+    "Dossier numéro": "2019-03-14/22",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
