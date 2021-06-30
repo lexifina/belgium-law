@@ -1,20 +1,22 @@
 {
   "id": "2020041431",
-  "title": "20 mai 2020. - Loi portant des dispositions diverses en matière de justice dans le cadre de la lutte contre la propagation du coronavirus COVID-19",
-  "act": "NUMAC 2020041431",
+  "title": "20 MAI 2020. - Loi portant des dispositions diverses en matière de justice dans le cadre de la lutte contre la propagation du coronavirus COVID-19",
+  "act": "NUMAC 2020041431, dossier 2020-05-20/08",
   "made": "2020-05-20",
   "published": "2020-05-29",
-  "in_force": "2020-05-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 mai 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 juin 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-05-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2020041431.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-06-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 juin 2021 (En vigueur : 30-06-2021); entrée en vigueur du texte : 30 mai 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-06-30",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020041431&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-06-30"
+    "Source": "Justice",
+    "Publication": "29 mai 2020",
+    "Numéro": "2020041431",
+    "page": "38157",
+    "Dossier numéro": "2020-05-20/08",
+    "Entrée en vigueur": "30 mai 2020"
   },
   "history": "current-only"
 }
