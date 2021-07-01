@@ -1,20 +1,22 @@
 {
   "id": "2019201545",
-  "title": "28 février 2019. - Arrêté du Gouvernement wallon portant exécution de la procédure de sortie du statut de déchet prévue à l'article 4ter du décret du 27 juin 1996 relatif aux déchets et modifiant l'arrêté du Gouvernement wallon du 14 juin 2001 favorisant la valorisation de certains déchets",
-  "act": "NUMAC 2019201545",
+  "title": "28 FEVRIER 2019. - Arrêté du Gouvernement wallon portant exécution de la procédure de sortie du statut de déchet prévue à l'article 4ter du décret du 27 juin 1996 relatif aux déchets et modifiant l'arrêté du Gouvernement wallon du 14 juin 2001 favorisant la valorisation de certains déchets",
+  "act": "NUMAC 2019201545, dossier 2019-02-28/16",
   "made": "2019-02-28",
   "published": "2019-04-05",
-  "in_force": "2019-04-05",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 5 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juillet 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2019201545.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-07-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juillet 2021 (En vigueur : 01-07-2021); entrée en vigueur du texte : 15 avril 2019",
+  "kind": "consolidation",
+  "text_as_of": "2023-01-31",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019201545&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-07-01"
+    "Source": "Service public de Wallonie",
+    "Publication": "5 avril 2019",
+    "Numéro": "2019201545",
+    "page": "35568",
+    "Dossier numéro": "2019-02-28/16",
+    "Entrée en vigueur": "15 avril 2019"
   },
   "history": "current-only"
 }
