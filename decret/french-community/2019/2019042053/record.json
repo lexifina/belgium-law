@@ -1,20 +1,24 @@
 {
   "id": "2019042053",
-  "title": "3 mai 2019. - [Décret cadre relatif à la lutte contre la pauvreté et à la réduction des inégalités sociales] <DCFR 2021-06-17/06 , art. 1, 002; En vigueur : 03-07-2021>",
-  "act": "NUMAC 2019042053",
+  "title": "3 MAI 2019. - [Décret cadre relatif à la lutte contre la pauvreté et à la réduction des inégalités sociales] <DCFR 2021-06-17/06, art. 1, 002; En vigueur : 03-07-2021>",
+  "act": "NUMAC 2019042053, dossier 2019-05-03/59",
   "made": "2019-05-03",
   "published": "2019-10-04",
-  "in_force": "2019-10-04",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 4 octobre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 3 juillet 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-10-04",
-  "source_url": "https://etaamb.openjustice.be/fr/2019042053.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-07-03",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 3 juillet 2021 (En vigueur : 03-07-2021); entrée en vigueur du texte : 14 octobre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-07-03",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2019/05/03/2019042053/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019042053.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-07-03"
+    "Source": "Communauté française",
+    "Publication": "2019-10-04",
+    "Numéro": "2019042053",
+    "page": "92135",
+    "Dossier numéro": "2019-05-03/59",
+    "Entrée en vigueur": "14 octobre 2019",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
