@@ -1,24 +1,112 @@
-# 3 mai 2019. - [Décret cadre relatif à la lutte contre la pauvreté et à la réduction des inégalités sociales] <DCFR 2021-06-17/06 , art. 1, 002; En vigueur : 03-07-2021>
+### CHAPITRE Ier. - Objet et définition
 
-MINISTERE DE LA COMMUNAUTE FRANÇAISE
-
-3 MAI 2019. - Décret relatif à la lutte contre la pauvreté et à la réduction des inégalités sociales
-
-Le Parlement de la Communauté française a adopté et Nous, Gouvernement, sanctionnons ce qui suit: CHAPITRE Ier. - Objet et définition
-
-Article 1er.Le présent décret a pour objet l'instauration d'un dispositif permettant la mise en oeuvre, le suivi, l'évaluation et la promotion d'une politique transversale de lutte contre la pauvreté et la pauvreté infantile et de réduction des inégalités sociales dans les matières relevant de la Communauté française.
+Article 1er. [¹ Le présent décret a pour objet l'instauration d'un cadre permettant la mise en oeuvre, le suivi, l'évaluation et la promotion des politiques transversales de lutte contre la pauvreté et en faveur de la réduction des inégalités sociales dans les matières relevant de la Communauté française.]¹
 
 Dans le cadre du présent décret, la notion de pauvreté comprend systématiquement celle de pauvreté infantile.
 
 Ce dispositif vise à concourir au respect de l'article 23 de la Constitution et des objectifs établis par l'Union européenne en matière de lutte contre la pauvreté et l'exclusion sociale.
 
-Art. 2. § 1er. Au sens du présent décret, par « pauvreté », on entend la situation d'un individu qui ne dispose pas des ressources réputées suffisantes pour vivre dignement dans une société et son contexte, notamment l'insuffisance de ressources matérielles et naturelles affectant la nourriture, l'accès à l'eau potable, les vêtements, le logement, les conditions de vie en général, mais également l'insuffisance de ressources intangibles et relationnelles telles que l'accès à l'éducation, l'exercice d'une activité valorisante, le respect reçu des autres citoyens, le développement personnel. § 2. Au sens du présent décret, par « pauvreté infantile », on entend la pauvreté telle que définie au paragraphe premier, touchant les enfants de 0 à 18 ans et qui peut se traduire par la déprivation matérielle définie comme étant l'incapacité de couvrir au moins deux des éléments suivants : 1° avoir trois repas par jour ;2° avoir au moins un repas comprenant des protéines par jour ;3° avoir des fruits et légumes frais tous les jours ;4° avoir des livres appropriés à l'âge et au niveau de connaissances de l'enfant (indépendamment des livres scolaires) ; 5° disposer d'équipements de loisirs extérieurs (bicyclette, patins ou planche à roulettes...) ; 6° suivre une activité de loisir régulière (natation, musique, organisation pour la jeunesse...) ; 7° disposer de jeux d'intérieur (au moins un par enfant, dont des jouets éducatifs) ;8° disposer de ressources financières pour participer à des voyages et manifestations scolaires ;9° disposer d'un endroit calme offrant assez d'espace et de lumière pour faire ses devoirs ;10° accéder à une connexion internet ;11° disposer de quelques vêtements neufs (à savoir que tous les vêtements ne sont pas d'occasion) ;12° disposer de deux paires de chaussures de la pointure appropriée ;13° avoir la possibilité d'inviter parfois des amis à la maison pour partager un repas et jouer ; 14° avoir la possibilité de célébrer des occasions spéciales (anniversaire, fêtes diverses...). CHAPITRE II. - Des missions de la Cellule pour la réduction des inégalités sociales et de la lutte contre la pauvreté
+----------
 
-Art. 3. Pour l'exécution du présent décret, la « Cellule pour la réduction des inégalités sociales et de la lutte contre la pauvreté et la pauvreté infantile » au sein de la Direction de coordination des politiques transversales du Ministère de la Communauté française, ci-après dénommée « la Cellule », a pour mission, notamment, de : 1° rédiger et de coordonner un projet de plan quinquennal avec l'ensemble des administrations générales du Ministère de la Communauté française, les organismes d'intérêt public dépendant de la Communauté française et le Conseil de lutte contre la pauvreté et pour la réduction des inégalités sociales visé à l'article 7, ci-après dénommé « le Conseil », réuni en séance plénière. Ce plan prend en compte les mesures et actions prévues dans la Déclaration de politique communautaire, les résultats des rapports de suivi visés à l'article 5 et l'évaluation et les recommandations issues de l'évaluation du plan précédent, visés à l'article 6 ; en outre, il veille à prendre en compte les travaux et plans pertinents du Groupe permanent du suivi de la commission internationale des droits de l'enfant (GP CIDE), de l'Observatoire de l'enfance, de la jeunesse et de l'aide à la jeunesse (OEJAJ) visés par le décret du 12 mai 2004 portant création de l'Observatoire de l'Enfance, de la Jeunesse et de l'Aide à la Jeunesse ; 2° assurer le suivi de la mise en oeuvre du plan quinquennal visé à l'article 4 et de proposer d'éventuelles adaptations ;3° assister le Gouvernement dans la détermination d'indicateurs de déprivation, de pauvreté et de pauvreté infantile ;4° assister le Conseil et d'assurer son secrétariat ;5° assurer l'organisation et le suivi, y compris budgétaire, des appels à projets visés à l'article 16 ;6° veiller à ce que des formations soient dispensées sur les thématiques visées par le présent décret, à l'attention des membres du personnel du Ministère de la Communauté française, des organismes d'intérêt public dépendant de la Communauté française et des acteurs concernés ;7° commanditer ou réaliser des recherches devant permettre d'alimenter le plan quinquennal, d'améliorer son pilotage et de dresser un état des lieux des situations de pauvreté en Communauté française, en lien avec les compétences qu'elle gère ;8° assurer une veille sur les points inscrits en première lecture à l'ordre du jour des séances du Gouvernement et saisir, si elle le juge opportun, le Conseil afin qu'il remette un avis au Ministre-Président et au ministre ayant la compétence sur le point visé ;9° coordonner et faciliter les relations entre les centres de ressources visés aux articles 12, et 13, et les services de la Communauté française ;10° assurer la promotion du présent décret et de tenir le rôle de portail d'informations relatives à son objet ;11° réaliser ou coordonner l'évaluation visée à l'article 6. CHAPITRE III. - Plan quinquennal d'objectifs stratégiques
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 2, 002; En vigueur : 03-07-2021>
 
-Art. 4. Chaque Ministre veille à intégrer la dimension de la lutte contre la pauvreté et la pauvreté infantile et de la réduction des inégalités sociales dans toutes les politiques, mesures et actions qui relèvent de ses compétences.
+Article 2. § 1er. Au sens du présent décret, par " pauvreté ", on entend la situation d'un individu qui ne dispose pas des ressources réputées suffisantes pour vivre dignement dans une société et son contexte, notamment l'insuffisance de ressources matérielles et naturelles affectant la nourriture, l'accès à l'eau potable, les vêtements, le logement, les conditions de vie en général, mais également l'insuffisance de ressources intangibles et relationnelles telles que l'accès à l'éducation, [¹ l'accès au savoir, l'accès aux services publics,]¹ l'exercice d'une activité valorisante, le respect reçu des autres citoyens, le développement personnel.
 
-Pour ce faire, dans les six mois de sa constitution, le Gouvernement adopte un « Plan quinquennal de lutte contre la pauvreté, la pauvreté infantile et pour la réduction des inégalités sociales », en cohérence avec la Déclaration de politique communautaire.
+§ 2. [² ...]²
+
+----------
+
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 3, 002; En vigueur : 03-07-2021>
+
+(2)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 4, 002; En vigueur : 03-07-2021>
+
+### CHAPITRE II. [¹ - Des missions de la Cellule transversale de la lutte contre la pauvreté et pour la réduction des inégalités sociales]¹
+
+----------
+
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 5, 002; En vigueur : 03-07-2021>
+
+Article 3. Pour l'exécution du présent décret, la " [¹ Cellule transversale de la lutte contre la pauvreté et pour la réduction des inégalités sociales]¹ " au sein de la Direction de coordination des politiques transversales du Ministère de la Communauté française, ci-après dénommée " la Cellule ", a pour mission, notamment, de :
+
+1° rédiger et de coordonner un projet de plan quinquennal avec l'ensemble des administrations générales du Ministère de la Communauté française, les organismes d'intérêt public dépendant de la Communauté française et le Conseil de lutte contre la pauvreté et pour la réduction des inégalités sociales visé à l'article 7, ci-après dénommé " le Conseil ", réuni en séance plénière.
+
+Ce plan prend en compte les mesures et actions prévues dans la Déclaration de politique communautaire, les résultats des rapports de suivi visés à l'article 5 et l'évaluation et les recommandations issues de l'évaluation du plan précédent, visés à l'article 6 ; en outre, il veille à prendre en compte les travaux et plans pertinents du Groupe permanent du suivi de la commission internationale des droits de l'enfant (GP CIDE), de l'Observatoire de l'enfance, de la jeunesse et de l'aide à la jeunesse (OEJAJ) visés par le décret du 12 mai 2004 portant création de l'Observatoire de l'Enfance, de la Jeunesse et de l'Aide à la Jeunesse ;
+
+[² Le plan aborde notamment :
+
+- la lutte contre la pauvreté infantile ;
+
+- la lutte contre la pauvreté à l'école ;
+
+- la lutte contre la précarisation des étudiants ;
+
+- l'accessibilité pour tous aux services publics.
+
+Par " pauvreté infantile ", on entend la pauvreté telle que définie au paragraphe premier, touchant les enfants de 0 à 18 ans et qui peut se traduire par la déprivation matérielle définie comme étant l'incapacité de couvrir au moins deux des éléments suivants :
+
+1° avoir trois repas par jour ;
+
+2° avoir au moins un repas comprenant des protéines par jour ;
+
+3° avoir des fruits et légumes frais tous les jours ;
+
+4° avoir des livres appropriés à l'âge et au niveau de connaissances de l'enfant (indépendamment des livres scolaires) ;
+
+5° disposer d'équipements de loisirs extérieurs (bicyclette, patins ou planche à roulettes...) ;
+
+6° suivre une activité de loisir régulière (natation, musique, organisation pour la jeunesse...) ;
+
+7° disposer de jeux d'intérieur (au moins un par enfant, dont des jouets éducatifs) ;
+
+8° disposer de ressources financières pour participer à des voyages et manifestations scolaires;
+
+9° disposer d'un endroit calme offrant assez d'espace et de lumière pour faire ses devoirs ;
+
+10° accéder à une connexion internet ;
+
+11° disposer de quelques vêtements neufs (à savoir que tous les vêtements ne sont pas d'occasion) ;
+
+12° disposer de deux paires de chaussures de la pointure appropriée ;
+
+13° avoir la possibilité d'inviter parfois des amis à la maison pour partager un repas et jouer ;
+
+14° avoir la possibilité de célébrer des occasions spéciales (anniversaire, fêtes diverses...)]²;
+
+2° assurer le suivi de la mise en oeuvre du plan quinquennal visé à l'article 4 et de proposer d'éventuelles adaptations ;
+
+3° assister le Gouvernement dans la détermination d'indicateurs [³ de déprivation et de pauvreté]³ ;
+
+4° assister le Conseil et d'assurer son secrétariat ;
+
+5° assurer l'organisation et le suivi, y compris budgétaire, des appels à projets visés à l'article 16 ;
+
+6° veiller à ce que des formations soient dispensées sur les thématiques visées par le présent décret, à l'attention des membres du personnel du Ministère de la Communauté française, des organismes d'intérêt public dépendant de la Communauté française et des acteurs concernés ;
+
+7° commanditer ou réaliser des recherches devant permettre d'alimenter le plan quinquennal, d'améliorer son pilotage et de dresser un état des lieux des situations de pauvreté en Communauté française, en lien avec les compétences qu'elle gère ;
+
+8° assurer une veille sur les points inscrits en première lecture à l'ordre du jour des séances du Gouvernement et saisir, si elle le juge opportun, le Conseil afin qu'il remette un avis au Ministre-Président et au ministre ayant la compétence sur le point visé ;
+
+9° coordonner et faciliter les relations entre les centres de ressources visés [⁴ à l'article 12]⁴, et les services de la Communauté française ;
+
+10° assurer la promotion du présent décret et de tenir le rôle de portail d'informations relatives à son objet ;
+
+11° réaliser ou coordonner l'évaluation visée à l'article 6.
+
+----------
+
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 6, 002; En vigueur : 03-07-2021>
+
+(2)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 7, 002; En vigueur : 03-07-2021>
+
+(3)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 8, 002; En vigueur : 03-07-2021>
+
+(4)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 9, 002; En vigueur : 03-07-2021>
+
+### CHAPITRE III. - Plan quinquennal d'objectifs stratégiques
+
+Article 4. Chaque Ministre veille à intégrer la dimension de la lutte contre la pauvreté [¹ ...]¹ et de la réduction des inégalités sociales dans toutes les politiques, mesures et actions qui relèvent de ses compétences.
+
+Pour ce faire, dans les [² douze]² mois de sa constitution, le Gouvernement adopte un " Plan quinquennal de lutte contre la pauvreté [² ...]² et pour la réduction des inégalités sociales ", en cohérence avec la Déclaration de politique communautaire.
 
 Le Gouvernement s'appuie sur le projet de plan rédigé par la Cellule.
 
@@ -28,70 +116,280 @@ Le plan identifie les mesures et actions qui doivent être mises en oeuvre par l
 
 Pour la rédaction du projet de plan quinquennal, il peut être fait appel à une expertise externe.
 
-Art. 5. La mise en oeuvre du plan fait l'objet de deux rapports de suivi : l'un à la mi-législature et l'autre six mois avant son terme.
+----------
 
-Ils sont coordonnés par la Cellule, en collaboration avec les administrations générales, les organismes d'intérêt public relevant de la Communauté française et le Conseil réuni en séance plénière. Ces rapports sont transmis au Gouvernement et au Parlement.
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 10, 002; En vigueur : 03-07-2021>
 
-Art. 6. Le plan quinquennal fait l'objet, sur la base des rapports de suivi, d'une évaluation d'impact et de résultats par des experts externes, désignés par le Conseil. Ces experts formulent également des recommandations. L'évaluation et les recommandations sont remises au Parlement, au Gouvernement, au Conseil et à la Cellule, au plus tard deux mois avant la fin de la législature. CHAPITRE IV. - Le Conseil de lutte contre la pauvreté et pour la réduction des inégalités sociales
+(2)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 11, 002; En vigueur : 03-07-2021>
 
-Art. 7. § 1er. Il est créé un Conseil de lutte contre la pauvreté et pour la réduction des inégalités sociales, ci-après dénommé le Conseil. Il est composé de : 1° trois professeurs d'université, experts dans des domaines liés à la lutte contre la pauvreté ou la réduction des inégalités sociales ;ils sont proposés par l'Académie de recherche et d'enseignement supérieur ; 2° le Délégué général aux droits de l'enfant ;3° un représentant de la Fédération des CPAS de Wallonie ;4° un représentant de la Fédération des CPAS bruxellois ;5° un représentant de la Fondation Roi Baudoin ;6° un représentant de l'Office de la Naissance et de l'Enfance ;7° cinq représentants du Ministère de la Communauté française : un représentant par Administration générale suivante : Administration générale de la Culture, Administration générale de l'Aide à la Jeunesse, Administration générale de l'Enseignement, Administration générale du Sport, Administration générale des Maisons de Justice ;8° un représentant de l'Observatoire de l'Enfance, de la Jeunesse et de l'aide à la jeunesse ;9° un représentant par centre de ressources. § 2. Les membres effectifs et suppléants sont désignés sur proposition des institutions visées au § 1er, par le Gouvernement pour un terme de cinq ans, renouvelable une fois. Le Gouvernement fixe les conditions et procédures de désignation des membres.
+Article 5. La mise en oeuvre du plan fait l'objet de deux rapports de suivi : l'un à la mi-législature et l'autre six mois avant son terme. Ils sont coordonnés par la Cellule, en collaboration avec les administrations générales, les organismes d'intérêt public relevant de la Communauté française et le Conseil réuni en séance plénière. Ces rapports sont transmis au Gouvernement et au Parlement.
 
-Pour chaque membre effectif, le Gouvernement désigne, suivant les mêmes procédures et conditions, un membre suppléant. § 3. Le Conseil désigne en son sein, pour un terme de cinq ans, un président et un vice-président. § 4. Le Conseil se réunit en séance plénière, c'est-à-dire avec l'ensemble des membres visés au § 1er. Toutefois, lorsque l'ordre du jour concerne les centres de ressources et les appels à projets, le Conseil se réunit en séance restreinte : les membres visés au § 1er, 9, ne siègent pas et ne reçoivent pas les informations afférentes à ce point de la séance. § 5. Tout membre qui cesse d'exercer ses fonctions avant l'expiration de son mandat ou qui perd la qualité en vertu de laquelle il est désigné est réputé démissionnaire.
+Article 6. Le plan quinquennal fait l'objet, sur la base des rapports de suivi, d'une évaluation d'impact et de résultats par des experts externes, désignés par le Conseil. Ces experts formulent également des recommandations. L'évaluation et les recommandations sont remises au Parlement, au Gouvernement, au Conseil et à la Cellule, au plus tard deux mois avant la fin de la législature.
 
-Est également réputé démissionnaire tout membre qui, sans justification, est absent à plus de la moitié des réunions annuelles du Conseil. Il est remplacé par une personne désignée par le Gouvernement aux mêmes conditions que celles fixées au § 2, pour achever le mandat. § 6. La qualité de membre est incompatible avec : 1° le fait de faire l'objet d'une condamnation pénale, prononcée par décision de justice coulée en force de chose jugée, en application des lois, décrets ou ordonnances tendant à lutter contre le racisme et les discriminations, pour : a) incitation à la haine, à la discrimination ou à la violence à l'égard d'une personne, d'un groupe, d'une communauté ou de leurs membres ;b) diffusion d'idées fondées sur la supériorité ou la haine raciale ;c) négation, minimisation, justification ou approbation du génocide commis par le régime national-socialiste allemand pendant la seconde guerre mondiale ;d) harcèlement sexuel ou fondé sur un autre critère protégé par la législation ;e) injonction de discriminer sur base d'un critère protégé par la législation ;2° le fait d'être membre d'une organisation qui, de manière manifeste et répétée : a) prône la discrimination ou la ségrégation fondée sur un critère protégé par les lois, décrets ou ordonnances tendant à lutter contre le racisme et les discriminations ;b) montre son hostilité envers les principes essentiels de la démocratie, tels qu'ils sont garantis par la Constitution belge et par la Convention européenne de sauvegarde des droits de l'homme et des libertés fondamentales. § 7. Le Conseil peut inviter des tiers pour l'éclairer dans ses travaux et réflexions. § 8. Le Gouvernement fixe un montant plafonné des frais de déplacement et des jetons de présence alloués aux membres du Conseil, à l'exception des membres visés au § 1er, 2, 6 et 7.
+### CHAPITRE IV. - Le Conseil de lutte contre la pauvreté et pour la réduction des inégalités sociales
 
-Art. 8. Le Conseil a pour mission : 1° en séance plénière, de remettre un avis sur le projet de plan quinquennal rédigé par la Cellule ;2° en séance plénière, d'initiative ou à la demande du Gouvernement, de remettre un avis et des recommandations sur toute politique ou problématique liée à la lutte contre la pauvreté et pour la réduction des inégalités sociales en Communauté française ;3° dans le cadre de la mission visée au point 2, il peut s'appuyer sur les projets de notes ou de textes réglementaires et décrétaux adoptés en première lecture par le Gouvernement qui lui sont transmis d'initiative par la Cellule ;dans ce cas, le règlement d'ordre intérieur détermine les modalités selon lesquelles l'avis doit être transmis au Gouvernement ; 4° en séance restreinte, de remettre un avis dans le cadre des appels à candidatures pour la reconnaissance, le renouvellement de reconnaissance, le retrait de reconnaissance en qualité de centre de ressources ou la fin anticipée de reconnaissance et la suspension ou la suppression du financement ;5° en séance restreinte, de remettre un avis dans le cadre des appels à projets visés à l'article 16. Lorsque la demande émane du Gouvernement, celui-ci fixe le délai dans lequel l'avis doit être remis. En l'absence d'avis remis dans les délais, celui-ci est réputé favorable.
+Article 7. § 1er. Il est créé un Conseil de lutte contre la pauvreté et pour la réduction des inégalités sociales, ci-après dénommé le Conseil. Il est composé de :
 
-Art. 9. § 1er. Le Conseil se réunit sur convocation du président. La convocation contient l'ordre du jour.
+1° trois professeurs d'université, experts dans des domaines liés à la lutte contre la pauvreté ou la réduction des inégalités sociales ; ils sont proposés par l'Académie de recherche et d'enseignement supérieur ;
+
+2° [¹ un représentant du Délégué général aux droits de l'enfant;]¹
+
+3° un représentant de la Fédération des CPAS de Wallonie ;
+
+4° un représentant de la Fédération des CPAS bruxellois ;
+
+5° [² un représentant du Service de lutte contre la pauvreté, la précarité et l'exclusion sociale créé par l'accord de coopération du 5 mai 1998 entre l'Etat fédéral, les Communautés et les Régions relatif à la continuité de la politique en matière de pauvreté, approuvé par le décret du 30 novembre 1998. La voix de ce représentant au sein du Conseil est consultative]²;
+
+6° un représentant de l'Office de la Naissance et de l'Enfance ;
+
+7° cinq représentants du Ministère de la Communauté française : un représentant par Administration générale suivante : Administration générale de la Culture, Administration générale de l'Aide à la Jeunesse, Administration générale de l'Enseignement, Administration générale du Sport, Administration générale des Maisons de Justice ;
+
+8° un représentant de l'Observatoire de l'Enfance, de la Jeunesse et de l'aide à la jeunesse ;
+
+9° un représentant par centre de ressources. [³ La voix de ce représentant au sein du Conseil est consultative.]³
+
+§ 2. Les membres effectifs et suppléants sont désignés sur proposition des institutions visées au § 1er, par le Gouvernement pour un terme de cinq ans, renouvelable une fois. Le Gouvernement fixe les conditions et procédures de désignation des membres.
+
+Pour chaque membre effectif, le Gouvernement désigne, suivant les mêmes procédures et conditions, un membre suppléant.
+
+§ 3. Le Conseil désigne en son sein, pour un terme de cinq ans, un président et un vice-président.
+
+§ 4. Le Conseil se réunit en séance plénière, c'est-à-dire avec l'ensemble des membres visés au § 1er. Toutefois, lorsque l'ordre du jour concerne les centres de ressources et les appels à projets, le Conseil se réunit en séance restreinte : les membres visés au § 1er, 9, ne siègent pas et ne reçoivent pas les informations afférentes à ce point de la séance.
+
+§ 5. Tout membre qui cesse d'exercer ses fonctions avant l'expiration de son mandat ou qui perd la qualité en vertu de laquelle il est désigné est réputé démissionnaire.
+
+Est également réputé démissionnaire tout membre qui, sans justification, est absent à plus de la moitié des réunions annuelles du Conseil. Il est remplacé par une personne désignée par le Gouvernement aux mêmes conditions que celles fixées au § 2, pour achever le mandat.
+
+§ 6. La qualité de membre est incompatible avec :
+
+1° le fait de faire l'objet d'une condamnation pénale, prononcée par décision de justice coulée en force de chose jugée, en application des lois, décrets ou ordonnances tendant à lutter contre le racisme et les discriminations, pour :
+
+a) incitation à la haine, à la discrimination ou à la violence à l'égard d'une personne, d'un groupe, d'une communauté ou de leurs membres ;
+
+b) diffusion d'idées fondées sur la supériorité ou la haine raciale ;
+
+c) négation, minimisation, justification ou approbation du génocide commis par le régime national-socialiste allemand pendant la seconde guerre mondiale ;
+
+d) harcèlement sexuel ou fondé sur un autre critère protégé par la législation ;
+
+e) injonction de discriminer sur base d'un critère protégé par la législation ;
+
+2° le fait d'être membre d'une organisation qui, de manière manifeste et répétée :
+
+a) prône la discrimination ou la ségrégation fondée sur un critère protégé par les lois, décrets ou ordonnances tendant à lutter contre le racisme et les discriminations ;
+
+b) montre son hostilité envers les principes essentiels de la démocratie, tels qu'ils sont garantis par la Constitution belge et par la Convention européenne de sauvegarde des droits de l'homme et des libertés fondamentales.
+
+§ 7. Le Conseil peut inviter des tiers pour l'éclairer dans ses travaux et réflexions.
+
+§ 8. Le Gouvernement fixe un montant plafonné des frais de déplacement et des jetons de présence alloués aux membres du Conseil, [⁴ à l'exception des membres visés au § 1er, 2°, 5°, 6°, 7° et 8°]⁴.
+
+----------
+
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 12, 002; En vigueur : 03-07-2021>
+
+(2)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 13, 002; En vigueur : 03-07-2021>
+
+(3)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 14, 002; En vigueur : 03-07-2021>
+
+(4)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 15, 002; En vigueur : 03-07-2021>
+
+Article 8. Le Conseil a pour mission :
+
+1° en séance plénière, de remettre un avis sur le projet de plan quinquennal rédigé par la Cellule ;
+
+2° en séance plénière, d'initiative ou à la demande du Gouvernement, de remettre un avis et des recommandations sur toute politique ou problématique liée à la lutte contre la pauvreté et pour la réduction des inégalités sociales en Communauté française ;
+
+3° dans le cadre de la mission visée au point 2, il peut s'appuyer sur les projets de notes ou de textes réglementaires et décrétaux adoptés en première lecture par le Gouvernement qui lui sont transmis d'initiative par la Cellule ; dans ce cas, le règlement d'ordre intérieur détermine les modalités selon lesquelles l'avis doit être transmis au Gouvernement ;
+
+4° en séance restreinte, de remettre un avis dans le cadre des appels à candidatures pour la reconnaissance, le renouvellement de reconnaissance, le retrait de reconnaissance en qualité de centre de ressources ou la fin anticipée de reconnaissance et la suspension ou la suppression du financement ;
+
+5° en séance restreinte, de remettre un avis dans le cadre des appels à projets visés à l'article 16.
+
+Lorsque la demande émane du Gouvernement, celui-ci fixe le délai dans lequel l'avis doit être remis. En l'absence d'avis remis dans les délais, celui-ci est réputé favorable.
+
+Article 9. § 1er. Le Conseil se réunit sur convocation du président. La convocation contient l'ordre du jour.
 
 A défaut de président, notamment lors de l'installation de chaque Conseil nouvellement désigné, le Conseil est convoqué par la Cellule.
 
 Le Conseil ne délibère valablement et ne prend de décisions qu'en présence de la majorité des membres présents ou représentés.
 
-Il prend ses avis au consensus ou, à défaut, à la majorité des deux tiers des membres présents. Si le quorum de présences n'est pas atteint, le président convoque une nouvelle réunion dans les quinze jours ouvrables. Le Conseil peut tenir des séances par procédure écrite, électronique ou non. § 2. Tout membre du Conseil directement concerné ou qui exerce une fonction de nature à créer un conflit d'intérêts personnel ou fonctionnel par rapport à toute délibération du Conseil ne peut prendre part aux délibérations. § 3. Chaque réunion fait l'objet d'un procès-verbal. Si elle porte sur un avis remis au Gouvernement, le procès-verbal est joint à celui-ci et peut contenir une note de minorité.
+Il prend ses avis au consensus ou, à défaut, à la majorité des deux tiers des membres présents. Si le quorum de présences n'est pas atteint, le président convoque une nouvelle réunion dans les quinze jours ouvrables. Le Conseil peut tenir des séances par procédure écrite, électronique ou non.
 
-Art. 10. Le Conseil adopte un règlement d'ordre intérieur, approuvé par le Gouvernement qui fixe, notamment : 1° la méthode de travail du Conseil ;2° le nombre minimal de réunions par année, qui ne peut être inférieur à une par semestre ;3° les règles en matière de procuration ;chaque membre ne pouvant en recevoir qu'une ; 4° les cas dans lesquels les membres visés à l'article 6, § 1er, 9, ne peuvent pas siéger et les procédures qui s'appliquent dans ces cas ;5° les règles en matière de conflits d'intérêt.
+§ 2. Tout membre du Conseil directement concerné ou qui exerce une fonction de nature à créer un conflit d'intérêts personnel ou fonctionnel par rapport à toute délibération du Conseil ne peut prendre part aux délibérations.
 
-Art. 11. Le secrétariat du Conseil est assuré par la Cellule. CHAPITRE V. - Centres de ressources
+§ 3. Chaque réunion fait l'objet d'un procès-verbal. Si elle porte sur un avis remis au Gouvernement, le procès-verbal est joint à celui-ci et peut contenir une note de minorité.
 
-Art. 12. § 1er. Le Gouvernement peut reconnaître, pour un terme de cinq ans, après avis du Conseil réuni en séance restreinte, au maximum deux « centres de ressources relatifs à la lutte contre la pauvreté et pour la réduction des inégalités sociales », ci-après dénommés « centres de ressources ». § 2. Les centres de ressources ont pour mission : 1° de coordonner et de soutenir financièrement des projets au bénéfice des personnes en situation de pauvreté.Ces projets doivent, en tous cas, être transversaux et contribuer à la réalisation d'une des actions ou mesures prévues dans le plan quinquennal ; 2° de mettre leur expertise à la disposition des secteurs de la Communauté française ou des services du Ministère de la Communauté française et des organismes d'intérêt public qui en relèvent et de soutenir toute association ou acteur reconnu, agréé, subventionné par la Communauté française qui souhaite développer une action envers des personnes en situation de pauvreté ;3° d'organiser au moins annuellement et conjointement avec la Cellule une rencontre intersectorielle de la Communauté française sur la pauvreté. § 3. Pour être reconnus, les centres de ressources doivent répondre à l'ensemble des critères suivants : 1° être constitués depuis au moins 1 an en personne morale sans but lucratif telle que visée aux articles 1er ou 27, de la loi du 27 juin 1921Documents pertinents retrouvés type loi prom. 27/06/1921 pub. 19/08/2013 numac 2013000498 source service public federal interieur Loi sur les associations sans but lucratif, les associations internationales sans but lucratif et les fondations. - Traduction allemande de dispositions modificatives fermer sur les associations sans but lucratif, les fondations, les partis politiques européens et les fondations politiques européennes ;2° développer leur action sur le territoire de la région de langue française et /ou de la région bilingue de Bruxelles-Capitale ;3° présenter des garanties en termes de qualité et de notoriété, reconnues par le Conseil ;4° avoir dans leur objet social la lutte contre la pauvreté ou le soutien aux populations en situation de pauvreté ou de déprivation matérielle ;5° être un réseau qui représente un ensemble d'entités qui se trouvent réunies par des liens volontaires en vue d'un intérêt commun et d'une interaction concertée de lutte contre la pauvreté ;6° être accessibles au public ;7° développer une approche dynamique de publics socialement et culturellement diversifiés ;8° organiser des activités de sensibilisation visant les acteurs des politiques de la Communauté française ;9° organiser des activités de sensibilisation à destination d'un public large ;10° collaborer avec d'autres intervenants actifs dans la thématique relative à l'objet du présent décret ;11° en termes de documentation : - soit publier des études, articles ou commentaires relatifs à l'objet du présent décret, sous forme de périodiques, de lettres d'information ou de revues.Le Gouvernement peut fixer un seuil minimum d'exemplaires et une périodicité minimum, - soit disposer d'un centre de documentation accessible au public comprenant des ouvrages inventoriés présentant un intérêt scientifique, pédagogique ou culturel en lien avec l'objet du présent décret. § 4. La reconnaissance est précédée d'un appel à candidatures publié au Moniteur belge et sur le site internet du Ministère de la Communauté française. L'appel à candidatures comprend les modalités de remise de candidature et un cahier des charges. Ce dernier est établi par la Cellule et est soumis à l'avis du Conseil et au Gouvernement pour approbation.
+Article 10. Le Conseil adopte un règlement d'ordre intérieur, approuvé par le Gouvernement qui fixe, notamment :
+
+1° la méthode de travail du Conseil ;
+
+2° le nombre minimal de réunions par année, qui ne peut être inférieur à une par semestre ;
+
+3° les règles en matière de procuration ; chaque membre ne pouvant en recevoir qu'une ;
+
+4° les cas dans lesquels les membres visés à l'article 6, § 1er, 9, ne peuvent pas siéger et les procédures qui s'appliquent dans ces cas ;
+
+5° les règles en matière de conflits d'intérêt.
+
+Article 11. Le secrétariat du Conseil est assuré par la Cellule.
+
+### CHAPITRE V. - Centres de ressources
+
+Article 12. § 1er. [¹ Le Gouvernement reconnaît, pour un terme de cinq ans, après avis du Conseil, deux " centres de ressources relatif à la lutte contre la pauvreté et pour la réduction des inégalités sociales ", l'un pour le territoire de la région de langue française, et l'autre pour le territoire de la région bilingue de Bruxelles-capitale, ci-après dénommés " centres de ressources ".]¹
+
+§ 2. Les centres de ressources ont pour mission :
+
+1° [² d'organiser, de coordonner et de soutenir financièrement]² des projets au bénéfice des personnes en situation de pauvreté. Ces projets doivent, en tous cas, être transversaux et contribuer à la réalisation d'une des actions ou mesures prévues dans le plan quinquennal ;
+
+2° de mettre leur expertise à la disposition des secteurs de la Communauté française ou des services du Ministère de la Communauté française et des organismes d'intérêt public qui en relèvent et de soutenir toute association ou acteur reconnu, agréé, subventionné par la Communauté française qui souhaite développer une action envers des personnes en situation de pauvreté ;
+
+3° [³ de recruter, former et assurer un suivi et un accompagnement des " experts du vécu en matière de pauvreté et d'inégalités sociales ", lesquels seront associés à la réalisation de missions auprès du Ministère de la Communauté française définies par la Cellule et le centre de ressources et encadrées par une convention spécifique. Les experts du vécu sont des personnes dont la mission est de faciliter le lien entre le Ministère, les organismes d'intérêt public qui en relèvent et leurs utilisateurs, en mettant en exergue les difficultés que peuvent rencontrer ces derniers s'ils sont en situation de pauvreté ou d'inégalité sociale, et en faisant des recommandations. Pour exercer ces missions, les experts du vécu s'appuient sur leur propre vécu. La convention définit les profils spécifiques, les modalités d'engagements et les modalités d'exercice des missions des experts du vécu.]³
+
+§ 3. Pour être reconnus, les centres de ressources doivent répondre à l'ensemble des critères suivants :
+
+1° être constitués depuis au moins 1 an en personne morale sans but lucratif telle que visée aux articles 1er ou 27, de la loi du 27 juin 1921 sur les associations sans but lucratif, les fondations, les partis politiques européens et les fondations politiques européennes ;
+
+2° développer leur action sur le territoire de la région de langue française et /ou de la région bilingue de Bruxelles-Capitale ;
+
+3° présenter des garanties en termes de qualité et de notoriété, reconnues par le Conseil ;
+
+4° avoir dans leur objet social la lutte contre la pauvreté ou le soutien aux populations en situation de pauvreté ou de déprivation matérielle ;
+
+5° être un réseau qui représente un ensemble d'entités qui se trouvent réunies par des liens volontaires en vue d'un intérêt commun et d'une interaction concertée de lutte contre la pauvreté ;
+
+6° être accessibles au public ;
+
+7° développer une approche dynamique de publics socialement et culturellement diversifiés ;
+
+8° organiser des activités de sensibilisation visant les acteurs des politiques de la Communauté française ;
+
+9° organiser des activités de sensibilisation à destination d'un public large ;
+
+10° collaborer avec d'autres intervenants actifs dans la thématique relative à l'objet du présent décret ;
+
+11° [⁴ en termes de documentation : publier des études, articles ou commentaires relatifs à l'objet du présent décret, sous forme de périodiques, de lettres d'information ou de revues et/ou disposer d'un centre de documentation accessible au public.]⁴
+
+§ 4. La reconnaissance est précédée d'un appel à candidatures publié au Moniteur belge et sur le site internet du Ministère de la Communauté française. L'appel à candidatures comprend les modalités de remise de candidature et un cahier des charges. Ce dernier est établi par la Cellule et est soumis à l'avis du Conseil et au Gouvernement pour approbation.
 
 Les candidats remettent un dossier permettant à la Cellule de vérifier l'adéquation de leur candidature avec les critères visés au § 3.
 
-Seuls les dossiers répondant aux critères visés au présent article sont recevables. Les candidats dont les dossiers sont jugés recevables reçoivent la visite de la Cellule qui dresse un rapport sur la candidature au regard de l'ensemble des critères visés au § 3 du présent article. Le Conseil se base sur ce rapport pour remettre un avis motivé de reconnaissance ou de non reconnaissance au Gouvernement qui prend la décision définitive. Le Conseil peut, s'il le juge nécessaire, entendre les candidats ou la Cellule. § 5. Le Gouvernement peut arrêter des critères spécifiques de sélection des dossiers. Néanmoins, la sélection s'opère au regard des phases et éléments suivants : 1° la recevabilité de la candidature, à savoir l'introduction d'un dossier complet, dans le délai requis et la compatibilité avec les compétences de la Communauté française ;2° l'examen sur le fond de la candidature qui s'évalue, en fonction des éléments suivants, sans préjudice du paragraphe 3 : a) l'adéquation de la candidature aux conditions de l'appel à candidatures pour chaque domaine d'activité ;b) l'opportunité de la candidature, à savoir sa pertinence ainsi que l'impact escompté par le présent décret et en particulier au § 2 du présent article ;c) la maturité de la candidature, à savoir les méthodes d'organisation, le type d'encadrement ou encore les indicateurs permettant d'évaluer la portée et l'efficacité des actions développées. L'examen de la candidature comprend l'analyse budgétaire, à savoir l'adéquation entre le montant sollicité et le coût des activités programmées. § 6. La procédure de reconnaissance, de renouvellement de reconnaissance, de fin anticipée de reconnaissance et de suspension ou de suppression du financement des centres est précisée par le Gouvernement.
+Seuls les dossiers répondant aux critères visés au présent article sont recevables. Les candidats dont les dossiers sont jugés recevables reçoivent la visite de la Cellule qui dresse un rapport sur la candidature au regard de l'ensemble des critères visés au § 3 du présent article. Le Conseil se base sur ce rapport pour remettre un avis motivé de reconnaissance ou de non reconnaissance au Gouvernement qui prend la décision définitive. Le Conseil peut, s'il le juge nécessaire, entendre les candidats ou la Cellule.
 
-Art. 13. § 1er. Le Gouvernement peut reconnaître, pour un terme de cinq ans, après avis du Conseil réuni en séance restreinte, un centre de ressources « Experts du vécu » dont la mission principale se rapporte aux « experts du vécu en matière de pauvreté et d'inégalité sociale », ci-après dénommés « experts du vécu ».
+§ 5. Le Gouvernement peut arrêter des critères spécifiques de sélection des dossiers. Néanmoins, la sélection s'opère au regard des phases et éléments suivants :
 
-Les experts du vécu sont des personnes dont la mission est de faciliter le lien entre les services de la Communauté française et les organismes d'intérêt public qui en relèvent et leurs utilisateurs, en mettant en exergue les difficultés que peuvent rencontrer ces derniers s'ils sont en situation de pauvreté ou d'inégalité sociale. Pour exercer ces missions, les experts du vécu s'appuient sur leur propre vécu.
+1° la recevabilité de la candidature, à savoir l'introduction d'un dossier complet, dans le délai requis et la compatibilité avec les compétences de la Communauté française ;
 
-Une convention entre le centre de ressources « experts du vécu » et le Gouvernement constate les profils, modalités d'engagement, et modalités d'exercice des missions des experts du vécu. § 2. Le centre de ressources « Experts du vécu », outre la mission visée au § 1er, doit : 1° mettre son expertise à la disposition des services du Ministère de la Communauté française et des organismes d'intérêt public qui en relèvent ;2° organiser au moins annuellement et conjointement avec la Cellule une rencontre intersectorielle de la Communauté française sur la pauvreté. § 3. Pour être reconnu, le centre de ressources « Experts du vécu » doit répondre à l'ensemble des critères suivants : 1° être constitué depuis au moins un an en personne morale sans but lucratif telle que visée aux articles 1er ou 27, de la loi du 27 juin 1921Documents pertinents retrouvés type loi prom. 27/06/1921 pub. 19/08/2013 numac 2013000498 source service public federal interieur Loi sur les associations sans but lucratif, les associations internationales sans but lucratif et les fondations. - Traduction allemande de dispositions modificatives fermer sur les associations sans but lucratif, les fondations, les partis politiques européens et les fondations politiques européennes ;2° développer son action sur le territoire de la région de langue française et /ou de la région bilingue de Bruxelles-Capitale ;3° présenter des garanties en termes de qualité et de notoriété, reconnues par le Conseil ;4° avoir dans son objet social la lutte contre la pauvreté ou le soutien aux populations en situation de pauvreté ou de déprivation matérielle ;5° développer une approche dynamique de publics socialement et culturellement diversifiés ;6° collaborer avec d'autres intervenants actifs dans la thématique relative à l'objet du présent décret. § 4. La reconnaissance est précédée d'un appel à candidatures publié au Moniteur belge et sur le site internet du Ministère de la Communauté française. L'appel à candidatures comprend les modalités de remise de candidature et un cahier des charges. Ce dernier est établi par la Cellule et est soumis à l'avis du Conseil et au Gouvernement pour approbation.
+2° l'examen sur le fond de la candidature qui s'évalue, en fonction des éléments suivants, sans préjudice du paragraphe 3 :
 
-Les candidats remettent un dossier permettant à la Cellule de vérifier l'adéquation de leur candidature avec les critères visés au § 3.
+a) l'adéquation de la candidature aux conditions de l'appel à candidatures pour chaque domaine d'activité ;
 
-Seuls les dossiers répondant aux critères visés au présent article sont recevables. Les candidats dont les dossiers sont jugés recevables reçoivent la visite de la Cellule qui dresse un rapport sur la candidature au regard de l'ensemble des critères visés au § 3 du présent article. Le Conseil se base sur ce rapport pour remettre un avis motivé de reconnaissance ou de non reconnaissance au Gouvernement qui prend la décision définitive. Le Conseil peut, s'il le juge nécessaire, entendre les candidats ou la Cellule. § 5. Le Gouvernement peut arrêter des critères spécifiques de sélection des dossiers. Néanmoins, la sélection s'opère au regard des phases et éléments suivants : 1° la recevabilité de la candidature, à savoir l'introduction d'un dossier complet, dans le délai requis et la compatibilité de la candidature avec les compétences de la Communauté française ;2° l'examen sur le fond de la candidature qui s'évalue, en fonction des éléments suivants, sans préjudice du paragraphe 3 : a) l'adéquation de la candidature aux conditions de l'appel à candidatures pour chaque domaine d'activité ;b) l'opportunité de la candidature, à savoir sa pertinence ainsi que l'impact escompté par le présent décret et en particulier au § 2 du présent article ;c) la maturité de la candidature, à savoir les méthodes d'organisation, le type d'encadrement ou encore les indicateurs permettant d'évaluer la portée et l'efficacité des actions développées. L'examen de la candidature comprend l'analyse budgétaire, à savoir l'adéquation entre le montant sollicité et le coût des activités programmées. § 6. La procédure de reconnaissance, de renouvellement de reconnaissance, de fin anticipée de reconnaissance et de suspension ou de suppression du financement du centre est précisée par le Gouvernement.
+b) l'opportunité de la candidature, à savoir sa pertinence ainsi que l'impact escompté par le présent décret et en particulier au § 2 du présent article ;
 
-Art. 14. Une même personne morale ne peut être reconnue comme centre de ressources tel que visé à l'article 12 et comme centre de ressources « Experts du vécu » tel que visé à l'article 13.
+c) la maturité de la candidature, à savoir les méthodes d'organisation, le type d'encadrement ou encore les indicateurs permettant d'évaluer la portée et l'efficacité des actions développées.
 
-Art. 15. Un montant annuel de maximum 300 000 euros est consacré au financement de chaque centre de ressources visé aux articles 12 et 13.
+L'examen de la candidature comprend l'analyse budgétaire, à savoir l'adéquation entre le montant sollicité et le coût des activités programmées.
 
-Ce montant est indexé annuellement, et est rattaché à l'indice des prix à la consommation du mois de décembre de l'année qui précède.
+§ 6. La procédure de reconnaissance, de renouvellement de reconnaissance, de fin anticipée de reconnaissance et de suspension ou de suppression du financement des centres est précisée par le Gouvernement.
 
-Il permet simultanément le subventionnement de personnel, de frais forfaitaires de fonctionnement et frais d'activités effectivement prestées. CHAPITRE VI. - Appels à projets transversaux
+----------
 
-Art. 16. § 1er. Sur proposition du Conseil réuni en séance restreinte, le Gouvernement lance, chaque année un appel à projets visant des initiatives permettant la lutte contre la pauvreté et la réduction des inégalités sociales. § 2. Pour être recevables, les projets doivent : - être introduits par au moins une personne morale sans but lucratif ; - permettre de répondre à l'objet du présent décret et s'inscrire dans le plan quinquennal ; - être transversaux à au moins deux secteurs de la Communauté française ; - s'étendre sur au moins 9 mois ; - couvrir au moins un des dix bassins « enseignement qualifiant - formation - emploi ».
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 16, 002; En vigueur : 03-07-2021>
 
-Les projets menés par plusieurs organismes actifs dans les secteurs de la Communauté française, dont au moins deux dans des secteurs différents, seront prioritaires. § 3. Les critères de sélection des projets sont les suivants : 1° apporter une réponse à des besoins sociaux, émergents ou insuffisamment satisfaits en vue de répondre à la logique d'accessibilité et à la lutte contre le non-recours ;2° impliquer la participation et la coopération des acteurs du territoire en vue de tenir compte de l'ancrage territorial, de favoriser la co-construction et de veiller à la gouvernance ;3° impliquer la participation des utilisateurs et usagers ;4° veiller à documenter le projet afin de rendre possible sa réplication par d'autres acteurs, dans d'autres villes et à d'autres échelles ;5° Le fait d'opérer une rupture avec l'existant afin de susciter les changements de comportement nécessaires pour relever les grands défis sociétaux sera considéré comme un atout. § 4. La rédaction et l'organisation de l'appel à projets, ainsi que le suivi des projets sélectionnés sont assurés par la Cellule. § 5. Sur avis du Conseil réuni en séance restreinte, le Gouvernement désigne les projets sélectionnés et détermine les montants alloués à chaque projet retenu. § 6. Le Gouvernement peut compléter la procédure d'octroi des subventions, qui s'effectue dans le respect des principes suivants : 1° l'opérateur visé § 2, introduit une demande de subvention selon les modalités déterminées par le Gouvernement ;2° le Gouvernement requiert l'avis du Conseil pour l'examen de cette demande, conformément au § 5, et motive sa décision s'il s'écarte de cet avis ;3° la décision est notifiée à l'opérateur. § 7. Les appels à projets sont publiés au Moniteur belge et sur le site internet du Ministère de la Communauté française. § 8. Une enveloppe de maximum 500 000 euros est réservée chaque année en vue de subventionner les projets retenus dans le cadre du présent article.
+(2)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 17, 002; En vigueur : 03-07-2021>
 
-Une subvention d'un montant minimal de 10.000 euros et de maximum 50.000 euros est allouée à chaque projet. CHAPITRE VII. - Dispositions transitoires
+(3)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 18, 002; En vigueur : 03-07-2021>
 
-Art. 17. § 1er. Pour rédiger le premier projet de plan quinquennal instauré par le présent décret, la Cellule coordonne un groupe de travail constitué d'experts universitaires, du Réseau wallon de lutte contre la pauvreté, du Forum - Bruxelles contre les inégalités et de représentants des administrations générales et des organismes d'intérêt public relevant de la Communauté française. Le premier Conseil constitué après l'entrée en vigueur du présent décret remet, dans les deux mois de son installation, un avis sur le plan et l'amende, le cas échéant. § 2. Le Gouvernement octroie au Réseau wallon de lutte contre la pauvreté et au Forum - Bruxelles contre les inégalités une subvention annuelle de maximum 250.000 EUR pour la mission visée à l'alinéa 1er ainsi que pour l'appui à la Cellule pour la concrétisation du présent décret, tant que les articles 7, 12, et 13 ne sont pas mis en oeuvre.
+(4)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 19, 002; En vigueur : 03-07-2021>
 
-La subvention est octroyée sur la base d'un dossier qui comprend une présentation des activités envisagées pour les douze mois suivant son dépôt, en lien avec l'alinéa 1er, ainsi qu'un budget prévisionnel.
+Article 13.
 
-Art. 18. Tant que l'article 7 n'est pas mis en oeuvre, un montant de 500.000 euros par an est consacré à des appels à projets transversaux lancés par le Gouvernement qui en fixe les modalités selon les critères définis à l'article 16. Le Gouvernement sélectionne les projets sur la base des propositions établies par la Cellule.
+<Abrogé par DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 20, 002; En vigueur : 03-07-2021>
 
-Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+Article 14.
 
-Bruxelles, le 3 mai 2019.
+<Abrogé par DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 21, 002; En vigueur : 03-07-2021>
 
-Le Ministre-Président, en charge de l'Egalité des chances et des Droits des femmes, R. DEMOTTE La Vice-Présidente et Ministre de la Culture et de l'Enfance, A. GREOLI Le Vice-Président et Ministre de l'Enseignement supérieur, de l'Enseignement de Promotion sociale, de la Recherche et des Médias, J.-Cl. MARCOURT Le Ministre de la Jeunesse, de l'Aide à la jeunesse, des Maisons de justice, des Sports et de la Promotion de Bruxelles, chargé de la tutelle sur la Commission communautaire française de la Région de Bruxelles-Capitale, R. MADRANE La Ministre de l'Education, M.-M. SCHYNS Le Ministre du Budget, de la Fonction publique et de la Simplification administrative, A. FLAHAUT _______ Note Session 2018-2019 Documents du Parlement. Projet de décret, n° 811-1 - Rapport de commission, n° 811-2. - Texte adopté en séance plénière, n° 811-3 Compte-rendu intégral. - Discussion et adoption. Séance du 2 mai 2019.
+Article 15. [¹ Un montant annuel de maximum 375 000 euros est consacré au financement de chaque centre de ressources visé à l'article 12.
+
+Il permet notamment :
+
+- l'engagement de deux expert(e)s du vécu équivalents temps plein associés à la réalisation de missions auprès du Ministère de la Communauté française ;
+
+- le subventionnement de frais forfaitaires de fonctionnement et de personnel ;
+
+- le soutien financier des projets transversaux contribuant à la réalisation d'une des actions ou mesures prévues dans le plan de lutte contre la pauvreté devant représenter au moins 50 % du montant visé à l'alinéa 1er.]¹
+
+----------
+
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 22, 002; En vigueur : 03-07-2021>
+
+### CHAPITRE VI. - Appels à projets transversaux
+
+Article 16. § 1er. Sur proposition du Conseil réuni en séance restreinte, le Gouvernement lance, chaque année un appel à projets visant des initiatives permettant la lutte contre la pauvreté et la réduction des inégalités sociales.
+
+§ 2. Pour être recevables, les projets doivent :
+
+- être introduits par au moins une personne morale sans but lucratif ;
+
+- permettre de répondre à l'objet du présent décret et s'inscrire dans le plan quinquennal ;
+
+- être transversaux à au moins deux secteurs de la Communauté française ;
+
+- s'étendre sur au moins 9 mois ;
+
+- [¹ ...]¹.
+
+Les projets menés par plusieurs organismes actifs dans les secteurs de la Communauté française, dont au moins deux dans des secteurs différents, seront prioritaires.
+
+§ 3. Les critères de sélection des projets sont les suivants :
+
+1° apporter une réponse à des besoins sociaux, émergents ou insuffisamment satisfaits en vue de répondre à la logique d'accessibilité et à la lutte contre le non-recours ;
+
+2° impliquer la participation et la coopération des acteurs du territoire en vue de tenir compte de l'ancrage territorial, de favoriser la co-construction et de veiller à la gouvernance ;
+
+3° impliquer [² le cas échéant]² la participation des utilisateurs et usagers ;
+
+4° veiller à documenter le projet afin de rendre possible sa réplication par d'autres acteurs, dans d'autres villes et à d'autres échelles ;
+
+5° [³ ...]³
+
+§ 4. La rédaction et l'organisation de l'appel à projets, ainsi que le suivi des projets sélectionnés sont assurés par la Cellule.
+
+§ 5. Sur avis du Conseil réuni en séance restreinte, le Gouvernement désigne les projets sélectionnés et détermine les montants alloués à chaque projet retenu.
+
+§ 6. Le Gouvernement peut compléter la procédure d'octroi des subventions, qui s'effectue dans le respect des principes suivants :
+
+1° l'opérateur visé § 2, introduit une demande de subvention selon les modalités déterminées par le Gouvernement ;
+
+2° le Gouvernement requiert l'avis du Conseil pour l'examen de cette demande, conformément au § 5, et motive sa décision s'il s'écarte de cet avis ;
+
+3° la décision est notifiée à l'opérateur.
+
+§ 7. Les appels à projets sont publiés au Moniteur belge et sur le site internet du Ministère de la Communauté française.
+
+§ 8. Une enveloppe de maximum [⁴ 650 000 euros]⁴ est réservée chaque année en vue de subventionner les projets retenus dans le cadre du présent article.
+
+Une subvention d'un montant minimal de 10.000 euros et de maximum 50.000 euros est allouée à chaque projet.
+
+----------
+
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 23, 002; En vigueur : 03-07-2021>
+
+(2)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 24, 002; En vigueur : 03-07-2021>
+
+(3)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 25, 002; En vigueur : 03-07-2021>
+
+(4)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 26, 002; En vigueur : 03-07-2021>
+
+### CHAPITRE VII. - Dispositions transitoires
+
+Article 17. § 1er. Pour rédiger le premier projet de plan quinquennal instauré par le présent décret, la Cellule coordonne un groupe de travail constitué d'experts universitaires, du Réseau wallon de lutte contre la pauvreté, du Forum - Bruxelles contre les inégalités et de représentants des administrations générales et des organismes d'intérêt public relevant de la Communauté française. Le premier Conseil constitué après l'entrée en vigueur du présent décret remet, dans les deux mois de son installation, un avis sur le plan et l'amende, le cas échéant.
+
+§ 2. Le Gouvernement octroie au Réseau wallon de lutte contre la pauvreté et au Forum - Bruxelles contre les inégalités une subvention annuelle de maximum 250.000 EUR pour la mission visée à l'alinéa 1er ainsi que pour l'appui à la Cellule pour la concrétisation du présent décret, [¹ tant que les articles 7 et 12 ne sont pas mis en oeuvre]¹. La subvention est octroyée sur la base d'un dossier qui comprend une présentation des activités envisagées pour les douze mois suivant son dépôt, en lien avec l'alinéa 1er, ainsi qu'un budget prévisionnel.
+
+----------
+
+(1)<DCFR [2021-06-17/06](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021061706), art. 27, 002; En vigueur : 03-07-2021>
+
+Article 18. Tant que l'article 7 n'est pas mis en oeuvre, un montant de 500 .000 euros par an est consacré à des appels à projets transversaux lancés par le Gouvernement qui en fixe les modalités selon les critères définis à l'article 16. Le Gouvernement sélectionne les projets sur la base des propositions établies par la Cellule.
