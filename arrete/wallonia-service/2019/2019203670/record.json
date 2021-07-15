@@ -1,20 +1,22 @@
 {
   "id": "2019203670",
-  "title": "16 mai 2019. - Arrêté du Gouvernement wallon relatif à l'allocation des quotas d'émission de gaz à effet de serre à titre gratuit pour les installations fixes",
-  "act": "NUMAC 2019203670",
+  "title": "16 MAI 2019. - Arrêté du Gouvernement wallon relatif à l'allocation des quotas d'émission de gaz à effet de serre à titre gratuit pour les installations fixes",
+  "act": "NUMAC 2019203670, dossier 2019-05-16/71",
   "made": "2019-05-16",
   "published": "2019-08-13",
-  "in_force": "2019-08-13",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 13 août 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 15 juillet 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-08-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2019203670.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-07-15",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 15 juillet 2021 (En vigueur : 15-07-2021); entrée en vigueur du texte : 23 août 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-07-15",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019203670&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-07-15"
+    "Source": "Service public de Wallonie",
+    "Publication": "13 août 2019",
+    "Numéro": "2019203670",
+    "page": "77868",
+    "Dossier numéro": "2019-05-16/71",
+    "Entrée en vigueur": "23 août 2019"
   },
   "history": "current-only"
 }
