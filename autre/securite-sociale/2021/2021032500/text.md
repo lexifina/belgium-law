@@ -1,0 +1,11 @@
+# 20 août 2021. - Institut national d'assurance maladie-invalidité. Règle interprétative pour le remboursement des spécialités pharmaceutiques ayant la rilpivirine comme unique principe actif (forme orale).
+
+SERVICE PUBLIC FEDERAL SECURITE SOCIALE
+
+Institut national d'assurance maladie-invalidité Règle interprétative Sur proposition de la Commission de remboursement des médicaments du 15 juin 2021 et en application de l'article 22, 4° bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, le Comité de l'assurance soins de santé a établi le 28-06-2021 la règle interprétative suivante: Règle interprétative pour le remboursement des spécialités pharmaceutiques ayant la rilpivirine comme unique principe actif (forme orale).
+
+Question : A partir du 1er septembre 2021, dans quelle situation une spécialité pharmaceutique ayant le rilpivirine comme unique principe actif, peut-elle être remboursée dans le cadre du traitement de courte durée de l'infection par le virus de l'immunodéficience humaine de type 1 (VIH-1) chez les adultes virologiquement contrôlés (ARN du VIH-1 <50 copies/ml) sous traitement antirétroviral stable, sans preuve de résistance actuelle ou antérieure et sans antécédent d'échec virologique aux agents de la classe des inhibiteurs non-nucléosidiques de la transcriptase inverse (INNTI) et des inhibiteurs d'intégrase (INI) en combinaison avec le cabotégravir oral (VocabriaR) ? Réponse : La forme orale de la spécialité pharmaceutique à base de rilpivirine (EdurantR 25mg) peut être remboursée sur la base d'une demande électronique dans le § 6290000 ou sur la base du formulaire de demande obligatoire standardisé existant pour EdurantR au § 6290000, complété(e) par le médecin-spécialiste responsable du traitement associé à un centre de référence SIDA ayant conclu une convention avec l'INAMI, qui certifie ainsi qu'au moment de la demande, le bénéficiaire se trouve dans la situation visée par le nouveau § 10870100 pour la forme orale du cabotégravir (VocabriaR 30mg).
+
+La règle interprétative précitée prend effet le 1er septembre 2021.
+
+Le Fonctionnaire dirigeant, La présidente, Brieuc VAN DAMME Anne KIRSCH Directeur-général des soins de santé
