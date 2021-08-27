@@ -1,20 +1,24 @@
 {
   "id": "2009029480",
-  "title": "30 avril 2009. - Décret réglant les conditions de reconnaissance et de subventionnement d'une instance d'autorégulation de la déontologie journalistique",
-  "act": "NUMAC 2009029480",
+  "title": "30 AVRIL 2009. - Décret réglant les conditions de reconnaissance et de subventionnement d'une instance d'autorégulation de la déontologie journalistique",
+  "act": "NUMAC 2009029480, dossier 2009-04-30/D5",
   "made": "2009-04-30",
   "published": "2009-09-10",
-  "in_force": "2009-09-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 septembre 2009; première version, avant le texte consolidé Justel déjà publié (en vigueur 27 août 2021)",
-  "kind": "enactment",
-  "text_as_of": "2009-09-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2009029480.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-08-27",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 27 août 2021 (En vigueur : 27-08-2021); entrée en vigueur du texte : 20 septembre 2009",
+  "kind": "consolidation",
+  "text_as_of": "2021-08-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2009/04/30/2009029480/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2009029480.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-08-27"
+    "Source": "Communauté française",
+    "Publication": "2009-09-10",
+    "Numéro": "2009029480",
+    "page": "61629",
+    "Dossier numéro": "2009-04-30/D5",
+    "Entrée en vigueur": "20 septembre 2009",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
