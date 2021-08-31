@@ -1,20 +1,22 @@
 {
   "id": "2020205341",
-  "title": "26 novembre 2020. - Arrêté du Gouvernement wallon fixant les modalités d'octroi d'une subvention à toute personne physique pour l'achat d'un vélo (Intitulé remplacé par ARW 2021-08-26/04 , art. 8, 002; ED : 31-08-2021)",
-  "act": "NUMAC 2020205341",
+  "title": "26 NOVEMBRE 2020. - Arrêté du Gouvernement wallon fixant les modalités d'octroi d'une subvention à toute personne physique pour l'achat d'un vélo (Intitulé remplacé par ARW 2021-08-26/04 , art. 8, 002; En vigueur : 31-08-2021)",
+  "act": "NUMAC 2020205341, dossier 2020-11-26/28",
   "made": "2020-11-26",
   "published": "2020-12-15",
-  "in_force": "2020-12-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 août 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2020205341.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-08-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 août 2021 (En vigueur : 31-08-2021); entrée en vigueur du texte : 25 décembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-09-08",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020205341&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-08-31"
+    "Source": "Service public de Wallonie",
+    "Publication": "15 décembre 2020",
+    "Numéro": "2020205341",
+    "page": "88400",
+    "Dossier numéro": "2020-11-26/28",
+    "Entrée en vigueur": "25 décembre 2020"
   },
   "history": "current-only"
 }
