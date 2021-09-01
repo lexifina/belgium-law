@@ -1,11 +1,13 @@
-# 12 juillet 2021. - Loi portant des dispositions urgentes en matière de Justice
+# 12 JUILLET 2021. - Loi portant des dispositions urgentes en matière de Justice
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2021031830.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Justice.
 
-Text as Justel publishes it, dated 2021-07-20. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/loi/2021/07/12/2021031830/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2021031830.md (CC0 copy of Justel))).
+
+Current consolidated text as Justel publishes it (updated to 2021-12-30), dated 2021-09-01, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2021-07-12. Published: 2021-07-20.
 
-In-force basis: texte tel que publié au Moniteur belge le 20 juillet 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2021)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2021 (En vigueur : 01-09-2021); entrée en vigueur du texte : 30 juillet 2021
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
