@@ -1,20 +1,22 @@
 {
   "id": "2020020886",
-  "title": "8 mai 2020. - Décret contenant des mesures temporaires urgentes dans le domaine de l'enseignement suite à la crise du coronavirus",
-  "act": "NUMAC 2020020886",
+  "title": "8 MAI 2020. - Décret contenant des mesures temporaires urgentes dans le domaine de l'enseignement suite à la crise du coronavirus",
+  "act": "NUMAC 2020020886, dossier 2020-05-08/10",
   "made": "2020-05-08",
   "published": "2020-05-14",
-  "in_force": "2020-05-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 mai 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-05-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2020020886.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2021 (En vigueur : 01-09-2021); entrée en vigueur du texte : 15 mai 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020020886&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-09-01"
+    "Source": "Autorité flamande",
+    "Publication": "14 mai 2020",
+    "Numéro": "2020020886",
+    "page": "34106",
+    "Dossier numéro": "2020-05-08/10",
+    "Entrée en vigueur": "15 mai 2020"
   },
   "history": "current-only"
 }
