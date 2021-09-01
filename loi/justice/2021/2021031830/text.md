@@ -1,47 +1,71 @@
-# 12 juillet 2021. - Loi portant des dispositions urgentes en matière de Justice
+### CHAPITRE 1er. - Disposition générale
 
-12 JUILLET 2021. - Loi portant des dispositions urgentes en matière de Justice
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
 
-PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+### CHAPITRE 2. - Modifications du Code d'instruction criminelle
 
-Les Chambres ont adopté et Nous sanctionnons ce qui suit : CHAPITRE 1er. - Disposition générale
+Article 2. L'article 127, § 3, du Code d'instruction criminelle, remplacé par la loi du 31 mai 2005, est complété par deux alinéas rédigés comme suit :
 
-Article 1er.La présente loi règle une matière visée à l'article 74 de la Constitution. CHAPITRE 2. - Modifications du Code d'instruction criminelle
+" L'inculpé et la partie civile peuvent introduire une demande auprès du juge d'instruction conformément à l'article 90septies, § 6, alinéa 2.
 
-Art. 2. L'article 127, § 3, du Code d'instruction criminelle, remplacé par la loi du 31 mai 2005Documents pertinents retrouvés type loi prom. 31/05/2005 pub. 16/06/2005 numac 2005009468 source service public federal justice Loi modifiant la loi du 13 mars 1973 relative à l'indemnité en cas de détention préventive inopérante, la loi du 20 juillet 1990 relative à la détention préventive et certaines dispositions du Code d'instruction criminelle fermer, est complété par deux alinéas rédigés comme suit : « L'inculpé et la partie civile peuvent introduire une demande auprès du juge d'instruction conformément à l'article 90septies, § 6, alinéa 2.
+Les demandes mentionnées au présent paragraphe doivent, à peine d'irrecevabilité, être adressées ou déposées au greffe du tribunal de première instance dans le délai visé au paragraphe 2. ".
 
-Les demandes mentionnées au présent paragraphe doivent, à peine d'irrecevabilité, être adressées ou déposées au greffe du tribunal de première instance dans le délai visé au paragraphe 2. ».
+Article 3. L'article 216bis, § 1er, alinéa 7, du même Code, inséré par la loi du 28 juin 1984 et modifié en dernier lieu par la loi du 18 mars 2018, est complété par la phrase suivante:
 
-Art. 3. L'article 216bis, § 1er, alinéa 7, du même Code, inséré par la loi du 28 juin 1984 et modifié en dernier lieu par la loi du 18 mars 2018, est complété par la phrase suivante: « Les paiements effectués par le contrevenant sont d'abord affectés à cette redevance administrative. ». CHAPITRE 3. - Modification du Code judiciaire
+" Les paiements effectués par le contrevenant sont d'abord affectés à cette redevance administrative. ".
 
-Art. 4. L'article 383 du Code judiciaire, remplacé par la loi du 17 juillet 1984 et modifié en dernier lieu par la loi du 10 mai 2021, est complété par un paragraphe 5 rédigé comme suit: « § 5. A leur demande, les magistrats qui ont été autorisés à continuer à exercer leur fonction conformément à l'article 383ter peuvent, à l'expiration de cette autorisation, être désignés pour exercer les fonctions de magistrat suppléant conformément au paragraphe 2. ». CHAPITRE 4. - Modification de la loi du 30 juillet 2013Documents pertinents retrouvés type loi prom. 30/07/2013 pub. 27/09/2013 numac 2013009420 source service public federal justice Loi portant création d'un tribunal de la famille et de la jeunesse fermer portant création d'un tribunal de la famille et de la jeunesse
+### CHAPITRE 3. - Modification du Code judiciaire
 
-Art. 5. A l'article 273 de la loi du 30 juillet 2013Documents pertinents retrouvés type loi prom. 30/07/2013 pub. 27/09/2013 numac 2013009420 source service public federal justice Loi portant création d'un tribunal de la famille et de la jeunesse fermer portant création d'un tribunal de la famille et de la jeunesse, les modifications suivantes sont apportées : 1° dans l'alinéa 1er, les mots « et le ministre ayant les Familles dans ses attributions au cours de la sixième année suivant celle de son entrée en vigueur » sont abrogés;2° l'alinéa 2 est remplacé par ce qui suit: « Le ministre de la Justice transmet le rapport de cette évaluation à la Chambre des représentants au plus tard le 30 septembre 2023.». CHAPITRE 5. - Modification de la loi du 5 mai 2019Documents pertinents retrouvés type loi prom. 05/05/2019 pub. 16/05/2019 numac 2019030485 source service public federal justice Loi modifiant le Code d'instruction criminelle et le Code judiciaire en ce qui concerne la publication des jugements et des arrêts fermer modifiant le Code d'instruction criminelle et le Code judiciaire en ce qui concerne la publication des jugements et des arrêts
+Article 4. L'article 383 du Code judiciaire, remplacé par la loi du 17 juillet 1984 et modifié en dernier lieu par la loi du 10 mai 2021, est complété par un paragraphe 5 rédigé comme suit:
 
-Art. 6. Dans l'article 9 de la loi du 5 mai 2019Documents pertinents retrouvés type loi prom. 05/05/2019 pub. 16/05/2019 numac 2019030485 source service public federal justice Loi modifiant le Code d'instruction criminelle et le Code judiciaire en ce qui concerne la publication des jugements et des arrêts fermer modifiant le Code d'instruction criminelle et le Code judiciaire en ce qui concerne la publication des jugements et des arrêts, modifié par la loi du 31 juillet 2020, les mots « le 1er septembre 2021 » sont remplacés par les mots « le 1er septembre 2022 ». CHAPITRE 6. - De l'indemnité de bureau accordée au personnel judiciaire pour le télétravail effectué lors de la crise sanitaire liée au coronavirus COVID-19
+" § 5. A leur demande, les magistrats qui ont été autorisés à continuer à exercer leur fonction conformément à l'article 383ter peuvent, à l'expiration de cette autorisation, être désignés pour exercer les fonctions de magistrat suppléant conformément au paragraphe 2. ".
 
-Art. 7. Pour la période du 1er janvier 2021 au 31 août 2021 inclus, une indemnité forfaitaire de bureau de 20 euros par mois est accordée au membre du personnel judiciaire qui a ou aura effectué du télétravail en supplément de l'indemnité pour frais de télétravail mensuelle.
+### CHAPITRE 4. - Modification de la loi du 30 juillet 2013 portant création d'un tribunal de la famille et de la jeunesse
 
-Pour avoir droit à cette indemnité supplémentaire, le membre du personnel judiciaire doit avoir télétravaillé pendant au moins quatre jours au cours du mois concerné dans cette période de référence. CHAPITRE 7. - Modification du Code civil
+Article 5. A l'article 273 de la loi du 30 juillet 2013 portant création d'un tribunal de la famille et de la jeunesse, les modifications suivantes sont apportées :
 
-Art. 8. L'article 3.182 du Code civil est complété par un alinéa rédigé comme suit: « L'alinéa 2 ne s'applique pas en ce qui concerne la saisie et l'hypothèque lorsque le droit de superficie-conséquence découle d'un droit d'usage administratif. ». CHAPITRE 8. - Création de cadres temporaires en vue du procès d'assises des attentats du 22 mars 2016
+1° dans l'alinéa 1er, les mots " et le ministre ayant les Familles dans ses attributions au cours de la sixième année suivant celle de son entrée en vigueur " sont abrogés;
 
-Art. 9. Outre le cadre fixé dans le tableau visé à l'article 1er de la loi du 3 avril 1953 d'organisation judiciaire et le cadre temporaire fixé dans le tableau visé à l'article 2 de la loi du 29 novembre 2001 fixant un cadre temporaire de conseillers en vue de résorber l'arriéré judiciaire dans les cours d'appel, il est créé, pour une période prenant cours au 1er janvier 2022 et venant à expiration le 1er janvier 2024, un cadre temporaire de quatre conseillers à la cour d'appel de Bruxelles.
+2° l'alinéa 2 est remplacé par ce qui suit:
 
-Les quatre conseillers visés à l'alinéa 1er sont présentés par la commission de nomination et de désignation francophone du Conseil supérieur de la Justice. Ils n'entrent pas en compte pour le quota visé à l'article 43bis, § 3, alinéa 3, de la loi du 15 juin 1935Documents pertinents retrouvés type loi prom. 15/06/1935 pub. 11/10/2011 numac 2011000619 source service public federal interieur Loi concernant l'emploi des langues en matière judiciaire. - Coordination officieuse en langue allemande fermer concernant l'emploi des langues en matière judiciaire.
+" Le ministre de la Justice transmet le rapport de cette évaluation à la Chambre des représentants au plus tard le 30 septembre 2023. ".
 
-Art. 10. Outre le cadre fixé dans le tableau III « Tribunaux de première instance » annexé à la loi du 3 avril 1953 d'organisation judiciaire, il est créé pour le tribunal de première instance francophone de Bruxelles, pour une période prenant cours au 1er janvier 2022 et venant à expiration le 1er janvier 2024, un cadre temporaire de quatre juges.
+### CHAPITRE 5. - Modification de la loi du 5 mai 2019 modifiant le Code d'instruction criminelle et le Code judiciaire en ce qui concerne la publication des jugements et des arrêts
 
-Les quatre juges visés à l'alinéa 1er n'entrent pas en compte pour le quota visé à l'article 43, § 5, alinéa 1er, de la loi du 15 juin 1935Documents pertinents retrouvés type loi prom. 15/06/1935 pub. 11/10/2011 numac 2011000619 source service public federal interieur Loi concernant l'emploi des langues en matière judiciaire. - Coordination officieuse en langue allemande fermer concernant l'emploi des langues en matière judiciaire.
+Article 6. Dans l'article 9 de la loi du 5 mai 2019 modifiant le Code d'instruction criminelle et le Code judiciaire en ce qui concerne la publication des jugements et des arrêts, modifié par la loi du 31 juillet 2020, les mots " le 1er septembre 2021 " sont remplacés par les mots " le 1er septembre 2022 ".
 
-Art. 11. Outre le cadre fixé à l'article 1er de la loi du 2 juillet 1975 déterminant le cadre du personnel des tribunaux de première instance, il est créé pour le tribunal de première instance francophone de Bruxelles, pour une période prenant cours au 1er janvier 2022 et venant à expiration le 1er janvier 2024, un cadre temporaire de dix greffiers.
+### CHAPITRE 6. - De l'indemnité de bureau accordée au personnel judiciaire pour le télétravail effectué lors de la crise sanitaire liée au coronavirus COVID-19
 
-Les dix greffiers visés à l'alinéa 1er n'entrent pas en compte pour le quota visé à l'article 53, § 3, alinéa 2, de la loi du 15 juin 1935Documents pertinents retrouvés type loi prom. 15/06/1935 pub. 11/10/2011 numac 2011000619 source service public federal interieur Loi concernant l'emploi des langues en matière judiciaire. - Coordination officieuse en langue allemande fermer concernant l'emploi des langues en matière judiciaire. CHAPITRE 9. - Entrée en vigueur
+Article 7. Pour la période [¹ pendant laquelle une telle indemnité est accordée aux membres du personnel des services publics fédéraux]¹, une indemnité forfaitaire de bureau de 20 euros par mois est accordée au membre du personnel judiciaire qui a ou aura effectué du télétravail en supplément de l'indemnité pour frais de télétravail mensuelle.
 
-Art. 12. L'article 7 produit ses effets le 1er janvier 2021.
+Pour avoir droit à cette indemnité supplémentaire, le membre du personnel judiciaire doit avoir télétravaillé pendant au moins quatre jours au cours du mois concerné dans cette période de référence.
 
-Art. 13. L'article 8 produit ses effets le 1er septembre 2021.
+----------
 
-Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le MONITEUR BELGE. Donné à Bruxelles, le 12 juillet 2021.
+(1)<L [2021-12-23/07](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021122307), art. 92, 002; En vigueur : 01-09-2021>
 
-PHILIPPE Par le Roi : Le Ministre de la Justice, V. VAN QUICKENBORNE Scellé du sceau de l'Etat : Le Ministre de la Justice, V. VAN QUICKENBORNE _______ Note Chambre des représentants (www.lachambre.be) Documents. 55-2084 Compte rendu intégral: 30 juin 2021
+### CHAPITRE 7. - Modification du Code civil
+
+Article 8. L'article 3.182 du Code civil est complété par un alinéa rédigé comme suit:
+
+" L'alinéa 2 ne s'applique pas en ce qui concerne la saisie et l'hypothèque lorsque le droit de superficie-conséquence découle d'un droit d'usage administratif. ".
+
+### CHAPITRE 8. - Création de cadres temporaires en vue du procès d'assises des attentats du 22 mars 2016
+
+Article 9. Outre le cadre fixé dans le tableau visé à l'article 1er de la loi du 3 avril 1953 d'organisation judiciaire et le cadre temporaire fixé dans le tableau visé à l'article 2 de la loi du 29 novembre 2001 fixant un cadre temporaire de conseillers en vue de résorber l'arriéré judiciaire dans les cours d'appel, il est créé, pour une période prenant cours au 1er janvier 2022 et venant à expiration le 1er janvier 2024, un cadre temporaire de quatre conseillers à la cour d'appel de Bruxelles.
+
+Les quatre conseillers visés à l'alinéa 1er sont présentés par la commission de nomination et de désignation francophone du Conseil supérieur de la Justice. Ils n'entrent pas en compte pour le quota visé à l'article 43bis, § 3, alinéa 3, de la loi du 15 juin 1935 concernant l'emploi des langues en matière judiciaire.
+
+Article 10. Outre le cadre fixé dans le tableau III " Tribunaux de première instance " annexé à la loi du 3 avril 1953 d'organisation judiciaire, il est créé pour le tribunal de première instance francophone de Bruxelles, pour une période prenant cours au 1er janvier 2022 et venant à expiration le 1er janvier 2024, un cadre temporaire de quatre juges.
+
+Les quatre juges visés à l'alinéa 1er n'entrent pas en compte pour le quota visé à l'article 43, § 5, alinéa 1er, de la loi du 15 juin 1935 concernant l'emploi des langues en matière judiciaire.
+
+Article 11. Outre le cadre fixé à l'article 1er de la loi du 2 juillet 1975 déterminant le cadre du personnel des tribunaux de première instance, il est créé pour le tribunal de première instance francophone de Bruxelles, pour une période prenant cours au 1er janvier 2022 et venant à expiration le 1er janvier 2024, un cadre temporaire de dix greffiers.
+
+Les dix greffiers visés à l'alinéa 1er n'entrent pas en compte pour le quota visé à l'article 53, § 3, alinéa 2, de la loi du 15 juin 1935 concernant l'emploi des langues en matière judiciaire.
+
+### CHAPITRE 9. - Entrée en vigueur
+
+Article 12. L'article 7 produit ses effets le 1er janvier 2021.
+
+Article 13. L'article 8 produit ses effets le 1er septembre 2021.
