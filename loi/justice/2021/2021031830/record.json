@@ -1,20 +1,24 @@
 {
   "id": "2021031830",
-  "title": "12 juillet 2021. - Loi portant des dispositions urgentes en matière de Justice",
-  "act": "NUMAC 2021031830",
+  "title": "12 JUILLET 2021. - Loi portant des dispositions urgentes en matière de Justice",
+  "act": "NUMAC 2021031830, dossier 2021-07-12/03",
   "made": "2021-07-12",
   "published": "2021-07-20",
-  "in_force": "2021-07-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 juillet 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2021-07-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2021031830.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2021 (En vigueur : 01-09-2021); entrée en vigueur du texte : 30 juillet 2021",
+  "kind": "consolidation",
+  "text_as_of": "2021-12-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2021/07/12/2021031830/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2021031830.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-09-01"
+    "Source": "Justice",
+    "Publication": "2021-07-20",
+    "Numéro": "2021031830",
+    "page": "71594",
+    "Dossier numéro": "2021-07-12/03",
+    "Entrée en vigueur": "30 juillet 2021",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
