@@ -1,20 +1,22 @@
 {
   "id": "2020043732",
-  "title": "19 novembre 2020. - Arrêté du Gouvernement de la Communauté française relatif à l'admission aux subventions d'un établissement d'enseignement secondaire ordinaire",
-  "act": "NUMAC 2020043732",
+  "title": "19 NOVEMBRE 2020. - Arrêté du Gouvernement de la Communauté française relatif à l'admission aux subventions d'un établissement d'enseignement secondaire ordinaire",
+  "act": "NUMAC 2020043732, dossier 2020-11-19/10",
   "made": "2020-11-19",
   "published": "2020-11-26",
-  "in_force": "2020-11-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 novembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-11-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2020043732.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2021 (En vigueur : 01-09-2021); entrée en vigueur du texte : 26 novembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020043732&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-09-01"
+    "Source": "Communauté française",
+    "Publication": "26 novembre 2020",
+    "Numéro": "2020043732",
+    "page": "83328",
+    "Dossier numéro": "2020-11-19/10",
+    "Entrée en vigueur": "26 novembre 2020"
   },
   "history": "current-only"
 }
