@@ -1,0 +1,647 @@
+# Besluit van de Vlaamse Regering van 12 maart 2021 tot goedkeuring van de programmatie van duale structuuronderdelen in het buitengewoon secundair onderwijs
+
+Rechtsgrond
+
+Dit besluit is gebaseerd op:
+
+- de Codex Secundair Onderwijs van 17 december 2010, artikel 357/63, ingevoegd bij het decreet van 30 november 2018.
+
+Vormvereiste
+
+De volgende vormvereisten zijn vervuld:
+
+- De Vlaamse Onderwijsraad heeft advies gegeven op 21 januari 2021;
+
+- De Sociaal-Economische Raad van Vlaanderen heeft advies gegeven op 08 februari 2021;
+
+- De onderwijsinspectie en het Agentschap voor Onderwijsdiensten hebben advies gegeven op 08 februari 2021
+
+- De Inspectie van Financiën heeft advies gegeven op 03 maart 2021;
+
+- Begrotingsakkoord is niet verreist.
+
+Motivering
+
+Dit besluit is gebaseerd op het volgende motief:
+
+- de kwaliteit van de uitstroom van het buitengewoon secundair onderwijs versterken, door duaal leren verder uit te bouwen tot een volwaardige leerweg.
+
+Initiatiefnemers
+
+Dit besluit wordt voorgesteld door de Vlaamse minister van Onderwijs, Sport, Dierenwelzijn en Vlaamse Rand en de Vlaamse minister van Economie, Innovatie, Werk, Sociale economie en Landbouw.
+
+Na beraadslaging,
+
+DE VLAAMSE REGERING BESLUIT:
+
+### Artikel 1.
+
+Aan de volgende onderwijsinstellingen wordt, met toepassing van artikel 357/63 van de Codex Secundair Onderwijs van 17 december 2010, voor het schooljaar 2021-2022 toestemming verleend om de volgende programmatie aan te bie&den:
+
+1° GO! IBSO Woudlucht
+
+Prosperdreef 3
+
+3001 Leuven
+
+Integratiefase Medewerker groen-en tuinbeheer duaal
+
+2° GO! Next SBSO De Dageraad
+
+Tapstraat 12
+
+3720 Kortessem
+
+Kwalificatiefase Medewerker (banket)bakkerij duaal
+
+3° GO! Next SBSO De Dageraad
+
+Tapstraat 12
+
+3720 Kortessem
+
+Integratiefase Medewerker fastfood duaal
+
+4° GO! SBSO Helix
+
+Speelpleinstraat 77
+
+3920 Lommel
+
+Integratiefase Medewerker fastfood duaal
+
+5° GO! SBSO Helix
+
+Speelpleinstraat 77
+
+3920 Lommel
+
+Integratiefase Medewerker groen-en tuinbeheer duaal
+
+6° GO! SBSO De Varens
+
+Nieuwe St.-Annadreef 27
+
+8200 Brugge
+
+Kwalificatiefase Keukenmedewerker duaal
+
+7° GO! SBSO De Varens
+
+Nieuwe St.-Annadreef 27
+
+8200 Brugge
+
+Integratiefase Keukenmedewerker duaal
+
+8° GO! SBSO De Varens
+
+Nieuwe St.-Annadreef 27
+
+8200 Brugge
+
+Kwalificatiefase Medewerker hout duaal
+
+9° GO! SBSO De Varens
+
+Nieuwe St.-Annadreef 27
+
+8200 Brugge
+
+Integratiefase Medewerker hout duaal
+
+10° GO! SBSO De Varens
+
+Nieuwe St.-Annadreef 27
+
+8200 Brugge
+
+Kwalificatiefase Machinaal houtbewerker duaal
+
+11° GO! SBSO De Varens
+
+Nieuwe St.-Annadreef 27
+
+8200 Brugge
+
+Integratiefase Machinaal houtbewerker
+
+12° GO! athena-campus Ter Bruyninge BuSO
+
+Bruyningstraat 52
+
+8510 Kortrijk
+
+Kwalificatiefase Keukenmedewerker duaal
+
+13° GO! athena-campus Ter Bruyninge BuSO
+
+Bruyningstraat 52
+
+8510 Kortrijk
+
+Integratiefase Keukenmedewerker duaal
+
+14° GO! athena-campus Ter Bruyninge BuSO
+
+Bruyningstraat 52
+
+8510 Kortrijk
+
+Integratiefase Medewerker groen-en tuinbeheer duaal
+
+15° Buso Kasterlinden
+
+Groot-Bijgaardenstraat 434
+
+1082 Sint-Agatha-Berchem
+
+Kwalificatiefase Magazijnmedewerker duaal
+
+16° Buso Kasterlinden
+
+Groot-Bijgaardenstraat 434
+
+1082 Sint-Agatha-Berchem
+
+Integratiefase Magazijnmedewerker duaal
+
+17° Buso Kasterlinden
+
+Groot-Bijgaardenstraat 434
+
+1082 Sint-Agatha-Berchem
+
+Kwalificatiefase keukenmedewerker duaal
+
+18° Buso Kasterlinden
+
+Groot-Bijgaardenstraat 434
+
+1082 Sint-Agatha-Berchem
+
+Integratiefase keukenmedewerker duaal
+
+19° Buso Kasterlinden
+
+Groot-Bijgaardenstraat 434
+
+1082 Sint-Agatha-Berchem
+
+Integratiefase Medewerker fastfood duaal
+
+20° Buso Maria Assumpta
+
+Heiveld 15
+
+1745 Opwijk
+
+Kwalificatiefase Keukenmedewerker duaal
+
+21° Buso Maria Assumpta
+
+Heiveld 15
+
+1745 Opwijk
+
+Integratiefase Keukenmedewerker duaal
+
+22° Gemeentelijke BuSO school 't Schoolhuis
+
+Schoolstraat 11
+
+1745 Opwijk
+
+Kwalificatiefase Voorbewerker carrosserie duaal
+
+23° Gemeentelijke BuSO school 't Schoolhuis
+
+Schoolstraat 11
+
+1745 Opwijk
+
+Integratiefase Voorbewerker carrosserie duaal
+
+24° Gemeentelijke BuSO school 't Schoolhuis
+
+Schoolstraat 11
+
+1745 Opwijk
+
+Integratiefase Schilder duaal
+
+25° Buso Kristus-Koning
+
+Behaniënlei 5
+
+2960 Brecht
+
+Integratiefase Schilder duaal
+
+26° Buso Kristus-Koning
+
+Behaniënlei 5
+
+2960 Brecht
+
+Integratiefase Medewerker groen-en tuinbeheer duaal
+
+27° Buso Kristus-Koning
+
+Behaniënlei 5
+
+2960 Brecht
+
+Kwalificatiefase Assistent plantaardige productie duaal
+
+28° Buso Kristus-Koning
+
+Behaniënlei 5
+
+2960 Brecht
+
+Integratiefase Assistent plantaardige productie duaal
+
+29° Buso Kristus-Koning
+
+Behaniënlei 5
+
+2960 Brecht
+
+Kwalificatiefase Magazijnmedewerker duaal
+
+30° Buso Kristus-Koning
+
+Behaniënlei 5
+
+2960 Brecht
+
+Integratiefase Magazijnmedewerker duaal
+
+31° Gemeentelijke Buso Galbergen
+
+Don Boscostraat 39
+
+2400 Mol
+
+Kwalificatiefase Keukenmedewerker duaal
+
+32° Provinciale BuSO De Wissel
+
+Arbeidsstraat 66
+
+3600 Genk
+
+Kwalificatiefase Medewerker fastfood duaal
+
+33° Provinciale BuSO De Wissel
+
+Arbeidsstraat 66
+
+3600 Genk
+
+Integratiefase Medewerker fastfood duaal
+
+34° STEBO Dilsen
+
+Rijksweg 454
+
+3650 Dilsen-Stokkem
+
+Kwalificatiefase Schilder duaal
+
+35° STEBO Dilsen
+
+Rijksweg 454
+
+3650 Dilsen-Stokkem
+
+Integratiefase Schilder duaal
+
+36° STEBO Dilsen
+
+Rijksweg 454
+
+3650 Dilsen-Stokkem
+
+Kwalificatiefase Medewerker hout duaal
+
+37° STEBO Dilsen
+
+Rijksweg 454
+
+3650 Dilsen-Stokkem
+
+Integratiefase Medewerker hout duaal
+
+38° STEBO Dilsen
+
+Rijksweg 454
+
+3650 Dilsen-Stokkem
+
+Kwalificatiefase Machinaal houtbewerker
+
+39° STEBO Dilsen
+
+Rijksweg 454
+
+3650 Dilsen-Stokkem
+
+Integratiefase Machinaal houtbewerker duaal
+
+40° Provinciale Buso PROVIL ION
+
+Duinenstraat 1
+
+3920 Lommel
+
+Integratiefase Medewerker fastfood duaal
+
+41° Provinciale Buso PROVIL ION
+
+Duinenstraat 1
+
+3920 Lommel
+
+Kwalificatiefase Machinaal houtbewerker duaal
+
+42° Provinciale Buso PROVIL ION
+
+Duinenstraat 1
+
+3920 Lommel
+
+Integratiefase Machinaal houtbewerker duaal
+
+43° Secundaire scholen St.-Ferdinand OV3
+
+St.-Ferdinandstraat 1
+
+3560 Lummen
+
+Kwalificatiefase Assistent plantaardige productie duaal
+
+44° Buso Ter Strepe
+
+Westendelaan 39
+
+8430 Middelkerke
+
+Kwalificatiefase Medewerker fastfood duaal
+
+45° Buso Ter Strepe
+
+Westendelaan 39
+
+8430 Middelkerke
+
+Integratiefase Medewerker groen-en tuinbeheer duaal
+
+46° Buso Ter Strepe
+
+Westendelaan 39
+
+8430 Middelkerke
+
+Kwalificatiefase Keukenmedewerker duaal
+
+47° Buso Ter Strepe
+
+Westendelaan 39
+
+8430 Middelkerke
+
+Integratiefase Keukenmedewerker duaal
+
+48° Buso Ter Strepe
+
+Westendelaan 39
+
+8430 Middelkerke
+
+Kwalificatiefase Medewerker (banket)bakkerij duaal
+
+49° Buso Ter Strepe
+
+Westendelaan 39
+
+8430 Middelkerke
+
+Integratiefase Medewerker (banket)bakkerij duaal
+
+50° Sint-Paulusschool campus VTI/VIBSO
+
+Toekomststraat 75
+
+8790 Waregem
+
+Kwalificatiefase Keukenmedewerker duaal
+
+51° Sint-Paulusschool campus VTI/VIBSO
+
+Toekomststraat 75
+
+8790 Waregem
+
+Integratiefase Keukenmedewerker duaal
+
+52° Sint-Paulusschool campus VTI/VIBSO
+
+Toekomststraat 75
+
+8790 Waregem
+
+Kwalificatiefase Machinaal houtbewerker duaal
+
+53° Sint-Paulusschool campus VTI/VIBSO
+
+Toekomststraat 75
+
+8790 Waregem
+
+Integratiefase Machinaal houtbewerker duaal
+
+54° Sint-Paulusschool campus VTI/VIBSO
+
+Toekomststraat 75
+
+8790 Waregem
+
+Kwalificatiefase Medewerker hout duaal
+
+55° Sint-Paulusschool campus VTI/VIBSO
+
+Toekomststraat 75
+
+8790 Waregem
+
+Integratiefase Medewerker hout duaal
+
+56° Buso Sint-Idesbald
+
+De Zilten 52
+
+8800 Roeselare
+
+Kwalificatiefase Keukenmedewerker duaal
+
+57° Buso Sint-Idesbald
+
+De Zilten 52
+
+8800 Roeselare
+
+Integratiefase Keukenmedewerker duaal
+
+58° Buso Sint-Idesbald
+
+De Zilten 52
+
+8800 Roeselare
+
+Kwalificatiefase Medewerker hout duaal
+
+59° Buso Sint-Idesbald
+
+De Zilten 52
+
+8800 Roeselare
+
+Integratiefase Medewerker hout duaal
+
+60° Buso Sint-Idesbald
+
+De Zilten 52
+
+8800 Roeselare
+
+Kwalificatiefase Machinaal houtbewerker duaal
+
+61° Buso Sint-Idesbald
+
+De Zilten 52
+
+8800 Roeselare
+
+Integratiefase Machinaal houtbewerker duaal
+
+62° Buso De Ast
+
+Boeschepestraat 46
+
+8970 Poperinge
+
+Kwalificatiefase Keukenmedewerker duaal
+
+63° Buso De Ast
+
+Boeschepestraat 46
+
+8970 Poperinge
+
+Integratiefase Keukenmedewerker duaal
+
+64° Buso Styrka Sec.Ond.
+
+Ebergiste De Deynestraat 1
+
+9000 Gent
+
+Kwalificatiefase Keukenmedewerker duaal
+
+65° Buso Styrka Sec.Ond.
+
+Ebergiste De Deynestraat 1
+
+9000 Gent
+
+Integratiefase Keukenmedewerker duaal
+
+66° Buso Styrka Sec.Ond.
+
+Ebergiste De Deynestraat 1
+
+9000 Gent
+
+Kwalificatiefase Assistent plantaardige productie duaal
+
+67° Buso Styrka Sec.Ond.
+
+Ebergiste De Deynestraat 1
+
+9000 Gent
+
+Kwalificatiefase Schilder duaal
+
+68° Buso Styrka Sec.Ond.
+
+Ebergiste De Deynestraat 1
+
+9000 Gent
+
+Integratiefase Medewerker fastfood duaal
+
+69° Buso Styrka Sec.Ond.
+
+Ebergiste De Deynestraat 1
+
+9000 Gent
+
+Integratiefase Medewerker groen-en tuinbeheer duaal
+
+70° Buso De Karwij
+
+Durmelaan 118
+
+9160 Lokeren
+
+Kwalificatiefase Keukenmedewerker duaal
+
+71° Buso De Karwij
+
+Durmelaan 118
+
+9160 Lokeren
+
+Integratiefase Keukenmedewerker duaal
+
+72° Buso De Karwij
+
+Durmelaan 118
+
+9160 Lokeren
+
+Integratiefase Medewerker fastfood duaal
+
+73° Buso De Karwij
+
+Durmelaan 118
+
+9160 Lokeren
+
+Integratiefase Schilder duaal
+
+74° BuSO Hasp-O 7
+
+Naamsesteenweg 167
+
+3800 Sint-Truiden
+
+Kwalificatiefase Medewerker (banket)bakkerij duaal
+
+75° BuSO Hasp-O 7
+
+Naamsesteenweg 167
+
+3800 Sint-Truiden
+
+Integratiefase Medewerker (banket)bakkerij duaal
+
+### Artikel 2.
+
+Artikel 1 van dit besluit treedt in werking op 1 september 2021.
+
+### Artikel 3.
+
+De Vlaamse minister, bevoegd voor het onderwijs, en de Vlaamse minister, bevoegd voor het tewerkstellingsbeleid, zijn, ieder wat hem of haar betreft, belast met de uitvoering van dit besluit.
