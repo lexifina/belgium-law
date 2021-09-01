@@ -1,20 +1,24 @@
 {
   "id": "2014011041",
-  "title": "15 janvier 2014. - Loi portant dispositions diverses en matière de P.M.E",
-  "act": "NUMAC 2014011041",
+  "title": "15 JANVIER 2014. - Loi portant dispositions diverses en matière de P.M.E",
+  "act": "NUMAC 2014011041, dossier 2014-01-15/10",
   "made": "2014-01-15",
   "published": "2014-02-03",
-  "in_force": "2014-02-03",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 3 février 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2014-02-03",
-  "source_url": "https://etaamb.openjustice.be/fr/2014011041.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2021 (En vigueur : 01-09-2021); entrée en vigueur du texte : 13 février 2014",
+  "kind": "consolidation",
+  "text_as_of": "2021-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/01/15/2014011041/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014011041.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-09-01"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2014-02-03",
+    "Numéro": "2014011041",
+    "page": "9106",
+    "Dossier numéro": "2014-01-15/10",
+    "Entrée en vigueur": "13 février 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
