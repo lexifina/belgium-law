@@ -1,20 +1,22 @@
 {
   "id": "2019030742",
-  "title": "22 mai 2019. - Arrêté du Gouvernement de la Communauté française fixant le modèle de contrat à conclure entre le Gouvernement de la Communauté française et chaque organe de représentation et de coordination reconnu ou WBE en application de l'article 14 du décret du 28 mars 2019 relatif aux Cellules de soutien et d'accompagnement de l'enseignement organisé ou subventionné par la Communauté française et au statut des Conseillers au soutien et à l'accompagnement",
-  "act": "NUMAC 2019030742",
+  "title": "22 MAI 2019. - Arrêté du Gouvernement de la Communauté française fixant le modèle de contrat à conclure entre le Gouvernement de la Communauté française et chaque organe de représentation et de coordination reconnu ou WBE en application de l'article 14 du décret du 28 mars 2019 relatif aux Cellules de soutien et d'accompagnement de l'enseignement organisé ou subventionné par la Communauté française et au statut des Conseillers au soutien et à l'accompagnement",
+  "act": "NUMAC 2019030742, dossier 2019-05-22/25",
   "made": "2019-05-22",
   "published": "2019-07-18",
-  "in_force": "2019-07-18",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 18 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 septembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-18",
-  "source_url": "https://etaamb.openjustice.be/fr/2019030742.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-09-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 septembre 2021 (En vigueur : 09-09-2021); entrée en vigueur du texte : 22 mai 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-09-23",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019030742&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-09-09"
+    "Source": "Communauté française",
+    "Publication": "18 juillet 2019",
+    "Numéro": "2019030742",
+    "page": "72383",
+    "Dossier numéro": "2019-05-22/25",
+    "Entrée en vigueur": "22 mai 2019"
   },
   "history": "current-only"
 }
