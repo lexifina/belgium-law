@@ -1,0 +1,9 @@
+# 30 NOVEMBRE 2021. - Loi prolongeant la période pendant laquelle une prime temporaire est octroyée aux bénéficiaires de certaines allocations d'assistance sociale, dans le cadre des mesures dans la lutte contre la propagation du coronavirus COVID-19
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+Article 2. Dans l'article 1er de l'arrêté royal n° 47 du 26 juin 2020 pris en exécution de l'article 5, § 1er, 3° et 5°, de la loi du 27 mars 2020 accordant des pouvoirs au Roi afin de prendre des mesures dans la lutte contre la propagation du coronavirus COVID-19 (II) en vue de l'octroi d'une prime temporaire aux bénéficiaires de certaines allocations d'assistance sociale, confirmé par la loi du 24 décembre 2020 et modifié en dernier lieu par la loi du 18 juillet 2021, les mots " quinze mois consécutifs " sont remplacés par les mots " dix-huit mois consécutifs ".
+
+Article 3. Dans les articles 2, 3 et 5, du même arrêté, les mots "50 euros " sont chaque fois remplacés par les mots "25 euros".
+
+Article 4. La présente loi produit ses effets le 1er octobre 2021.
