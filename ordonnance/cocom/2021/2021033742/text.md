@@ -1,0 +1,9 @@
+# 29 OCTOBRE 2021. - Ordonnance portant assentiment de l'accord de coopération visant à la modification de l'accord de coopération du 14 juillet 2021 entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire commune, la Région wallonne et la Commission communautaire française concernant le traitement des données liées au certificat COVID numérique de l'UE et au COVID Safe Ticket, le PLF et le traitement des données à caractère personnel des travailleurs salariés et des travailleurs indépendants vivant ou résidant à l'étranger qui effectuent des activités en Belgique et modifiant l'ordonnance du 14 octobre 2021 relative à l'extension du COVID Safe Ticket en cas de nécessité découlant d'une situation épidémiologique particulière
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 135 de la Constitution.
+
+Article 2. Assentiment est donné à l'accord de coopération du 28 octobre 2021 visant à la modification de l'accord de coopération du 14 juillet 2021 entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire commune, la Région wallonne et la Commission communautaire française concernant le traitement des données liées au certificat COVID numérique de l'UE et au COVID Safe Ticket, le PLF et le traitement des données à caractère personnel des travailleurs salariés et des travailleurs indépendants vivant ou résidant à l'étranger qui effectuent des activités en Belgique
+
+Article 3. Dans l'ordonnance du 14 octobre 2021 relative du COVID Safe Ticket en cas de nécessité découlant d'une situation épidémiologique particulière, l'alinéa 3 de l'article 10 est abrogé.
+
+Article 4. La présente ordonnance entre en vigueur le 29 octobre 2021.
