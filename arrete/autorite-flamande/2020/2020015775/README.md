@@ -1,0 +1,11 @@
+# Besluit van de administrateur-generaal van 8 oktober 2020 tot het vaststellen van gronden gelegen in Grobbendonk als site 'particuliere gronden met historische activiteiten in Grobbendonk'
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1033769&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2021-11-15), dated 2021-11-15, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2020-10-08. Published: 2020-10-23.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 15 november 2021; inwerkingtreding van het document: 23 oktober 2020
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
