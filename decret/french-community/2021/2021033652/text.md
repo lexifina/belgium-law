@@ -1,0 +1,3 @@
+# 14 OCTOBRE 2021. - Décret portant confirmation de l'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 59 du 11 février 2021 relatif au soutien des Centres de rencontres et d'hébergement dans le cadre de la seconde vague de la crise sanitaire de la COVID-19
+
+Article 1. Article unique. L'arrêté du Gouvernement de la Communauté française de pouvoirs spéciaux n° 59 du 11 février 2021 relatif au soutien des centres de rencontres et d'hébergement dans le cadre de la seconde vague de la crise sanitaire de la COVID-19 est confirmé, conformément à l'article 3 du décret du 14 novembre 2020 octroyant des pouvoirs spéciaux au Gouvernement en vue de réagir à la deuxième vague de la crise sanitaire du COVID-19.
