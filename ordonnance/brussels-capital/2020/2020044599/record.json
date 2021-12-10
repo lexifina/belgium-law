@@ -1,20 +1,24 @@
 {
   "id": "2020044599",
-  "title": "18 décembre 2020. - Ordonnance contenant le Budget général des Dépenses de la Région de Bruxelles-Capitale pour l'année budgétaire 2021",
-  "act": "NUMAC 2020044599",
+  "title": "18 DECEMBRE 2020. - Ordonnance contenant le Budget général des Dépenses de la Région de Bruxelles-Capitale pour l'année budgétaire 2021",
+  "act": "NUMAC 2020044599, dossier 2020-12-18/48",
   "made": "2020-12-18",
   "published": "2021-02-09",
-  "in_force": "2021-02-09",
-  "in_force_basis": "publication tardive au Moniteur belge le 9 février 2021 (acte du 18 décembre 2020); texte tel que publié au Moniteur belge le 9 février 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 décembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2021-02-09",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044599.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-12-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 décembre 2021 (En vigueur : 10-12-2021); entrée en vigueur du texte : 1 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2022-03-23",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2020/12/18/2020044599/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020044599.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-12-10"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2021-02-09",
+    "Numéro": "2020044599",
+    "page": "10630",
+    "Dossier numéro": "2020-12-18/48",
+    "Entrée en vigueur": "1 janvier 2021",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
