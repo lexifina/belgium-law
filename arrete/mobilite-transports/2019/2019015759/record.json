@@ -1,20 +1,22 @@
 {
   "id": "2019015759",
-  "title": "3 décembre 2019. - Arrêté royal concernant le logement à bord des navires de pêche",
-  "act": "NUMAC 2019015759",
+  "title": "3 DECEMBRE 2019. - Arrêté royal concernant le logement à bord des navires de pêche",
+  "act": "NUMAC 2019015759, dossier 2019-12-03/03",
   "made": "2019-12-03",
   "published": "2019-12-16",
-  "in_force": "2019-12-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 décembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 18 décembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2019-12-16",
-  "source_url": "https://etaamb.openjustice.be/fr/2019015759.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-12-18",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 18 décembre 2021 (En vigueur : 18-12-2021); entrée en vigueur du texte : 16 décembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2021-12-18",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019015759&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal mobilite et transports",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-12-18"
+    "Source": "Mobilité et Transports",
+    "Publication": "16 décembre 2019",
+    "Numéro": "2019015759",
+    "page": "113866",
+    "Dossier numéro": "2019-12-03/03",
+    "Entrée en vigueur": "16 décembre 2019"
   },
   "history": "current-only"
 }
