@@ -1,20 +1,24 @@
 {
   "id": "2020203746",
-  "title": "3 septembre 2020. - Décret précisant les modalités du droit pour l'auteur d'une pétition d'être entendu",
-  "act": "NUMAC 2020203746",
+  "title": "3 SEPTEMBRE 2020. - Décret précisant les modalités du droit pour l'auteur d'une pétition d'être entendu",
+  "act": "NUMAC 2020203746, dossier 2020-09-03/08",
   "made": "2020-09-03",
   "published": "2020-09-10",
-  "in_force": "2020-09-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 septembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 24 décembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-09-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2020203746.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-12-24",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 24 décembre 2021 (En vigueur : 24-12-2021); entrée en vigueur du texte : 20 septembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-12-24",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2020/09/03/2020203746/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020203746.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-12-24"
+    "Source": "Service public de Wallonie",
+    "Publication": "2020-09-10",
+    "Numéro": "2020203746",
+    "page": "66068",
+    "Dossier numéro": "2020-09-03/08",
+    "Entrée en vigueur": "20 septembre 2020",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
