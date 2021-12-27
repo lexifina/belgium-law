@@ -1,0 +1,5 @@
+# 26 NOVEMBRE 2021. - Décret portant assentiment à l'accord entre le gouvernement du Royaume de Belgique, le gouvernement de la Communauté flamande, le gouvernement de la Communauté française, le gouvernement de la Communauté germanophone, le gouvernement de la Région flamande, le gouvernement de la Région wallonne, le gouvernement de la Région de Bruxelles-Capitale et le gouvernement de la République française relatif au transport intérieur de dépouilles, fait à Paris le 9 mars 2020
+
+Article 1er. Le présent décret règle une matière communautaire et régionale.
+
+Article 2. L'accord entre le gouvernement du Royaume de Belgique, le gouvernement de la Communauté flamande, le gouvernement de la Communauté française, le gouvernement de la Communauté germanophone, le gouvernement de la Région flamande, le gouvernement de la Région wallonne, le gouvernement de la Région de Bruxelles-Capitale et le gouvernement de la République française relatif au transport intérieur de dépouilles, fait à Paris le 9 mars 2020, sortira son plein et entier effet.
