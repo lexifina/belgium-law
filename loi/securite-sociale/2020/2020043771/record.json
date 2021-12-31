@@ -1,20 +1,24 @@
 {
   "id": "2020043771",
-  "title": "24 novembre 2020. - Loi visant des mesures de soutien dans le cadre de la pandemie de COVID-19",
-  "act": "NUMAC 2020043771",
+  "title": "24 NOVEMBRE 2020. - Loi visant des mesures de soutien dans le cadre de la pandemie de COVID-19",
+  "act": "NUMAC 2020043771, dossier 2020-11-24/02",
   "made": "2020-11-24",
   "published": "2020-11-30",
-  "in_force": "2020-11-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 novembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 décembre 2021)",
-  "kind": "enactment",
-  "text_as_of": "2020-11-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2020043771.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2021-12-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 décembre 2021 (En vigueur : 31-12-2021); entrée en vigueur du texte : 10 décembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2021-12-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2020/11/24/2020043771/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020043771.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2021-12-31"
+    "Source": "Sécurité sociale",
+    "Publication": "2020-11-30",
+    "Numéro": "2020043771",
+    "page": "84123",
+    "Dossier numéro": "2020-11-24/02",
+    "Entrée en vigueur": "10 décembre 2020",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
