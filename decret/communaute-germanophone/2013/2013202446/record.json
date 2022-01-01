@@ -1,20 +1,24 @@
 {
   "id": "2013202446",
-  "title": "25 mars 2013. - Décret portant reconnaissance et subventionnement d'une instance d'autorégulation de la déontologie journalistique",
-  "act": "NUMAC 2013202446",
+  "title": "25 MARS 2013. - Décret portant reconnaissance et subventionnement d'une instance d'autorégulation de la déontologie journalistique",
+  "act": "NUMAC 2013202446, dossier 2013-03-25/08",
   "made": "2013-03-25",
   "published": "2013-05-07",
-  "in_force": "2013-05-07",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 7 mai 2013; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2022)",
-  "kind": "enactment",
-  "text_as_of": "2013-05-07",
-  "source_url": "https://etaamb.openjustice.be/fr/2013202446.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2022 (En vigueur : 01-01-2022); entrée en vigueur du texte : 1 janvier 2013",
+  "kind": "consolidation",
+  "text_as_of": "2022-05-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2013/03/25/2013202446/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013202446.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute germanophone",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-01-01"
+    "Source": "Communauté germanophone",
+    "Publication": "2013-05-07",
+    "Numéro": "2013202446",
+    "page": "26649",
+    "Dossier numéro": "2013-03-25/08",
+    "Entrée en vigueur": "1 janvier 2013",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
