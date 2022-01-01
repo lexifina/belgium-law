@@ -1,20 +1,24 @@
 {
   "id": "2019013751",
-  "title": "25 avril 2019. - Arrêté du Gouvernement wallon relatif aux aides à l'investissement dans les secteurs de la production aquacole et de la transformation des produits de la pêche et de l'aquaculture",
-  "act": "NUMAC 2019013751",
+  "title": "25 AVRIL 2019. - Arrêté du Gouvernement wallon relatif aux aides à l'investissement dans les secteurs de la production aquacole et de la transformation des produits de la pêche et de l'aquaculture",
+  "act": "NUMAC 2019013751, dossier 2019-04-25/58",
   "made": "2019-04-25",
   "published": "2019-08-02",
-  "in_force": "2019-08-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 août 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2022)",
-  "kind": "enactment",
-  "text_as_of": "2019-08-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2019013751.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2022 (En vigueur : 01-01-2022); entrée en vigueur du texte : 12 août 2019",
+  "kind": "consolidation",
+  "text_as_of": "2022-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019013751&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-01-01"
+    "Source": "Service public de Wallonie",
+    "Publication": "2 août 2019",
+    "Numéro": "2019013751",
+    "page": "76160",
+    "Dossier numéro": "2019-04-25/58",
+    "Entrée en vigueur": "12 août 2019",
+    "Fin de validité": "31 décembre 2021",
+    "Erratum": "Publication du 15 octobre 2020, numéro 2020015769, page 74548 image de la publication officielle"
   },
   "history": "current-only"
 }
