@@ -1,20 +1,24 @@
 {
   "id": "2019010696",
-  "title": "30 novembre 2018. - Décret relatif à la Cohésion sociale",
-  "act": "NUMAC 2019010696",
+  "title": "30 NOVEMBRE 2018. - Décret relatif à la Cohésion sociale",
+  "act": "NUMAC 2019010696, dossier 2018-11-30/29",
   "made": "2018-11-30",
   "published": "2019-02-26",
-  "in_force": "2019-02-26",
-  "in_force_basis": "publication tardive au Moniteur belge le 26 février 2019 (acte du 30 novembre 2018); texte tel que publié au Moniteur belge le 26 février 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2022)",
-  "kind": "enactment",
-  "text_as_of": "2019-02-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2019010696.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2022 (En vigueur : 01-01-2022); entrée en vigueur du texte : 1 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2023-04-13",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2018/11/30/2019010696/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019010696.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "parlement francophone bruxellois",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-01-01"
+    "Source": "Commission communautaire française",
+    "Publication": "2019-02-26",
+    "Numéro": "2019010696",
+    "page": "19412",
+    "Dossier numéro": "2018-11-30/29",
+    "Entrée en vigueur": "1 janvier 2021",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
