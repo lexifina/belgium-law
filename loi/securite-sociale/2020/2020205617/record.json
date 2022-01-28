@@ -1,20 +1,23 @@
 {
   "id": "2020205617",
-  "title": "24 décembre 2020. - Loi relative au travail associatif",
-  "act": "NUMAC 2020205617",
+  "title": "24 DECEMBRE 2020. - Loi relative au travail associatif",
+  "act": "NUMAC 2020205617, dossier 2020-12-24/08",
   "made": "2020-12-24",
   "published": "2020-12-31",
-  "in_force": "2020-12-31",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 31 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 28 janvier 2022)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-31",
-  "source_url": "https://etaamb.openjustice.be/fr/2020205617.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-01-28",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 28 janvier 2022 (En vigueur : 28-01-2022); entrée en vigueur du texte : 1 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2022-01-28",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020205617&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-01-28"
+    "Source": "Sécurité sociale",
+    "Publication": "31 décembre 2020",
+    "Numéro": "2020205617",
+    "page": "98046",
+    "Dossier numéro": "2020-12-24/08",
+    "Entrée en vigueur": "1 janvier 2021",
+    "Fin de validité": "31 décembre 2021"
   },
   "history": "current-only"
 }
