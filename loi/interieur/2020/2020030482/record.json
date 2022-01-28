@@ -1,20 +1,24 @@
 {
   "id": "2020030482",
-  "title": "23 mars 2020. - Loi visant à flouter les images d'établissements nucléaires et sensibles et à limiter la prise ou la diffusion de photographies aériennes de ces établissements dans l'intérêt de la sécurité publique",
-  "act": "NUMAC 2020030482",
+  "title": "23 MARS 2020. - Loi visant à flouter les images d'établissements nucléaires et sensibles et à limiter la prise ou la diffusion de photographies aériennes de ces établissements dans l'intérêt de la sécurité publique",
+  "act": "NUMAC 2020030482, dossier 2020-03-23/11",
   "made": "2020-03-23",
   "published": "2020-04-02",
-  "in_force": "2020-04-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 avril 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 28 janvier 2022)",
-  "kind": "enactment",
-  "text_as_of": "2020-04-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2020030482.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-01-28",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 28 janvier 2022 (En vigueur : 28-01-2022); entrée en vigueur du texte : 1 juin 2020",
+  "kind": "consolidation",
+  "text_as_of": "2022-01-28",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2020/03/23/2020030482/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020030482.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-01-28"
+    "Source": "Intérieur",
+    "Publication": "2020-04-02",
+    "Numéro": "2020030482",
+    "page": "24155",
+    "Dossier numéro": "2020-03-23/11",
+    "Entrée en vigueur": "1 juin 2020",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
