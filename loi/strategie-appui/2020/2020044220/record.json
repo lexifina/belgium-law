@@ -1,20 +1,23 @@
 {
   "id": "2020044220",
-  "title": "22 décembre 2020. - Loi contenant le budget général des dépenses pour l'année budgétaire 2021",
-  "act": "NUMAC 2020044220",
+  "title": "22 DECEMBRE 2020. - Loi contenant le budget général des dépenses pour l'année budgétaire 2021",
+  "act": "NUMAC 2020044220, dossier 2020-12-22/06",
   "made": "2020-12-22",
   "published": "2020-12-29",
-  "in_force": "2020-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er février 2022)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044220.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-02-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er février 2022 (<AR 2021-12-12/13 , art. 1, 007; En vigueur : 01-02-2022); entrée en vigueur du texte : 1 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2022-02-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020044220&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal strategie et appui",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-02-01"
+    "Source": "Stratégie et Appui",
+    "Publication": "29 décembre 2020",
+    "Numéro": "2020044220",
+    "page": "95251",
+    "Dossier numéro": "2020-12-22/06",
+    "Entrée en vigueur": "1 janvier 2021",
+    "Fin de validité": "31 décembre 2021"
   },
   "history": "current-only"
 }
