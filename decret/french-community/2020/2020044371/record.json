@@ -1,20 +1,24 @@
 {
   "id": "2020044371",
-  "title": "9 décembre 2020. - Décret portant confirmation de divers arrêtés de pouvoirs spéciaux du Gouvernement de la Communauté française en matière d'enseignement obligatoire conformément à l'article 4, alinéa 1er, du décret du 17 mars 2020 octroyant des pouvoirs spéciaux au Gouvernement dans le cadre de la crise sanitaire du COVID-19 et portant modification des arrêtés de pouvoirs spéciaux du Gouvernement de la Communauté française n° 33 du 18 juin 2020 relatif à l'aménagement du calendrier des évaluations externes non certificatives pour l'année scolaire 2020-2021 dans le cadre de la crise sanitaire du COVID-19 et n° 34 du 18 juin 2020 dérogeant à certaines dispositions relatives au pilotage du système éducatif dans le cadre de la crise sanitaire du COVID-19",
-  "act": "NUMAC 2020044371",
+  "title": "9 DECEMBRE 2020. - Décret portant confirmation de divers arrêtés de pouvoirs spéciaux du Gouvernement de la Communauté française en matière d'enseignement obligatoire conformément à l'article 4, alinéa 1er, du décret du 17 mars 2020 octroyant des pouvoirs spéciaux au Gouvernement dans le cadre de la crise sanitaire du COVID-19 et portant modification des arrêtés de pouvoirs spéciaux du Gouvernement de la Communauté française n° 33 du 18 juin 2020 relatif à l'aménagement du calendrier des évaluations externes non certificatives pour l'année scolaire 2020-2021 dans le cadre de la crise sanitaire du COVID-19 et n° 34 du 18 juin 2020 dérogeant à certaines dispositions relatives au pilotage du système éducatif dans le cadre de la crise sanitaire du COVID-19",
+  "act": "NUMAC 2020044371, dossier 2020-12-09/03",
   "made": "2020-12-09",
   "published": "2020-12-17",
-  "in_force": "2020-12-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er mars 2022)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044371.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-03-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er mars 2022 (En vigueur : 01-03-2022); entrée en vigueur du texte : 27 décembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2022-04-12",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2020/12/09/2020044371/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020044371.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-03-01"
+    "Source": "Communauté française",
+    "Publication": "2020-12-17",
+    "Numéro": "2020044371",
+    "page": "89690",
+    "Dossier numéro": "2020-12-09/03",
+    "Entrée en vigueur": "27 décembre 2020",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
