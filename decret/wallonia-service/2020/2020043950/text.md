@@ -1,66 +1,74 @@
-# 15 octobre 2020. - Décret contenant le premier ajustement du budget général des dépenses de la Région wallonne pour l'année budgétaire 2020
+### CHAPITRE Ier. - Dispositions générales
 
-15 OCTOBRE 2020. - Décret contenant le premier ajustement du budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 (1)
-
-Le Parlement wallon a adopté et Nous, Gouvernement wallon, sanctionnons ce qui suit : CHAPITRE Ier. - Dispositions générales
-
-Article 1er.Les crédits destinés à couvrir les dépenses de la Wallonie afférentes à l'année budgétaire 2020 sont ouverts et ventilés en articles de base conformément aux programmes et au tableau budgétaire annexés au présent décret et dont la synthèse figure ci-après.
+Article 1er. Les crédits destinés à couvrir les dépenses de la Wallonie afférentes à l'année budgétaire 2020 sont ouverts et ventilés en articles de base conformément aux programmes et au tableau budgétaire annexés au présent décret et dont la synthèse figure ci-après.
 
 Ces tableaux donnent l'estimation des dépenses prévisionnelles à imputer en 2020 à charge des fonds budgétaires.
 
-(En milliers euro)
+| (En milliers euro) |  | Crédits d'engagement | Crédits de liquidation limitatifs | Crédits de liquidation non limitatifs |
+| --- | --- | --- | --- | --- |
+| Crédits de dépenses |  | 17 162 226 | 16 978 912 |  |
+| Dont |  | Moyens d'engagement | Moyens de liquidation |  |
+| Dépenses prévisionnelles à charge des fonds budgétaires |  | 328 491 | 331 747 |  |
 
-Crédits d'engagement
+Article 2. L'article 5 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Crédits de liquidation limitatifs
+" Par dérogation à l'article L1332-3 du CDLD, l'enveloppe du Fonds spécial de l'aide sociale pour le budget initial 2020 est fixée à 69 420 milliers d'euros, tenant compte des prévisions du Bureau Fédéral du Plan publiées en juin 2020 pour l'inflation 2019 et 2020 et du refinancement structurel de 5 000 milliers d'euros confirmé lors du budget initial 2010.
 
-Crédits de liquidation non limitatifs
+La neutralité de la présente mesure sur l'évolution de l'enveloppe du fonds sera garantie lors de l'ajustement 2020 lorsqu'il sera tenu compte de la fixation définitive de l'indice moyen des prix à la consommation de l'année budgétaire 2019. ".
 
-Crédits de dépenses
+Article 3. L'article 6 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-17 162 226
+" Par dérogation à l'article L1332-4 du CDLD, l'enveloppe octroyée au CRAC pour le budget initial 2020 est fixée à 34 207 milliers d'euros, tenant compte des prévisions du Bureau Fédéral du Plan publiées en juin 2020 pour l'inflation 2019 et 2020.
 
-16 978 912
+La neutralité de la présente mesure sur l'évolution de l'enveloppe octroyée au CRAC sera garantie lors de l'ajustement 2020 lorsqu'il sera tenu compte de la fixation définitive de l'indice moyen des prix à la consommation de l'année budgétaire 2019. ".
 
-Dont
+Article 4. L'article 7 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Moyens d'engagement
+" Par dérogation à l'article L1332-5 du CDLD, l'enveloppe octroyée au Fonds des communes pour le budget initial 2020 est fixée à 1 266 894 milliers d'euros tenant compte des prévisions du Bureau Fédéral du Plan publiées en juin 2020 pour l'inflation 2019 et 2020, du refinancement structurel de 10 000 milliers d'euros intégré au budget initial 2009 ainsi que, pour 2020, d'une enveloppe de 11.189 milliers d'euros.
 
-Moyens de liquidation
+La neutralité de la présente mesure sur l'évolution de l'enveloppe du fonds sera garantie lors de l'ajustement 2020 lorsqu'il sera tenu compte de la fixation définitive de l'indice moyen des prix à la consommation de l'année budgétaire 2019. ".
 
-Dépenses prévisionnelles à charge des fonds budgétaires
+Article 5. L'article 9 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-328 491
+" § 1er. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer de n'importe quel programme du budget les crédits nécessaires à la rémunération du personnel vers l'article de base 11.03 du programme 02 de la division organique 11 et à l'article de base 11.11 du programme 04 de la division organique 09.
 
-331 747
+§ 2. Par dérogation à l'article 26, § 1 du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer des programmes du budget les crédits nécessaires aux frais de déplacement vers les articles de base 11.02 du programme 02 de la division organique 11. ".
 
-Art. 2. L'article 5 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article L1332-3 du CDLD, l'enveloppe du Fonds spécial de l'aide sociale pour le budget initial 2020 est fixée à 69 420 milliers d'euros, tenant compte des prévisions du Bureau Fédéral du Plan publiées en juin 2020 pour l'inflation 2019 et 2020 et du refinancement structurel de 5 000 milliers d'euros confirmé lors du budget initial 2010.
+Article 6. L'article 11 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est supprimé.
 
-La neutralité de la présente mesure sur l'évolution de l'enveloppe du fonds sera garantie lors de l'ajustement 2020 lorsqu'il sera tenu compte de la fixation définitive de l'indice moyen des prix à la consommation de l'année budgétaire 2019. ».
+Article 7. L'article 12 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est remplacé par ce qui suit :
 
-Art. 3. L'article 6 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article L1332-4 du CDLD, l'enveloppe octroyée au CRAC pour le budget initial 2020 est fixée à 34 207 milliers d'euros, tenant compte des prévisions du Bureau Fédéral du Plan publiées en juin 2020 pour l'inflation 2019 et 2020.
+" § 1er. Dans l'article 6, § 1er, du décret du 19 mars 2009 relatif à la conservation du domaine public régional routier et des voies hydrauliques, l'alinéa 1er est remplacé par ce qui suit :
 
-La neutralité de la présente mesure sur l'évolution de l'enveloppe octroyée au CRAC sera garantie lors de l'ajustement 2020 lorsqu'il sera tenu compte de la fixation définitive de l'indice moyen des prix à la consommation de l'année budgétaire 2019. ».
+" Art. 6. § 1er. Sans préjudice des compétences des fonctionnaires de la police fédérale et de la police locale pour l'application des dispositions du présent décret, peuvent être confiées à des agents régionaux, statutaires ou contractuels désignés conformément au paragraphe 2, le contrôle, la recherche et la constatation des infractions :
 
-Art. 4. L'article 7 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article L1332-5 du CDLD, l'enveloppe octroyée au Fonds des communes pour le budget initial 2020 est fixée à 1 266 894 milliers d'euros tenant compte des prévisions du Bureau Fédéral du Plan publiées en juin 2020 pour l'inflation 2019 et 2020, du refinancement structurel de 10 000 milliers d'euros intégré au budget initial 2009 ainsi que, pour 2020, d'une enveloppe de 11.189 milliers d'euros.
+1° prévues aux articles 5 et 5bis du présent décret ;
 
-La neutralité de la présente mesure sur l'évolution de l'enveloppe du fonds sera garantie lors de l'ajustement 2020 lorsqu'il sera tenu compte de la fixation définitive de l'indice moyen des prix à la consommation de l'année budgétaire 2019. ».
+2° à la réglementation communautaire telle que définie par l'article 5, 16°, de la loi du 15 juillet 2013 relative au transport de marchandises par route et portant exécution du Règlement (CE) n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1072/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché du transport international de marchandises par route, à cette même loi ainsi qu'à ses arrêtés d'exécution ;
 
-Art. 5. L'article 9 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « § 1er. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer de n'importe quel programme du budget les crédits nécessaires à la rémunération du personnel vers l'article de base 11.03 du programme 02 de la division organique 11 et à l'article de base 11.11 du programme 04 de la division organique 09. § 2. Par dérogation à l'article 26, § 1 du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer des programmes du budget les crédits nécessaires aux frais de déplacement vers les articles de base 11.02 du programme 02 de la division organique 11. ».
+3° à la réglementation communautaire telle que définie par l'article 5, 16°, de la loi du 15 juillet 2013 relative au transport de voyageurs par route et portant exécution du Règlement (CE) n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché international des services de transport par autocars et autobus, et modifiant le Règlement (CE) n° 561/2006, à cette même loi ainsi qu'à ses arrêtés d'exécution ;
 
-Art. 6. L'article 11 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est supprimé.
+4° aux dispositions du règlement concernant le transport international ferroviaire des marchandises dangereuses, figurant comme appendice C à la convention relative aux transports internationaux ferroviaires (COTIF) conclue à Vilnius le 3 juin 1999, telle que modifiée, de l'accord européen relatif au transport international des marchandises dangereuses par route, signé à Genève le 30 septembre 1957, tel que modifié et de l'arrêté royal du 28 juin 2009 relatif au transport des marchandises dangereuses par route ou par chemin de fer, à l'exception des matières explosibles et radioactives, modifié par l'arrêté royal du 21 décembre 2013 ;
 
-Art. 7. L'article 12 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est remplacé par ce qui suit : « § 1er. Dans l'article 6, § 1er, du décret du 19 mars 2009 relatif à la conservation du domaine public régional routier et des voies hydrauliques, l'alinéa 1er est remplacé par ce qui suit : «
+5° aux dispositions de l'arrêté royal du 2 juin 2010 relatif à la circulation routière des véhicules exceptionnels, tel que modifié ; ".
 
-Art. 6. § 1er. Sans préjudice des compétences des fonctionnaires de la police fédérale et de la police locale pour l'application des dispositions du présent décret, peuvent être confiées à des agents régionaux, statutaires ou contractuels désignés conformément au paragraphe 2, le contrôle, la recherche et la constatation des infractions : 1° prévues aux articles 5 et 5bis du présent décret ;2° à la réglementation communautaire telle que définie par l'article 5, 16°, de la loi du 15 juillet 2013Documents pertinents retrouvés type loi prom. 15/07/2013 pub. 18/02/2014 numac 2013014763 source service public federal mobilite et transports Loi relative au transport de marchandises par route et portant exécution du Règlement n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil et portant exécution du Règlement (CE) n° 1072/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché du transport international de marchandises par route (1) type loi prom. 15/07/2013 pub. 18/02/2014 numac 2013014761 source service public federal mobilite et transports Loi relative au transport de voyageurs par route et portant exécution du Règlement n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché international des services de transport par autocars et autobus, et modifiant le Règlement (CE) n° 561/2006 (1) type loi prom. 15/07/2013 pub. 25/06/2015 numac 2015000325 source service public federal interieur Loi relative au transport de voyageurs par route et portant exécution du Règlement n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché international des services de transport par autocars et autobus, et modifiant le Règlement (CE) n° 561/2006. - Traduction allemande fermer relative au transport de marchandises par route et portant exécution du Règlement (CE) n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1072/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché du transport international de marchandises par route, à cette même loi ainsi qu'à ses arrêtés d'exécution ;3° à la réglementation communautaire telle que définie par l'article 5, 16°, de la loi du 15 juillet 2013Documents pertinents retrouvés type loi prom. 15/07/2013 pub. 18/02/2014 numac 2013014763 source service public federal mobilite et transports Loi relative au transport de marchandises par route et portant exécution du Règlement n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil et portant exécution du Règlement (CE) n° 1072/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché du transport international de marchandises par route (1) type loi prom. 15/07/2013 pub. 18/02/2014 numac 2013014761 source service public federal mobilite et transports Loi relative au transport de voyageurs par route et portant exécution du Règlement n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché international des services de transport par autocars et autobus, et modifiant le Règlement (CE) n° 561/2006 (1) type loi prom. 15/07/2013 pub. 25/06/2015 numac 2015000325 source service public federal interieur Loi relative au transport de voyageurs par route et portant exécution du Règlement n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché international des services de transport par autocars et autobus, et modifiant le Règlement (CE) n° 561/2006. - Traduction allemande fermer relative au transport de voyageurs par route et portant exécution du Règlement (CE) n° 1071/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes sur les conditions à respecter pour exercer la profession de transporteur par route, et abrogeant la Directive 96/26/CE du Conseil, et portant exécution du Règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché international des services de transport par autocars et autobus, et modifiant le Règlement (CE) n° 561/2006, à cette même loi ainsi qu'à ses arrêtés d'exécution ;4° aux dispositions du règlement concernant le transport international ferroviaire des marchandises dangereuses, figurant comme appendice C à la convention relative aux transports internationaux ferroviaires (COTIF) conclue à Vilnius le 3 juin 1999, telle que modifiée, de l'accord européen relatif au transport international des marchandises dangereuses par route, signé à Genève le 30 septembre 1957, tel que modifié et de l'arrêté royal du 28 juin 2009 relatif au transport des marchandises dangereuses par route ou par chemin de fer, à l'exception des matières explosibles et radioactives, modifié par l'arrêté royal du 21 décembre 2013 ;5° aux dispositions de l'arrêté royal du 2 juin 2010 relatif à la circulation routière des véhicules exceptionnels, tel que modifié ;». § 2. Dans le décret du 19 mars 2009 relatif à la conservation du domaine public régional routier et des voies hydrauliques, il est inséré un article 8ter rédigé comme suit : «
+§ 2. Dans le décret du 19 mars 2009 relatif à la conservation du domaine public régional routier et des voies hydrauliques, il est inséré un article 8ter rédigé comme suit :
 
-Art. 8ter. Les policiers domaniaux peuvent être commissionnés par le procureur général près la Cour d'appel pour l'application de la procédure faisant l'objet de : 1° l'arrêté royal du 24 mars 1997 relatif à la perception et à la consignation d'une somme lors de la constatation d'infractions en matière de transport par route de marchandises dangereuses, à l'exception des matières explosibles et radioactives, tel que modifié ;2° l'arrêté royal du 19 juillet 2000 relatif à la perception et à la consignation d'une somme lors de la constatation de certaines infractions en matière de transport par route, tel que modifié ;3° l'arrêté royal du 1er septembre 2006 relatif à la perception et à la consignation d'une somme lors de la constatation de certaines infractions aux conditions techniques auxquelles doivent répondre tout véhicule de transport par terre, ses éléments ainsi que les accessoires de sécurité ;4° l'arrêté royal du 27 février 2013 relatif à la perception et à la consignation d'une somme lors de la constatation d'infractions en matière de circulation routière des véhicules exceptionnels et modifiant les arrêtés royaux des 24 mars 1997, 19 juillet 2000, 22 décembre 2003 et 1er septembre 2006 relatifs à la perception et à la consignation d'une somme lors de la constatation de certaines infractions.». ».
+" Art. 8ter. Les policiers domaniaux peuvent être commissionnés par le procureur général près la Cour d'appel pour l'application de la procédure faisant l'objet de :
 
-Art. 8. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre-Président, le Ministre du Budget et le Ministre fonctionnellement compétent sont autorisés à transférer les crédits nécessaires au départ de l'AB 41.01 « Fonds post COVID-19 de sortie de la pauvreté » du programme 10.02 vers des articles de base ayant pour objectif le financement des dépenses liées à des projets en lien avec la sortie de la pauvreté.
+1° l'arrêté royal du 24 mars 1997 relatif à la perception et à la consignation d'une somme lors de la constatation d'infractions en matière de transport par route de marchandises dangereuses, à l'exception des matières explosibles et radioactives, tel que modifié ;
 
-Art. 9. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre-Président, le Ministre du Budget et le Ministre fonctionnellement compétent sont autorisés à transférer les crédits nécessaires au départ de l'AB 41.02 « Fonds post COVID-19 de rayonnement de la Wallonie » du programme 10.02 vers des articles de base ayant pour objectif le financement des dépenses liées à des projets en lien avec le rayonnement de la Wallonie.
+2° l'arrêté royal du 19 juillet 2000 relatif à la perception et à la consignation d'une somme lors de la constatation de certaines infractions en matière de transport par route, tel que modifié ;
 
-Art. 10. § 1er. Il est créé une unité d'administration publique, dotée de la personnalité juridique, dénommée « Fonds post COVID-19 de sortie de la pauvreté ».
+3° l'arrêté royal du 1er septembre 2006 relatif à la perception et à la consignation d'une somme lors de la constatation de certaines infractions aux conditions techniques auxquelles doivent répondre tout véhicule de transport par terre, ses éléments ainsi que les accessoires de sécurité ;
+
+4° l'arrêté royal du 27 février 2013 relatif à la perception et à la consignation d'une somme lors de la constatation d'infractions en matière de circulation routière des véhicules exceptionnels et modifiant les arrêtés royaux des 24 mars 1997, 19 juillet 2000, 22 décembre 2003 et 1er septembre 2006 relatifs à la perception et à la consignation d'une somme lors de la constatation de certaines infractions. ". ".
+
+Article 8. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre-Président, le Ministre du Budget et le Ministre fonctionnellement compétent sont autorisés à transférer les crédits nécessaires au départ de l'AB 41.01 " Fonds post COVID-19 de sortie de la pauvreté " du programme 10.02 vers des articles de base ayant pour objectif le financement des dépenses liées à des projets en lien avec la sortie de la pauvreté.
+
+Article 9. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre-Président, le Ministre du Budget et le Ministre fonctionnellement compétent sont autorisés à transférer les crédits nécessaires au départ de l'AB 41.02 " Fonds post COVID-19 de rayonnement de la Wallonie " du programme 10.02 vers des articles de base ayant pour objectif le financement des dépenses liées à des projets en lien avec le rayonnement de la Wallonie.
+
+Article 10. § 1er. Il est créé une unité d'administration publique, dotée de la personnalité juridique, dénommée " Fonds post COVID-19 de sortie de la pauvreté ".
 
 Cette unité est classée dans les organismes de type 1 visés à l'article 3, 4°, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes.
 
@@ -70,17 +78,57 @@ Il est géré par le personnel du Service public de Wallonie et au sein de celui
 
 Son siège est établi à Namur.
 
-Le fonds est soumis aux dispositions du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons. § 2. Le fonds post COVID-19 de sortie de la pauvreté a pour objet de soutenir par des subventions ou des marchés des projets visant à sortir de la pauvreté les personnes vivant en Wallonie qui disposent de revenus inférieurs au seuil de pauvreté. § 3. Dans la limite des crédits budgétaires disponibles, toute initiative d'une association, d'une entreprise, d'un pouvoir local, d'une personne morale ou physique visant à sortir de la pauvreté des personnes vivant en Wallonie qui disposent de revenus inférieurs au seuil de pauvreté, à condition que l'initiative soit jugée pertinente par le ministre, peut donner lieu à une subvention ou faire l'objet d'un marché. § 4. Sans préjudice des dispositions relatives au contrôle de l'octroi et de l'emploi des subventions, le Gouvernement fixe les modalités permettant l'octroi des subventions. § 5. L'initiative d'une association, d'une entreprise, d'un pouvoir local, d'une personne morale ou physique visant à sortir de la pauvreté des personnes vivant en Wallonie et disposant de revenus inférieurs au seuil de pauvreté ne peut bénéficier de plusieurs subventions pour une même dépense. § 6. Peuvent notamment donner lieu à des subventions ou à des marchés : 1° L'organisation de formations spécifiques ;2° L'organisation de formations innovantes ;3° L'organisation de stages ;4° Les expériences de mise à l'emploi ;5° L'accompagnement structuré des étudiants ;6° L'organisation des parcours d'insertion intégrés à destination des familles monoparentales ;7° L'organisation de parcours individualisés d'insertion socioprofessionnelle incluant des formations payantes ;8° L'organisation d'actions réduisant la fracture numérique ;9° La réalisation d'études. § 7. La demande est adressée au secrétariat général du Service public de Wallonie. Elle est signée par le demandeur ou par son représentant légal.
+Le fonds est soumis aux dispositions du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons.
+
+§ 2. Le fonds post COVID-19 de sortie de la pauvreté a pour objet de soutenir par des subventions ou des marchés des projets visant à sortir de la pauvreté les personnes vivant en Wallonie qui disposent de revenus inférieurs au seuil de pauvreté.
+
+§ 3. Dans la limite des crédits budgétaires disponibles, toute initiative d'une association, d'une entreprise, d'un pouvoir local, d'une personne morale ou physique visant à sortir de la pauvreté des personnes vivant en Wallonie qui disposent de revenus inférieurs au seuil de pauvreté, à condition que l'initiative soit jugée pertinente par le ministre, peut donner lieu à une subvention ou faire l'objet d'un marché.
+
+§ 4. Sans préjudice des dispositions relatives au contrôle de l'octroi et de l'emploi des subventions, le Gouvernement fixe les modalités permettant l'octroi des subventions.
+
+§ 5. L'initiative d'une association, d'une entreprise, d'un pouvoir local, d'une personne morale ou physique visant à sortir de la pauvreté des personnes vivant en Wallonie et disposant de revenus inférieurs au seuil de pauvreté ne peut bénéficier de plusieurs subventions pour une même dépense.
+
+§ 6. Peuvent notamment donner lieu à des subventions ou à des marchés :
+
+1° L'organisation de formations spécifiques ;
+
+2° L'organisation de formations innovantes ;
+
+3° L'organisation de stages ;
+
+4° Les expériences de mise à l'emploi ;
+
+5° L'accompagnement structuré des étudiants ;
+
+6° L'organisation des parcours d'insertion intégrés à destination des familles monoparentales ;
+
+7° L'organisation de parcours individualisés d'insertion socioprofessionnelle incluant des formations payantes ;
+
+8° L'organisation d'actions réduisant la fracture numérique ;
+
+9° La réalisation d'études.
+
+§ 7. La demande est adressée au secrétariat général du Service public de Wallonie. Elle est signée par le demandeur ou par son représentant légal.
 
 Si la demande est signée par un mandataire, ce dernier doit, dans tous les cas, faire précéder sa signature de la mention des personnes qui l'ont mandaté.
 
 Une demande de subvention conjointe peut être introduite par plusieurs personnes morales ou physiques.
 
-Les époux et cohabitants légaux ne peuvent introduire de demande de subvention commune. § 8. La demande de subvention doit être introduite dans les formes et suivant les modalités déterminées par le Gouvernement. § 9. Le secrétariat général du Service public de Wallonie procède à un examen de la demande de subvention en coordination avec les services du Gouvernement wallon chargés d'assurer l'accompagnement et le suivi financier des missions du réseau wallon de lutte contre la pauvreté en application de l'article 12 du décret du 23 janvier 2014 relatif à la reconnaissance d'un réseau de lutte contre la pauvreté en Wallonie. § 10. Le secrétariat général du Service public de Wallonie notifie au demandeur la décision motivée statuant sur la demande de subvention introduite et fixant, s'il y a droit, le montant de la subvention. § 11. Le fonds est alimenté par des dotations annuelles inscrites au budget général des dépenses de la Région wallonne.
+Les époux et cohabitants légaux ne peuvent introduire de demande de subvention commune.
 
-La liste visée à l'article 3, § 2, du décret portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes est complété comme suit : « - Fonds post COVID-19 de sortie de la pauvreté. » L'article 1, § 2, alinéa 1, du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons est complété comme suit : « - Fonds post COVID-19 de sortie de la pauvreté ».
+§ 8. La demande de subvention doit être introduite dans les formes et suivant les modalités déterminées par le Gouvernement.
 
-Art. 11. § 1er. Il est créé une unité d'administration publique, dotée de la personnalité juridique, dénommée « Fonds post COVID-19 de rayonnement de la Wallonie ».
+§ 9. Le secrétariat général du Service public de Wallonie procède à un examen de la demande de subvention en coordination avec les services du Gouvernement wallon chargés d'assurer l'accompagnement et le suivi financier des missions du réseau wallon de lutte contre la pauvreté en application de l'article 12 du décret du 23 janvier 2014 relatif à la reconnaissance d'un réseau de lutte contre la pauvreté en Wallonie.
+
+§ 10. Le secrétariat général du Service public de Wallonie notifie au demandeur la décision motivée statuant sur la demande de subvention introduite et fixant, s'il y a droit, le montant de la subvention.
+
+§ 11. Le fonds est alimenté par des dotations annuelles inscrites au budget général des dépenses de la Région wallonne.
+
+La liste visée à l'article 3, § 2, du décret portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes est complété comme suit : " - Fonds post COVID-19 de sortie de la pauvreté. "
+
+L'article 1, § 2, alinéa 1, du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons est complété comme suit : " - Fonds post COVID-19 de sortie de la pauvreté ".
+
+Article 11. § 1er. Il est créé une unité d'administration publique, dotée de la personnalité juridique, dénommée " Fonds post COVID-19 de rayonnement de la Wallonie ".
 
 Cette unité est classée dans les organismes de type 1 visés à l'article 3, 4°, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes.
 
@@ -90,57 +138,117 @@ Il est géré par le personnel du Service public de Wallonie et au sein de celui
 
 Son siège est établi à Namur.
 
-Le fonds est soumis aux dispositions du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons. § 2. Le fonds post COVID-19 de rayonnement de la Wallonie a pour objet de soutenir par des subventions ou des marchés des projets visant à soutenir des individus, entreprises, associations ou institutions qui contribuent à donner, en Belgique ou à l'étranger, une image positive de la Wallonie. § 3. Dans la limite des crédits budgétaires disponibles, toute initiative d'une personne physique ou d'une personne morale, publique ou privée, qui contribue à donner une image positive de la Wallonie, à condition que l'initiative soit jugée pertinente par le ministre, peut donner lieu à une subvention ou faire l'objet d'un marché. § 4. Sans préjudice des dispositions relatives au contrôle de l'octroi et de l'emploi des subventions, le Gouvernement fixe les modalités permettant l'octroi des subventions. § 5. L'initiative d'une personne physique ou d'une personne morale, publique ou privée, qui contribue à donner une image positive de la Wallonie ne peut bénéficier de plusieurs subventions pour une même dépense. § 6. Peuvent notamment donner lieu à des subventions ou à des marchés : 1° L'organisation d'évènements ;2° La participation à des évènements ;3° La réalisation d'oeuvres ;4° L'acquisition ou la rénovation de biens mobiliers ou immobiliers. § 7. La demande est adressée au secrétariat général du Service public de Wallonie. Elle est signée par le demandeur ou par son représentant légal.
+Le fonds est soumis aux dispositions du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons.
+
+§ 2. Le fonds post COVID-19 de rayonnement de la Wallonie a pour objet de soutenir par des subventions ou des marchés des projets visant à soutenir des individus, entreprises, associations ou institutions qui contribuent à donner, en Belgique ou à l'étranger, une image positive de la Wallonie.
+
+§ 3. Dans la limite des crédits budgétaires disponibles, toute initiative d'une personne physique ou d'une personne morale, publique ou privée, qui contribue à donner une image positive de la Wallonie, à condition que l'initiative soit jugée pertinente par le ministre, peut donner lieu à une subvention ou faire l'objet d'un marché.
+
+§ 4. Sans préjudice des dispositions relatives au contrôle de l'octroi et de l'emploi des subventions, le Gouvernement fixe les modalités permettant l'octroi des subventions.
+
+§ 5. L'initiative d'une personne physique ou d'une personne morale, publique ou privée, qui contribue à donner une image positive de la Wallonie ne peut bénéficier de plusieurs subventions pour une même dépense.
+
+§ 6. Peuvent notamment donner lieu à des subventions ou à des marchés :
+
+1° L'organisation d'évènements ;
+
+2° La participation à des évènements ;
+
+3° La réalisation d'oeuvres ;
+
+4° L'acquisition ou la rénovation de biens mobiliers ou immobiliers.
+
+§ 7. La demande est adressée au secrétariat général du Service public de Wallonie. Elle est signée par le demandeur ou par son représentant légal.
 
 Si la demande est signée par un mandataire, ce dernier doit, dans tous les cas, faire précéder sa signature de la mention des personnes qui l'ont mandaté.
 
-Une demande de subvention conjointe peut être introduite par plusieurs personnes morales ou physiques. § 8. La demande de subvention doit être introduite dans les formes et suivant les modalités déterminées par le Gouvernement. § 9. Le secrétariat général du Service public de Wallonie procède à un examen de la demande de subvention en coordination avec les services du Gouvernement wallon. § 10. Le secrétariat général du Service public de Wallonie notifie au demandeur la décision motivée statuant sur la demande de subvention introduite et fixant, s'il y a droit, le montant de la subvention. § 11. Le fonds est alimenté par des dotations annuelles inscrites au budget général des dépenses de la Région wallonne.
+Une demande de subvention conjointe peut être introduite par plusieurs personnes morales ou physiques.
 
-La liste visée à l'article 3, § 2, du décret portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes est complété comme suit : « - Fonds post COVID-19 de rayonnement de la Wallonie. ».
+§ 8. La demande de subvention doit être introduite dans les formes et suivant les modalités déterminées par le Gouvernement.
 
-L'article 1er, § 2, alinéa 1 du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons est complété comme suit : « - Fonds post COVID-19 de rayonnement de la Wallonie ».
+§ 9. Le secrétariat général du Service public de Wallonie procède à un examen de la demande de subvention en coordination avec les services du Gouvernement wallon.
 
-Art. 12. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre du Logement, est autorisé, moyennant l'accord du Ministre du Budget, à transférer les crédits entre les programmes 11, 12 et 41 de la division organique 16.
+§ 10. Le secrétariat général du Service public de Wallonie notifie au demandeur la décision motivée statuant sur la demande de subvention introduite et fixant, s'il y a droit, le montant de la subvention.
 
-Art. 13. L'article 29 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Le Gouvernement wallon est autorisé à verser au compte régional pour l'assainissement des communes à finances obérées ouvert auprès de Belfius Banque : - au 1er août 2020 : 58 053 000 euros représentant l'intervention complémentaire régionale (AB 41.05.40 du programme 17.02); - au 1er octobre 2020 : 34 207 000 euros représentant la dotation octroyée au CRAC dans le cadre du refinancement du fonds des communes (AB 41.06.40 du programme 17.02); - au 31 décembre 2020 au plus tard : 5 600 000 euros représentant le soutien aux communes dans le cadre de la problématique des pensions (AB 41.07.40 du programme 17.02). ».
+§ 11. Le fonds est alimenté par des dotations annuelles inscrites au budget général des dépenses de la Région wallonne.
 
-Art. 14. L'article 30 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Le Gouvernement wallon définit les règles de répartition des crédits inscrits aux articles de base 43.07.22, 43.09.22, 43.12.12, 43.14.22, 43.15.22, 43.16.22, 43.17.22, 43.18.22, 43.20.22, 43.21.12, 43.22.12, 43.23.22, 43.24.22, 43.25.22, 43.26.52, 43.29.53, 43.30.59, 43.31.22, 43.32.12, 43.33.52, 63.03.21, 63.04.52 et 63.05.59 du programme 02 de la division organique 17. ».
+La liste visée à l'article 3, § 2, du décret portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes est complété comme suit : " - Fonds post COVID-19 de rayonnement de la Wallonie. ".
 
-Art. 15. L'article 33 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement et le Ministre du Budget sont autorisés à transférer les crédits nécessaires au départ des articles de base 01.02, 01.03, 01.04 et 01.06 du programme 10.08 vers des articles de base ayant pour objectif le financement des dépenses liées à des projets approuvés par le Gouvernement wallon dans le cadre du Plan wallon d'investissements (PWI), du Plan wallon de transition (PWT), du Plan de relance et de Get up Wallonia. ».
+L'article 1er, § 2, alinéa 1 du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons est complété comme suit : " - Fonds post COVID-19 de rayonnement de la Wallonie ".
 
-Art. 16. L'article 34 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article 26, 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer des programmes du budget de la Région wallonne les crédits nécessaires à la mise en oeuvre des décisions du Gouvernement wallon dans le cadre du Plan wallon d'investissements, du Plan wallon de Transition (PWT), du Plan de relance, de la Réserve interdépartementale et de la Réserve Get up Wallonia. ».
+Article 12. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre du Logement, est autorisé, moyennant l'accord du Ministre du Budget, à transférer les crédits entre les programmes 11, 12 et 41 de la division organique 16.
 
-Art. 17. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre de l'Economie, du Commerce extérieur, de la Recherche et de l'Innovation, du Numérique, de l'Aménagement du territoire, de l'Agriculture, de l'IFAPME et des Centres de compétence et le Ministre du Budget sont habilités à transférer de l'article de base 01.05 du programme 10.08 vers les articles de base dévolus au Ministre de l'Economie, du Commerce extérieur, de la Recherche et de l'Innovation, du Numérique, de l'Aménagement du territoire, de l'Agriculture, de l'IFAPME et des Centres de compétence les crédits nécessaires dans le cadre de la relance économique post COVID.
+Article 13. L'article 29 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Art. 18. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer de l'article de base 11.03 du programme 09.03 et de l'article de base 11.02 du programme 12.02 vers les articles de base 12.20 de la division organique 02.
+" Le Gouvernement wallon est autorisé à verser au compte régional pour l'assainissement des communes à finances obérées ouvert auprès de Belfius Banque :
 
-Art. 19. A l'article 44 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020, les mentions des subventions reprises aux programmes 08 et 09 de la division organique 09, aux programmes 02 et 03 de la division organique 10, aux programmes 02, 03, 06 et 11 de la division organique 14, aux programmes 02 et 11 de la division organique 15, aux programmes 03, 11, 12, 31, 41 et 42 de la division organique 16 et aux programmes 02 et 12 de la division organique 17 sont modifiées comme suit : « Programme 09.08 : Commissariat général au Tourisme : Subvention au CGT pour ses dépenses de fonctionnement.
+- au 1er août 2020 : 58 053 000 euros représentant l'intervention complémentaire régionale (AB 41.05.40 du programme 17.02);
+
+- au 1er octobre 2020 : 34 207 000 euros représentant la dotation octroyée au CRAC dans le cadre du refinancement du fonds des communes (AB 41.06.40 du programme 17.02);
+
+- au 31 décembre 2020 au plus tard : 5 600 000 euros représentant le soutien aux communes dans le cadre de la problématique des pensions (AB 41.07.40 du programme 17.02). ".
+
+Article 14. L'article 30 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Le Gouvernement wallon définit les règles de répartition des crédits inscrits aux articles de base 43.07.22, 43.09.22, 43.12.12, 43.14.22, 43.15.22, 43.16.22, 43.17.22, 43.18.22, 43.20.22, 43.21.12, 43.22.12, 43.23.22, 43.24.22, 43.25.22, 43.26.52, 43.29.53, 43.30.59, 43.31.22, 43.32.12, 43.33.52, 63.03.21, 63.04.52 et 63.05.59 du programme 02 de la division organique 17. ".
+
+Article 15. L'article 33 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement et le Ministre du Budget sont autorisés à transférer les crédits nécessaires au départ des articles de base 01.02, 01.03, 01.04 et 01.06 du programme 10.08 vers des articles de base ayant pour objectif le financement des dépenses liées à des projets approuvés par le Gouvernement wallon dans le cadre du Plan wallon d'investissements (PWI), du Plan wallon de transition (PWT), du Plan de relance et de Get up Wallonia. ".
+
+Article 16. L'article 34 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Par dérogation à l'article 26, 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer des programmes du budget de la Région wallonne les crédits nécessaires à la mise en oeuvre des décisions du Gouvernement wallon dans le cadre du Plan wallon d'investissements, du Plan wallon de Transition (PWT), du Plan de relance, de la Réserve interdépartementale et de la Réserve Get up Wallonia. ".
+
+Article 17. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre de l'Economie, du Commerce extérieur, de la Recherche et de l'Innovation, du Numérique, de l'Aménagement du territoire, de l'Agriculture, de l'IFAPME et des Centres de compétence et le Ministre du Budget sont habilités à transférer de l'article de base 01.05 du programme 10.08 vers les articles de base dévolus au Ministre de l'Economie, du Commerce extérieur, de la Recherche et de l'Innovation, du Numérique, de l'Aménagement du territoire, de l'Agriculture, de l'IFAPME et des Centres de compétence les crédits nécessaires dans le cadre de la relance économique post COVID.
+
+Article 18. Par dérogation à l'article 26, § 1er, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les membres du Gouvernement wallon et le Ministre du Budget sont habilités à transférer de l'article de base 11.03 du programme 09.03 et de l'article de base 11.02 du programme 12.02 vers les articles de base 12.20 de la division organique 02.
+
+Article 19. A l'article 44 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020, les mentions des subventions reprises aux programmes 08 et 09 de la division organique 09, aux programmes 02 et 03 de la division organique 10, aux programmes 02, 03, 06 et 11 de la division organique 14, aux programmes 02 et 11 de la division organique 15, aux programmes 03, 11, 12, 31, 41 et 42 de la division organique 16 et aux programmes 02 et 12 de la division organique 17 sont modifiées comme suit :
+
+" Programme 09.08 : Commissariat général au Tourisme :
+
+Subvention au CGT pour ses dépenses de fonctionnement.
 
 Subvention à WBT pour ses dépenses de promotions du tourisme.
 
-Liquidation des crédits au profit du CGT en lien avec le PWI. ». « Programme 09.09 : Relations extérieures : Actions de promotion des relations transfrontalières FEDER - subventions aux organismes privés.
+Liquidation des crédits au profit du CGT en lien avec le PWI. ".
+
+" Programme 09.09 : Relations extérieures :
+
+Actions de promotion des relations transfrontalières FEDER - subventions aux organismes privés.
 
 Coopération transnationale et interrégionale - Subventions aux organismes publics.
 
 Actions de promotion des relations transfrontalières FEDER - subventions aux organismes publics.
 
-Dotation à W.B.I. Subvention à W.B.I. pour la résorption de l'encours.
+Dotation à W.B.I.
+
+Subvention à W.B.I. pour la résorption de l'encours.
 
 Subvention à W.B.I. dans le cadre de la programmation 2014-2020 des Fonds structurels européens.
 
 Subvention à des actions relevant des relations internationales.
 
-Dépenses de toute nature relative à la représentation à la Grande Région. ». « Programme 10.02 : Secrétariat général : Dotation au Fonds post COVID-19 de sortie de la pauvreté.
+Dépenses de toute nature relative à la représentation à la Grande Région. ".
+
+" Programme 10.02 : Secrétariat général :
+
+Dotation au Fonds post COVID-19 de sortie de la pauvreté.
 
 Dotation au Fonds post COVID-19 de rayonnement de la Wallonie.
 
-Subventions à des ASBL oeuvrant à la promotion du projet « Wallonie : Ambitions Or ».
+Subventions à des ASBL oeuvrant à la promotion du projet " Wallonie : Ambitions Or ".
 
 Subventions et indemnités.
 
 Subventions octroyées à l'intervention de la Commission des Arts de Wallonie.
 
-Subventions en matière de situations de crises. ». « Programme 10.03 : Services de la Présidence et Chancellerie : Subvention, indemnités et soutien aux études et actions en matière de développement régional.
+Subventions en matière de situations de crises. ".
+
+" Programme 10.03 : Services de la Présidence et Chancellerie :
+
+Subvention, indemnités et soutien aux études et actions en matière de développement régional.
 
 Subventions en faveur des organisateurs locaux des Fêtes de Wallonie.
 
@@ -148,7 +256,7 @@ Subvention au Mouvement Wallon pour la Qualité.
 
 Subvention en faveur d'exercices locaux de prospective.
 
-Subvention à l'asbl « Tour de la Région wallonne Organisation ».
+Subvention à l'asbl " Tour de la Région wallonne Organisation ".
 
 Subventions aux institutions et associations privées chargées de la concertation locale - habitat permanent.
 
@@ -176,7 +284,13 @@ Subvention à la Communauté germanophone.
 
 Subventions dans le cadre de l'opérationnalisation du Plan de Lutte contre la Pauvreté.
 
-Subvention à l'Université catholique de Louvain dans le cadre de la plate-forme wallonne pour le GIEC. Subvention à l'ASBL FEDEMOT. ». « Programme 14.02 : Actions pour une mobilité conviviale et coordination des politiques de mobilité et de sécurité routière : Subventions relatives à des activités de formation, de recherche, de promotion et d'innovation dans le domaine des transports.
+Subvention à l'Université catholique de Louvain dans le cadre de la plate-forme wallonne pour le GIEC.
+
+Subvention à l'ASBL FEDEMOT. ".
+
+" Programme 14.02 : Actions pour une mobilité conviviale et coordination des politiques de mobilité et de sécurité routière :
+
+Subventions relatives à des activités de formation, de recherche, de promotion et d'innovation dans le domaine des transports.
 
 Subventions destinées à promouvoir l'image de la Région wallonne et de ses interventions en faveur des transports.
 
@@ -200,7 +314,11 @@ Subventions relatives à la participation de la Région à des programmes visant
 
 Subventions diverses dans le cadre du Plan Wallon d'Investissements, du Plan wallon de Transition (PWT) et du Plan Infrastructures 2019-2024.
 
-Subventions à des organismes étrangers en vue de promouvoir l'usage de mode de transport alternatif. ». « Programme 14.03 : Transport Urbain, Interurbain, Rural et Scolaire : Subventions aux associations ayant pour objet la promotion des transports en commun.
+Subventions à des organismes étrangers en vue de promouvoir l'usage de mode de transport alternatif. ".
+
+" Programme 14.03 : Transport Urbain, Interurbain, Rural et Scolaire :
+
+Subventions aux associations ayant pour objet la promotion des transports en commun.
 
 Subventions aux associations étudiant et/ou prônant la mobilité en matière de transports.
 
@@ -218,11 +336,17 @@ Subventions destinées à promouvoir l'image de la Région wallonne et de ses in
 
 Subventions à l'OTW en vue d'exploiter le réseau et de réaliser des investissements et des actions visant à améliorer la qualité et la sécurité des transports en commun, la gestion des ressources humaines, la mobilité et l'intermodalité dans le transport des personnes, en ce compris les cofinancements européens.
 
-Intervention dans le cadre du préfinancement régional des projets d'infrastructures ferroviaires de la SNCB. Subventions à la SNCB en vue de réaliser des investissements et des actions visant à améliorer la mobilité active et l'intermodalité.
+Intervention dans le cadre du préfinancement régional des projets d'infrastructures ferroviaires de la SNCB.
+
+Subventions à la SNCB en vue de réaliser des investissements et des actions visant à améliorer la mobilité active et l'intermodalité.
 
 Intervention dans le cadre du financement de la mise en oeuvre de modes de transports structurants.
 
-Subventions diverses dans le cadre du Plan Wallon d'Investissements, du Plan wallon de Transition (PWT) et du Plan Infrastructures 2019-2024. ». « Programme 14.06 : Infrastructures sportives : Subventions et indemnités au secteur public et privé en rapport avec la matière des infrastructures sportives ainsi que les opérations pilotes dans ce secteur ainsi que dans le cadre du Programme de Transition Professionnelle.
+Subventions diverses dans le cadre du Plan Wallon d'Investissements, du Plan wallon de Transition (PWT) et du Plan Infrastructures 2019-2024. ".
+
+" Programme 14.06 : Infrastructures sportives :
+
+Subventions et indemnités au secteur public et privé en rapport avec la matière des infrastructures sportives ainsi que les opérations pilotes dans ce secteur ainsi que dans le cadre du Programme de Transition Professionnelle.
 
 Subvention à l'ASBL Union Culturelle et Sportive Wallonne.
 
@@ -242,7 +366,7 @@ Subvention à la S.A. Hippodrome de Wallonie.
 
 Subvention au groupement sportif équipe cycliste Wallonie-Bruxelles.
 
-Subvention pour des opérations d'acquisition, de construction, de rénovation et d'équipement d'infrastructures sportives dans le cadre du « Plan Piscines ».
+Subvention pour des opérations d'acquisition, de construction, de rénovation et d'équipement d'infrastructures sportives dans le cadre du " Plan Piscines ".
 
 Le soutien au sport de rue.
 
@@ -252,7 +376,11 @@ Subventions aux écoles de l'enseignement secondaire, aux écoles de l'enseignem
 
 Subventions diverses dans le cadre du Plan Wallon d'Investissements et du Plan wallon de Transition (PWT).
 
-Subventions diverses dans le cadre du projet Wallonie : Ambitions Or. ». « Programme 14.11 : Réseau routier, autoroutier et voies hydrauliques - Construction et entretien du réseau : Subventions destinées à l'organisation d'expositions et de conférences ainsi qu'à des études.
+Subventions diverses dans le cadre du projet Wallonie : Ambitions Or. ".
+
+" Programme 14.11 : Réseau routier, autoroutier et voies hydrauliques - Construction et entretien du réseau :
+
+Subventions destinées à l'organisation d'expositions et de conférences ainsi qu'à des études.
 
 Subventions aux pouvoirs locaux destinées à équiper et améliorer le réseau routier en matière de sécurité routière, d'intermodalité et de mobilité.
 
@@ -264,7 +392,7 @@ Subventions à l'Institut Belge de Normalisation (IBN).
 
 Subventions à l'Association Internationale Permanente des Congrès de la Route (AIPCR).
 
-Subventions aux « Chemins du Rail ».
+Subventions aux " Chemins du Rail ".
 
 Subventions au CGT pour le financement d'infrastructures routières à vocation touristique.
 
@@ -278,7 +406,11 @@ Subventions à des associations fournissant une aide sociale aux bateliers et à
 
 Intervention de la Région en faveur d'un organisme tiers pour l'exécution de missions de dragage.
 
-Subventions de fonctionnement aux ports autonomes. ». « Programme 15.02 : Coordination des politiques agricole et environnementale : Subventions aux pouvoirs subordonnés en matière de travaux forestiers.
+Subventions de fonctionnement aux ports autonomes. ".
+
+" Programme 15.02 : Coordination des politiques agricole et environnementale :
+
+Subventions aux pouvoirs subordonnés en matière de travaux forestiers.
 
 Subventions au secteur public pour la réalisation de projets pilote en protection de la nature.
 
@@ -320,7 +452,11 @@ Subventions aux associations environnementales.
 
 Subventions diverses dans le cadre du Plan wallon de Transition (PWT).
 
-Dotation au Fonds bas carbone et résilience. ». « Programme 15.11 : Nature, Forêt, Chasse-pêche : Subventions aux associations actives dans le domaine de la défense de la forêt et de sa valorisation.
+Dotation au Fonds bas carbone et résilience. ".
+
+" Programme 15.11 : Nature, Forêt, Chasse-pêche :
+
+Subventions aux associations actives dans le domaine de la défense de la forêt et de sa valorisation.
 
 Subventions aux pouvoirs subordonnés en matière de travaux forestiers.
 
@@ -374,7 +510,11 @@ Subventions en matière d'espaces verts.
 
 Subventions dans le cadre de la Peste Porcine Africaine.
 
-Subventions dans le cadre de la lutte contre le scolyte. ». « Programme 16.03 : Rénovation et revitalisation urbaine et sites d'activité économique désaffectés : Subventions et indemnités aux grandes villes wallonnes en matière de « Politique des Grandes Villes ».
+Subventions dans le cadre de la lutte contre le scolyte. ".
+
+" Programme 16.03 : Rénovation et revitalisation urbaine et sites d'activité économique désaffectés :
+
+Subventions et indemnités aux grandes villes wallonnes en matière de " Politique des Grandes Villes ".
 
 Subventions relatives à des actions visant à promouvoir et favoriser la réaffectation, la rénovation et l'adaptation du patrimoine existant dans le but d'une utilisation plus parcimonieuse du sol.
 
@@ -384,7 +524,11 @@ Intervention, par le biais d'une mission déléguée à la SA SOGEPA, en faveur 
 
 Subventions aux communes figurant dans la liste des Zones d'Initiative Privilégiée de Type I, dans le cadre de la politique foncière régionale.
 
-Ces subventions sont destinées : - à favoriser l'acquisition par la commune de biens immobiliers urbanisables aux fins d'augmenter l'offre des biens immobiliers bâtis ou à bâtir dans la zone; - à favoriser l'échange ou la vente de biens immobiliers non urbanisables propriétés de la commune pour permettre l'achat de biens immobiliers urbanisables ou situés du point de vue urbanistique dans le cadre d'une stratégie communale de développement de l'habitat.
+Ces subventions sont destinées :
+
+- à favoriser l'acquisition par la commune de biens immobiliers urbanisables aux fins d'augmenter l'offre des biens immobiliers bâtis ou à bâtir dans la zone;
+
+- à favoriser l'échange ou la vente de biens immobiliers non urbanisables propriétés de la commune pour permettre l'achat de biens immobiliers urbanisables ou situés du point de vue urbanistique dans le cadre d'une stratégie communale de développement de l'habitat.
 
 Subventions en vue de la mise en oeuvre des politiques de revitalisation urbaine et de rénovation urbaine.
 
@@ -392,7 +536,23 @@ Subventions destinées à la constitution d'un dossier d'extension du périmètr
 
 Subventions destinées à la constitution d'un dossier d'extension du périmètre d'une opération de rénovation urbaine par des communes menant une opération de rénovation urbaine et devant, en vue de rencontrer les objectifs visés par l'article D.V.14, § 1er du Code du Développement territorial, procéder à une extension d'un périmètre, arrêté par le Gouvernement wallon, d'une opération de rénovation urbaine.
 
-Ces subventions sont : - fixées à 50 % du coût de réalisation du dossier d'extension de périmètre de l'opération de rénovation urbaine reconnue concernée ; - subordonnées à l'introduction d'un dossier comprenant au minimum les documents (ou les éléments) suivants : 1. la démonstration d'une part du caractère indispensable de la nécessité de procéder à la mise en oeuvre de l'extension projetée du périmètre reconnu et d'autre part, de l'adéquation des limites proposées de l'extension projetée eu égard au périmètre reconnu ;2. l'énumération et la description des projets à mener en vue de la réalisation des objectifs sous-tendant l'extension projetée du périmètre ; 3. l'estimation financière du coût des actions à mener dans cette extension projetée du périmètre (phasage, acquisitions, travaux, ...) ; 4. l'avis de la commission locale de rénovation urbaine, si elle existe, ou, à défaut, de la commission communale ;5. un extrait de la délibération du conseil communal approuvant ce projet d'extension du périmètre de l'opération de rénovation urbaine reconnue et les données énoncées aux points 1, 2 et 3 repris ci-avant ; et à son approbation, sur avis du pôle « Aménagement du territoire » - section « Aménagement opérationnel » - et de l'Administration, par le Ministre ayant la rénovation urbaine dans ses compétences.
+Ces subventions sont :
+
+- fixées à 50 % du coût de réalisation du dossier d'extension de périmètre de l'opération de rénovation urbaine reconnue concernée ;
+
+- subordonnées à l'introduction d'un dossier comprenant au minimum les documents (ou les éléments) suivants :
+
+1. la démonstration d'une part du caractère indispensable de la nécessité de procéder à la mise en oeuvre de l'extension projetée du périmètre reconnu et d'autre part, de l'adéquation des limites proposées de l'extension projetée eu égard au périmètre reconnu ;
+
+2. l'énumération et la description des projets à mener en vue de la réalisation des objectifs sous-tendant l'extension projetée du périmètre ;
+
+3. l'estimation financière du coût des actions à mener dans cette extension projetée du périmètre (phasage, acquisitions, travaux, ...) ;
+
+4. l'avis de la commission locale de rénovation urbaine, si elle existe, ou, à défaut, de la commission communale ;
+
+5. un extrait de la délibération du conseil communal approuvant ce projet d'extension du périmètre de l'opération de rénovation urbaine reconnue et les données énoncées aux points 1, 2 et 3 repris ci-avant ;
+
+et à son approbation, sur avis du pôle " Aménagement du territoire " - section " Aménagement opérationnel " - et de l'Administration, par le Ministre ayant la rénovation urbaine dans ses compétences.
 
 Subventions aux communes permettant la prise en charge d'un conseiller en rénovation urbaine affecté aux missions d'assistance nécessaires à la commune pour la reconnaissance et la gestion d'une opération de rénovation urbaine.
 
@@ -404,13 +564,17 @@ Subvention annuelle à la ville de Mons pour des politiques d'attractivité (enj
 
 Subvention annuelle à la ville de Namur pour des politiques d'attractivité (enjeux métropolitains-mobilité).
 
-Subventions et indemnités (personnel et fonctionnement) aux grandes villes wallonnes en matière de « Politique des Grandes Villes » (contrat ville durable) (Mons, Charleroi, La Louvière, Liège, Seraing).
+Subventions et indemnités (personnel et fonctionnement) aux grandes villes wallonnes en matière de " Politique des Grandes Villes " (contrat ville durable) (Mons, Charleroi, La Louvière, Liège, Seraing).
 
 Subventions Feder 2014-2020.
 
 Subventions aux pouvoirs publics dans le cadre du renforcement de l'attractivité urbaine.
 
-Subventions à 7 grandes villes wallonnes pour des travaux d'investissement en matière de « Politique des Grandes Villes ». ». « Programme 16.11 : Logement : secteur privé : Subventions relatives à des actions visant à promouvoir une meilleure adaptation du parc de logement du secteur privé aux besoins de la société.
+Subventions à 7 grandes villes wallonnes pour des travaux d'investissement en matière de " Politique des Grandes Villes ". ".
+
+" Programme 16.11 : Logement : secteur privé :
+
+Subventions relatives à des actions visant à promouvoir une meilleure adaptation du parc de logement du secteur privé aux besoins de la société.
 
 Subventions aux organismes privés pour l'acquisition, la rénovation ou la transformation ou la création de logements dans des quartiers spécifiques.
 
@@ -444,7 +608,11 @@ Subventions diverses dans le cadre du Plan wallon de Transition (PWT).
 
 Avances remboursables pour aide à l'acquisition - prêts sociaux.
 
-Avances remboursables pour la garantie locative. ». « Programme 16.12 : Logement : secteur public : Subventions relatives aux actions des pouvoirs publics en matière de construction, de rénovation, d'équipement d'infrastructures et de promotion du logement d'insertion social et moyen.
+Avances remboursables pour la garantie locative. ".
+
+" Programme 16.12 : Logement : secteur public :
+
+Subventions relatives aux actions des pouvoirs publics en matière de construction, de rénovation, d'équipement d'infrastructures et de promotion du logement d'insertion social et moyen.
 
 Subventions aux organismes publics pour l'acquisition, la rénovation, la transformation ou la création de logements dans des quartiers spécifiques.
 
@@ -458,17 +626,23 @@ Subventions aux communes pour les conseillers Logement.
 
 Dotation à la Communauté germanophone pour l'exercice de la compétence logement.
 
-Prise de participation dans le capital des sociétés immobilières de service public, des guichets de crédits social et de la SWL. Subventions diverses dans le cadre du Plan Wallon d'Investissements.
+Prise de participation dans le capital des sociétés immobilières de service public, des guichets de crédits social et de la SWL.
+
+Subventions diverses dans le cadre du Plan Wallon d'Investissements.
 
 Subventions pour la création innovante de logements d'utilité publique.
 
-Subventions diverses dans le cadre du Plan wallon de Transition (PWT). ». « Programme 16.31 : Energie : Subventions pour favoriser ou soutenir toute action de promotion, de démonstration et de soutien en matière d'utilisation rationnelle de l'énergie et des énergies renouvelables, y compris les primes et subventions allouées dans le cadre du Fonds Energie.
+Subventions diverses dans le cadre du Plan wallon de Transition (PWT). ".
+
+" Programme 16.31 : Energie :
+
+Subventions pour favoriser ou soutenir toute action de promotion, de démonstration et de soutien en matière d'utilisation rationnelle de l'énergie et des énergies renouvelables, y compris les primes et subventions allouées dans le cadre du Fonds Energie.
 
 Subventions à des entreprises et à des particuliers pour la rénovation énergétique de quartiers, notamment dans le cadre d'appels à projets visant à concrétiser la rénovation énergétique de quartiers.
 
 Subventions destinées à couvrir des dépenses relatives au cofinancement avec la CEE d'actions menées par des partenaires de la Région dans le cadre des programmes européens.
 
-Subventions à l'Agence intergouvernementale de la Francophonie (AIF-IFDD) à Paris pour mener à bien des actions spécifiques « Energie » dans le cadre du suivi des Sommets de la Francophonie.
+Subventions à l'Agence intergouvernementale de la Francophonie (AIF-IFDD) à Paris pour mener à bien des actions spécifiques " Energie " dans le cadre du suivi des Sommets de la Francophonie.
 
 Subventions pour toute activité de promotion de la recherche, de l'innovation et du développement technologique dans le domaine de l'énergie.
 
@@ -496,7 +670,7 @@ Subvention AMURE - Marshall 4.0 - Axe IV - Mesure IV.3.2.
 
 Subvention en faveur d'acteurs ayant des missions de sensibilisation auprès de différents publics (conseillers énergie, guichet de l'énergie ...).
 
-Subventions octroyées dans le cadre de l'action « Construire avec l'énergie » pour inciter les maîtres d'ouvrage à s'adresser à des acteurs reconnus pour leur maîtrise des aspects énergétiques et obtenir in fine une garantie de réalisation de qualité.
+Subventions octroyées dans le cadre de l'action " Construire avec l'énergie " pour inciter les maîtres d'ouvrage à s'adresser à des acteurs reconnus pour leur maîtrise des aspects énergétiques et obtenir in fine une garantie de réalisation de qualité.
 
 Etudes relatives aux régimes de soutien des énergies renouvelables.
 
@@ -522,7 +696,11 @@ Subventions aux producteurs d'électricité (ménages et entreprises) dans le ca
 
 Subvention aux gestionnaires de réseau de distribution d'énergie destinée à l'extension de la liste des clients protégés visée à l'article 33, § 2 du décret du 12 avril 2001 relatif à l'organisation du marché régional de l'électricité.
 
-Dotation au fonds bas carbone et résilience. ». « Programme 16.41 : Première Alliance Emploi - Environnement : Initiatives visant à réduire drastiquement les coûts d'utilisation des logements.
+Dotation au fonds bas carbone et résilience. ".
+
+" Programme 16.41 : Première Alliance Emploi - Environnement :
+
+Initiatives visant à réduire drastiquement les coûts d'utilisation des logements.
 
 Plan de rénovation du parc de logements publics en vue d'améliorer la performance énergétique.
 
@@ -530,15 +708,19 @@ Financement du plan de rénovation, des procédures de rénovation et de créati
 
 Plan de rénovation en vue de favoriser l'efficacité énergétique des bâtiments du secteur public et du secteur non-marchand.
 
-Appels à projets visant la mise à disposition rapide de logements d'utilité publique, de logements innovants (logements séniors/handicapés « connects » ...) et usufruit locatif social.
+Appels à projets visant la mise à disposition rapide de logements d'utilité publique, de logements innovants (logements séniors/handicapés " connects " ...) et usufruit locatif social.
 
-Financement d'actions visant à promouvoir les éco-matériaux de construction et à encourager l'économie circulaire dans la construction. ». « Programme 16.42 : Développement durable : Soutien à des initiatives belges ou internationales menées dans le domaine du développement durable et de la transition écologique, en ce compris l'octroi de prix.
+Financement d'actions visant à promouvoir les éco-matériaux de construction et à encourager l'économie circulaire dans la construction. ".
+
+" Programme 16.42 : Développement durable :
+
+Soutien à des initiatives belges ou internationales menées dans le domaine du développement durable et de la transition écologique, en ce compris l'octroi de prix.
 
 Soutien à la politique d'achats publics durables et lutte contre le dumping social.
 
 Soutien au renforcement des démarches de certification et de labellisation des entreprises en matière de développement durable.
 
-Subventions aux secteurs privé et publics dans le cadre de la stratégie wallonne de développement durable et de la stratégie « Manger demain ».
+Subventions aux secteurs privé et publics dans le cadre de la stratégie wallonne de développement durable et de la stratégie " Manger demain ".
 
 Soutien à la responsabilité sociétales des entreprises.
 
@@ -550,7 +732,13 @@ Subventions relatives à toute opération qui contribue significativement au sou
 
 Subventions en matière d'achats publics responsables.
 
-Actions de sensibilisation au développement durable du personnel du SPW et des OIP. Actions de gestion et de suivi des performances sociales et environnementales au SPW. Dynamisation d'une mobilité plus durable au sein du SPW. Soutien à la politique de marchés publics durables ou responsables et lutte contre le dumping social.
+Actions de sensibilisation au développement durable du personnel du SPW et des OIP.
+
+Actions de gestion et de suivi des performances sociales et environnementales au SPW.
+
+Dynamisation d'une mobilité plus durable au sein du SPW.
+
+Soutien à la politique de marchés publics durables ou responsables et lutte contre le dumping social.
 
 Soutien aux achats circulaires.
 
@@ -564,7 +752,11 @@ Soutien au développement des indicateurs complémentaires au PIB et au monitori
 
 Subventions diverses dans le cadre du Plan wallon de Transition (PWT).
 
-Subventions relatives à la gestion durable du logement. ». « Programme 17.02 : Affaires intérieures : Subventions au Centre régional d'aide aux communes pour son fonctionnement et pour l'achat de biens meubles durables.
+Subventions relatives à la gestion durable du logement. ".
+
+" Programme 17.02 : Affaires intérieures :
+
+Subventions au Centre régional d'aide aux communes pour son fonctionnement et pour l'achat de biens meubles durables.
 
 Subventions au Conseil régional de la formation des agents des administrations locales et provinciales de Wallonie pour son fonctionnement et pour l'achat de biens meubles durables.
 
@@ -602,7 +794,11 @@ Subventions dans le cadre de la mutualisation informatique à destination des po
 
 Financement de la cellule de vérification des compatibilités des mandats.
 
-Subventions pour les ADL sous forme d'ASBL. Subventions en vue de soutenir les initiatives visant à un meilleur fonctionnement des CPAS. Subventions dans le cadre des conventions sectorielles.
+Subventions pour les ADL sous forme d'ASBL.
+
+Subventions en vue de soutenir les initiatives visant à un meilleur fonctionnement des CPAS.
+
+Subventions dans le cadre des conventions sectorielles.
 
 Subvention aux communes pour des actions menées dans le cadre du plan de cohésion sociale.
 
@@ -636,25 +832,67 @@ Subventions aux provinces dans le cadre de la reprise des zones de secours.
 
 Dotation au CRAC visant le soutien aux communes dans le cadre de la problématique pension.
 
-Subventions exceptionnelles aux CPAS. Subventions exceptionnelles aux communes.
+Subventions exceptionnelles aux CPAS.
+
+Subventions exceptionnelles aux communes.
 
 Subvention visant le soutien aux communes dans le cadre de la problématique pension.
 
-Subventions exceptionnelles aux Provinces. « Programme 17.12 : Dotations diverses aux politiques de la Santé, de la Protection sociale, du Handicap et des Familles : Subvention au CRAC dans le cadre des compétences de la Santé, du Handicap et de la Famille.
+Subventions exceptionnelles aux Provinces.
 
-Subvention au FOREM dans le cadre du programme PTP. Dotation à Wallonie-Santé dans le cadre du plan de relance et le soutien aux institutions du secteur social-santé.
+" Programme 17.12 : Dotations diverses aux politiques de la Santé, de la Protection sociale, du Handicap et des Familles :
+
+Subvention au CRAC dans le cadre des compétences de la Santé, du Handicap et de la Famille.
+
+Subvention au FOREM dans le cadre du programme PTP.
+
+Dotation à Wallonie-Santé dans le cadre du plan de relance et le soutien aux institutions du secteur social-santé.
 
 Remboursement à la SRIW des frais engagés par cette dernière pour compte de la Région et de l'AViQ durant la crise sanitaire de la COVID-19.
 
-Remboursement à Wallonie-Santé des frais engagés par cette dernière pour compte de la Région et de l'AViQ durant la crise sanitaire de la COVID-19. ». « Des subventions peuvent être octroyées dans le cadre de la Réserve Get up Wallonia au départ de l'ensemble des programmes du budget de la Région wallonne. ».
+Remboursement à Wallonie-Santé des frais engagés par cette dernière pour compte de la Région et de l'AViQ durant la crise sanitaire de la COVID-19. ".
 
-Art. 20. L'article 48 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article 28, alinéa 2 du code wallon de l'action sociale et de la santé les dotations suivantes octroyées à l'Agence wallonne de la Santé, de la Protection sociale, du Handicap et des Familles sont liquidées pour l'année 2020 selon les modalités comme suit : 1° Une dotation de fonctionnement d'un montant de 54.960.000 euros est imputée à charge de l'article 41.14 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ; 2° Une dotation de fonctionnement d'un montant de 4.257.000 euros est imputée à charge de l'article 41.21 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne pour la branche Famille ; 3° Une dotation pour la gestion de ses missions paritaires d'un montant de 1.119.201.000 euros est imputée à charge de l'article 41.15 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ; 4° Une dotation pour la gestion de ses missions paritaires d'un montant de 2.370.575.000 euros est imputée à charge de l'article 41.22 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne pour la branche Famille ; 5° Une dotation pour la gestion de ses missions réglementées d'un montant de 1.167.371.000 euros est imputée à charge de l'article 41.16 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ; 6° Une dotation pour la gestion de ses missions réglementées d'un montant de 35.259.000 euros est imputée à charge de l'article 41.23 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne pour la branche Famille ; 7° Une dotation pour la gestion de ses missions facultatives liées à la Santé et au Bien-être d'un montant de 33.677.000 euros est imputée à charge de l'article 41.17 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ; 8° Une dotation pour la gestion de ses missions facultatives liées à la Personne handicapée d'un montant de 7.540.000 euros est imputée à charge de l'article 41.18 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ; 9° Une dotation pour la gestion de ses missions facultatives liées à la Personne handicapée d'un montant de 6 038 000 est imputée à charge de l'article 41.19 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne.
+" Des subventions peuvent être octroyées dans le cadre de la Réserve Get up Wallonia au départ de l'ensemble des programmes du budget de la Région wallonne. ".
 
-Ces 9 dotations seront versées en douze tranches : - 375.000.000 euros au plus tard le 1er de chaque mois de janvier à novembre 2020 ; - le solde au plus tard le 1er décembre 2020. ».
+Article 20. L'article 48 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Art. 21. L'article 49 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article 44, alinéa 2 du décret du 8 février 2018 relatif à la gestion et au paiement des prestations familiales la dotation de fonctionnement d'un montant de 29.127.000 euros, octroyée à la Caisse publique d'allocations familiales (FAMIWAL), dont le siège social est établi Boulevard Mayence, 1 à 6000 Charleroi est liquidée selon les modalités suivantes : Le montant de 31.873.000 euros imputé à charge de l'article 41.05 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne est versée en quatre tranches définies par le gouvernement. ».
+" Par dérogation à l'article 28, alinéa 2 du code wallon de l'action sociale et de la santé les dotations suivantes octroyées à l'Agence wallonne de la Santé, de la Protection sociale, du Handicap et des Familles sont liquidées pour l'année 2020 selon les modalités comme suit :
 
-Art. 22. L'article 52 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Le Ministre du Climat et la Ministre de l'Environnement chacun pour ce qui les concerne sont autorisés à octroyer des subventions au travers du budget de l'Agence wallonne de l'Air et du Climat pour des actions visant le domaine du climat, de l'environnement et du développement durable et portant sur : Subvention au secteur privé pour sensibilisation du public et actions dans le domaine des changements climatiques ou de l'adaptation aux changements climatiques.
+1° Une dotation de fonctionnement d'un montant de 54.960.000 euros est imputée à charge de l'article 41.14 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ;
+
+2° Une dotation de fonctionnement d'un montant de 4.257.000 euros est imputée à charge de l'article 41.21 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne pour la branche Famille ;
+
+3° Une dotation pour la gestion de ses missions paritaires d'un montant de 1.119.201.000 euros est imputée à charge de l'article 41.15 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ;
+
+4° Une dotation pour la gestion de ses missions paritaires d'un montant de 2.370.575.000 euros est imputée à charge de l'article 41.22 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne pour la branche Famille ;
+
+5° Une dotation pour la gestion de ses missions réglementées d'un montant de 1.167.371.000 euros est imputée à charge de l'article 41.16 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ;
+
+6° Une dotation pour la gestion de ses missions réglementées d'un montant de 35.259.000 euros est imputée à charge de l'article 41.23 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne pour la branche Famille ;
+
+7° Une dotation pour la gestion de ses missions facultatives liées à la Santé et au Bien-être d'un montant de 33.677.000 euros est imputée à charge de l'article 41.17 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ;
+
+8° Une dotation pour la gestion de ses missions facultatives liées à la Personne handicapée d'un montant de 7.540.000 euros est imputée à charge de l'article 41.18 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne ;
+
+9° Une dotation pour la gestion de ses missions facultatives liées à la Personne handicapée d'un montant de 6 038 000 est imputée à charge de l'article 41.19 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne.
+
+Ces 9 dotations seront versées en douze tranches :
+
+- 375.000.000 euros au plus tard le 1er de chaque mois de janvier à novembre 2020 ;
+
+- le solde au plus tard le 1er décembre 2020. ".
+
+Article 21. L'article 49 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Par dérogation à l'article 44, alinéa 2 du décret du 8 février 2018 relatif à la gestion et au paiement des prestations familiales la dotation de fonctionnement d'un montant de 29.127.000 euros, octroyée à la Caisse publique d'allocations familiales (FAMIWAL), dont le siège social est établi Boulevard Mayence, 1 à 6000 Charleroi est liquidée selon les modalités suivantes :
+
+Le montant de 31.873.000 euros imputé à charge de l'article 41.05 de la Division organique 17 du Programme 12 du budget 2020 de la Région wallonne est versée en quatre tranches définies par le gouvernement. ".
+
+Article 22. L'article 52 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Le Ministre du Climat et la Ministre de l'Environnement chacun pour ce qui les concerne sont autorisés à octroyer des subventions au travers du budget de l'Agence wallonne de l'Air et du Climat pour des actions visant le domaine du climat, de l'environnement et du développement durable et portant sur :
+
+Subvention au secteur privé pour sensibilisation du public et actions dans le domaine des changements climatiques ou de l'adaptation aux changements climatiques.
 
 Subvention aux ASBL et Université pour sensibilisation du public et actions dans le domaine des changements climatiques ou de l'adaptation aux changements climatiques.
 
@@ -682,987 +920,209 @@ Subvention aux pouvoirs locaux pour la protection de l'air.
 
 Contribution volontaire ou obligatoire à des organismes nationaux et internationaux y compris les obligations financières de la Région dans le cadre des Traités, Conventions, Protocoles et Accord de coopération.
 
-Subvention de formations. ».
-
-Art. 23. Le Gouvernement wallon est autorisé à fixer les jetons de présence et les indemnités accordés aux membres des task forces et du conseil stratégique mis en place dans le cadre de la coordination de Get Up Wallonia.
-
-Art. 24. § 1er. Il est créé une unité d'administration publique de type 1 dotée de la personnalité juridique appelée « Fonds bas carbone et résilience », dénommé ci-après le « Fonds ». § 2. Le Fonds a pour mission de soutenir par des subventions ou des marchés, les initiatives et acteurs qui contribuent à l'émergence d'une société à bas carbone et davantage résiliente face aux changements complémentairement au Fonds KYOTO. A cet effet, le fonds pourra soutenir des actions et projets qui s'inscrivent dans la politique énergétique, climatique et environnementale du gouvernement.
-
-Les Ministres du Climat et de l'Environnement déterminent les projets financés par le fonds. § 3. Le Fonds est dépourvu de personnel propre et est géré par le personnel du Service public de Wallonie. Le Fonds est administré par un fonctionnaire dirigeant désigné conjointement par les Ministres du Climat et de l'Environnement. Cette mission est exercée à titre gratuit. § 4. Les ressources du Fonds sont constituées par : 1° des subventions dans les limites des crédits inscrits à cet effet au budget de la Région ;2° des subventions en provenance d'autorités, d'administrations et d'organismes publics ;3° le produit de donations et legs éventuels ;4° le produit du patrimoine ;5° les remboursements d'indus ;6° les réserves constituées lors d'exercices antérieurs. § 5. La liste visée à l'article 3, § 2, du décret portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes est complété comme suit : « - Fonds bas carbone et résilience ».
-
-L'article 1, § 2, alinéa 1, du décret du 19 décembre 2002 instituant une centralisation financière des trésoreries des organismes d'intérêt public wallons est complété comme suit : « - Fonds bas carbone et résilience ».
-
-Art. 25. L'article 91 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « L'annexe au décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, insérée par le décret du 17 décembre 2015 modifiant le décret du 15 décembre 2011 portant organisation du budget et de la comptabilité des services du Gouvernement wallon, le décret du 5 mars 2008 portant constitution de l'Agence wallonne de l'air et du climat et le Code wallon du Logement et de l'Habitat durable est remplacée par les termes suivants : « Les organismes visés à l'article 3, § 1er, 4°, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes sont classés de la façon suivante :
-
-No BCE
-
-DENOMINATION
-
-TYPE
-
-0
-
-Fonds d'égalisation des budgets de la Région wallonne
-
-Type 1
-
-0
-
-Fonds wallon des calamités naturelles
-
-Type 1
-
-241530493
-
-Institut scientifique de Service public - Wissenschaftliches Institut Offentlicher Dienststelle - Wetenschappelijk Instituut van Openbare Dienst
-
-Type 1
-
-254714773
-
-Centre régional d'aide aux communes
-
-Type 1
-
-262172984
-
-LE CENTRE WALLON DE RECHERCHES AGRONOMIQUES
-
-Type 1
-
-810888623
-
-Wallonie-Bruxelles International
-
-Type 1
-
-866518618
-
-IWEPS
-
-Type 1
-
-898739543
-
-COMMISSARIAT GENERAL AU TOURISME
-
-Type 1
-
-693771021
-
-Caisse publique d'allocations familiales (FAMIWAL)
-
-Type 2
-
-202414452
-
-PORT AUTONOME DE LIEGE
-
-Type 2
-
-208201095
-
-Port Autonome de Charleroi
-
-Type 2
-
-218569902
-
-PORT AUTONOME DE NAMUR
-
-Type 2
-
-231550084
-
-SOCIETE WALLONNE DU LOGEMENT SA
-
-Type 2
-
-236363165
-
-Office wallon de la Formation professionnelle et de l'Emploi (y compris les comités subrégionaux de l'emploi et de la formation)
-
-Type 2
-
-267314479
-
-Agence wallonne à l'Exportation et aux Investissements étrangers
-
-Type 2
-
-267400492
-
-AGENCE WALLONNE POUR LA PROMOTION D'UNE AGRICULTURE DE QUALITE
-
-Type 2
-
-473771754
-
-SOCIETE WALLONNE DU CREDIT SOCIAL
-
-Type 2
-
-475273274
-
-PORT AUTONOME DU CENTRE ET DE L'OUEST
-
-Type 2
-
-849413657
-
-Ecole d'administration publique commune à la Communauté française et à la Région wallonne
-
-Type 2
-
-850260131
-
-COMMISSION WALLONNE POUR L'ENERGIE
-
-Type 2
-
-869559171
-
-Institut wallon de formation en alternance et des indépendants et petites et moyennes entreprises
-
-Type 2
-
-202268754
-
-CREDIT SOCIAL LOGEMENT
-
-Type 3
-
-216754517
-
-Conseil Economique Social et Environnemental de Wallonie
-
-Type 3
-
-219919487
-
-Société Régionale d'Investissement de Wallonie
-
-Type 3
-
-227842904
-
-SOCIETE WALLONNE DE FINANCEMENT ET DE GARANTIE DES PETITES ET MOYENNES ENTREPRISES
-
-Type 3
-
-240365703
-
-SOCIETE DE GESTION DU FRI DE LA REGION WALLONNE
-
-Type 3
-
-242069339
-
-Opérateur de Transport de Wallonie
-
-Type 3
-
-242319658
-
-Société de Transport en Commun de Liège - Verviers
-
-Type 3
-
-243929462
-
-SPAQuE
-
-Type 3
-
-244308059
-
-Société de Transport en Commun du Brabant wallon
-
-Type 3
-
-244309049
-
-Société de Transport en Commun de Namur-Luxembourg
-
-Type 3
-
-244311524
-
-Société de Transport en Commun du Hainaut
-
-Type 3
-
-252151302
-
-SOCIETE WALLONNE DE FINANCEMENT COMPLEMENTAIRE DES INFRASTRUCTURES
-
-Type 3
-
-260639790
-
-SOCIETE D'ASSAINISSEMENT ET DE RENOVATION DES SITES INDUSTRIELS DU BRABANT WALLON
-
-Type 3
-
-400351068
-
-CREDIT SOCIAL DE LA PROVINCE DU BRABANT WALLON
-
-Type 3
-
-401122615
-
-SOCIETE TERRIENNE DE CREDIT SOCIAL DU HAINAUT
-
-Type 3
-
-401228127
-
-Crédit à l'épargne immobilière
-
-Type 3
-
-401412625
-
-PROXIPRET
-
-Type 3
-
-401417672
-
-LA TERRIENNE DU CREDIT SOCIAL
-
-Type 3
-
-401465578
-
-L'Ouvrier chez Lui
-
-Type 3
-
-401553373
-
-LA MAISON OUVRIERE DE L'ARRONDISSEMENT DE CHARLEROI ET DU SUD-HAINAUT
-
-Type 3
-
-401567330
-
-SOCIETE DE TRANSPORT EN COMMUN DE CHARLEROI
-
-Type 3
-
-401609593
-
-LE CREDIT SOCIAL ET LES PETITS PROPRIETAIRES REUNIS
-
-Type 3
-
-401632260
-
-BUILDING
-
-Type 3
-
-401731339
-
-Tous Propriétaires
-
-Type 3
-
-401778057
-
-La Prévoyance
-
-Type 3
-
-402324326
-
-SA SOCIETE DE CREDIT POUR HABITATIONS SOCIALES en abrégé SA SCHS en allemand AG EIGENHEIMKREDI TGESELLSCHAFT en abrégé AG EKKG
-
-Type 3
-
-402436568
-
-TERRE ET FOYER
-
-Type 3
-
-402439340
-
-Le Travailleur chez Lui
-
-Type 3
-
-402495065
-
-CREDISSIMO HAINAUT
-
-Type 3
-
-402509715
-
-LE PETIT PROPRIETAIRE
-
-Type 3
-
-402550889
-
-HABITATION LAMBOTTE
-
-Type 3
-
-403977482
-
-CREDISSIMO
-
-Type 3
-
-404370630
-
-CREDIT SOCIAL DU Luxembourg
-
-Type 3
-
-405631729
-
-LE CREDIT HYPOTHECAIRE O. BRICOULT
-
-Type 3
-
-413193670
-
-Abbaye de Villers-la-Ville
-
-Type 3
-
-413255038
-
-ASBL Domaine régional Solvay - Château de La Hulpe
-
-Type 3
-
-419202029
-
-B.E. Fin
-
-Type 3
-
-421102536
-
-Fonds du Logement des Familles nombreuses de Wallonie
-
-Type 3
-
-421988404
-
-FIWAPAC
-
-Type 3
-
-426091207
-
-SOCIETE WALLONNE DE LOCATION-FINANCEMENT
-
-Type 3
-
-426516918
-
-S.R.I.W. ENVIRONNEMENT
-
-Type 3
-
-426887397
-
-SOCIETE WALLONNE DE GESTION ET DE PARTICIPATIONS
-
-Type 3
-
-427724963
-
-IMMOWAL
-
-Type 3
-
-433766083
-
-SERVICE SOCIAL DES SERVICES DU GOUVERNEMENT WALLON
-
-Type 3
-
-435532572
-
-SOCIETE DE RENOVATION ET D'ASSAINISSEMENT DES SITES INDUSTRIELS
-
-Type 3
-
-437249076
-
-Synergies WALLONIE
-
-Type 3
-
-450305870
-
-Contrat de Rivière Haute Meuse
-
-Type 3
-
-452116307
-
-SPARAXIS
-
-Type 3
-
-454183890
-
-SOCIETE DE CAPITAL A RISQUE - OBJECTIF No1 DU HAINAUT OCCIDENTAL
-
-Type 3
-
-454196164
-
-FONDS DE CAPITAL A RISQUE - OBJECTIF No 1 - DES ARRONDISSEMENTS DE CHARLEROI ET DE THUIN
-
-Type 3
-
-454259413
-
-FONDS DE CAPITAL A RIQUE DE L'INVEST MONS-BORINAGE-CENTRE
-
-Type 3
-
-455653441
-
-SOCIETE WALLONNE D'ECONOMIE SOCIALE MARCHANDE
-
-Type 3
-
-458220674
-
-TECHNIFUTUR
-
-Type 3
-
-462311896
-
-Parc d'Aventures Scientifiques
-
-Type 3
-
-463308424
-
-CONTRAT DE RIVIERE OURTHE
-
-Type 3
-
-466071439
-
-WSL
-
-Type 3
-
-466557627
-
-SOCIETE DE FINANCEMENT DES EAUX
-
-Type 3
-
-471250249
-
-SOCIETE WALLONNE DE L'AERONAUTIQUE ET DE L'ESPACE
-
-Type 3
-
-471517988
-
-Société d'Investissement Agricole de Wallonie
-
-Type 3
-
-471925091
-
-WESPAVIA
-
-Type 3
-
-472062970
-
-WALLIMAGE
-
-Type 3
-
-473771061
-
-ECO-BIOGAZ
-
-Type 3
-
-473771358
-
-PREFACE
-
-Type 3
-
-475247837
-
-SOCIETE WALLONNE DES AEROPORTS
-
-Type 3
-
-475355824
-
-ASBL Contrat de Rivière pour l'Amblève
-
-Type 3
-
-475627325
-
-SECRETARIAT CONJOINT DU PROGRAMME INTERREG IV Luxembourg - WALLONIE - VLAANDEREN
-
-Type 3
-
-476800629
-
-EQUIPE TECHNIQUE INTERREG France - WALLONIE - VLAANDEREN ASBL
-
-Type 3
-
-477985712
-
-SILYA
-
-Type 3
-
-480028848
-
-SAMANDA
-
-Type 3
-
-480029442
-
-FOREIGN STRATEGIC INVESTMENTS HOLDING
-
-Type 3
-
-480753576
-
-TRIAGE-LAVOIR DU CENTRE
-
-Type 3
-
-505741370
-
-AGENCE POUR L'ENTREPRISE ET L'INNOVATION
-
-Type 3
-
-544978266
-
-123CDI
-
-Type 3
-
-552710255
-
-SOLAR CHEST
-
-Type 3
-
-553753006
-
-ESPACE FINANCEMENT
-
-Type 3
-
-554780018
-
-FONDS DE PARTICIPATION WALLONIE
-
-Type 3
-
-568575002
-
-AGENCE DU NUMERIQUE
-
-Type 3
-
-652991825
-
-Contrat de rivière Moselle ASBL
-
-Type 3
-
-657816980
-
-WALLONIA OFFSHORE WIND
-
-Type 3
-
-669741844
-
-Namur Innovation & Growth
-
-Type 3
-
-670937716
-
-Luxembourg Développement Europe 2
-
-Type 3
-
-672421123
-
-WAPI 2020
-
-Type 3
-
-695982819
-
-Parentia Wallonie
-
-Type 3
-
-697584804
-
-Caisse Wallonne d'Allocations Familiales Camille
-
-Type 3
-
-697754256
-
-Kidslife Wallonie
-
-Type 3
-
-697784445
-
-INFINO WALLONIE
-
-Type 3
-
-705942145
-
-SOCIETE WALLONNE D'INVESTISSEMENT ET DE CONSEIL DANS LES SECTEURS DE LA SANTE, DES HOPITAUX, DE L'HEBERGEMENT DES PERSONNES AGEES, DE L'ACCUEIL DES PERSONNES HANDICAPEES
-
-Type 3
-
-713670867
-
-Société Mutualiste Régionale des Mutualités Socialistes - Solidaris pour la Région wallonne
-
-Type 3
-
-713671461
-
-Société Mutualiste régionale des Mutualités Libres pour la Région wallonne
-
-Type 3
-
-713671758
-
-Société Mutualiste Régionale des Mutualités Chrétiennes pour la Région wallonne
-
-Type 3
-
-713674629
-
-Société Mutualiste régionale de l'Union Nationale des Mutualités Neutres pour la Région wallonne
-
-Type 3
-
-715609778
-
-Société Mutualiste Régionale de l'Union Nationale des Mutualités Libérales pour la Région wallonne
-
-Type 3
-
-807763936
-
-Société de Financement de Projets Structurants de l'Est du Brabant Wallon
-
-Type 3
-
-808269425
-
-Agence wallonne de lutte contre la maltraitance des ainés
-
-Type 3
-
-809506372
-
-WALLONIE PICARDE - CAPITAL A RISQUE
-
-Type 3
-
-809583675
-
-NAMUR DEVELOPPEMENT COMPETITIVITE
-
-Type 3
-
-809720366
-
-Luxembourg DEVELOPPEMENT EUROPE
-
-Type 3
-
-811443701
-
-GELIGAR
-
-Type 3
-
-811463495
-
-Caisse d'Investissement de Wallonie
-
-Type 3
-
-812008774
-
-NOVALLIA
-
-Type 3
-
-812367476
-
-Institut wallon virtuel de recherche d'excellence dans les domaines des sciences de la vie
-
-Type 3
-
-816595290
-
-OFFICE ECONOMIQUE WALLON DU BOIS
-
-Type 3
-
-816917469
-
-SOCIETE MIXTE DE DEVELOPPEMENT IMMOBILIER
-
-Type 3
-
-817847382
-
-CONTRAT DE RIVIERE DU SOUS-BASSIN SEMOIS-CHIERS
-
-Type 3
-
-817922707
-
-Contrat de rivière Dyle-Gette
-
-Type 3
-
-823228409
-
-FuturoCité
-
-Type 3
-
-826929552
-
-Contrat de Rivière de la Meuse Aval et affluents
-
-Type 3
-
-828207477
-
-Contrat Rivière Dendre
-
-Type 3
-
-830804802
-
-CONTRAT RIVIERE SAMBRE & AFFLUENTS
-
-Type 3
-
-836794452
-
-Contrat de Rivière Escaut-Lys
-
-Type 3
-
-841609612
-
-Centre d'Etudes en Habitat Durable de Wallonie asbl
-
-Type 3
-
-843107667
-
-Durobor Real Estate
-
-Type 3
-
-847284310
-
-IMMO-DIGUE
-
-Type 3
-
-851101358
-
-CONTRAT DE RIVIERE DU SOUS-BASSIN HYDROGRAPHIQUE DE LA VESDRE
-
-Type 3
-
-860503925
-
-NAMUR CAPITAL RISQUE
-
-Type 3
-
-860662588
-
-SOCIETE WALLONNE DE FINANCEMENT DE L'EXPORTATION ET DE L'INTERNALISATION DES ENTREPRISES WALLONNES - SOFINEX
-
-Type 3
-
-860911919
-
-DGL MAINTENANCE SA
-
-Type 3
-
-861927053
-
-SOCIETE DES CAUTIONS MUTUELLES DE WALLONIE
-
-Type 3
-
-862775210
-
-LA TERRIENNE DU Luxembourg
-
-Type 3
-
-865277018
-
-WALLIMAGE ENTREPRISES
-
-Type 3
-
-865732522
-
-ARCEO
-
-Type 3
-
-866661841
-
-COMPAGNIE FINANCIERE DU VAL
-
-Type 3
-
-867271753
-
-Epicuris
-
-Type 3
-
-871229947
-
-GEPART
-
-Type 3
-
-872191039
-
-Contrat de rivière Senne
-
-Type 3
-
-873260316
-
-SOCIETE LIEGEOISE DE GESTION FONCIERE
-
-Type 3
-
-873769961
-
-FINANCIERE D'ENTREPRISE ET DE RENOVATION IMMOBILIERE
-
-Type 3
-
-877938090
-
-SOCIETE WALLONNE POUR LE FINANCEMENT DES INFRASTUCTURES DES POLES DE COMPETITIVITES
-
-Type 3
-
-877942347
-
-SOCIETE WALLONNE POUR LA GESTION D'UN FINANCEMENT ALTERNATIF
-
-Type 3
-
-879929065
-
-DESIGN INNOVATION ET COMPETENCE
-
-Type 3
-
-880827009
-
-Contrat de Rivière du sous-bassin hydrographique de la haine
-
-Type 3
-
-881746727
-
-SOCIETE WALLONNE D'ACQUISITIONS ET DE CESSION D'ENTREPRISES
-
-Type 3
-
-882099588
-
-LA FINANCIERE DU BOIS
-
-Type 3
-
-882104835
-
-Financière Spin-off luxembourgeoise
-
-Type 3
-
-883921903
-
-BIOTECH COACHING
-
-Type 3
-
-888366085
-
-WALLONIE Belgique TOURISME
-
-Type 3
-
-890497612
-
-HOCCINVEST - FONDS SPIN-OFF/SPIN-OUT
-
-Type 3
-
-894160351
-
-contrat de rivière pour la Lesse
-
-Type 3
-
-Vu pour être annexé au décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes. » ».
-
-Art. 26. L'article 92 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article 26, § 1er du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre des Pouvoirs locaux, du Logement et de la Ville est autorisé, moyennant l'accord du Ministre du Budget, à transférer des crédits d'engagement entre les articles de base 81.03, 81.04, 85.01 et 85.02 du programme 11 de la division organique 16 et les articles de base 81.01, 85.01, 85.02, 85.03 du programme 12 de la division organique 16 du budget général des dépenses de la Région wallonne, dans la stricte mesure où ces articles s'inscrivent dans le cadre des activités du FLW, de la SWL et de la SWCS. ».
-
-Art. 27. L'article 97 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par dérogation à l'article 27 du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les répartitions des crédits d'un fonds organique au sein de son programme opérationnel vers les articles de base (articles de fonds) qui le composent (et vice versa) sont autorisées selon les modalités définies par le Ministre du Budget et moyennant le respect des règles suivantes : 1° en ce qui concerne les crédits d'engagement et de liquidation, l'alimentation des articles de fonds intervient par un transfert de recettes au départ du fonds budgétaire du même programme ;2° en ce qui concerne les crédits d'engagement et de liquidation, une nouvelle répartition peut intervenir entre les articles de base (articles de fonds) d'un même programme ;3° tant pour les crédits d'engagement que pour les crédits de liquidation, les augmentations de crédits doivent être compensées par des diminutions équivalentes de crédits lors de toute nouvelle répartition. Aucun transfert de moyens ne peut avoir lieu entre les fonds budgétaires. ». CHAPITRE II. - Autorisations
-
-Art. 28. Les agents du Service public de Wallonie désignés en qualité de commissaire, de président ou d'inspecteur-général des comités d'acquisition sont habilités à authentifier les actes des personnes morales visés à l'article 6quinquies de la loi spéciale du 8 août 1980 de réformes institutionnelles. En outre, sans que les fonctionnaires instrumentant des comités d'acquisition aient à justifier d'aucun mandat envers les tiers, ils agiront comme représentants des dites personnes morales dans les missions qu'elles leur confient. CHAPITRE III. - Garanties régionales
-
-Art. 29. L'article 109 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Le Ministre du budget, en concertation avec le Ministre chargé de l'Agriculture, peut autoriser la Trésorerie à mobiliser des moyens financiers à concurrence de 380.000.000 euros pour couvrir les dépenses au titre de Fonds européen agricole de garantie (FEAGA), Fonds européen agricole pour le développement rural (FEADER) et Fonds européen pour les affaires maritimes et la Pêche. Lesdits moyens financiers sont mobilisés en fonction des besoins de l'organisme payeur de la Région wallonne habilité à payer ces dépenses, des avances versées par la Commission européenne et des dépenses déjà effectuées avec ces moyens financiers. Le trésorier, le receveur et le comptable de l'organisme payeur de Wallonie sont désignés par le Ministre de l'Agriculture et exécutent leurs tâches dans le respect de la législation européenne en la matière.
+Subvention de formations. ".
+
+Article 23. Le Gouvernement wallon est autorisé à fixer les jetons de présence et les indemnités accordés aux membres des task forces et du conseil stratégique mis en place dans le cadre de la coordination de Get Up Wallonia.
+
+Article 24.
+
+<Abrogé par DRW [2021-12-22/16](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2021122216), art. 11,1°, 002; En vigueur : 17-03-2022>
+
+Article 25. L'article 91 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" L'annexe au décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, insérée par le décret du 17 décembre 2015 modifiant le décret du 15 décembre 2011 portant organisation du budget et de la comptabilité des services du Gouvernement wallon, le décret du 5 mars 2008 portant constitution de l'Agence wallonne de l'air et du climat et le Code wallon du Logement et de l'Habitat durable est remplacée par les termes suivants :
+
+" Les organismes visés à l'article 3, § 1er, 4°, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes sont classés de la façon suivante :
+
+| No BCE | DENOMINATION | TYPE |
+| --- | --- | --- |
+| 0 | Fonds d'égalisation des budgets de la Région wallonne | Type 1 |
+| 0 | Fonds wallon des calamités naturelles | Type 1 |
+| 241530493 | Institut scientifique de Service public - Wissenschaftliches Institut Offentlicher Dienststelle - Wetenschappelijk Instituut van Openbare Dienst | Type 1 |
+| 254714773 | Centre régional d'aide aux communes | Type 1 |
+| 262172984 | LE CENTRE WALLON DE RECHERCHES AGRONOMIQUES | Type 1 |
+| 810888623 | Wallonie-Bruxelles International | Type 1 |
+| 866518618 | IWEPS | Type 1 |
+| 898739543 | COMMISSARIAT GENERAL AU TOURISME | Type 1 |
+| 693771021 | Caisse publique d'allocations familiales (FAMIWAL) | Type 2 |
+| 202414452 | PORT AUTONOME DE LIEGE | Type 2 |
+| 208201095 | Port Autonome de Charleroi | Type 2 |
+| 218569902 | PORT AUTONOME DE NAMUR | Type 2 |
+| 231550084 | SOCIETE WALLONNE DU LOGEMENT SA | Type 2 |
+| 236363165 | Office wallon de la Formation professionnelle et de l'Emploi (y compris les comités subrégionaux de l'emploi et de la formation) | Type 2 |
+| 267314479 | Agence wallonne à l'Exportation et aux Investissements étrangers | Type 2 |
+| 267400492 | AGENCE WALLONNE POUR LA PROMOTION D'UNE AGRICULTURE DE QUALITE | Type 2 |
+| 473771754 | SOCIETE WALLONNE DU CREDIT SOCIAL | Type 2 |
+| 475273274 | PORT AUTONOME DU CENTRE ET DE L'OUEST | Type 2 |
+| 849413657 | Ecole d'administration publique commune à la Communauté française et à la Région wallonne | Type 2 |
+| 850260131 | COMMISSION WALLONNE POUR L'ENERGIE | Type 2 |
+| 869559171 | Institut wallon de formation en alternance et des indépendants et petites et moyennes entreprises | Type 2 |
+| 202268754 | CREDIT SOCIAL LOGEMENT | Type 3 |
+| 216754517 | Conseil Economique Social et Environnemental de Wallonie | Type 3 |
+| 219919487 | Société Régionale d'Investissement de Wallonie | Type 3 |
+| 227842904 | SOCIETE WALLONNE DE FINANCEMENT ET DE GARANTIE DES PETITES ET MOYENNES ENTREPRISES | Type 3 |
+| 240365703 | SOCIETE DE GESTION DU FRI DE LA REGION WALLONNE | Type 3 |
+| 242069339 | Opérateur de Transport de Wallonie | Type 3 |
+| 242319658 | Société de Transport en Commun de Liège - Verviers | Type 3 |
+| 243929462 | SPAQuE | Type 3 |
+| 244308059 | Société de Transport en Commun du Brabant wallon | Type 3 |
+| 244309049 | Société de Transport en Commun de Namur-Luxembourg | Type 3 |
+| 244311524 | Société de Transport en Commun du Hainaut | Type 3 |
+| 252151302 | SOCIETE WALLONNE DE FINANCEMENT COMPLEMENTAIRE DES INFRASTRUCTURES | Type 3 |
+| 260639790 | SOCIETE D'ASSAINISSEMENT ET DE RENOVATION DES SITES INDUSTRIELS DU BRABANT WALLON | Type 3 |
+| 400351068 | CREDIT SOCIAL DE LA PROVINCE DU BRABANT WALLON | Type 3 |
+| 401122615 | SOCIETE TERRIENNE DE CREDIT SOCIAL DU HAINAUT | Type 3 |
+| 401228127 | Crédit à l'épargne immobilière | Type 3 |
+| 401412625 | PROXIPRET | Type 3 |
+| 401417672 | LA TERRIENNE DU CREDIT SOCIAL | Type 3 |
+| 401465578 | L'Ouvrier chez Lui | Type 3 |
+| 401553373 | LA MAISON OUVRIERE DE L'ARRONDISSEMENT DE CHARLEROI ET DU SUD-HAINAUT | Type 3 |
+| 401567330 | SOCIETE DE TRANSPORT EN COMMUN DE CHARLEROI | Type 3 |
+| 401609593 | LE CREDIT SOCIAL ET LES PETITS PROPRIETAIRES REUNIS | Type 3 |
+| 401632260 | BUILDING | Type 3 |
+| 401731339 | Tous Propriétaires | Type 3 |
+| 401778057 | La Prévoyance | Type 3 |
+| 402324326 | SA SOCIETE DE CREDIT POUR HABITATIONS SOCIALES en abrégé SA SCHS en allemand AG EIGENHEIMKREDI TGESELLSCHAFT en abrégé AG EKKG | Type 3 |
+| 402436568 | TERRE ET FOYER | Type 3 |
+| 402439340 | Le Travailleur chez Lui | Type 3 |
+| 402495065 | CREDISSIMO HAINAUT | Type 3 |
+| 402509715 | LE PETIT PROPRIETAIRE | Type 3 |
+| 402550889 | HABITATION LAMBOTTE | Type 3 |
+| 403977482 | CREDISSIMO | Type 3 |
+| 404370630 | CREDIT SOCIAL DU Luxembourg | Type 3 |
+| 405631729 | LE CREDIT HYPOTHECAIRE O. BRICOULT | Type 3 |
+| 413193670 | Abbaye de Villers-la-Ville | Type 3 |
+| 413255038 | ASBL Domaine régional Solvay - Château de La Hulpe | Type 3 |
+| 419202029 | B.E. Fin | Type 3 |
+| 421102536 | Fonds du Logement des Familles nombreuses de Wallonie | Type 3 |
+| 421988404 | FIWAPAC | Type 3 |
+| 426091207 | SOCIETE WALLONNE DE LOCATION-FINANCEMENT | Type 3 |
+| 426516918 | S.R.I.W. ENVIRONNEMENT | Type 3 |
+| 426887397 | SOCIETE WALLONNE DE GESTION ET DE PARTICIPATIONS | Type 3 |
+| 427724963 | IMMOWAL | Type 3 |
+| 433766083 | SERVICE SOCIAL DES SERVICES DU GOUVERNEMENT WALLON | Type 3 |
+| 435532572 | SOCIETE DE RENOVATION ET D'ASSAINISSEMENT DES SITES INDUSTRIELS | Type 3 |
+| 437249076 | Synergies WALLONIE | Type 3 |
+| 450305870 | Contrat de Rivière Haute Meuse | Type 3 |
+| 452116307 | SPARAXIS | Type 3 |
+| 454183890 | SOCIETE DE CAPITAL A RISQUE - OBJECTIF No1 DU HAINAUT OCCIDENTAL | Type 3 |
+| 454196164 | FONDS DE CAPITAL A RISQUE - OBJECTIF No 1 - DES ARRONDISSEMENTS DE CHARLEROI ET DE THUIN | Type 3 |
+| 454259413 | FONDS DE CAPITAL A RIQUE DE L'INVEST MONS-BORINAGE-CENTRE | Type 3 |
+| 455653441 | SOCIETE WALLONNE D'ECONOMIE SOCIALE MARCHANDE | Type 3 |
+| 458220674 | TECHNIFUTUR | Type 3 |
+| 462311896 | Parc d'Aventures Scientifiques | Type 3 |
+| 463308424 | CONTRAT DE RIVIERE OURTHE | Type 3 |
+| 466071439 | WSL | Type 3 |
+| 466557627 | SOCIETE DE FINANCEMENT DES EAUX | Type 3 |
+| 471250249 | SOCIETE WALLONNE DE L'AERONAUTIQUE ET DE L'ESPACE | Type 3 |
+| 471517988 | Société d'Investissement Agricole de Wallonie | Type 3 |
+| 471925091 | WESPAVIA | Type 3 |
+| 472062970 | WALLIMAGE | Type 3 |
+| 473771061 | ECO-BIOGAZ | Type 3 |
+| 473771358 | PREFACE | Type 3 |
+| 475247837 | SOCIETE WALLONNE DES AEROPORTS | Type 3 |
+| 475355824 | ASBL Contrat de Rivière pour l'Amblève | Type 3 |
+| 475627325 | SECRETARIAT CONJOINT DU PROGRAMME INTERREG IV Luxembourg - WALLONIE - VLAANDEREN | Type 3 |
+| 476800629 | EQUIPE TECHNIQUE INTERREG France - WALLONIE - VLAANDEREN ASBL | Type 3 |
+| 477985712 | SILYA | Type 3 |
+| 480028848 | SAMANDA | Type 3 |
+| 480029442 | FOREIGN STRATEGIC INVESTMENTS HOLDING | Type 3 |
+| 480753576 | TRIAGE-LAVOIR DU CENTRE | Type 3 |
+| 505741370 | AGENCE POUR L'ENTREPRISE ET L'INNOVATION | Type 3 |
+| 544978266 | 123CDI | Type 3 |
+| 552710255 | SOLAR CHEST | Type 3 |
+| 553753006 | ESPACE FINANCEMENT | Type 3 |
+| 554780018 | FONDS DE PARTICIPATION WALLONIE | Type 3 |
+| 568575002 | AGENCE DU NUMERIQUE | Type 3 |
+| 652991825 | Contrat de rivière Moselle ASBL | Type 3 |
+| 657816980 | WALLONIA OFFSHORE WIND | Type 3 |
+| 669741844 | Namur Innovation & Growth | Type 3 |
+| 670937716 | Luxembourg Développement Europe 2 | Type 3 |
+| 672421123 | WAPI 2020 | Type 3 |
+| 695982819 | Parentia Wallonie | Type 3 |
+| 697584804 | Caisse Wallonne d'Allocations Familiales Camille | Type 3 |
+| 697754256 | Kidslife Wallonie | Type 3 |
+| 697784445 | INFINO WALLONIE | Type 3 |
+| 705942145 | SOCIETE WALLONNE D'INVESTISSEMENT ET DE CONSEIL DANS LES SECTEURS DE LA SANTE, DES HOPITAUX, DE L'HEBERGEMENT DES PERSONNES AGEES, DE L'ACCUEIL DES PERSONNES HANDICAPEES | Type 3 |
+| 713670867 | Société Mutualiste Régionale des Mutualités Socialistes - Solidaris pour la Région wallonne | Type 3 |
+| 713671461 | Société Mutualiste régionale des Mutualités Libres pour la Région wallonne | Type 3 |
+| 713671758 | Société Mutualiste Régionale des Mutualités Chrétiennes pour la Région wallonne | Type 3 |
+| 713674629 | Société Mutualiste régionale de l'Union Nationale des Mutualités Neutres pour la Région wallonne | Type 3 |
+| 715609778 | Société Mutualiste Régionale de l'Union Nationale des Mutualités Libérales pour la Région wallonne | Type 3 |
+| 807763936 | Société de Financement de Projets Structurants de l'Est du Brabant Wallon | Type 3 |
+| 808269425 | Agence wallonne de lutte contre la maltraitance des ainés | Type 3 |
+| 809506372 | WALLONIE PICARDE - CAPITAL A RISQUE | Type 3 |
+| 809583675 | NAMUR DEVELOPPEMENT COMPETITIVITE | Type 3 |
+| 809720366 | Luxembourg DEVELOPPEMENT EUROPE | Type 3 |
+| 811443701 | GELIGAR | Type 3 |
+| 811463495 | Caisse d'Investissement de Wallonie | Type 3 |
+| 812008774 | NOVALLIA | Type 3 |
+| 812367476 | Institut wallon virtuel de recherche d'excellence dans les domaines des sciences de la vie | Type 3 |
+| 816595290 | OFFICE ECONOMIQUE WALLON DU BOIS | Type 3 |
+| 816917469 | SOCIETE MIXTE DE DEVELOPPEMENT IMMOBILIER | Type 3 |
+| 817847382 | CONTRAT DE RIVIERE DU SOUS-BASSIN SEMOIS-CHIERS | Type 3 |
+| 817922707 | Contrat de rivière Dyle-Gette | Type 3 |
+| 823228409 | FuturoCité | Type 3 |
+| 826929552 | Contrat de Rivière de la Meuse Aval et affluents | Type 3 |
+| 828207477 | Contrat Rivière Dendre | Type 3 |
+| 830804802 | CONTRAT RIVIERE SAMBRE & AFFLUENTS | Type 3 |
+| 836794452 | Contrat de Rivière Escaut-Lys | Type 3 |
+| 841609612 | Centre d'Etudes en Habitat Durable de Wallonie asbl | Type 3 |
+| 843107667 | Durobor Real Estate | Type 3 |
+| 847284310 | IMMO-DIGUE | Type 3 |
+| 851101358 | CONTRAT DE RIVIERE DU SOUS-BASSIN HYDROGRAPHIQUE DE LA VESDRE | Type 3 |
+| 860503925 | NAMUR CAPITAL RISQUE | Type 3 |
+| 860662588 | SOCIETE WALLONNE DE FINANCEMENT DE L'EXPORTATION ET DE L'INTERNALISATION DES ENTREPRISES WALLONNES - SOFINEX | Type 3 |
+| 860911919 | DGL MAINTENANCE SA | Type 3 |
+| 861927053 | SOCIETE DES CAUTIONS MUTUELLES DE WALLONIE | Type 3 |
+| 862775210 | LA TERRIENNE DU Luxembourg | Type 3 |
+| 865277018 | WALLIMAGE ENTREPRISES | Type 3 |
+| 865732522 | ARCEO | Type 3 |
+| 866661841 | COMPAGNIE FINANCIERE DU VAL | Type 3 |
+| 867271753 | Epicuris | Type 3 |
+| 871229947 | GEPART | Type 3 |
+| 872191039 | Contrat de rivière Senne | Type 3 |
+| 873260316 | SOCIETE LIEGEOISE DE GESTION FONCIERE | Type 3 |
+| 873769961 | FINANCIERE D'ENTREPRISE ET DE RENOVATION IMMOBILIERE | Type 3 |
+| 877938090 | SOCIETE WALLONNE POUR LE FINANCEMENT DES INFRASTUCTURES DES POLES DE COMPETITIVITES | Type 3 |
+| 877942347 | SOCIETE WALLONNE POUR LA GESTION D'UN FINANCEMENT ALTERNATIF | Type 3 |
+| 879929065 | DESIGN INNOVATION ET COMPETENCE | Type 3 |
+| 880827009 | Contrat de Rivière du sous-bassin hydrographique de la haine | Type 3 |
+| 881746727 | SOCIETE WALLONNE D'ACQUISITIONS ET DE CESSION D'ENTREPRISES | Type 3 |
+| 882099588 | LA FINANCIERE DU BOIS | Type 3 |
+| 882104835 | Financière Spin-off luxembourgeoise | Type 3 |
+| 883921903 | BIOTECH COACHING | Type 3 |
+| 888366085 | WALLONIE Belgique TOURISME | Type 3 |
+| 890497612 | HOCCINVEST - FONDS SPIN-OFF/SPIN-OUT | Type 3 |
+| 894160351 | contrat de rivière pour la Lesse | Type 3 |
+
+Vu pour être annexé au décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes. " ".
+
+Article 26. L'article 92 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Par dérogation à l'article 26, § 1er du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, le Ministre des Pouvoirs locaux, du Logement et de la Ville est autorisé, moyennant l'accord du Ministre du Budget, à transférer des crédits d'engagement entre les articles de base 81.03, 81.04, 85.01 et 85.02 du programme 11 de la division organique 16 et les articles de base 81.01, 85.01, 85.02, 85.03 du programme 12 de la division organique 16 du budget général des dépenses de la Région wallonne, dans la stricte mesure où ces articles s'inscrivent dans le cadre des activités du FLW, de la SWL et de la SWCS. ".
+
+Article 27. L'article 97 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Par dérogation à l'article 27 du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les répartitions des crédits d'un fonds organique au sein de son programme opérationnel vers les articles de base (articles de fonds) qui le composent (et vice versa) sont autorisées selon les modalités définies par le Ministre du Budget et moyennant le respect des règles suivantes :
+
+1° en ce qui concerne les crédits d'engagement et de liquidation, l'alimentation des articles de fonds intervient par un transfert de recettes au départ du fonds budgétaire du même programme ;
+
+2° en ce qui concerne les crédits d'engagement et de liquidation, une nouvelle répartition peut intervenir entre les articles de base (articles de fonds) d'un même programme ;
+
+3° tant pour les crédits d'engagement que pour les crédits de liquidation, les augmentations de crédits doivent être compensées par des diminutions équivalentes de crédits lors de toute nouvelle répartition.
+
+Aucun transfert de moyens ne peut avoir lieu entre les fonds budgétaires. ".
+
+### CHAPITRE II. - Autorisations
+
+Article 28. Les agents du Service public de Wallonie désignés en qualité de commissaire, de président ou d'inspecteur-général des comités d'acquisition sont habilités à authentifier les actes des personnes morales visés à l'article 6quinquies de la loi spéciale du 8 août 1980 de réformes institutionnelles. En outre, sans que les fonctionnaires instrumentant des comités d'acquisition aient à justifier d'aucun mandat envers les tiers, ils agiront comme représentants des dites personnes morales dans les missions qu'elles leur confient.
+
+### CHAPITRE III. - Garanties régionales
+
+Article 29. L'article 109 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Le Ministre du budget, en concertation avec le Ministre chargé de l'Agriculture, peut autoriser la Trésorerie à mobiliser des moyens financiers à concurrence de 380.000.000 euros pour couvrir les dépenses au titre de Fonds européen agricole de garantie (FEAGA), Fonds européen agricole pour le développement rural (FEADER) et Fonds européen pour les affaires maritimes et la Pêche. Lesdits moyens financiers sont mobilisés en fonction des besoins de l'organisme payeur de la Région wallonne habilité à payer ces dépenses, des avances versées par la Commission européenne et des dépenses déjà effectuées avec ces moyens financiers. Le trésorier, le receveur et le comptable de l'organisme payeur de Wallonie sont désignés par le Ministre de l'Agriculture et exécutent leurs tâches dans le respect de la législation européenne en la matière.
 
 Le Ministre de l'Agriculture est autorisé à liquider sur le compte de l'Organisme payeur de Wallonie les crédits disponibles sur les articles de base portant sur les aides cofinancées PDR 2014-2020 du programme 15.04 pour assurer le paiement des aides prévu dans les prévisions des dépenses annuelles communiquées à la Commission européenne.
 
@@ -1670,83 +1130,193 @@ Le Ministre de l'Agriculture est autorisé à liquider sur le compte de l'Organi
 
 Le Ministre de l'Agriculture est autorisé à liquider sur le compte de l'Organisme payeur de Wallonie les crédits disponibles sur l'article 31.04 du programme 15.03 portant indemnisation du secteur de la pomme de terre, pour assurer le paiement des indemnisations prévues dans ce cadre.
 
-Dès l'année scolaire 2017-2018, le programme européen à destination des écoles est un programme d'aide cofinancé par l'Union européenne.
+Dès l'année scolaire 2017-2018, le programme européen à destination des écoles est un programme d'aide cofinancé par l'Union européenne. Ce programme est destiné aux établissements scolaires organisés ou subventionnés par la Communauté française ou germanophone, sis sur le territoire de la Région wallonne. Le budget européen est dédié prioritairement à ces dépenses. La Wallonie prend en charge, au minimum, la T.V.A. liée à ces dépenses. L'organisme payeur est autorisé à préfinancer le montant de la T.V.A. et le cas échéant le complément régional de l'aide.
 
-Ce programme est destiné aux établissements scolaires organisés ou subventionnés par la Communauté française ou germanophone, sis sur le territoire de la Région wallonne. Le budget européen est dédié prioritairement à ces dépenses. La Wallonie prend en charge, au minimum, la T.V.A. liée à ces dépenses. L'organisme payeur est autorisé à préfinancer le montant de la T.V.A. et le cas échéant le complément régional de l'aide.
+Les charges financières résultant de ce préfinancement sont à charge de l'article de base 21.01 du programme 04 de la division organique 15. ".
 
-Les charges financières résultant de ce préfinancement sont à charge de l'article de base 21.01 du programme 04 de la division organique 15. ». CHAPITRE IV. - Services administratifs à comptabilité autonome
+### CHAPITRE IV. - Services administratifs à comptabilité autonome
 
-Art. 30. L'article 129 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté de l'Agence wallonne de l'Air et du Climat de l'année 2020 annexé au présent décret.
+Article 30. L'article 129 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Ce budget s'élève à 61.903.000 euros pour les recettes et à 13.058.000 euros pour les dépenses. ».
+" Est approuvé le budget ajusté de l'Agence wallonne de l'Air et du Climat de l'année 2020 annexé au présent décret.
 
-Art. 31. L'article 130 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté de l'Agence wallonne du patrimoine de l'année 2020 annexé au présent décret.
+Ce budget s'élève à 61.903.000 euros pour les recettes et à 13.058.000 euros pour les dépenses. ".
 
-Ce budget s'élève à 45.008.000 euros pour les recettes et à 40.644.000 euros pour les dépenses. ». CHAPITRE V. - Organismes
+Article 31. L'article 130 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Art. 32. L'article 131 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté de Wallonie-Bruxelles International de l'année 2020 annexé au présent décret.
+" Est approuvé le budget ajusté de l'Agence wallonne du patrimoine de l'année 2020 annexé au présent décret.
 
-Ce budget s'élève 73.564.000 euros pour les recettes et à 72.895.000 euros pour les dépenses. ».
+Ce budget s'élève à 45.008.000 euros pour les recettes et à 40.644.000 euros pour les dépenses. ".
 
-Art. 33. L'article 132 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté de fonctionnement du Centre régional d'Aide aux Communes de l'année 2020 annexé au présent décret.
+### CHAPITRE V. - Organismes
 
-Ce budget s'élève à 5.775.000 euros pour les recettes et à 5 .706 000 euros pour les dépenses. ».
+Article 32. L'article 131 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Art. 34. L'article 133 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté de l'Institut Scientifique de Service Public de l'année 2020 annexé au présent décret.
+" Est approuvé le budget ajusté de Wallonie-Bruxelles International de l'année 2020 annexé au présent décret.
 
-Ce budget s'élève à 32.030.000 euros pour les recettes et à 35.234.000 euros pour les dépenses. ».
+Ce budget s'élève 73.564.000 euros pour les recettes et à 72.895.000 euros pour les dépenses. ".
 
-Art. 35. L'article 134 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté de l'Institut Scientifique de Service Public Mission Déléguée de l'année 2020 annexé au présent décret.
+Article 33. L'article 132 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Ce budget s'élève à 2.828.000 euros pour les recettes et à 3.728.000 euros pour les dépenses. ».
+" Est approuvé le budget ajusté de fonctionnement du Centre régional d'Aide aux Communes de l'année 2020 annexé au présent décret.
 
-Art. 36. L'article 135 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté du Centre wallon de recherches agronomiques de l'année 2020 annexé au présent décret.
+Ce budget s'élève à 5.775.000 euros pour les recettes et à 5 .706 000 euros pour les dépenses. ".
 
-Ce budget s'élève à 37.637.000 euros pour les recettes et à 37.638.000 euros pour les dépenses. ».
+Article 34. L'article 133 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Art. 37. L'article 136 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté de l'Institut wallon d'évaluation, de prospective et de statistique de l'année 2020 annexé au présent arrêté.
+" Est approuvé le budget ajusté de l'Institut Scientifique de Service Public de l'année 2020 annexé au présent décret.
 
-Ce budget s'élève à 7.367.000 euros pour les recettes et à 7.173.000 euros pour les dépenses. ».
+Ce budget s'élève à 32.030.000 euros pour les recettes et à 35.234.000 euros pour les dépenses. ".
 
-Art. 38. L'article 137 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté du Commissariat Général au Tourisme de l'année 2020 annexé au présent décret.
+Article 35. L'article 134 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Ce budget s'élève à 75.079.000 euros pour les recettes et à 72.718.000 euros pour les dépenses. ».
+" Est approuvé le budget ajusté de l'Institut Scientifique de Service Public Mission Déléguée de l'année 2020 annexé au présent décret.
 
-Art. 39. L'article 138 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Est approuvé le budget ajusté du Fonds wallon des calamités naturelles de l'année 2020 annexé au présent décret.
+Ce budget s'élève à 2.828.000 euros pour les recettes et à 3.728.000 euros pour les dépenses. ".
 
-Ce budget s'élève à 22 655 000 euros pour les recettes et à 22 655 000 euros pour les dépenses. ».
+Article 36. L'article 135 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Art. 40. Est approuvé le budget du Fonds bas carbone et résilience de l'année 2020 annexé au présent décret.
+" Est approuvé le budget ajusté du Centre wallon de recherches agronomiques de l'année 2020 annexé au présent décret.
+
+Ce budget s'élève à 37.637.000 euros pour les recettes et à 37.638.000 euros pour les dépenses. ".
+
+Article 37. L'article 136 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Est approuvé le budget ajusté de l'Institut wallon d'évaluation, de prospective et de statistique de l'année 2020 annexé au présent arrêté.
+
+Ce budget s'élève à 7.367.000 euros pour les recettes et à 7.173.000 euros pour les dépenses. ".
+
+Article 38. L'article 137 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Est approuvé le budget ajusté du Commissariat Général au Tourisme de l'année 2020 annexé au présent décret.
+
+Ce budget s'élève à 75.079.000 euros pour les recettes et à 72.718.000 euros pour les dépenses. ".
+
+Article 39. L'article 138 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Est approuvé le budget ajusté du Fonds wallon des calamités naturelles de l'année 2020 annexé au présent décret.
+
+Ce budget s'élève à 22 655 000 euros pour les recettes et à 22 655 000 euros pour les dépenses. ".
+
+Article 40. Est approuvé le budget du Fonds bas carbone et résilience de l'année 2020 annexé au présent décret.
 
 Ce budget s'élève à 17 000 000 euros pour les recettes et à 17 000 000 euros pour les dépenses.
 
-Art. 41. Est approuvé le budget du Fonds post COVID-19 de sortie de la pauvreté de l'année 2020 annexé au présent décret.
+Article 41. Est approuvé le budget du Fonds post COVID-19 de sortie de la pauvreté de l'année 2020 annexé au présent décret.
 
 Ce budget s'élève à 25 000 000 euros pour les recettes et à 25 000 000 euros pour les dépenses.
 
-Art. 42. Est approuvé le budget du Fonds post COVID-19 de rayonnement de la Wallonie de l'année 2020 annexé au présent décret.
+Article 42. Est approuvé le budget du Fonds post COVID-19 de rayonnement de la Wallonie de l'année 2020 annexé au présent décret.
 
-Ce budget s'élève à 20 000 000 euros pour les recettes et à 20 000 000 euros pour les dépenses. CHAPITRE VI. - Dispositions diverses
+Ce budget s'élève à 20 000 000 euros pour les recettes et à 20 000 000 euros pour les dépenses.
 
-Art. 43. L'article 154 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Par mesure transitoire, sont suspendues en 2020 les dispositions du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes suivantes : - les articles 7, 1°, b, 8, 26, § 1er, 3° et 29, § 5, 2° en ce qu'ils prévoient des crédits de liquidation non limitatifs ; - les dispositions relatives à l'enregistrement comptable de l'engagement juridique découlant notamment des articles 22 et 24 ; - les dispositions prévues à l'alinéa 2 de l'article 25 ; - les dispositions des : * articles 32 §§ § 1er, 3 et 4 et 38 § 3 relatifs à la comptabilité générale ; * article 61 relatif à l'octroi des subventions et des prix, pour ce qui concerne les dispositions relatives à l'octroi des subventions.
+### CHAPITRE VI. - Dispositions diverses
 
-Enfin, par mesure transitoire également, les dispositions relatives au contrôle de l'emploi des subventions restent soumises aux dispositions des lois coordonnées le 17 juillet 1991 sur la comptabilité de l'Etat. ».
+Article 43. L'article 154 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
 
-Art. 44. L'article 155 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit : « Pour l'année 2020, par dérogation à l'article 21, § 3, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les créances qui ne peuvent être versées au bénéficiaire originaire en raison de tout obstacle juridique ou administratif dûment notifié ou rendu opposable sont traitées au sein de la Direction de la Comptabilité administrative, de la Direction du Financement et des Recettes ou de la Direction du Contentieux de Trésorerie, selon les modalités fixées par le Ministre du Budget. ».
+" Par mesure transitoire, sont suspendues en 2020 les dispositions du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes suivantes :
 
-Art. 45. § 1er. Par dérogation à l'article 12/1 du Code réglementaire wallon de l'Action Sociale et de la Santé, pour l'année 2020, une avance sur le contingent de service complémentaire accordé pour l'année 2020 aux services d'aide aux familles et aux aînés en vertu de l'article 45 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est versée à ces services avant le 1er octobre 2020. § 2. L'avance visée à l'alinéa 1er s'élève, par service d'aide aux familles et aux aînés, à 90% du résultat de la multiplication du contingent complémentaire attribué par le coût moyen horaire 2019 indexé.
+- les articles 7, 1°, b, 8, 26, § 1er, 3° et 29, § 5, 2° en ce qu'ils prévoient des crédits de liquidation non limitatifs ;
 
-Art. 46. Dans l'article 11/1, § 1er, alinéa, 2 du Code wallon de l'Action sociale et de la Santé, les mots « ou son délégué » sont chaque fois insérés après le mot « Gouvernement ».
+- les dispositions relatives à l'enregistrement comptable de l'engagement juridique découlant notamment des articles 22 et 24 ;
 
-Art. 47. Dans l'article 18/1, § 1er, alinéa 2, du Code wallon de l'Action sociale et de la Santé, les mots « ou son délégué » sont à chaque fois insérés après le mot « Gouvernement ».
+- les dispositions prévues à l'alinéa 2 de l'article 25 ;
 
-Art. 48. L'article 43/7 du Code wallon de l'Action sociale et de la Santé, inséré par l'article 10 du décret du 8 novembre 2018 relatif aux organismes assureurs et portant modification du Code wallon de l'Action sociale et de la Santé et modifié en dernier lieu par le décret du 2 mai 2019 insérant des dispositions relatives aux soins palliatifs dans le Code wallon de l'Action sociale et de la Santé, est complété par un 12° rédigé comme suit : « 12° l'intervention dans le coût des vaccins contre les infections respiratoires dans un contexte d'épidémie pour les catégories de personnes suivantes : a) les personnes âgées fréquentant les établissements pour aînés ayant reçu un titre de fonctionnement par l'Agence ;b) les personnes handicapées adultes accueillies ou hébergées dans les structures collectives agréées par l'Agence selon les recommandations médicales en vigueur ;c) les personnes accueillies ou hébergées dans les structures d'hébergement non agréées ;d) les résidents en Maisons de Soins Psychiatriques agréées par l'Agence ;e) les résidents d'Initiatives d'Habitations Protégées agréées par l'Agence.».
+- les dispositions des :
+
+* articles 32 §§ § 1er, 3 et 4 et 38 § 3 relatifs à la comptabilité générale ;
+
+* article 61 relatif à l'octroi des subventions et des prix, pour ce qui concerne les dispositions relatives à l'octroi des subventions.
+
+Enfin, par mesure transitoire également, les dispositions relatives au contrôle de l'emploi des subventions restent soumises aux dispositions des lois coordonnées le 17 juillet 1991 sur la comptabilité de l'Etat. ".
+
+Article 44. L'article 155 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est modifié comme suit :
+
+" Pour l'année 2020, par dérogation à l'article 21, § 3, du décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, les créances qui ne peuvent être versées au bénéficiaire originaire en raison de tout obstacle juridique ou administratif dûment notifié ou rendu opposable sont traitées au sein de la Direction de la Comptabilité administrative, de la Direction du Financement et des Recettes ou de la Direction du Contentieux de Trésorerie, selon les modalités fixées par le Ministre du Budget. ".
+
+Article 45. § 1er. Par dérogation à l'article 12/1 du Code réglementaire wallon de l'Action Sociale et de la Santé, pour l'année 2020, une avance sur le contingent de service complémentaire accordé pour l'année 2020 aux services d'aide aux familles et aux aînés en vertu de l'article 45 du décret du 19 décembre 2019 contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2020 est versée à ces services avant le 1er octobre 2020.
+
+§ 2. L'avance visée à l'alinéa 1er s'élève, par service d'aide aux familles et aux aînés, à 90% du résultat de la multiplication du contingent complémentaire attribué par le coût moyen horaire 2019 indexé.
+
+Article 46. Dans l'article 11/1, § 1er, alinéa, 2 du Code wallon de l'Action sociale et de la Santé, les mots " ou son délégué " sont chaque fois insérés après le mot " Gouvernement ".
+
+Article 47. Dans l'article 18/1, § 1er, alinéa 2, du Code wallon de l'Action sociale et de la Santé, les mots " ou son délégué " sont à chaque fois insérés après le mot " Gouvernement ".
+
+Article 48. L'article 43/7 du Code wallon de l'Action sociale et de la Santé, inséré par l'article 10 du décret du 8 novembre 2018 relatif aux organismes assureurs et portant modification du Code wallon de l'Action sociale et de la Santé et modifié en dernier lieu par le décret du 2 mai 2019 insérant des dispositions relatives aux soins palliatifs dans le Code wallon de l'Action sociale et de la Santé, est complété par un 12° rédigé comme suit :
+
+" 12° l'intervention dans le coût des vaccins contre les infections respiratoires dans un contexte d'épidémie pour les catégories de personnes suivantes :
+
+a) les personnes âgées fréquentant les établissements pour aînés ayant reçu un titre de fonctionnement par l'Agence ;
+
+b) les personnes handicapées adultes accueillies ou hébergées dans les structures collectives agréées par l'Agence selon les recommandations médicales en vigueur ;
+
+c) les personnes accueillies ou hébergées dans les structures d'hébergement non agréées ;
+
+d) les résidents en Maisons de Soins Psychiatriques agréées par l'Agence ;
+
+e) les résidents d'Initiatives d'Habitations Protégées agréées par l'Agence. ".
 
 Le présent article produit ses effets à partir du 15 septembre 2020.
 
-Art. 49. Dans l'article 89 du Décret du 2 mai 2019 modifiant le Code wallon de l'Action sociale et de la Santé en ce qui concerne la prévention et la promotion de la santé, les modifications suivantes sont apportées : 1° les mots « un an » sont remplacés par les mots « deux ans et six mois » ;2° les mots « trois mois » sont remplacés par les mots « vingt et un mois ». Dans l'article 90 du même Décret, les modifications suivantes sont apportées : 1° les mots « trois mois » sont remplacés par les mois « vingt et un mois » ;2° les mots « six mois » sont remplacés par les mots « deux ans et six mois ».
+Article 49. Dans l'article 89 du Décret du 2 mai 2019 modifiant le Code wallon de l'Action sociale et de la Santé en ce qui concerne la prévention et la promotion de la santé, les modifications suivantes sont apportées :
 
-Art. 50. § 1er. Dans les limites de moyens budgétaires disponibles pour chaque catégorie de public cible visé au paragraphe 3, le Forem octroie au candidat éligible au regard des conditions prévues au paragraphe 3 et sélectionné par le Forem sur la base des critères visés au paragraphe 4, une subvention d'un montant maximum de 2099, 50 euros, toutes taxes comprises, destinée à couvrir tout ou partie des dépenses de formation visées au paragraphe 2 en vue de l'obtention du permis de conduire catégorie B. § 2. Le montant de la subvention visée au paragraphe 1er couvre exclusivement les éléments suivants de la formation répartis en trois volets : 1° un volet formation théorique comprenant 12 heures de cours théoriques, la fourniture d'un manuel et d'un accès à une plateforme d'exercices en ligne : 112.5 euros toutes taxes comprises ; 2° un volet formation pratique comprenant : a) 30 heures de cours pratique : 1 680 euros toutes taxes comprises ;b) deux accompagnements à l'examen pratique (2 passages prévus 2 x 95 euros) : 190 euros toutes taxes comprises ;3° un volet examen comprenant : a) les frais d'inscription aux épreuves théoriques (2 essais possibles 2 x 15 euros) : 30 euros toutes taxes comprises ;b) les frais du test de perception des risques : 15 euros toutes taxes comprises ;c) les frais d'inscription aux examens pratiques (2 essais couverts 2 x 36 euros) : 72 euros toutes taxes comprises. § 3. Pour être éligible à la subvention, le candidat doit répondre aux conditions générales et spécifiques suivantes : 1° être un demandeur d'emploi inoccupé inscrit en tant que tel auprès du Forem ;2° avoir sa résidence principale en région de langue française ;3° faire partie d'une des catégories de public cible suivantes : a) avoir terminé ou suivre durant l'année 2020 une formation qualifiante comportant au minimum 4 semaines sous contrat de formation professionnelle au sens de l'arrêté de l'Exécutif de la Communauté française du 12 mai 1987 relatif à la formation professionnelle, sous contrat de formation insertion auprès d'un employeur au sens du décret du 4 avril 2019 relatif à la formation professionnelle individuelle ou sous contrat de formation alternée au sens du décret du 20 février 2014 relatif à la formation alternée pour les demandeurs d'emploi et modifiant le décret du 18 juillet 1997 relatif à l'insertion de demandeurs d'emploi auprès d'employeurs qui organisent une formation permettant d'occuper un poste vacant ;b) avoir terminé ou suivre durant l'année 2020 une formation dans un centre d'insertion socioprofessionnelle ou être accompagné par une mission régionale pour l'emploi au moment de l'octroi de la subvention visée au paragraphe 1er ;c) bénéficier du revenu d'intégration ou d'une aide sociale financière et faire l'objet d'actions d'accompagnement conjointes par un jobcoach du CPAS et un agent du Forem au moment de l'octroi de la subvention visée au paragraphe 1er ;d) avoir terminé ou suivre durant la période durant l'année 2020 une formation qualifiante d'aide-ménagère sous contrat de formation professionnelle au sens de l'arrêté de l'Exécutif de la Communauté française du 12 mai 1987 relatif à la formation professionnelle. Par formation qualifiante au sens de l'alinéa 1er, 3°, a), on entend pour l'application du présent article, une formation menant à l'exercice d'un métier. Le suivi d'un module, d'un groupe de modules, d'une unité d'acquis d'apprentissage ou d'un groupe d'unités d'apprentissage d'une formation menant à l'exercice d'un métier est suffisant. § 4. Le Forem procède à la sélection du candidat qui remplit les conditions visées au paragraphe 3, sur la base des critères suivants : 1° la motivation du candidat par rapport à la formation et par rapport à l'obtention du permis de conduire B notamment au regard du projet professionnel ou des démarches de recherche d'emploi du candidat, évaluée lors d'un entretien physique ou à distance ;2° la faisabilité de l'apprentissage par rapport aux moyens dont dispose le candidat pour suivre les cours, pour conduire pendant la période d'obtention du permis provisoire et pour avoir un véhicule à disposition ;3° l'accessibilité de sa résidence au regard des zones desservies par les transports en commun. En ce qui concerne le candidat visé au paragraphe 3, alinéa 1er, 3°, b), la sélection du candidat est concertée avec la mission régionale pour l'emploi concernée ou le centre d'insertion socioprofessionnelle concernés.
+1° les mots " un an " sont remplacés par les mots " deux ans et six mois " ;
+
+2° les mots " trois mois " sont remplacés par les mots " vingt et un mois ".
+
+Dans l'article 90 du même Décret, les modifications suivantes sont apportées :
+
+1° les mots " trois mois " sont remplacés par les mois " vingt et un mois " ;
+
+2° les mots " six mois " sont remplacés par les mots " deux ans et six mois ".
+
+Article 50. § 1er. Dans les limites de moyens budgétaires disponibles pour chaque catégorie de public cible visé au paragraphe 3, le Forem octroie au candidat éligible au regard des conditions prévues au paragraphe 3 et sélectionné par le Forem sur la base des critères visés au paragraphe 4, une subvention d'un montant maximum de 2099, 50 euros, toutes taxes comprises, destinée à couvrir tout ou partie des dépenses de formation visées au paragraphe 2 en vue de l'obtention du permis de conduire catégorie B.
+
+§ 2. Le montant de la subvention visée au paragraphe 1er couvre exclusivement les éléments suivants de la formation répartis en trois volets :
+
+1° un volet formation théorique comprenant 12 heures de cours théoriques, la fourniture d'un manuel et d'un accès à une plateforme d'exercices en ligne : 112.5 euros toutes taxes comprises ;
+
+2° un volet formation pratique comprenant :
+
+a) 30 heures de cours pratique : 1 680 euros toutes taxes comprises ;
+
+b) deux accompagnements à l'examen pratique (2 passages prévus 2 x 95 euros) : 190 euros toutes taxes comprises ;
+
+3° un volet examen comprenant :
+
+a) les frais d'inscription aux épreuves théoriques (2 essais possibles 2 x 15 euros) : 30 euros toutes taxes comprises ;
+
+b) les frais du test de perception des risques : 15 euros toutes taxes comprises ;
+
+c) les frais d'inscription aux examens pratiques (2 essais couverts 2 x 36 euros) : 72 euros toutes taxes comprises.
+
+§ 3. Pour être éligible à la subvention, le candidat doit répondre aux conditions générales et spécifiques suivantes :
+
+1° être un demandeur d'emploi inoccupé inscrit en tant que tel auprès du Forem ;
+
+2° avoir sa résidence principale en région de langue française ;
+
+3° faire partie d'une des catégories de public cible suivantes :
+
+a) avoir terminé ou suivre durant l'année 2020 une formation qualifiante comportant au minimum 4 semaines sous contrat de formation professionnelle au sens de l'arrêté de l'Exécutif de la Communauté française du 12 mai 1987 relatif à la formation professionnelle, sous contrat de formation insertion auprès d'un employeur au sens du décret du 4 avril 2019 relatif à la formation professionnelle individuelle ou sous contrat de formation alternée au sens du décret du 20 février 2014 relatif à la formation alternée pour les demandeurs d'emploi et modifiant le décret du 18 juillet 1997 relatif à l'insertion de demandeurs d'emploi auprès d'employeurs qui organisent une formation permettant d'occuper un poste vacant ;
+
+b) avoir terminé ou suivre durant l'année 2020 une formation dans un centre d'insertion socioprofessionnelle ou être accompagné par une mission régionale pour l'emploi au moment de l'octroi de la subvention visée au paragraphe 1er ;
+
+c) bénéficier du revenu d'intégration ou d'une aide sociale financière et faire l'objet d'actions d'accompagnement conjointes par un jobcoach du CPAS et un agent du Forem au moment de l'octroi de la subvention visée au paragraphe 1er ;
+
+d) avoir terminé ou suivre durant la période durant l'année 2020 une formation qualifiante d'aide-ménagère sous contrat de formation professionnelle au sens de l'arrêté de l'Exécutif de la Communauté française du 12 mai 1987 relatif à la formation professionnelle.
+
+Par formation qualifiante au sens de l'alinéa 1er, 3°, a), on entend pour l'application du présent article, une formation menant à l'exercice d'un métier. Le suivi d'un module, d'un groupe de modules, d'une unité d'acquis d'apprentissage ou d'un groupe d'unités d'apprentissage d'une formation menant à l'exercice d'un métier est suffisant.
+
+§ 4. Le Forem procède à la sélection du candidat qui remplit les conditions visées au paragraphe 3, sur la base des critères suivants :
+
+1° la motivation du candidat par rapport à la formation et par rapport à l'obtention du permis de conduire B notamment au regard du projet professionnel ou des démarches de recherche d'emploi du candidat, évaluée lors d'un entretien physique ou à distance ;
+
+2° la faisabilité de l'apprentissage par rapport aux moyens dont dispose le candidat pour suivre les cours, pour conduire pendant la période d'obtention du permis provisoire et pour avoir un véhicule à disposition ;
+
+3° l'accessibilité de sa résidence au regard des zones desservies par les transports en commun.
+
+En ce qui concerne le candidat visé au paragraphe 3, alinéa 1er, 3°, b), la sélection du candidat est concertée avec la mission régionale pour l'emploi concernée ou le centre d'insertion socioprofessionnelle concernés.
 
 En ce qui concerne le candidat visé au paragraphe 3, alinéa 1er, 3°, c), la sélection du candidat est concertée avec le centre public d'action sociale concerné.
 
@@ -1758,32 +1328,50 @@ L'inscription du bénéficiaire de la subvention à la formation pratique est r�
 
 Pour le candidat éligible au regard des conditions visées au paragraphe 3 et sélectionné sur la base des conditions visées au paragraphe 4 qui est déjà titulaire d'une attestation de réussite de l'examen théorique du permis de conduire de type B en cours de validité au moment de l'octroi de la subvention visée au paragraphe 1er, la subvention est octroyée sous la condition résolutoire de l'absence d'inscription du bénéficiaire à la formation pratique auprès d'une école de conduite agréée visée au paragraphe 5 dans les 30 jours de la notification de la décision d'octroi.
 
-Sans préjudice de l'alinéa 4, pour bénéficier de la subvention, le bénéficiaire doit être inscrit auprès d'une école de conduite agréée visée au paragraphe 5 au plus tard le 31 décembre 2020. § 5. La formation peut être effectuée auprès de toute école de conduite agréée conformément à l'arrêté royal du 11 mai 2004 relatif aux conditions d'agrément de conduite des véhicules à moteur, qui conclut une convention avec le Forem et : 1° applique au bénéficiaire de la subvention le tarif suivant : a) 12 heures de cours théoriques incluant le manuel donnant accès à une plateforme d'exercices en ligne, à concurrence de 112.5 euros ; b) 30 heures de cours pratique à concurrence de 1 680 euros ;c) deux accompagnements aux épreuves pratiques à raison de deux essais possibles, à concurrence de 190 euros.2° prend en charge : a) les frais d'inscription aux examens théoriques à raison de deux essais ;b) les frais du test de perception des risques ;c) les frais d'inscription aux examens pratiques à raison de deux essais. Aucune participation financière en dehors du montant de la subvention ne peut être réclamée au bénéficiaire pour les éléments des trois volets de la formation visés au paragraphe 2, couverts par la subvention.
+Sans préjudice de l'alinéa 4, pour bénéficier de la subvention, le bénéficiaire doit être inscrit auprès d'une école de conduite agréée visée au paragraphe 5 au plus tard le 31 décembre 2020.
+
+§ 5. La formation peut être effectuée auprès de toute école de conduite agréée conformément à l'arrêté royal du 11 mai 2004 relatif aux conditions d'agrément de conduite des véhicules à moteur, qui conclut une convention avec le Forem et :
+
+1° applique au bénéficiaire de la subvention le tarif suivant :
+
+a) 12 heures de cours théoriques incluant le manuel donnant accès à une plateforme d'exercices en ligne, à concurrence de 112.5 euros ;
+
+b) 30 heures de cours pratique à concurrence de 1 680 euros ;
+
+c) deux accompagnements aux épreuves pratiques à raison de deux essais possibles, à concurrence de 190 euros.
+
+2° prend en charge :
+
+a) les frais d'inscription aux examens théoriques à raison de deux essais ;
+
+b) les frais du test de perception des risques ;
+
+c) les frais d'inscription aux examens pratiques à raison de deux essais.
+
+Aucune participation financière en dehors du montant de la subvention ne peut être réclamée au bénéficiaire pour les éléments des trois volets de la formation visés au paragraphe 2, couverts par la subvention.
 
 La convention visée à l'alinéa 1er reprend les conditions et modalités de participation des écoles de conduite à la formation du bénéficiaire.
 
 Le bénéficiaire communique à l'école de conduite agréée visée au paragraphe 5 une copie de l'attestation reprenant les résultats de l'examen théorique, du test de perception des risques et de l'examen pratique dans les 10 jours de la prise de connaissance des résultats.
 
-L'école de conduite agréée visée au paragraphe 5 communique au Forem dès réception une copie de l'attestation visée à l'alinéa 4. § 6. L'école de conduite agréée visée au paragraphe 5 communique au Forem l'inscription du bénéficiaire dans les 10 jours ouvrables qui suivent son inscription.
+L'école de conduite agréée visée au paragraphe 5 communique au Forem dès réception une copie de l'attestation visée à l'alinéa 4.
+
+§ 6. L'école de conduite agréée visée au paragraphe 5 communique au Forem l'inscription du bénéficiaire dans les 10 jours ouvrables qui suivent son inscription.
 
 Le Forem liquide la subvention à l'école de conduite agréée visée au paragraphe 5 dans les 5 jours ouvrables qui suivent la communication visée à l'alinéa 1er.
 
 Pour les frais visés à l'alinéa 1er, 2°, l'école de conduite agréée visée au paragraphe 5 rembourse le bénéficiaire de la subvention des montants prévus au volet visé au paragraphe 2, alinéa 1er, 3°, dès réception de la preuve des frais d'inscription ou de test exposés, sur le compte bancaire renseigné par le bénéficiaire.
 
-L'école de conduite agréée communique au Forem un décompte des heures de formations suivies et annulées pour chaque bénéficiaire, selon les modalités déterminées par la convention visée au paragraphe 5. Sur la base de ce décompte, le Forem récupère le montant de la subvention afférent à l'heure de formation non-utilisée selon le détail repris à l'article 1 et selon les modalités déterminées par la convention visée au paragraphe 5. § 7. Si la formation est réalisée sans que les conditions d'octroi ou d'utilisation de la subvention soient respectées par le bénéficiaire, le Forem peut récupérer tout ou partie de la subvention par toute voie de droit. ». CHAPITRE VII. - Dispositions finales
+L'école de conduite agréée communique au Forem un décompte des heures de formations suivies et annulées pour chaque bénéficiaire, selon les modalités déterminées par la convention visée au paragraphe 5. Sur la base de ce décompte, le Forem récupère le montant de la subvention afférent à l'heure de formation non-utilisée selon le détail repris à l'article 1 et selon les modalités déterminées par la convention visée au paragraphe 5.
 
-Art. 51. Le présent décret produit ses effets le 1er janvier 2020.
+§ 7. Si la formation est réalisée sans que les conditions d'octroi ou d'utilisation de la subvention soient respectées par le bénéficiaire, le Forem peut récupérer tout ou partie de la subvention par toute voie de droit. ".
 
-Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+### CHAPITRE VII. - Dispositions finales
 
-Namur, le 15 octobre 2020.
+Article 51. Le présent décret produit ses effets le 1er janvier 2020.
 
-Le Ministre-Président, E. DI RUPO Le Vice-Président et Ministre de l'Economie, du Commerce extérieur, de la Recherche et de l'Innovation, du Numérique, de l'Aménagement du territoire, de l'Agriculture, de l'IFAPME et des Centres de compétences, W. BORSUS Le Vice-Président et Ministre du Climat, de l'Energie et de la Mobilité, Ph. HENRY La Vice-Présidente et Ministre de l'Emploi, de la Formation, de la Santé, de l'Action sociale, de l'Egalité des chances et des Droits des femmes, Ch. MORREALE Le Ministre du Budget et des Finances, des Aéroports et des Infrastructures sportives, J.-L. CRUCKE Le Ministre du Logement, des Pouvoirs locaux et de la Ville, Ch. COLLIGNON La Ministre de la Fonction publique, de l'Informatique, de la Simplification administrative, en charge des allocations familiales, du Tourisme, du Patrimoine et de la Sécurité routière, V. DE BUE La Ministre de l'Environnement, de la Nature, de la Forêt, de la Ruralité et du Bien-être animal, C. TELLIER _______ Note (1) Session 2020-2021. Documents du Parlement wallon, 242 (2020-2021) Nos 1 à 19.
+### ANNEXE.
 
-Compte rendu intégral, séance plénière du 14 octobre 2020.
+Article N.
 
-Discussion.
-
-Vote.
-
-Pour la consultation du tableau, voir image
+(Image non reprise pour des raisons techniques, voir M.B. du 16-12-2020, p. 88728)
