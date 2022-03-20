@@ -1,0 +1,5 @@
+# 9 MAI 2019. - Loi relative à l'assurance obligatoire de la responsabilité civile professionnelle des architectes, des géomètres-experts, des coordinateurs de sécurité-santé et autres prestataires du secteur de la construction de travaux immobiliers et portant modification de diverses dispositions légales en matière d'assurance de responsabilité civile dans le secteur de la construction. - Traduction allemande
+
+Article M. Le texte qui suit constitue la traduction en langue allemande de la loi du 9 mai 2019 relative à l'assurance obligatoire de la responsabilité civile professionnelle des architectes, des géomètres-experts, des coordinateurs de sécurité-santé et autres prestataires du secteur de la construction de travaux immobiliers et portant modification de diverses dispositions légales en matière d'assurance de responsabilité civile dans le secteur de la construction (Moniteur belge du 26 juin 2019).
+
+Cette traduction a été établie par le Service central de traduction allemande à Malmedy.
