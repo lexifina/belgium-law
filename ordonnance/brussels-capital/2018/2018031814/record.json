@@ -1,20 +1,24 @@
 {
   "id": "2018031814",
-  "title": "23 juillet 2018. - Ordonnance modifiant l'ordonnance du 19 juillet 2001 relative à l'organisation du marché de l'électricité en Région de Bruxelles-Capitale, l'ordonnance du 1er avril 2004 relative à l'organisation du marché du gaz en Région de Bruxelles-Capitale, concernant des redevances de voiries en matière de gaz et d'électricité et portant modification de l'ordonnance du 19 juillet 2001 relative à l'organisation du marché de l'électricité en Région de Bruxelles-Capitale et l'ordonnance du 12 décembre 1991 créant des fonds budgétaires",
-  "act": "NUMAC 2018031814",
+  "title": "23 JUILLET 2018. - Ordonnance modifiant l'ordonnance du 19 juillet 2001 relative à l'organisation du marché de l'électricité en Région de Bruxelles-Capitale, l'ordonnance du 1er avril 2004 relative à l'organisation du marché du gaz en Région de Bruxelles-Capitale, concernant des redevances de voiries en matière de gaz et d'électricité et portant modification de l'ordonnance du 19 juillet 2001 relative à l'organisation du marché de l'électricité en Région de Bruxelles-Capitale et l'ordonnance du 12 décembre 1991 créant des fonds budgétaires",
+  "act": "NUMAC 2018031814, dossier 2018-07-23/07",
   "made": "2018-07-23",
   "published": "2018-09-20",
-  "in_force": "2018-09-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 septembre 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 avril 2022)",
-  "kind": "enactment",
-  "text_as_of": "2018-09-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2018031814.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-04-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 avril 2022 (En vigueur : 30-04-2022); entrée en vigueur du texte : 30 septembre 2018",
+  "kind": "consolidation",
+  "text_as_of": "2022-04-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2018/07/23/2018031814/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018031814.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-04-30"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2018-09-20",
+    "Numéro": "2018031814",
+    "page": "73085",
+    "Dossier numéro": "2018-07-23/07",
+    "Entrée en vigueur": "30 septembre 2018",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
