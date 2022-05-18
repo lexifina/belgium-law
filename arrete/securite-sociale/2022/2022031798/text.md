@@ -1,0 +1,285 @@
+# 19 avril 2022. - Arrêté ministériel modifiant le chapitre " E. Chirurgie abdominale et pathologie digestive " de la liste et les listes nominatives jointes comme annexes 1 et 2 à l'arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs
+
+19 AVRIL 2022. - Arrêté ministériel modifiant le chapitre « E. Chirurgie abdominale et pathologie digestive » de la liste et les listes nominatives jointes comme annexes 1 et 2 à l'arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs
+
+Le Ministre des Affaires sociales, Vu la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, l'article 35septies/2, § 1er, 1° et § 2, 1° et 2°, tel qu'inséré par la loi du 15 décembre 2013Documents pertinents retrouvés type loi prom. 15/12/2013 pub. 20/12/2013 numac 2013024422 source service public federal sante publique, securite de la chaine alimentaire et environnement Loi en matière de dispositifs médicaux fermer ;
+
+Vu l'arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs;
+
+Vu la proposition définitive de la Commission de remboursement des implants et des dispositifs médicaux invasifs du 2 décembre 2021;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 16 décembre 2021;
+
+Vu l'accord du Secrétaire d'Etat au Budget donné le 13 janvier 2022;
+
+Vu l'avis 71.042/2 du Conseil d'Etat, donné le 9 mars 2022, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois coordonnées sur le Conseil d'Etat, coordonnées le 12 janvier 1973, Arrête :
+
+Article 1er.Au chapitre « E. Chirurgie abdominale et pathologie digestive » de la Liste, jointe comme annexe 1re à l'arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, modifiée en dernier lieu par l'arrêté ministériel du 24 février 2022, les modifications suivantes sont apportées : 1° au point "E.8 Neurostimulation", les modifications suivantes sont apportées : a) le libellé de la prestation 157636-157640 est remplacé par ce qui suit : "Premier neurostimulateur non-rechargeable pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré" ;b) le libellé de la prestation 157651-157662 est remplacé par ce qui suit : "Neurostimulateur non-rechargeable de remplacement pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré " ;c) le libellé de la prestation 181635-181646 est remplacé par ce qui suit : "Neurostimulateur non-rechargeable de remplacement pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré, en cas de remplacement anticipé " ;d) le libellé de la prestation 157710-157721 est remplacé par ce qui suit : "Electrode en cas de stimulation d'essai négative lors du traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré " ; e) les prestations et les modalités de remboursement suivantes sont ajoutées : "182733-182744 Premier neurostimulateur rechargeable pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré"
+
+Vergoedingscategorie: I.A.a
+
+Nominatieve lijst : 31905
+
+Catégorie de remboursement : I.A.a
+
+Liste nominative : 31905
+
+Vergoedingsbasis Nom. lijst
+
+Veiligheidsgrens (%) /
+
+Persoonlijk aandeel (%) 0,00%
+
+Base de remboursement Liste nom.
+
+Marge de sécurité (%) /
+
+Intervention personnelle (%) 0,00%
+
+Plafond-/ maximum prijs (EUR) 6.740,86 EUR
+
+Veiligheidsgrens (EUR) /
+
+Persoonlijk aandeel (EUR) 0,00
+
+Prix plafond/maximum (EUR) 6.740,86
+
+Marge de sécurité (EUR) /
+
+Intervention personnelle (EUR) 0,00
+
+Vergoedings-bedrag Nom. lijst
+
+Montant du remboursement Liste nom.
+
+Vergoedingsvoorwaarde: E- § 04";
+
+Condition de remboursement: E- § 04";
+
+"182755-182766 Neurostimulateur rechargeable de remplacement pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré
+
+Vergoedingscategorie: I.A.a
+
+Nominatieve lijst : 31905
+
+Catégorie de remboursement : I.A.a
+
+Liste nominative : 31905
+
+Vergoedingsbasis Nom. lijst
+
+Veiligheidsgrens (%) /
+
+Persoonlijk aandeel (%) 0,00%
+
+Base de remboursement Liste nom.
+
+Marge de sécurité (%) /
+
+Intervention personnelle (%) 0,00%
+
+Plafond-/ maximum prijs (EUR) 6.740,86 EUR
+
+Veiligheidsgrens (EUR) /
+
+Persoonlijk aandeel (EUR) 0,00
+
+Prix plafond/maximum (EUR) 6.740,86
+
+Marge de sécurité (EUR) /
+
+Intervention personnelle (EUR) 0,00
+
+Vergoedings-bedrag Nom. lijst
+
+Montant du remboursement Liste nom.
+
+Vergoedingsvoorwaarde: E- § 04";
+
+Condition de remboursement: E- § 04";
+
+"182770-182781 Chargeur pour neurostimulateur rechargeable lors du traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré
+
+Vergoedingscategorie: I.A.a
+
+Nominatieve lijst : 31906
+
+Catégorie de remboursement : I.A.a
+
+Liste nominative : 31906
+
+Vergoedingsbasis Nom. lijst
+
+Veiligheidsgrens (%) /
+
+Persoonlijk aandeel (%) 0,00%
+
+Base de remboursement Liste nom.
+
+Marge de sécurité (%) /
+
+Intervention personnelle (%) 0,00%
+
+Plafond-/ maximum prijs (EUR) 1.485,75 EUR
+
+Veiligheidsgrens (EUR) /
+
+Persoonlijk aandeel (EUR) 0,00
+
+Prix plafond/maximum (EUR) 1.485,75 EUR
+
+Marge de sécurité (EUR) /
+
+Intervention personnelle (EUR) 0,00
+
+Vergoedings-bedrag Nom. lijst
+
+Montant du remboursement Liste nom.
+
+Vergoedingsvoorwaarde: E- § 04";
+
+Condition de remboursement: E- § 04";
+
+"182792-182803 Neurostimulateur rechargeable pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré, en cas de remplacement anticipé
+
+Vergoedingscategorie: I.A.a
+
+Nominatieve lijst : 31905
+
+Catégorie de remboursement : I.A.a
+
+Liste nominative : 31905
+
+Vergoedingsbasis Nom. lijst
+
+Veiligheidsgrens (%) /
+
+Persoonlijk aandeel (%) 0,00%
+
+Base de remboursement Liste nom.
+
+Marge de sécurité (%) /
+
+Intervention personnelle (%) 0,00%
+
+Plafond-/ maximum prijs (EUR) 6.740,86 EUR
+
+Veiligheidsgrens (EUR) /
+
+Persoonlijk aandeel (EUR) 0,00
+
+Prix plafond/maximum (EUR) 6.740,86 EUR
+
+Marge de sécurité (EUR) /
+
+Intervention personnelle (EUR) 0,00
+
+Vergoedings-bedrag Nom. lijst
+
+Montant du remboursement Liste nom.
+
+Vergoedingsvoorwaarde: E- § 04";
+
+Condition de remboursement: E- § 04";
+
+"182814-182825 Chargeur de remplacement pour neurostimulateur rechargeable lors du traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré
+
+Vergoedingscategorie: I.A.a
+
+Nominatieve lijst : 31906
+
+Catégorie de remboursement : I.A.a
+
+Liste nominative : 31906
+
+Vergoedingsbasis Nom. lijst
+
+Veiligheidsgrens (%) /
+
+Persoonlijk aandeel (%) 0,00%
+
+Base de remboursement Liste nom.
+
+Marge de sécurité (%) /
+
+Intervention personnelle (%) 0,00%
+
+Plafond-/ maximum prijs (EUR) 1.485,75 EUR
+
+Veiligheidsgrens (EUR) /
+
+Persoonlijk aandeel (EUR) 0,00
+
+Prix plafond/maximum (EUR) 1.485,75 EUR
+
+Marge de sécurité (EUR) /
+
+Intervention personnelle (EUR) 0,00
+
+Vergoedings-bedrag Nom. lijst
+
+Montant du remboursement Liste nom.
+
+Vergoedingsvoorwaarde: E- § 04";
+
+Condition de remboursement: E- § 04";
+
+2° la condition de remboursement E- § 04 est remplacé par ce qui suit : "E- § 04 Prestations liées 157511-157522 157533-157544 157555-157566 157570-157581 157592-157603 157614-157625 157636-157640 157651-157662 157673-157684 157695-157706 157710-157721 157732-157743 157754-157765 157776-157780 181591-181602 181613-181624 181635-181646 181650-181661 181672-181683 181694-181705 182733-182744 182755-182766 182770-182781 182792-182803 182814-182825 Afin de pouvoir bénéficier d'une intervention de l'assurance obligatoire pour les prestations relatives au traitement de l'incontinence fécale, il doit être satisfait aux conditions suivantes : 1.Critères concernant l'établissement hospitalier Les prestations 157533-157544, 157555-157566, 181591-181602, 157570-157581, 157592-157603, 157614-157625, 181613-181624, 157636-157640, 157651-157662, 181635-181646, 182733-182744, 182755-182766, 182792-182803, 157673-157684, 157695-157706, 157710-157721, 157732-157743, 157754-157765, 157776-157780, 181650-181661, 182770-182781, 182814-182825, 157511-157522, 181672-181683 et 181694-181705 ne peuvent faire l'objet d'une intervention de l'assurance obligatoire que si elles sont effectuées dans un établissement hospitalier qui répond aux critères suivants: 1.1. L'établissement hospitalier doit disposer d'une équipe multidisciplinaire responsable de la pose de l'indication, du screening, de l'implantation et du suivi à long terme du traitement.
+
+Cette équipe est composée d'au moins 5 membres, à savoir un chirurgien abdominal ou colorectal, un gastro-entérologue avec une qualification professionnelle particulière en proctologie, un urologue, un gynécologue et un kinésithérapeute avec une qualification professionnelle particulière en rééducation abdomino-pelvienne et périnatale. Ces membres travaillent chacun au moins mi-temps dans l'établissement hospitalier traitant. 1.2. Le médecin spécialiste implanteur a une expertise dans le domaine du traitement chirurgical de l'incontinence fécale, démontrée et maintenue de manière continue par un minimum de deux interventions en moyenne prestées sur deux années. Ceci est calculé comme la moyenne pour les années x-3 et x-4 pour les prestations suivantes de la Liste : 157533-157544, 157555-157566, 181591-181602, 157636-157640, 157651-157662, 181635-181646, 182733-182744, 182755-182766, 182792-182803, 157710-157721, 157511-157522, 181672-181683 et 181694-181705. 1.3. L'établissement hospitalier peut poser sa candidature auprès du Service des soins de santé sur base du formulaire E-Form-II-02 pour être repris sur la liste des établissements hospitaliers qui peuvent attester les prestations 157533-157544, 157555-157566, 181591-181602, 157570-157581, 157592-157603, 157614-157625, 181613-181624, 157636-157640, 157651-157662, 181635-181646, 182733-182744, 182755-182766, 182792-182803, 157673-157684, 157695-157706, 157710-157721, 157732-157743, 157754-157765, 157776-157780, 181650-181661, 182770-182781, 182814-182825, 157511-157522, 181672-181683 et 181694-181705 selon les modalités de soumission déterminées par le Service des soins de santé.
+
+Sur base de ce formulaire, la Commission dresse une liste des établissements hospitaliers et des médecins spécialistes dont la candidature est retenue et détermine la date d`entrée en vigueur de cette inscription sur la liste des établissements hospitaliers et des médecins spécialistes ; les prestations 157533-157544, 157555-157566, 181591-181602, 157570-157581, 157592-157603, 157614-157625, 181613-181624, 157636-157640, 157651-157662, 181635-181646, 182733-182744, 182755-182766, 182792-182803, 157673-157684, 157695-157706, 157710-157721, 157732-157743, 157754-157765, 157776-157780, 181650-181661, 182770-182781, 182814-182825, 157511-157522, 181672-181683 et 181694-181705 ne peuvent faire l'objet d'une intervention de l'assurance obligatoire qu'à partir de cette date.
+
+Cette liste sera publiée et mise à jour sur le site internet de l'INAMI. L'enregistrement sur cette liste est reconduit de manière tacite jusqu'à ce que l'établissement hospitalier déclare ne plus satisfaire aux critères, déclare ne plus souhaiter apparaître sur cette liste ou bien jusqu'à ce que le Service des soins de santé constate que l'établissement hospitalier ne satisfait plus aux critères requis.
+
+Lorsque le Service des soins de santé constate que l'établissement hospitalier ne satisfait plus aux critères, le remboursement du dispositif est suspendu pour cet établissement hospitalier. Le Service des soins de santé en informe l'établissement hospitalier et la Commission.
+
+Toute modification d'une donnée reprise dans le formulaire E-Form-II-02 doit être signalée spontanément au Service des soins de santé via l'introduction d'un nouveau formulaire E-Form-II-02 mis à jour. 2. Critères concernant le bénéficiaire Les prestations 157533-157544, 157555-157566, 181591-181602, 157570-157581, 157592-157603, 157614-157625, 181613-181624, 157636-157640, 157651-157662, 181635-181646, 182733-182744, 182755-182766, 182792-182803, 157673-157684, 157695-157706, 157710-157721, 157732-157743, 157754-157765, 157776-157780, 181650-181661, 182770-182781, 182814-182825, 157511-157522, 181672-181683 et 181694-181705 ne peuvent faire l'objet d'une intervention de l'assurance obligatoire que si le bénéficiaire répond aux critères suivants: 2.1. Critères d'inclusion pour la graciloplastie dynamique, la stimulation du nerf sacré et le sphincter anal artificiel a) L'état général du bénéficiaire doit permettre l'implantation du neurostimulateur ou du sphincter anal artificiel ainsi que l'utilisation durable et optimale du dispositif.Seuls les bénéficiaires qui sont clairement en mesure de décider via un consentement éclairé, de l'implantation d'électrodes, d'un neurostimulateur ou d'un sphincter anal artificiel entrent en ligne de compte. Le bénéficiaire s'engage à être évalué et suivi au moins une fois par année par l'équipe multidisciplinaire afin de conserver une relation thérapeutique.
+
+Le consentement éclairé doit expliquer en détail les avantages et inconvénients du traitement proposé et du suivi obligatoire du traitement après implantation. Le consentement éclairé signé doit être conservé dans le dossier médical du bénéficiaire. et b) Le bénéficiaire est atteint de l'incontinence fécale depuis plus de six mois, démontrée au moyen d'un carnet de bord. ou Le bénéficiaire est atteint de l'incontinence fécale suite à une reconstruction périnéale après amputation abdomino-périnéale du rectum.
+
+L'incontinence fécale est définie comme la perte involontaire de selles solides ou liquides.
+
+L'incontinence fécale est évaluée au moyen du score de WEXNER. Seuls des bénéficiaires avec au moins 12/20 pour le score total et/ou 2/4 pour les selles solides ou liquides entrent en ligne de compte. et c) L'incontinence fécale n'a pas réagi ou insuffisamment aux traitements antérieurs consistant en au moins des traitements médicamenteux et en rééducation pelvienne et/ou en biofeedback. et d) Suite à l'incontinence fécale, le bénéficiaire est limité dans la vie quotidienne.L'impact de l'incontinence fécale sur la qualité de vie est évalué au moyen d'un carnet de bord ou du Fecal Incontinence Quality of Life Scale (FIQL). et e) Le diagnostic est posé sur base au moins des examens suivants : ? Manométrie ano-rectale (pression basale au repos, pression maximale volontaire en valeur absolue et sensation de remplissage du rectum) ? Echographie endo-anale.En cas de présence d'un défaut du sphincter interne/externe : étiologie et durée de la présence ? (Colpo-)cysto-défécographie : obligatoire seulement pour les personnes qui ont un utérus 2.1.1. Critère d'inclusion supplémentaire pour la stimulation du nerf sacré Les résultats de la stimulation d'essai effectuée durant au moins quinze jours sont positifs.
+
+La stimulation d'essai est positive lorsque les deux conditions suivantes sont remplies après au moins quinze jours: ? Diminution d'au moins 50% de l'incontinence fécale telle que mesurée au moyen du score de WEXNER. L'évaluation doit être effectuée deux fois; une première fois avant la stimulation d'essai et une seconde fois avant la fin de la stimulation d'essai.
+
+ET ? Une aggravation de l'incontinence fécale telle que mesurée au moyen du score de WEXNER après l'arrêt de la stimulation d'essai.
+
+L'électrode en cas de stimulation d'essai négative : La prestation 157710-157721 ne peut faire l'objet d'une intervention de l'assurance obligatoire que si: - les résultats de la stimulation d'essai effectuée durant au moins quinze jours se sont révélés négatifs ou après une interruption prématurée pour une raison médicale (infection, etc.) ; et - tous les autres critères de remboursement repris sous les points 1. et 2.1. susvisés sont rencontrés. 2.1.2. Critère d'inclusion supplémentaire pour l'implantation d'un neurostimulateur rechargeable Les prestations 182733-182744, 182755-182766, 182792-182803, 182770-182781 et 182814-182825 ne peuvent faire l'objet d'une intervention de l'assurance obligatoire que si l'implantation d'un neurostimulateur rechargeable est justifiée par l'état du bénéficiaire ou son âge. 2.2. Critères d'exclusion pour la graciloplastie dynamique, la stimulation du nerf sacré et le sphincter anal artificiel a) une grossesse en cours ou b) un prolapsus externe ou prolapsus recto-anal interne ou c) une diarrhée chronique causée par une autre pathologie sous-jacente ou d) une recrudescence d'une maladie intestinale chronique, telle qu'une maladie inflammatoire de l'intestin (IBD) ou un syndrome de l'intestin irritable (IBS) durant les 3 années précédant l'implantation ou e) une stomie intestinale définitive 3.Critères concernant le dispositif 3.1. Définition 3.1.1. Neurostimulateurs Le neurostimulateur est un générateur d'impulsions électriques équipé d'une batterie, l'ensemble étant totalement implanté chez le bénéficiaire. Le neurostimulateur doit être relié physiquement à une ou plusieurs électrodes, et si nécessaire au moyen d'une ou plusieurs extensions.
+
+Le programmateur patient est un appareil physique comprenant toutes les applications digitales appropriées. 3.1.2. Sphincter anal artificiel Le sphincter anal artificiel est composé d'une manchette gonflable et d'une pompe avec système de contrôle. 3.2. Critères 3.2.1. Neurostimulateurs Tout nouveau neurostimulateur ayant des caractéristiques techniques de stimulation distinctes des systèmes repris sur la liste nominative au moment de la demande d'inscription, des modalités d'implantation différentes ou pour tout système ne correspondant pas à la définition reprise au 3.1.1., doit faire l'objet d'une demande d'adaptation de la Liste. 3.3. Conditions de garantie Neurostimulateurs non-rechargeables : Afin de pouvoir être repris sur la liste nominative pour les prestations 157533-157544, 157555-157566, 181591-181602, 157636-157640, 157651-157662, et 181635-181646 une garantie totale est exigée pour une période de vingt-quatre mois. Cette garantie ne vaut pas pour un remplacement consécutif à une infection, à condition que l'infection ne soit pas causée par un défaut du dispositif.
+
+Neurostimulateurs rechargeables: Afin de pouvoir être repris sur la liste nominative des prestations 182733-182744, 182755-182766 et 182792-182803, une garantie totale de neuf ans est exigée pour les neurostimulateurs rechargeables. Cette garantie ne vaut pas pour un remplacement consécutif à une infection, à condition que l'infection ne soit pas causée par un défaut du dispositif.
+
+Afin de pouvoir être repris sur la liste nominative des prestations 182770-182781 et 182814-182825, une garantie totale de neuf ans est exigée. 4. Procédure de demande et formulaires 4.1. Première implantation 4.1.1. Neurostimulateurs non-rechargeables et sphincter anal artificiel: Les prestations 157533-157544, 157636-157640, 157614-157625, 157673-157684, 157732-157743, 157776-157780 et 157511-157522, ne peuvent faire l'objet d'une intervention de l'assurance obligatoire que si le bénéficiaire est sélectionné au préalable par une équipe multidisciplinaire dont la composition est décrite au point 1.
+
+Les documents desquels il ressort qu'il est satisfait aux conditions décrites sous le point 2, la conclusion de l'équipe multidisciplinaire ainsi que les caractéristiques cliniques, l'historique pertinent du patient et les comorbidités doivent être conservés dans le dossier médical du bénéficiaire. 4.1.2. Neurostimulateurs rechargeables: La prestation 182733-182744 ne peut faire l'objet d'une intervention de l'assurance obligatoire qu'après accord, préalable à l'implantation, du Collège des médecins-directeurs sur base du formulaire E-Form-I-04 et d'un rapport médical circonstancié justifiant la demande. Ce rapport comprendra au minimum les éléments suivants : ? une motivation pour l'utilisation d'un neurostimulateur rechargeable ? l'historique pertinent du patient et les comorbidités La décision du Collège des médecins-directeurs est communiquée simultanément et immédiatement au médecin-conseil, au pharmacien hospitalier et au médecin-spécialiste implanteur. 4.2. Remplacement 4.2.1. Neurostimulateurs non-rechargeables et sphincter anal artificiel: Les prestations 157555-157566, 157651-157662, 157695-157706, 157754-157765, 181613-181624, 181650-181661 et 181672-181683 ne peuvent faire l'objet d'une intervention de l'assurance obligatoire que si les documents desquels il ressort que le remplacement est justifié sont conservés dans le dossier médical du bénéficiaire. 4.2.2. Neurostimulateurs rechargeables: La prestation 182755-182766 ne peut faire l'objet d'une intervention de l'assurance obligatoire qu'après accord, préalable à l'implantation, du Collège des médecins-directeurs sur base du formulaire E-Form-I-04 et d'un rapport médical circonstancié justifiant la demande. Ce rapport comprendra au minimum les éléments suivants : ? une motivation pour l'utilisation d'un neurostimulateur rechargeable ? l'historique pertinent du patient et les comorbidités La décision du Collège des médecins-directeurs est communiquée simultanément et immédiatement au médecin-conseil, au pharmacien hospitalier et au médecin-spécialiste implanteur.
+
+Les documents desquels il ressort que le remplacement est justifié doivent être conservés dans le dossier médical du bénéficiaire. 4.3. Remplacement prématuré 4.3.1. Neurostimulateurs non-rechargeables et sphincter anal artificiel: Les prestations 181591-181602, 181635-181646 et 181694-181705 ne peuvent faire l'objet d'une intervention de l'assurance obligatoire qu'après accord du médecin conseil, préalable à l'implantation, sur base d'un rapport médical circonstancié justifiant ce remplacement prématuré et à condition qu'il ait été satisfait aux dispositions en matière des garanties.
+
+Le médecin-conseil communique sa décision motivée dans les trente jours qui suivent la réception d'une demande.
+
+La décision du médecin-conseil est communiquée simultanément et immédiatement au pharmacien hospitalier et au médecin-spécialiste implanteur.
+
+La demande est réputée acceptée, sauf opposition du médecin-conseil dans le délai de trente jours susmentionné.
+
+Les documents desquels il ressort que le remplacement prématuré est justifié doivent également être conservés dans le dossier médical du bénéficiaire. 4.3.2. Neurostimulateurs rechargeables: La prestation 182792-182803 ne peut faire l'objet d'une intervention de l'assurance obligatoire qu'après accord, préalable à l'implantation, du Collège des médecins-directeurs sur base du formulaire E-Form-I-04 et d'un rapport médical circonstancié justifiant la demande. Ce rapport comprendra au minimum les éléments suivants : ? une motivation pour l'utilisation d'un neurostimulateur rechargeable ? l'historique pertinent du patient et les comorbidités Le Collège des médecins-directeurs communique sa décision motivée dans les trente jours qui suivent la réception d'une demande.
+
+La décision du Collège des médecins-directeurs est communiquée simultanément et immédiatement au médecin-conseil, au pharmacien hospitalier et au médecin-spécialiste implanteur.
+
+La demande est réputée acceptée, sauf opposition du Collège des médecins-directeurs dans le délai de trente jours susmentionné.
+
+Les documents desquels il ressort que le remplacement prématuré est justifié doivent être conservés dans le dossier médical du bénéficiaire. 4.4. Dérogation à la procédure Pour les bénéficiaires qui ont déjà été implantés sans intervention de l'assurance obligatoire et qui répondaient, avant implantation, à toutes les conditions visées au point 2, un remboursement pour le remplacement de l'implant et des accessoires peut être accordé suivant les modalités prévues au point 4.1.
+
+Les documents de la première implantation démontrant que cette implantation répondait aux critères de remboursement ainsi qu'un rapport médical de l'évolution, dans lequel doivent être entre autres mentionnés le tableau clinique depuis l'implantation et une comparaison avec le tableau clinique avant implantation ainsi que la justification du remplacement, doivent être conservés dans le dossier médical du bénéficiaire. 5. Règles d'attestation 5.1. Règles de cumul et de non-cumul Une intervention de l'assurance obligatoire pour les prestations 182733-182744, 182755-182766 et 182792-182803 exclut, pendant une période de neuf ans, une intervention de l'assurance obligatoire pour les prestations 157636-157640, 157651-157662, 181635-181646 et 182755-182766. 6. Résultats et statistiques La Commission peut, en tout temps, demander à la Section belge de Chirurgie Colorectale de la Société royale belge de Chirurgie une évaluation avec rapport. La nature de l'évaluation demandée est déterminée par la Commission. 7. Divers Pas d'application.".
+
+Art. 2. Aux Listes nominatives, jointes comme annexe 2 à l'arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, modifiées en dernier lieu par l'arrêté ministériel du 24 février 2022, les modifications suivantes sont apportées à la Liste nominative 319 relative aux "Stimulateurs et électrodes pour stimulation du nerf sacré" jointe comme annexe au présent arrêté : 1° le libellé de la prestation 157636-157640 est remplacé par ce qui suit : "Premier neurostimulateur non-rechargeable pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré" ;2° le libellé de la prestation 157651-157662 est remplacé par ce qui suit : "Neurostimulateur non-rechargeable de remplacement pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré " ;3° le libellé de la prestation 181635-181646 est remplacé par ce qui suit : "Neurostimulateur non-rechargeable de remplacement pour le traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré, en cas de remplacement anticipé " ;4° le libellé de la prestation 157710-157721 est remplacé par ce qui suit : "Electrode en cas de stimulation d'essai négative lors du traitement de l'incontinence fécale au moyen de la stimulation du nerf sacré " ;5° une nouvelle liste nominative 31905 associée aux prestations 182733-182744, 182755-182766 et 182792-182803 est ajoutée ;6° une nouvelle liste nominative 31906 associée aux prestations 182770-182781 et 182814-182825 est ajoutée ;
+
+Art. 3. Le présent arrêté entre en vigueur le premier jour du mois qui suit celui au cours duquel il aura été publié au Moniteur belge.
+
+Donné à Bruxelles, le 19 avril 2022.
+
+F. VANDENBROUCKE
+
+Pour la consultation du tableau, voir image
