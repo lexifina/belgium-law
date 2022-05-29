@@ -1,0 +1,5 @@
+# 12 MAI 2022. - Décret portant assentiment à l'Accord de coopération du 10 mars 2022 entre la Commission communautaire française et la Région wallonne créant FORMAFORM, Centre multi-partenarial de développement des compétences des professionnels de l'orientation, de la formation, de l'insertion socioprofessionnelle et de la validation des compétences
+
+Article 1er. Le présent décret règle, en vertu de l'article 138 de la Constitution, une matière visée aux articles 127 et 128 de celle-ci.
+
+Article 2. Assentiment est donné à l'Accord de coopération du 10 mars 2022 entre la Commission communautaire française et la Région wallonne créant FORMAFORM, Centre multi-partenarial de développement des compétences des professionnels de l'orientation, de la formation, de l'insertion socioprofessionnelle et de la validation des compétences.
