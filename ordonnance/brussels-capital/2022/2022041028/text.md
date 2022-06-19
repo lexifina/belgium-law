@@ -1,0 +1,5 @@
+# 28 AVRIL 2022. - Ordonnance portant assentiment à l'Accord entre le Gouvernement du Royaume de Belgique, le Gouvernement de la Communauté flamande, le Gouvernement de la Communauté française, le Gouvernement de la Communauté germanophone, le Gouvernement de la Région flamande, le Gouvernement de la Région wallonne, le Gouvernement de la Région de Bruxelles-Capitale et le Gouvernement de la République française en matière de transferts de corps par voie terrestre des personnes décédées, fait à Paris le 9 mars 2020
+
+Article 1er. La présente ordonnance règle une matière visée à l'article 39 de la Constitution.
+
+Article 2. L'Accord entre le Gouvernement du Royaume de Belgique, le Gouvernement de la Communauté flamande, le Gouvernement de la Communauté française, le Gouvernement de la Communauté germanophone, le Gouvernement de la Région flamande, le Gouvernement de la Région wallonne, le Gouvernement de la Région de Bruxelles-Capitale et le Gouvernement de la République française en matière de transferts de corps par voie terrestre des personnes décédées, fait à Paris le 9 mars 2020, sortira son plein et entier effet.
