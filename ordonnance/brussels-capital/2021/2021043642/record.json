@@ -1,20 +1,24 @@
 {
   "id": "2021043642",
-  "title": "24 décembre 2021. - Ordonnance contenant le Budget général des Dépenses de la Région de Bruxelles-Capitale pour l'année budgétaire 2022",
-  "act": "NUMAC 2021043642",
+  "title": "24 DECEMBRE 2021. - Ordonnance contenant le Budget général des Dépenses de la Région de Bruxelles-Capitale pour l'année budgétaire 2022",
+  "act": "NUMAC 2021043642, dossier 2021-12-24/16",
   "made": "2021-12-24",
   "published": "2022-02-23",
-  "in_force": "2022-02-23",
-  "in_force_basis": "publication tardive au Moniteur belge le 23 février 2022 (acte du 24 décembre 2021); texte tel que publié au Moniteur belge le 23 février 2022; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juillet 2022)",
-  "kind": "enactment",
-  "text_as_of": "2022-02-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2021043642.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-07-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juillet 2022 (En vigueur : 01-07-2022); entrée en vigueur du texte : 1 janvier 2022",
+  "kind": "consolidation",
+  "text_as_of": "2022-11-04",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2021/12/24/2021043642/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2021043642.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-07-01"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2022-02-23",
+    "Numéro": "2021043642",
+    "page": "14608",
+    "Dossier numéro": "2021-12-24/16",
+    "Entrée en vigueur": "1 janvier 2022",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
