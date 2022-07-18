@@ -1,0 +1,3 @@
+# 9 JUIN 2022. - Décret portant assentiment à l'Accord de coopération modifiant l'Accord de coopération-cadre du 27 février 2014 entre la Communauté française, la Région wallonne et la Commission communautaire française relatif à la concertation intra-francophone en matière de santé et d'aide aux personnes et aux principes communs applicables en ces matières
+
+Article 1. Article unique - Assentiment est donné à l'accord de coopération modifiant l'accord de coopération-cadre du 27 février 2014 entre la Communauté française, la Région wallonne et la Commission communautaire française relatif à la concertation intra-francophone en matière de santé et d'aide aux personnes et aux principes communs applicables en ces matières.
