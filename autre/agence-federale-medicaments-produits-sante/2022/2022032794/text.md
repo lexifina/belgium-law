@@ -1,0 +1,31 @@
+# 18 juillet 2022. - Décision relative à la désignation des délégués du Ministre au sein de l'Agence fédérale des médicaments et des produits de santé
+
+18 JUILLET 2022. - Décision relative à la désignation des délégués du Ministre au sein de l'Agence fédérale des médicaments et des produits de santé
+
+Le Ministre de la Santé publique, Vu la loi du 25 mars 1964Documents pertinents retrouvés type loi prom. 25/03/1964 pub. 11/12/2017 numac 2017031760 source agence federale des medicaments et des produits de sante Loi sur les médicaments - Publication conformément à l'article 13bis, § 2quinquies, dernier alinéa, des montants indexés des contributions et rétributions type loi prom. 25/03/1964 pub. 21/06/2011 numac 2011000361 source service public federal interieur Loi sur les médicaments Coordination officieuse en langue allemande fermer sur les médicaments à usage humain ;
+
+Vu la loi relative à l'exercice des professions des soins de santé, coordonnée le 10 mai 2015, l'article 8, et les articles 9, 10, 12, 16, 17 et 18, §§ 2 et 3, remplacés par la loi du 30 octobre 2018Documents pertinents retrouvés type loi prom. 30/10/2018 pub. 16/11/2018 numac 2018014699 source service public federal sante publique, securite de la chaine alimentaire et environnement Loi portant des dispositions diverses en matière de santé type loi prom. 30/10/2018 pub. 28/12/2018 numac 2018015469 source agence federale des medicaments et des produits de sante Loi modifiant la loi du 19 décembre 2008 relative à l'obtention et à l'utilisation de matériel corporel humain destiné à des applications médicales humaines ou à des fins de recherche scientifique fermer ;
+
+Vu la loi du 7 mai 2017Documents pertinents retrouvés type loi prom. 07/05/2017 pub. 22/05/2017 numac 2017012146 source agence federale des medicaments et des produits de sante Loi relative aux essais cliniques de médicaments à usage humain fermer relative aux essais cliniques de médicaments à usage humain, l'article 5, alinéa 2 ;
+
+Vu la loi du 22 décembre 2020Documents pertinents retrouvés type loi prom. 22/12/2020 pub. 18/01/2021 numac 2021030071 source agence federale des medicaments et des produits de sante Loi relative aux dispositifs médicaux fermer relative aux dispositifs médicaux, l'article 5, alinéa 2 ;
+
+Vu la loi du 15 juin 2022Documents pertinents retrouvés type loi prom. 15/06/2022 pub. 30/06/2022 numac 2022032523 source agence federale des medicaments et des produits de sante Loi relative aux dispositifs médicaux de diagnostic in vitro fermer relative aux dispositifs médicaux de diagnostic in vitro, l'article 5, alinéa 2 ;
+
+Vu l'arrêté royal du 14 décembre 2006 relatif aux médicaments à usage humain et vétérinaire, l'article 3, dernière phrase ;
+
+Vu l'arrêté royal du 8 janvier 2017 concernant l'exemption hospitalière pour les médicaments de thérapie innovante, l'article 3, alinéa 2 ;
+
+Vu l'arrêté royal du 16 janvier 2022 concernant l'enregistrement et la répartition des officines ouvertes au public, et abrogeant les arrêtés royaux du 25 septembre 1974 concernant l'ouverture, le transfert et la fusion d'officines pharmaceutiques ouvertes au public et du 21 septembre 2004 relatif au transfert d'une officine ouverte au public vers un bâtiment d'un aéroport, l'article 2, § 1er ;
+
+Vu l'avis de l'inspecteur des Finances, donné le 12 juillet 2022 ;
+
+Arrête :
+
+Article 1er.Les directeurs généraux PRE autorisation, POST autorisation et Inspection de l'Agence fédérale des médicaments et des produits de santé sont désignés comme délégués du Ministre pour ce qui concerne les législations suivantes : 1° la loi du 25 mars 1964Documents pertinents retrouvés type loi prom. 25/03/1964 pub. 11/12/2017 numac 2017031760 source agence federale des medicaments et des produits de sante Loi sur les médicaments - Publication conformément à l'article 13bis, § 2quinquies, dernier alinéa, des montants indexés des contributions et rétributions type loi prom. 25/03/1964 pub. 21/06/2011 numac 2011000361 source service public federal interieur Loi sur les médicaments Coordination officieuse en langue allemande fermer sur les médicaments à usage humain et ses arrêtés royaux d'exécution suivants : a.l'arrêté royal du 14 décembre 2006 relatif aux médicaments à usage humain et vétérinaire ; b. l'arrêté royal du 8 janvier 2017 concernant l'exemption hospitalière pour les médicaments de thérapie innovante ;2° la loi du 7 mai 2017Documents pertinents retrouvés type loi prom. 07/05/2017 pub. 22/05/2017 numac 2017012146 source agence federale des medicaments et des produits de sante Loi relative aux essais cliniques de médicaments à usage humain fermer relative aux essais cliniques de médicaments à usage humain et l'arrêté royal du 9 octobre 2017 portant exécution de la loi du 7 mai 2017Documents pertinents retrouvés type loi prom. 07/05/2017 pub. 22/05/2017 numac 2017012146 source agence federale des medicaments et des produits de sante Loi relative aux essais cliniques de médicaments à usage humain fermer relative aux essais cliniques de médicaments à usage humain ;3° la loi du 22 décembre 2020Documents pertinents retrouvés type loi prom. 22/12/2020 pub. 18/01/2021 numac 2021030071 source agence federale des medicaments et des produits de sante Loi relative aux dispositifs médicaux fermer relative aux dispositifs médicaux ;4° la loi du 15 juin 2022Documents pertinents retrouvés type loi prom. 15/06/2022 pub. 30/06/2022 numac 2022032523 source agence federale des medicaments et des produits de sante Loi relative aux dispositifs médicaux de diagnostic in vitro fermer relative aux dispositifs médicaux de diagnostic in vitro ;5° l'arrêté royal du 16 janvier 2022 concernant l'enregistrement et la répartition des officines ouvertes au public, et abrogeant les arrêtés royaux du 25 septembre 1974 concernant l'ouverture, le transfert et la fusion d'officines pharmaceutiques ouvertes au public et du 21 septembre 2004 relatif au transfert d'une officine ouverte au public vers un bâtiment d'un aéroport.
+
+Art. 2. Le fonctionnaire visé à l'article 1er qui fait usage de son pouvoir de délégué du Ministre en vertu de l'article 1er indique dans sa signature qu'il agit en qualité de délégué du Ministre.
+
+Bruxelles, le 18 juillet 2022.
+
+Le Ministre de la Santé publique, F. VANDENBROUCKE .
