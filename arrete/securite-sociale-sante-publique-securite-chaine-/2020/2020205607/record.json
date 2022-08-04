@@ -1,20 +1,22 @@
 {
   "id": "2020205607",
-  "title": "22 décembre 2020. - Arrêté royal fixant le financement et les modalités pour l'instauration d'une prime de solidarité dans les secteurs des soins de santé fédéraux",
-  "act": "NUMAC 2020205607",
+  "title": "22 DECEMBRE 2020. - Arrêté royal fixant le financement et les modalités pour l'instauration d'une prime de solidarité dans les secteurs des soins de santé fédéraux",
+  "act": "NUMAC 2020205607, dossier 2020-12-22/19",
   "made": "2020-12-22",
   "published": "2020-12-29",
-  "in_force": "2020-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 4 août 2022)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2020205607.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-08-04",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 4 août 2022 (En vigueur : 04-08-2022); entrée en vigueur du texte : 8 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2022-08-04",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020205607&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal securite sociale et service public federal sante publique, securite de la chaine alimentaire et environnement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-08-04"
+    "Source": "Sécurité sociale - Sante Publique, Sécurité de la Chaine Alimentaire et Environnement",
+    "Publication": "29 décembre 2020",
+    "Numéro": "2020205607",
+    "page": "95846",
+    "Dossier numéro": "2020-12-22/19",
+    "Entrée en vigueur": "8 janvier 2021"
   },
   "history": "current-only"
 }
