@@ -1,11 +1,13 @@
-# 18 décembre 2020. - Arrêté du Gouvernement flamand portant exécution du décret du 13 juillet 2018 portant la commission de reconnaissance et de médiation pour les victimes d'abus historiques
+# 18 DECEMBRE 2020. - Arrêté du Gouvernement flamand portant exécution du décret du 13 juillet 2018 portant la commission de reconnaissance et de médiation pour les victimes d'abus historiques
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2021030149.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Autorité flamande.
 
-Text as Justel publishes it, dated 2021-01-28. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2021030149&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2022-11-04), dated 2022-11-04, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2020-12-18. Published: 2021-01-28.
 
-In-force basis: publication tardive au Moniteur belge le 28 janvier 2021 (acte du 18 décembre 2020); texte tel que publié au Moniteur belge le 28 janvier 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 4 novembre 2022)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 4 novembre 2022 (En vigueur : 04-11-2022); entrée en vigueur du texte : 7 février 2021
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
