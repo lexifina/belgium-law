@@ -1,0 +1,3 @@
+# 24 NOVEMBRE 2022. - Décret portant assentiment à l'accord de coopération du 24 mars 2022 entre la Région wallonne et la Communauté française relatif à l'abrogation des décrets conjoints du 12 juillet 2017 et du 19 juillet 2017 relatifs à la réutilisation des informations du secteur public et visant à l'établissement d'une politique de données ouvertes
+
+Article 1. Article unique. Assentiment est donné à l'accord de coopération du 24 mars 2022 entre la Région wallonne et la Communauté française relatif à l'abrogation des décrets conjoints du 12 juillet 2017 et du 19 juillet 2017 relatifs à la réutilisation des informations du secteur public et visant à l'établissement d'une politique de données ouvertes.
