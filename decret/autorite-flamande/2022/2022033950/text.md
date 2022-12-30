@@ -1,0 +1,5 @@
+# 14 OCTOBRE 2022. - Décret modifiant l'article 2 de la loi du 20 juillet 2001 visant à favoriser le développement de services et d'emplois de proximité, en ce qui concerne la description du concept " travaux ou services de proximité "
+
+Article 1er. Le présent décret règle une matière régionale.
+
+Article 2. Dans l'article 2, § 1er, 3°, de la loi du 20 juillet 2001 visant à favoriser le développement de services et d'emplois de proximité, remplacé par la loi du 22 décembre 2003, le membre de phrase " y compris l'assistance sur le lieu de travail des travailleurs visés à l'article 3 de la présente loi, en formation et des demandeurs d'emploi visés à l'article 5, § 1er/1, alinéa 1er, 3°, du décret du 7 mai 2004 relatif à la création de l'agence autonomisée externe de droit public " Vlaamse Dienst voor Arbeidsbemiddeling en Beroepsopleiding " (Office flamand de l'Emploi et de la Formation professionnelle), à condition que cette assistance soit indissociable de l'exercice d'activités portant sur d'aide à domicile de nature ménagère " est inséré entre les mots " de nature ménagère " et les mots " Le Roi ".
