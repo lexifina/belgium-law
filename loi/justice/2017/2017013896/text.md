@@ -1,30 +1,48 @@
-# 18 octobre 2017. - Loi relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui
+### CHAPITRE 1er. - Disposition générale
 
-18 OCTOBRE 2017. - Loi relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui (1)
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
 
-PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+### CHAPITRE 2. - Modifications du Code pénal
 
-La Chambre des représentants a adopté et Nous sanctionnons ce qui suit : CHAPITRE 1er. - Disposition générale
+Article 2. Dans l'article 439 du Code pénal, modifié par la loi du 26 juin 2000, les mots "se sera introduit dans une maison, un appartement, une chambre ou un logement habités par autrui, ou leurs dépendances, soit à l'aide de menaces ou de violences contre les personnes, soit au moyen d'effraction, d'escalade ou de fausses clefs." sont remplacés par les mots "soit aura pénétré dans une maison, un appartement, une chambre ou un logement habités par autrui, ou leurs dépendances, à l'aide de menaces ou de violences contre des personnes, au moyen d'effraction, d'escalade ou de fausses clefs, soit occupera ce bien, soit y séjournera sans autorisation des habitants.".
 
-Article 1er.La présente loi règle une matière visée à l'article 74 de la Constitution. CHAPITRE 2. - Modifications du Code pénal
+Article 3. Dans le livre II, titre VIII, chapitre IV, du même Code, il est inséré un article 442/1 rédigé comme suit :
 
-Art. 2. Dans l'article 439 du Code pénal, modifié par la loi du 26 juin 2000Documents pertinents retrouvés type loi prom. 26/06/2000 pub. 29/07/2000 numac 2000003440 source ministere des finances Loi relative à l'introduction de l'euro dans la législation concernant les matières visées à l'article 78 de la Constitution fermer, les mots "se sera introduit dans une maison, un appartement, une chambre ou un logement habités par autrui, ou leurs dépendances, soit à l'aide de menaces ou de violences contre les personnes, soit au moyen d'effraction, d'escalade ou de fausses clefs." sont remplacés par les mots "soit aura pénétré dans une maison, un appartement, une chambre ou un logement habités par autrui, ou leurs dépendances, à l'aide de menaces ou de violences contre des personnes, au moyen d'effraction, d'escalade ou de fausses clefs, soit occupera ce bien, soit y séjournera sans autorisation des habitants.".
+"Art. 442/1. § 1er. Sera puni d'un emprisonnement de huit jours à un mois et d'une amende de vingt-six euros à cent euros ou d'une de ces peines seulement, celui qui, soit sans ordre de l'autorité, soit sans autorisation d'une personne possédant un titre ou un droit qui donne accès au bien concerné ou qui permet de l'utiliser ou de séjourner dans le bien et hors les cas où la loi l'autorise, aura pénétré dans la maison, l'appartement, la chambre ou le logement non habité d'autrui, ou leurs dépendances ou tout autre local ou le bien meuble non habité d'autrui pouvant ou non servir de logement, soit l'occupera, soit y séjournera de quelque façon que ce soit, sans être soi-même détenteur du droit ou du titre précité.
 
-Art. 3. Dans le livre II, titre VIII, chapitre IV, du même Code, il est inséré un article 442/1 rédigé comme suit : "
+§ 2. Sera puni d'un emprisonnement de huit jours à un an et d'une amende de vingt-six euros à deux cents euros ou d'une de ces peines seulement, celui qui, dans le délai fixé, ne donnera pas suite à l'ordonnance d'évacuation visée à l'article 12, § 1er, de la loi du 18 octobre 2017 relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui ou à l'expulsion visée à l'article 1344decies du Code judiciaire.
 
-Art. 442/1.§ 1er. Sera puni d'un emprisonnement de huit jours à un mois et d'une amende de vingt-six euros à cent euros ou d'une de ces peines seulement, celui qui, soit sans ordre de l'autorité, soit sans autorisation d'une personne possédant un titre ou un droit qui donne accès au bien concerné ou qui permet de l'utiliser ou de séjourner dans le bien et hors les cas où la loi l'autorise, aura pénétré dans la maison, l'appartement, la chambre ou le logement non habité d'autrui, ou leurs dépendances ou tout autre local ou le bien meuble non habité d'autrui pouvant ou non servir de logement, soit l'occupera, soit y séjournera de quelque façon que ce soit, sans être soi-même détenteur du droit ou du titre précité. § 2. Sera puni d'un emprisonnement de huit jours à un an et d'une amende de vingt-six euros à deux cents euros ou d'une de ces peines seulement, celui qui, dans le délai fixé, ne donnera pas suite à l'ordonnance d'évacuation visée à l'article 12, § 1er, de la loi du 18 octobre 2017 relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui ou à l'expulsion visée à l'article 1344decies du Code judiciaire. § 3. Le délit visé au paragraphe 1er ne pourra être poursuivi que sur la plainte d'une personne possédant un titre ou un droit sur le bien concerné.". CHAPITRE 3. - Modifications du Code judiciaire
+§ 3. Le délit visé au paragraphe 1er ne pourra être poursuivi que sur la plainte d'une personne possédant un titre ou un droit sur le bien concerné.".
 
-Art. 4. Dans l'article 594 du Code judiciaire, modifié en dernier lieu par la loi du 25 décembre 2016Documents pertinents retrouvés type loi prom. 25/12/2016 pub. 29/12/2016 numac 2016003483 source service public federal budget et controle de la gestion Loi contenant le budget général des dépenses pour l'année budgétaire 2017 type loi prom. 25/12/2016 pub. 30/12/2016 numac 2016009669 source service public federal justice Loi modifiant le statut juridique des détenus et la surveillance des prisons et portant des dispositions diverses en matière de justice fermer, le 22°, abrogé par la loi du 30 juillet 2013Documents pertinents retrouvés type loi prom. 30/07/2013 pub. 06/09/2013 numac 2013011413 source service public federal economie, p.m.e., classes moyennes et energie Loi relative à la revente de titres d'accès à des événements type loi prom. 30/07/2013 pub. 27/09/2013 numac 2013009420 source service public federal justice Loi portant création d'un tribunal de la famille et de la jeunesse type loi prom. 30/07/2013 pub. 28/08/2013 numac 2013011409 source service public federal finances service public federal economie, p.m.e., classes moyennes et energie Loi relative à la certification d'un système de caisse enregistreuse dans le secteur horeca fermer, est rétabli dans la rédaction suivante : "22° sur les demandes dont il est saisi en vertu de la loi du 18 octobre 2017 relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui.".
+### CHAPITRE 3. - Modifications du Code judiciaire
 
-Art. 5. L'article 627 du même Code, modifié en dernier lieu par la loi du 30 juillet 2013Documents pertinents retrouvés type loi prom. 30/07/2013 pub. 06/09/2013 numac 2013011413 source service public federal economie, p.m.e., classes moyennes et energie Loi relative à la revente de titres d'accès à des événements type loi prom. 30/07/2013 pub. 27/09/2013 numac 2013009420 source service public federal justice Loi portant création d'un tribunal de la famille et de la jeunesse type loi prom. 30/07/2013 pub. 28/08/2013 numac 2013011409 source service public federal finances service public federal economie, p.m.e., classes moyennes et energie Loi relative à la certification d'un système de caisse enregistreuse dans le secteur horeca fermer modifiée par la loi du 8 mai 2014, est complété par le 19° rédigé comme suit : "19° le juge de paix du canton où est situé le bien sur lequel porte l'ordonnance d'évacuation visée à l'article 12 de la loi du 18 octobre 2017 relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui.".
+Article 4. Dans l'article 594 du Code judiciaire, modifié en dernier lieu par la loi du 25 décembre 2016, le 22°, abrogé par la loi du 30 juillet 2013, est rétabli dans la rédaction suivante :
 
-Art. 6. Dans la quatrième partie, livre IV, du même Code, il est inséré un chapitre XVter intitulé "Procédure en matière d'expulsion de lieux occupés sans droit ni titre".
+"22° sur les demandes dont il est saisi en vertu de la loi du 18 octobre 2017 relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui.".
 
-Art. 7. Dans le chapitre XVter, inséré par l'article 6, il est inséré un article 1344octies rédigé comme suit : "
+Article 5. L'article 627 du même Code, modifié en dernier lieu par la loi du 30 juillet 2013 modifiée par la loi du 8 mai 2014, est complété par le 19° rédigé comme suit :
 
-Art. 1344octies. Tout détenteur d'un droit ou d'un titre sur le bien occupé peut introduire, par requête contradictoire ou, en cas d'absolue nécessité, par requête unilatérale déposée au greffe de la justice de paix, une demande d'expulsion de lieux occupés sans droit ni titre.
+"19° le juge de paix du canton où est situé le bien sur lequel porte l'ordonnance d'évacuation visée à l'article 12 de la loi du 18 octobre 2017 relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui.".
 
-La requête contient à peine de nullité : 1. l'indication des jour, mois et an;2. les nom, prénom, profession et domicile du requérant;3. sauf en cas d'introduction de la demande par une requête unilatérale, les nom, prénom et domicile ou, à défaut de domicile, la résidence de la personne contre laquelle la demande est introduite;4. l'objet et l'exposé sommaire des moyens de la demande;5. la signature du requérant ou de son avocat ou, en cas d'introduction de la demande par une requête unilatérale, la signature de l'avocat. En cas d'introduction de la demande par une requête contradictoire, un certificat de domicile de la personne visée à l'alinéa 2, sous le 3 est annexé à la requête. Ce certificat est délivré par l'administration communale.
+Article 6. Dans la quatrième partie, livre IV, du même Code, il est inséré un chapitre XVter intitulé "Procédure en matière d'expulsion de lieux occupés sans droit ni titre".
+
+Article 7. Dans le chapitre XVter, inséré par l'article 6, il est inséré un article 1344octies rédigé comme suit :
+
+"Art. 1344octies. Tout détenteur d'un droit ou d'un titre sur le bien occupé peut introduire, par requête contradictoire ou, en cas d'absolue nécessité, par requête unilatérale déposée au greffe de la justice de paix, une demande d'expulsion de lieux occupés sans droit ni titre.
+
+La requête contient à peine de nullité :
+
+1. l'indication des jour, mois et an;
+
+2. les nom, prénom, profession et domicile du requérant;
+
+3. sauf en cas d'introduction de la demande par une requête unilatérale, les nom, prénom et domicile ou, à défaut de domicile, la résidence de la personne contre laquelle la demande est introduite;
+
+4. l'objet et l'exposé sommaire des moyens de la demande;
+
+5. la signature du requérant ou de son avocat ou, en cas d'introduction de la demande par une requête unilatérale, la signature de l'avocat.
+
+En cas d'introduction de la demande par une requête contradictoire, un certificat de domicile de la personne visée à l'alinéa 2, sous le 3 est annexé à la requête. Ce certificat est délivré par l'administration communale.
 
 En cas d'introduction de la demande par une requête contradictoire, les parties ou, en cas d'introduction de la demande par une requête unilatérale, la partie demanderesse sont convoquées par le greffier, sous pli judiciaire, à comparaître, respectivement dans les huit jours ou dans les deux jours de l'inscription de la requête au rôle général, à l'audience fixée par le juge, sans préjudice de sa possibilité de réduire les délais à la demande d'un avocat ou d'un huissier de justice. En cas d'introduction de la demande par une requête contradictoire, une copie de la requête est annexée à la convocation.
 
@@ -34,62 +52,94 @@ Le juge de paix peut retenir l'affaire à l'audience d'introduction ou la remett
 
 Par dérogation à l'article 747, en cas d'introduction de la demande d'expulsion par une requête contradictoire, les délais pour conclure sont fixés d'office et à une date rapprochée par le juge de paix à l'audience d'introduction. Les parties font valoir leurs observations au plus tard à l'audience d'introduction.".
 
-Art. 8. Dans le même chapitre XVter, il est inséré un article 1344novies rédigé comme suit : "
+Article 8. Dans le même chapitre XVter, il est inséré un article 1344novies rédigé comme suit :
 
-Art. 1344novies. § 1er. Le présent article s'applique à toute demande introduite par requête écrite, par citation ou par requête conjointe, tendant à l'expulsion d'une personne physique qui occupe un lieu sans droit ni titre. § 2. Lorsque la demande est introduite par requête écrite ou par requête conjointe, le greffier envoie, sauf opposition de la personne qui occupe un lieu sans droit ni titre conformément au paragraphe 4, après un délai de quatre jours suivant l'inscription de la demande d'expulsion au rôle général, par quelque procédé de télécommunication que ce soit, à confirmer par simple lettre, une copie de la requête écrite au Centre public d'action sociale du domicile ou, à défaut de domicile, de la résidence de la personne qui occupe un lieu sans droit ni titre. § 3. Lorsque la demande est introduite par citation, l'huissier de justice envoie, sauf opposition de la personne qui occupe un lieu sans droit ni titre conformément au paragraphe 4, après un délai de quatre jours suivant la signification de l'exploit, par quelque procédé de télécommunication que ce soit, à confirmer par simple lettre, une copie de la citation au Centre public d'action sociale du domicile ou, à défaut de domicile, de la résidence de la personne qui occupe un lieu sans droit ni titre. § 4. La personne qui occupe un lieu sans droit ni titre peut manifester son opposition à la communication de la copie de l'acte introductif d'instance au Centre public d'action sociale dans le procès-verbal de comparution volontaire ou auprès du greffe dans un délai de deux jours à partir de la convocation par pli judiciaire ou auprès de l'huissier de justice dans un délai de deux jours à partir de la signification.
+"Art. 1344novies. § 1er. Le présent article s'applique à toute demande introduite par requête écrite, par citation ou par requête conjointe, tendant à l'expulsion d'une personne physique qui occupe un lieu sans droit ni titre.
 
-La requête écrite contradictoire ou la citation contient le texte de l'alinéa 1er. § 5. Le Centre public d'action sociale offre, de la manière la plus appropriée, d'apporter son aide dans le cadre de sa mission légale.".
+§ 2. Lorsque la demande est introduite par requête écrite ou par requête conjointe, le greffier envoie, sauf opposition de la personne qui occupe un lieu sans droit ni titre conformément au paragraphe 4, après un délai de quatre jours suivant l'inscription de la demande d'expulsion au rôle général, par quelque procédé de télécommunication que ce soit, à confirmer par simple lettre, une copie de la requête écrite au Centre public d'action sociale du domicile ou, à défaut de domicile, de la résidence de la personne qui occupe un lieu sans droit ni titre.
 
-Art. 9. Dans le même chapitre XVter, il est inséré un article 1344decies rédigé comme suit : "
+§ 3. Lorsque la demande est introduite par citation, l'huissier de justice envoie, sauf opposition de la personne qui occupe un lieu sans droit ni titre conformément au paragraphe 4, après un délai de quatre jours suivant la signification de l'exploit, par quelque procédé de télécommunication que ce soit, à confirmer par simple lettre, une copie de la citation au Centre public d'action sociale du domicile ou, à défaut de domicile, de la résidence de la personne qui occupe un lieu sans droit ni titre.
 
-Art. 1344decies. En cas d'expulsion visée à l'article 1344novies, § 1er, le juge fixe l'exécution de l'expulsion à partir du huitième jour suivant la signification du jugement, sauf s'il précise par décision motivée que, en raison de circonstances exceptionnelles et graves, notamment les possibilités de reloger la personne qui occupe un lieu sans droit ni titre dans des conditions suffisantes respectant l'unité, les ressources financières et les besoins de la famille, en particulier pendant l'hiver, un délai plus long s'avère justifié. Dans ce dernier cas, le juge fixe le délai dans lequel l'expulsion ne peut pas être exécutée, en tenant compte de l'intérêt des parties et dans les conditions qu'il détermine. Lorsque le titre ou le droit appartient à une personne physique ou une personne morale de droit privé, ce délai ne peut pas être supérieur à un mois. Lorsque le titre ou le droit appartient à une personne morale de droit public, ce délai ne peut pas être supérieur à six mois. Si la demande est introduite par une requête unilatérale, la signification peut avoir lieu par affichage à la façade du lieu occupé sans droit ni titre.
+§ 4. La personne qui occupe un lieu sans droit ni titre peut manifester son opposition à la communication de la copie de l'acte introductif d'instance au Centre public d'action sociale dans le procès-verbal de comparution volontaire ou auprès du greffe dans un délai de deux jours à partir de la convocation par pli judiciaire ou auprès de l'huissier de justice dans un délai de deux jours à partir de la signification.
+
+La requête écrite contradictoire ou la citation contient le texte de l'alinéa 1er.
+
+§ 5. Le Centre public d'action sociale offre, de la manière la plus appropriée, d'apporter son aide dans le cadre de sa mission légale.".
+
+Article 9. Dans le même chapitre XVter, il est inséré un article 1344decies rédigé comme suit :
+
+"Art. 1344decies. En cas d'expulsion visée à l'article 1344novies, § 1er, le juge fixe l'exécution de l'expulsion à partir du huitième jour suivant la signification du jugement, sauf s'il précise par décision motivée que, en raison de circonstances exceptionnelles et graves, notamment les possibilités de reloger la personne qui occupe un lieu sans droit ni titre dans des conditions suffisantes respectant l'unité, les ressources financières et les besoins de la famille, en particulier pendant l'hiver, un délai plus long s'avère justifié. Dans ce dernier cas, le juge fixe le délai dans lequel l'expulsion ne peut pas être exécutée, en tenant compte de l'intérêt des parties et dans les conditions qu'il détermine. Lorsque le titre ou le droit appartient à une personne physique ou une personne morale de droit privé, ce délai ne peut pas être supérieur à un mois. Lorsque le titre ou le droit appartient à une personne morale de droit public, ce délai ne peut pas être supérieur à six mois. Si la demande est introduite par une requête unilatérale, la signification peut avoir lieu par affichage à la façade du lieu occupé sans droit ni titre.
 
 En tout état de cause, l'huissier de justice avise la personne qui occupe le lieu sans droit ni titre de la date effective de l'expulsion en respectant un délai de cinq jours ouvrables.".
 
-Art. 10. Dans le même chapitre XVter, il est inséré un article 1344undecies rédigé comme suit : "
+Article 10. Dans le même chapitre XVter, il est inséré un article 1344undecies rédigé comme suit :
 
-Art. 1344undecies. Lors de la signification d'un jugement ordonnant une expulsion visé à l'article 1344decies, l'huissier de justice notifie à la personne que les biens apportés par la personne occupant le lieux sans droit ni titre qui se trouveront encore dans l'habitation après le délai légal ou le délai fixé par le juge seront mis sur la voie publique à ses frais et, s'ils encombrent la voie publique et que le propriétaire des biens ou ses ayants droit les y laisse, qu'ils seront, également à ses frais, enlevés et conservés durant six mois par l'administration communale, sauf s'il s'agit de biens susceptibles d'une détérioration rapide ou préjudiciables à l'hygiène, à la santé ou à la sécurité publique. L'huissier de justice mentionne dans l'exploit de signification qu'il a fait cette communication.".
+"Art. 1344undecies. Lors de la signification d'un jugement ordonnant une expulsion visé à l'article 1344decies, l'huissier de justice notifie à la personne que les biens apportés par la personne occupant le lieux sans droit ni titre qui se trouveront encore dans l'habitation après le délai légal ou le délai fixé par le juge seront mis sur la voie publique à ses frais et, s'ils encombrent la voie publique et que le propriétaire des biens ou ses ayants droit les y laisse, qu'ils seront, également à ses frais, enlevés et conservés durant six mois par l'administration communale, sauf s'il s'agit de biens susceptibles d'une détérioration rapide ou préjudiciables à l'hygiène, à la santé ou à la sécurité publique. L'huissier de justice mentionne dans l'exploit de signification qu'il a fait cette communication.".
 
-Art. 11. Dans le même chapitre XVter, il est inséré un article 1344duodecies rédigé comme suit : "
+Article 11. Dans le même chapitre XVter, il est inséré un article 1344duodecies rédigé comme suit :
 
-Art. 1344duodecies. § 1er. Lors de la signification de tout jugement d'expulsion visé à l'article 1344decies, l'huissier de justice envoie, sauf opposition conformément au paragraphe 2, après un délai de quatre jours à partir de la signification du jugement, par simple lettre, une copie du jugement au Centre public d'action sociale du lieu où se situe le bien. § 2. La personne dont l'expulsion est ordonnée peut, dans un délai de deux jours à partir de la signification du jugement, manifester son opposition à la communication du jugement au Centre public d'action sociale auprès de l'huissier de justice. § 3. Le Centre publique d'action sociale offre, de la manière la plus appropriée, d'apporter son aide dans le cadre de sa mission légale.". CHAPITRE 4. - Dispositions autonomes
+"Art. 1344duodecies. § 1er. Lors de la signification de tout jugement d'expulsion visé à l'article 1344decies, l'huissier de justice envoie, sauf opposition conformément au paragraphe 2, après un délai de quatre jours à partir de la signification du jugement, par simple lettre, une copie du jugement au Centre public d'action sociale du lieu où se situe le bien.
 
-Art. 12. § 1er. Dans les cas visés à l'article 442/1, § 1er, du Code pénal, le procureur du Roi peut, en motivant sa décision sur ce point et dans le respect de la présomption d'innocence, ordonner à la demande du détenteur d'un droit ou d'un titre sur le bien concerné l'évacuation dans un délai de huit jours à compter de la notification de l'ordonnance d'évacuation visée au paragraphe 2, alinéa 2, faite aux personnes qui se trouvent dans le bien. Le procureur du Roi prend une ordonnance après avoir entendu celles-ci sauf si l'audition ne peut être réalisée en raison des circonstances concrètes de la cause.
+§ 2. La personne dont l'expulsion est ordonnée peut, dans un délai de deux jours à partir de la signification du jugement, manifester son opposition à la communication du jugement au Centre public d'action sociale auprès de l'huissier de justice.
 
-Le procureur du Roi ne peut prendre une ordonnance que lorsque, compte tenu des éléments disponibles, la demande visée à l'alinéa 1er semble manifestement fondée à première vue.
+§ 3. Le Centre publique d'action sociale offre, de la manière la plus appropriée, d'apporter son aide dans le cadre de sa mission légale.".
 
-Il mentionne les circonstances propres à la demande justifiant la mesure d'évacuation dans l'ordonnance.
+### CHAPITRE 4. - Dispositions autonomes
 
-Un procès-verbal de notification, constitué d'une copie de l'ordonnance et de la date et de l'heure de la notification, est dressé et joint au dossier. § 2. L'ordonnance du procureur du Roi est consignée par écrit et contient entre autres : 1° une description du lieu concerné par la mesure et l'indication de l'adresse du bien qui fait l'objet de l'ordonnance;2° les faits et circonstances qui ont donné lieu à l'ordonnance;3° les nom, prénoms et domicile du requérant et une indication du droit ou du titre dont celui-ci se prévaut à l'égard du bien concerné;4° le délai visé au paragraphe 1er, alinéa 1er;5° les sanctions qui pourront être imposées en cas de non-respect de cette ordonnance d'évacuation, notamment celles visées à l'article 442/1, § 2, du Code pénal;6° la possibilité de recours et le délai dans lequel ledit recours doit être introduit. Cette ordonnance est affichée à un endroit visible du bien concerné.
+Article 12. [¹ § 1er. Dans les cas visés à l'article 442/1, § 1er, du Code pénal, le procureur du Roi peut, à la demande du détenteur d'un droit ou d'un titre sur le bien concerné, ordonner l'évacuation du bien concerné après autorisation du juge d'instruction, à l'égard des personnes trouvées dans le bien.
 
-Une copie de l'ordonnance est transmise par le moyen de communication le plus approprié au chef de corps de la police locale de la zone de police au sein de laquelle se situe le bien concerné par l'ordonnance, ainsi qu'au détenteur du droit ou du titre sur le bien concerné et au Centre public d'action sociale compétent.
+Le procureur du Roi adresse au juge d'instruction une demande motivée qui contient au moins les données suivantes:
 
-Le procureur du Roi se charge de l'exécution de l'ordonnance d'évacuation. § 3. Toute personne qui estime que ses droits sont lésés par l'ordonnance du procureur du Roi peut former un recours contre cette ordonnance par requête contradictoire motivée déposée au greffe de la justice de paix du canton où le bien concerné est situé dans un délai de huit jours à compter de la notification de l'ordonnance par affichage visible sur le bien à évacuer, et ce, à peine de déchéance.
+1° une description du lieu concerné par la mesure et l'indication de l'adresse du bien qui fait l'objet de l'ordonnance;
 
-Le recours est suspensif. L'ordonnance du procureur du Roi ne peut pas être exécutée tant que le délai pour introduire ce recours court toujours.
+2° tous les documents et renseignements desquels il ressort que le recours à ce moyen est nécessaire;
 
-Ce recours n'est pas suspendu pendant une action publique fondée en tout ou en partie sur les mêmes faits. § 4. Dans les vingt-quatre heures du dépôt de la requête, le juge de paix fixe les date et heure de l'audience au cours de laquelle la cause peut être instruite. L'audience a lieu au plus tard dans les dix jours qui suivent le dépôt de la requête. Par dérogation à l'article 1344octies du Code judiciaire, un certificat de résidence n'est pas requis pour le dépôt de la requête.
+3° l'identité des occupants du bien concerné dans la mesure où celle-ci peut être retrouvée.
 
-Par pli judiciaire, le greffier notifie sans délai le lieu, les date et heure de l'audience à la personne qui forme un recours contre l'ordonnance ainsi qu'au détenteur d'un droit ou d'un titre sur le bien. Il communique également les jours et heures de l'audience au procureur du Roi qui a pris l'ordonnance d'évacuation. Une copie de la requête est jointe au pli judiciaire.
+Il mentionne dans sa demande les circonstances susceptibles de justifier l'ordonnance d'évacuation.
 
-Le juge de paix statue après avoir convoqué les parties présentes afin de les entendre et après avoir tenté une conciliation entre elles.
+Le juge d'instruction décide dans un délai de septante-deux heures maximum après réception de la demande. Le juge d'instruction peut rejeter la demande si elle est manifestement non fondée. Le juge d'instruction apprécie au moins la légalité et la proportionnalité de l'autorisation au regard des faits. Il entend les personnes qui se trouvent dans le bien et contre lesquelles une ordonnance d'évacuation est visée, sauf si cela n'est pas possible en raison des circonstances particulières de l'affaire. La décision du juge d'instruction est motivée. Cette décision n'est susceptible d'aucun recours.
 
-Sauf disposition contraire, la procédure se déroule comme déterminé à l'article 1344octies du Code judiciaire.
+Si le juge d'instruction accorde l'autorisation, le procureur du Roi prend l'ordonnance d'évacuation en la motivant et dans le respect de la présomption d'innocence. L'ordonnance implique l'évacuation dans un délai de huit jours à compter de la notification visée au paragraphe 2, alinéa 2, faite aux personnes qui se trouvent dans le bien.
 
-Le juge de paix statue sur le bien-fondé de l'évacuation et sur le droit ou le titre invoqué. En cas de circonstances exceptionnelles et graves visées notamment à l'article 1344decies, alinéa 1er du Code judiciaire, le juge de paix peut, par décision motivée, fixer un délai plus long que le délai prévu dans l'ordonnance du procureur du Roi.
+Un procès-verbal de notification, constitué d'une copie de l'ordonnance et indiquant la date et l'heure de la notification, est dressé et joint au dossier.
 
-Lorsque le titre ou le droit appartient à une personne physique ou une personne morale de droit privé, ce délai ne peut pas être supérieur à un mois. Lorsque le titre ou le droit appartient à une personne morale de droit public, ce délai ne peut pas être supérieur à six mois.
+§ 2. L'ordonnance du procureur du Roi est consignée par écrit et contient entre autres:
+
+1° une description du lieu concerné par la mesure et l'indication de l'adresse du bien qui fait l'objet de l'ordonnance;
+
+2° les faits et circonstances qui ont donné lieu à l'ordonnance;
+
+3° les nom, prénoms et domicile du requérant et une indication du droit ou du titre dont celui-ci se prévaut à l'égard du bien concerné;
+
+4° le délai visé au paragraphe 1er, alinéa 5;
+
+5° les sanctions qui pourront être imposées en cas de non-respect de cette ordonnance d'évacuation, notamment celles visées à l'article 442/1, § 2, du Code pénal;
+
+6° la possibilité de recours et le délai dans lequel ledit recours doit être introduit.
+
+Cette ordonnance est affichée à un endroit visible du bien concerné. Une copie de l'ordonnance est remise à titre de notification aux personnes qui se trouvent dans le bien concerné au moment de l'affichage. Une copie de l'ordonnance est transmise par le moyen de communication le plus approprié au chef de corps de la police locale de la zone de police au sein de laquelle se situe le bien concerné par l'ordonnance, ainsi qu'au détenteur du droit ou du titre sur le bien concerné et au Centre public d'action sociale compétent.
+
+Le procureur du Roi se charge de l'exécution de l'ordonnance d'évacuation.
+
+§ 3. Toute personne qui estime que ses droits sont lésés par l'ordonnance du procureur du Roi peut former un recours contre cette ordonnance par requête contradictoire motivée déposée au greffe de la justice de paix du canton où le bien concerné est situé dans un délai de huit jours à compter de la notification de l'ordonnance par affichage visible sur le bien à évacuer ou de la remise de sa copie, et ce, à peine de déchéance. Le recours est suspensif. L'ordonnance du procureur du Roi ne peut pas être exécutée tant que le délai pour introduire ce recours court toujours.
+
+Ce recours n'est pas suspendu pendant une action publique fondée en tout ou en partie sur les mêmes faits.
+
+§ 4. Dans les vingt-quatre heures du dépôt de la requête, le juge de paix fixe les date et heure de l'audience au cours de laquelle la cause peut être instruite. L'audience a lieu au plus tard dans les dix jours qui suivent le dépôt de la requête. Par dérogation à l'article 1344octies du Code judiciaire, un certificat de résidence n'est pas requis pour le dépôt de la requête.
+
+Par pli judiciaire, le greffier notifie sans délai le lieu, les date et heure de l'audience à la personne qui forme un recours contre l'ordonnance ainsi qu'au détenteur d'un droit ou d'un titre sur le bien. Il communique également les jour et heure de l'audience au procureur du Roi qui a pris l'ordonnance d'évacuation. Une copie de la requête est jointe au pli judiciaire.
+
+Le juge de paix statue après avoir convoqué les parties présentes afin de les entendre et après avoir tenté une conciliation entre elles. Sauf disposition contraire, la procédure se déroule comme déterminé à l'article 1344octies du Code judiciaire. Le juge de paix statue sur le bien-fondé de l'ordonnance d'évacuation et sur le droit ou le titre invoqué. En cas de circonstances exceptionnelles et graves visées notamment à l'article 1344decies, alinéa 1er, du Code judiciaire, le juge de paix peut, par décision motivée, fixer un délai plus long que le délai prévu dans l'ordonnance du procureur du Roi. Lorsque le titre ou le droit appartient à une personne physique ou une personne morale de droit privé, ce délai ne peut pas être supérieur à un mois. Lorsque le titre ou le droit appartient à une personne morale de droit public, ce délai ne peut pas être supérieur à six mois.
 
 Le juge de paix se prononce au plus tard dans les dix jours qui suivent l'audience.
 
-La décision du juge de paix n'est pas susceptible d'appel.
+La décision du juge de paix n'est susceptible d'aucun recours.]¹
 
-Art. 13. La présente loi est évaluée et cette évaluation est présentée à la Chambre des représentants avant la fin de la deuxième année qui suit le jour de sa publication au Moniteur belge.
+----------
+
+(1)<L [2022-12-06/02](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2022120602), art. 58, 002; En vigueur : 31-12-2022>
+
+Article 13. La présente loi est évaluée et cette évaluation est présentée à la Chambre des représentants avant la fin de la deuxième année qui suit le jour de sa publication au Moniteur belge.
 
 Le Roi détermine les modalités de cette évaluation.
-
-Promulguons la présente loi, ordonnons qu'elle soit revêtue du sceau de l'Etat et publiée par le Moniteur belge.
-
-Donné à Bruxelles, le 18 octobre 2017.
-
-PHILIPPE Par le Roi : Le Ministre de la Justice, K. GEENS Scellé du sceau de l'Etat : Le Ministre de la Justice, K. GEENS _______ Note (1) Chambre des représentants (www.lachambre.be) : Document : 54-1008 Compte rendu intégral : 25 juillet 2017.

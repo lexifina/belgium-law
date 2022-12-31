@@ -1,20 +1,24 @@
 {
   "id": "2017013896",
-  "title": "18 octobre 2017. - Loi relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui",
-  "act": "NUMAC 2017013896",
+  "title": "18 OCTOBRE 2017. - Loi relative à la pénétration, à l'occupation ou au séjour illégitimes dans le bien d'autrui",
+  "act": "NUMAC 2017013896, dossier 2017-10-18/08",
   "made": "2017-10-18",
   "published": "2017-11-06",
-  "in_force": "2017-11-06",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 6 novembre 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 décembre 2022)",
-  "kind": "enactment",
-  "text_as_of": "2017-11-06",
-  "source_url": "https://etaamb.openjustice.be/fr/2017013896.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2022-12-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 décembre 2022 (En vigueur : 31-12-2022); entrée en vigueur du texte : 16 novembre 2017",
+  "kind": "consolidation",
+  "text_as_of": "2022-12-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2017/10/18/2017013896/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017013896.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2022-12-31"
+    "Source": "Justice",
+    "Publication": "2017-11-06",
+    "Numéro": "2017013896",
+    "page": "97579",
+    "Dossier numéro": "2017-10-18/08",
+    "Entrée en vigueur": "16 novembre 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
