@@ -1,20 +1,24 @@
 {
   "id": "2011202086",
-  "title": "31 mars 2011. - Décret relatif au mérite wallon pour les matières réglées en vertu de l'article 138 de la Constitution",
-  "act": "NUMAC 2011202086",
+  "title": "31 MARS 2011. - Décret relatif au mérite wallon pour les matières réglées en vertu de l'article 138 de la Constitution",
+  "act": "NUMAC 2011202086, dossier 2011-03-31/25",
   "made": "2011-03-31",
   "published": "2011-05-06",
-  "in_force": "2011-05-06",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 6 mai 2011; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2023)",
-  "kind": "enactment",
-  "text_as_of": "2011-05-06",
-  "source_url": "https://etaamb.openjustice.be/fr/2011202086.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2023 (En vigueur : 01-01-2023); entrée en vigueur du texte : indéterminée",
+  "kind": "consolidation",
+  "text_as_of": "2023-11-17",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2011/03/31/2011202086/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2011202086.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-01-01"
+    "Source": "Service public de Wallonie",
+    "Publication": "2011-05-06",
+    "Numéro": "2011202086",
+    "page": "26633",
+    "Dossier numéro": "2011-03-31/25",
+    "Entrée en vigueur": "indéterminée",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
