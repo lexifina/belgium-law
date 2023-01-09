@@ -1,0 +1,9 @@
+# 19 décembre 2022. - Institut national d'assurance maladie-invalidité - Règle interprétative
+
+SERVICE PUBLIC FEDERAL SECURITE SOCIALE
+
+Institut national d'assurance maladie-invalidité Règle interprétative Sur proposition de la Commission de remboursement des médicaments du 9 février 2021 et en application de l'article 22, 4° bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, le Comité de l'assurance soins de santé a établi le 19-12-2022 la règle interprétative suivante: Règle interprétative pour le remboursement des spécialités pharmaceutiques ayant le tocilizumab comme principe actif.
+
+Question: Dans quelle situation une spécialité pharmaceutique ayant le tocilizumab comme principe actif, peut-elle être remboursée dans le cadre du traitement du syndrome de libération de cytokines grave ou mettant la vie en danger induit par la perfusion de TecartusR dans le cadre du traitement dans l'indication LCM? Réponse: Si un patient bénéficie du remboursement d'un traitement par la spécialité pharmaceutique TecartusR, une spécialité pharmaceutique ayant le tocilizumab comme principe actif peut être remboursée, pour autant cette dernière soit administrée pour le traitement du syndrome de libération de cytokines induit par la perfusion de brexucabtagene autoleucel, conformément au résumé des caractéristiques du produit (RCP) de tisage brexucabtagene autoleucel et pour autant que la spécialité pharmaceutique concernée ayant le tocilizumab comme principe actif ait été utilisée et facturée par l'hôpital où le patient bénéficie du remboursement de la spécialité pharmaceutique TecartusR. La règle interprétative précitée prend effet rétroactivement le 1 décembre 2022.
+
+Le Fonctionnaire dirigeant, La Présidente, Jelle COENEGRACHTS Anne KIRSCH Directeur-général a.i. des soins de santé
