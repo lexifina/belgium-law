@@ -1,0 +1,11 @@
+# Besluit van de administrateur-generaal van 21 oktober 2022 tot subdelegatie van sommige bevoegdheden aan personeelsleden van de Vlaamse Belastingdienst
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1037534&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2023-03-07), dated 2023-03-07, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2022-10-21. Published: 2022-12-05.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 7 maart 2023; inwerkingtreding van het document: 5 december 2022
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
