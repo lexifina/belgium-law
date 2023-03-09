@@ -1,0 +1,1655 @@
+# Besluit van het afdelingshoofd van 12 januari 2023 Bodembeheer tot wijziging van het besluit van het afdelingshoofd Bodembeheer tot het vaststellen van gronden gelegen in Mortsel als site 'Voormalige stortplaats 'vijf aprilwarande' op particuliere gronden in Mortsel'
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het Bodemdecreet van 27 oktober 2006, artikelen 140 tot en met 145,
+
+- het besluit van het afdelingshoofd Bodembeheer van 12 april 2021 tot het vaststellen van de gronden gelegen in de site 'Voormalige stortplaats 'vijf aprilwarande' op particuliere gronden in Mortsel ' als site, zoals gepubliceerd in het Belgische Staatsblad op 4 mei 2021.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+De OVAM heeft een beleid uitgewerkt dat een site die bestaat uit meerdere (potentieel) verontreinigde gronden, deze gronden overeenkomstig artikel 140 van het Bodemdecreet kunnen worden vastgesteld als site om een integrale aanpak van de bodemverontreiniging te kunnen realiseren.
+
+De gemeentelijke inventaris bevat alle risicogronden in een gemeente. De gemeente Mortsel heeft haar gemeentelijke inventaris (GI) vervolledigd. De OVAM heeft die percelen opgelijst waarop historische risico-inrichtingen gevestigd waren en die nu in eigendom zijn van particulieren of kleine ondernemingen die zelf geen risico-activiteiten uitvoeren.
+
+Het siteonderzoek met als titel 'Site-onderzoek Mortsel Locatie 21 - Stortplaats Vijf-aprilwarande, Armand Segerslei en omliggende straten te Mortsel en Edegem' is voor voormelde site afgerond.
+
+Tijdens de uitvoering van het siteonderzoek werd vastgesteld dat op volgende percelen dezelfde historische activiteiten (stortactiviteiten) werden uitgevoerd als deze waarvoor de site werd vastgelegd. Het siteonderzoek werd uitgebreid met een onderzoek op deze percelen:
+
+Locatie |
+Perceel |
+Gemeente |
+Adres |
+
+Locatie 21 |
+11013A0063/00C002 |
+Edegem |
+VOLHARDINGSTR 77 |
+
+Locatie 21 |
+11013A0063/00F002 |
+Edegem |
+VOLHARDINGSTR 75 |
+
+Locatie 21 |
+11013A0064/00A002 |
+Edegem |
+VOLHARDINGSTR 73 |
+
+Locatie 21 |
+11013A0064/00B002 |
+Edegem |
+VOLHARDINGSTR 69 |
+
+Locatie 21 |
+11013A0064/00S000 |
+Edegem |
+VOLHARDINGSTR 67 |
+
+Locatie 21 |
+11013A0064/00T000 |
+Edegem |
+VOLHARDINGSTR 65 |
+
+Locatie 21 |
+11013A0064/00V000 |
+Edegem |
+VOLHARDINGSTR 71 |
+
+Locatie 21 |
+11013A0064/00W000 |
+Edegem |
+VOLHARDINGSTR 63 |
+
+Locatie 21 |
+11013A0064/00X000 |
+Edegem |
+VOLHARDINGSTR 59 |
+
+Locatie 21 |
+11013A0064/00Y000 |
+Edegem |
+VOLHARDINGSTR 61 |
+
+Locatie 21 |
+11013A0064/00Z000 |
+Edegem |
+VOLHARDINGSTR 55 |
+
+Locatie 21 |
+11013A0066/00C002 |
+Edegem |
+OMHEININGSLEI 9 |
+
+Locatie 21 |
+11013A0066/00D002 |
+Edegem |
+OMHEININGSLEI 7 |
+
+Locatie 21 |
+11013A0066/00E003 |
+Edegem |
+OMHEININGSLEI 31 |
+
+Locatie 21 |
+11013A0066/00K002 |
+Edegem |
+OMHEININGSLEI 15 |
+
+Locatie 21 |
+11013A0066/00M002 |
+Edegem |
+OMHEININGSLEI 5 |
+
+Locatie 21 |
+11013A0066/00S002 |
+Edegem |
+OMHEININGSLEI 13 |
+
+Locatie 21 |
+11013A0066/00V000 |
+Edegem |
+OMHEININGSLEI 23 |
+
+Locatie 21 |
+11013A0066/00W000 |
+Edegem |
+OMHEININGSLEI 21 |
+
+Locatie 21 |
+11013A0066/00X000 |
+Edegem |
+OMHEININGSLEI 19 |
+
+Locatie 21 |
+11013A0066/00X002 |
+Edegem |
+OMHEININGSLEI 11 |
+
+Locatie 21 |
+11013A0066/00Y000 |
+Edegem |
+OMHEININGSLEI 17 |
+
+Locatie 21 |
+11013A0066/00Y002 |
+Edegem |
+OMHEININGSLEI 25 |
+
+Locatie 21 |
+11013A0066/00Z002 |
+Edegem |
+OMHEININGSLEI 29 |
+
+Locatie 21 |
+11013A0066/02A003 |
+Edegem |
+VOLHARDINGSTR 23 |
+
+Locatie 21 |
+11013A0066/02B003 |
+Edegem |
+VOLHARDINGSTR 21 |
+
+Locatie 21 |
+11013A0066/02C003 |
+Edegem |
+VOLHARDINGSTR 47 |
+
+Locatie 21 |
+11013A0066/02D003 |
+Edegem |
+VOLHARDINGSTR 37 |
+
+Locatie 21 |
+11013A0066/02F003 |
+Edegem |
+VOLHARDINGSTR 29 |
+
+Locatie 21 |
+11013A0066/02G003 |
+Edegem |
+VOLHARDINGSTR 27 |
+
+Locatie 21 |
+11013A0066/02H003 |
+Edegem |
+VOLHARDINGSTR 35 |
+
+Locatie 21 |
+11013A0066/02K003 |
+Edegem |
+VOLHARDINGSTR 45 |
+
+Locatie 21 |
+11013A0066/02L003 |
+Edegem |
+VOLHARDINGSTR 43 |
+
+Locatie 21 |
+11013A0066/02M003 |
+Edegem |
+VOLHARDINGSTR 25 |
+
+Locatie 21 |
+11013A0066/02N003 |
+Edegem |
+VOLHARDINGSSTR |
+
+Locatie 21 |
+11013A0066/02P003 |
+Edegem |
+VOLHARDINGSTR 51 |
+
+Locatie 21 |
+11013A0066/02R000 |
+Edegem |
+VOLHARDINGSTR 47 |
+
+Locatie 21 |
+11013A0066/02R002 |
+Edegem |
+VOLHARDINGSTR 41 |
+
+Locatie 21 |
+11013A0066/02T000 |
+Edegem |
+VOLHARDINGSTR 49 |
+
+Locatie 21 |
+11013A0066/02V002 |
+Edegem |
+VOLHARDINGSTR 33 |
+
+Locatie 21 |
+11013A0066/02W002 |
+Edegem |
+VOLHARDINGSTR 31 |
+
+Locatie 21 |
+11013A0066/02X002 |
+Edegem |
+VOLHARDINGSTR 29 |
+
+Locatie 21 |
+11013A0066/02Y002 |
+Edegem |
+VOLHARDINGSTR 21/ 23 |
+
+Locatie 21 |
+11013A0066/02Z000 |
+Edegem |
+VOLHARDINGSTR 39 |
+
+Locatie 21 |
+11513C0074/00A009 |
+Mortsel |
+VAN PEBORGHLEI 83 |
+
+Locatie 21 |
+11513C0074/00A011 |
+Mortsel |
+VAN PEBORGHLEI 125 + |
+
+Locatie 21 |
+11513C0074/00B007 |
+Mortsel |
+VAN PEBORGHLEI 85 |
+
+Locatie 21 |
+11513C0074/00B008 |
+Mortsel |
+VAN PEBORGHLEI 111 |
+
+Locatie 21 |
+11513C0074/00C008 |
+Mortsel |
+VAN PEBORGHLEI 91 |
+
+Locatie 21 |
+11513C0074/00D002 |
+Mortsel |
+VAN PEBORGHLEI 113 |
+
+Locatie 21 |
+11513C0074/00D008 |
+Mortsel |
+VAN PEBORGHLEI 93 |
+
+Locatie 21 |
+11513C0074/00D010 |
+Mortsel |
+VAN PEBORGHLEI 127 |
+
+Locatie 21 |
+11513C0074/00D011 |
+Mortsel |
+VAN PEBORGHLEI 115 |
+
+Locatie 21 |
+11513C0074/00E008 |
+Mortsel |
+VAN PEBORGHLEI 97 |
+
+Locatie 21 |
+11513C0074/00E010 |
+Mortsel |
+VAN PEBORGHLEI 81 |
+
+Locatie 21 |
+11513C0074/00E011 |
+Mortsel |
+VAN PEBORGHLEI 117 |
+
+Locatie 21 |
+11513C0074/00F008 |
+Mortsel |
+VAN PEBORGHLEI 87 |
+
+Locatie 21 |
+11513C0074/00G010 |
+Mortsel |
+VAN PEBORGHLEI |
+
+Locatie 21 |
+11513C0074/00H003 |
+Mortsel |
+VAN PEBORGHLEI 101/ 1 |
+
+Locatie 21 |
+11513C0074/00K008 |
+Mortsel |
+VAN PEBORGHLEI 99 |
+
+Locatie 21 |
+11513C0074/00L008 |
+Mortsel |
+VAN PEBORGHLEI 103 |
+
+Locatie 21 |
+11513C0074/00M010 |
+Mortsel |
+VAN PEBORGHLEI 77 |
+
+Locatie 21 |
+11513C0074/00N009 |
+Mortsel |
+VAN PEBORGHLEI 105 |
+
+Locatie 21 |
+11513C0074/00N010 |
+Mortsel |
+VAN PEBORGHLEI 131 |
+
+Locatie 21 |
+11513C0074/00N011 |
+Mortsel |
+VAN PEBORGHLEI 79 |
+
+Locatie 21 |
+11513C0074/00T007 |
+Mortsel |
+VAN PEBORGHLEI 109 |
+
+Locatie 21 |
+11513C0074/00T010 |
+Mortsel |
+VAN PEBORGHLEI 123 |
+
+Locatie 21 |
+11513C0074/00V008 |
+Mortsel |
+VAN PEBORGHLEI 107 |
+
+Locatie 21 |
+11513C0074/00X006 |
+Mortsel |
+VAN PEBORGHLEI 129 |
+
+Locatie 21 |
+11513C0074/00X007 |
+Mortsel |
+VAN PEBORGHLEI 95 |
+
+Locatie 21 |
+11513C0074/00Y007 |
+Mortsel |
+VAN PEBORGHLEI 89 |
+
+Locatie 21 |
+11513C0074/00Z000 |
+Mortsel |
+VAN PEBORGHLEI 121 |
+
+Locatie 21 |
+11513C0074/00Z005 |
+Mortsel |
+VAN PEBORGHLEI 119 |
+
+Locatie 21 |
+11513C0074/00Z010 |
+Mortsel |
+VAN PEBORGHLEI 125 |
+
+Locatie 21 |
+11513C0075/00A002 |
+Mortsel |
+VIJF APRILWARANDE 73/ 75 |
+
+Locatie 21 |
+11513C0075/00B002 |
+Mortsel |
+VIJF APRILWARANDE 69 |
+
+Locatie 21 |
+11513C0075/00B003 |
+Mortsel |
+VIJF APRILWARANDE 53/ 55 |
+
+Locatie 21 |
+11513C0075/00F002 |
+Mortsel |
+VIJF APRILWARANDE 67 |
+
+Locatie 21 |
+11513C0075/00G002 |
+Mortsel |
+VIJF APRILWARANDE 67 + |
+
+Locatie 21 |
+11513C0075/00H002 |
+Mortsel |
+VIJF APRILWARANDE 51 + |
+
+Locatie 21 |
+11513C0075/00P000 |
+Mortsel |
+VAN PEBORGHLEI 131 + |
+
+Locatie 21 |
+11513C0075/00R000 |
+Mortsel |
+VAN PEBORGHLEI 131 + |
+
+Locatie 21 |
+11513C0075/00T000 |
+Mortsel |
+VIJF APRILWARANDE 57/ 59 |
+
+Locatie 21 |
+11513C0075/00V000 |
+Mortsel |
+VIJF APRILWARANDE 61/ 63 |
+
+Locatie 21 |
+11513C0075/00W000 |
+Mortsel |
+VIJF APRILWARANDE 65 |
+
+Locatie 21 |
+11513C0075/00W002 |
+Mortsel |
+VAN PEBORGHLEI 131 + |
+
+Locatie 21 |
+11513C0075/00X002 |
+Mortsel |
+VIJF APRILWARANDE 79 |
+
+Locatie 21 |
+11513C0076/00E006 |
+Mortsel |
+VIJF APRILWARANDE 81 + |
+
+Locatie 21 |
+11513C0076/00F003 |
+Mortsel |
+EDUARD ARSENSTR 103 |
+
+Locatie 21 |
+11513C0076/00G005 |
+Mortsel |
+EDUARD ARSENSTR 97 + |
+
+Locatie 21 |
+11513C0076/00H003 |
+Mortsel |
+EDUARD ARSENSTR 101 |
+
+Locatie 21 |
+11513C0076/00H005 |
+Mortsel |
+VIJF APRILWARANDE |
+
+Locatie 21 |
+11513C0076/00R003 |
+Mortsel |
+VIJF APRILWARANDE 79 + |
+
+Locatie 21 |
+11513C0076/00X006 |
+Mortsel |
+VIJF APRILWARANDE 81 + |
+
+Locatie 21 |
+11513C0076/00Y006 |
+Mortsel |
+EDUARD ARSENSTR 97 |
+
+Locatie 21 |
+11513C0079/00A003 |
+Mortsel |
+EDUARD ARSENSTR 55 |
+
+Locatie 21 |
+11513C0079/00B003 |
+Mortsel |
+EDUARD ARSENSTR 49 |
+
+Locatie 21 |
+11513C0079/00N002 |
+Mortsel |
+EDUARD ARSENSTR 57 |
+
+Locatie 21 |
+11513C0079/00R002 |
+Mortsel |
+EDUARD ARSENSTR 59 |
+
+Locatie 21 |
+11513C0079/00S002 |
+Mortsel |
+EDUARD ARSENSTR 45 |
+
+Locatie 21 |
+11513C0079/00T002 |
+Mortsel |
+EDUARD ARSENSTR 47 |
+
+Locatie 21 |
+11513C0079/00V002 |
+Mortsel |
+EDUARD ARSENSTR 51 |
+
+Locatie 21 |
+11513C0079/00X003 |
+Mortsel |
+EDUARD ARSENSTR 43 |
+
+Locatie 21 |
+11513C0079/00Z002 |
+Mortsel |
+EDUARD ARSENSTR 53 |
+
+Locatie 21 |
+11513C0080/00B002 |
+Mortsel |
+EDUARD ARSENSTR 37 |
+
+Locatie 21 |
+11513C0080/00D002 |
+Mortsel |
+EDUARD ARSENSTR 41 |
+
+Locatie 21 |
+11513C0080/00E002 |
+Mortsel |
+EDUARD ARSENSTR 39 |
+
+Locatie 21 |
+11513C0081/00B003 |
+Mortsel |
+VIJF APRILWARANDE 17 + |
+
+Locatie 21 |
+11513C0081/00C002 |
+Mortsel |
+VIJF APRILWARANDE 17 + |
+
+Locatie 21 |
+11513C0081/00C003 |
+Mortsel |
+VIJF APRILWARANDE 17 + |
+
+Locatie 21 |
+11513C0081/00F002 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0081/00G002 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0081/00H002 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0081/00L000 |
+Mortsel |
+VIJF APRILWARANDE 128 + |
+
+Locatie 21 |
+11513C0082/00B003 |
+Mortsel |
+EDEGEMSESTR 128 |
+
+Locatie 21 |
+11513C0082/00D003 |
+Mortsel |
+EDEGEMSESTR 116 |
+
+Locatie 21 |
+11513C0082/00H003 |
+Mortsel |
+EDEGEMSESTR 132 |
+
+Locatie 21 |
+11513C0082/00H004 |
+Mortsel |
+ARMAND SEGERSLEI 148 |
+
+Locatie 21 |
+11513C0082/00K003 |
+Mortsel |
+EDEGEMSESTR 120 |
+
+Locatie 21 |
+11513C0082/00K004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00L004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00M004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00N004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00P004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00R004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00S004 |
+Mortsel |
+EDEGEMSESTR 122 |
+
+Locatie 21 |
+11513C0082/00V002 |
+Mortsel |
+EDEGEMSESTR 130 |
+
+Locatie 21 |
+11513C0082/00W002 |
+Mortsel |
+EDEGEMSESTR 126 |
+
+Locatie 21 |
+11513C0082/00X002 |
+Mortsel |
+EDEGEMSESTR 118 |
+
+Locatie 21 |
+11513C0082/00Z002 |
+Mortsel |
+EDEGEMSESTR 124 |
+
+Locatie 21 |
+11513C0082/02_000 |
+Mortsel |
+OMHEININGSLEI |
+
+Locatie 21 |
+11513C0082/03_000 |
+Mortsel |
+OMHEININGSLEI |
+
+Locatie 21 |
+11513C0083/00G000 |
+Mortsel |
+EDEGEMSESTR 98 |
+
+Locatie 21 |
+11513C0084/00B006 |
+Mortsel |
+EDEGEMSESTR 94 |
+
+Locatie 21 |
+11513C0084/00B014 |
+Mortsel |
+EDUARD ARSENSTR 21 |
+
+Locatie 21 |
+11513C0084/00C005 |
+Mortsel |
+EDEGEMSESTR 88 |
+
+Locatie 21 |
+11513C0084/00D004 |
+Mortsel |
+EDUARD ARSENSTR 5 |
+
+Locatie 21 |
+11513C0084/00F002 |
+Mortsel |
+EDUARD ARSENSTR 11 |
+
+Locatie 21 |
+11513C0084/00F005 |
+Mortsel |
+EDUARD ARSENSTR 7 |
+
+Locatie 21 |
+11513C0084/00F006 |
+Mortsel |
+EDEGEMSESTR 90 |
+
+Locatie 21 |
+11513C0084/00G002 |
+Mortsel |
+EDUARD ARSENSTR 9 |
+
+Locatie 21 |
+11513C0084/00G008 |
+Mortsel |
+EDEGEMSESTR 100 |
+
+Locatie 21 |
+11513C0084/00H008 |
+Mortsel |
+EDEGEMSESTR 102 |
+
+Locatie 21 |
+11513C0084/00K007 |
+Mortsel |
+EDUARD ARSENSTR 19 |
+
+Locatie 21 |
+11513C0084/00L008 |
+Mortsel |
+EDEGEMSESTR 92 |
+
+Locatie 21 |
+11513C0084/00M014 |
+Mortsel |
+EDUARD ARSENSTR 13 |
+
+Locatie 21 |
+11513C0084/00N005 |
+Mortsel |
+EDEGEMSESTR 104 |
+
+Locatie 21 |
+11513C0084/00N014 |
+Mortsel |
+EDEGEMSESTR 86 |
+
+Locatie 21 |
+11513C0084/00R008 |
+Mortsel |
+EDUARD ARSENSTR 31 |
+
+Locatie 21 |
+11513C0084/00S005 |
+Mortsel |
+EDEGEMSESTR 110 |
+
+Locatie 21 |
+11513C0084/00S008 |
+Mortsel |
+EDUARD ARSENSTR 15 |
+
+Locatie 21 |
+11513C0084/00V005 |
+Mortsel |
+EDEGEMSESTR 84 |
+
+Locatie 21 |
+11513C0084/00V006 |
+Mortsel |
+EDUARD ARSENSTR 3 |
+
+Locatie 21 |
+11513C0084/00V009 |
+Mortsel |
+EDEGEMSESTR 106 |
+
+Locatie 21 |
+11513C0084/00V010 |
+Mortsel |
+EDUARD ARSENSTR 23/ 25 |
+
+Locatie 21 |
+11513C0084/00W006 |
+Mortsel |
+EDEGEMSESTR 82 |
+
+Locatie 21 |
+11513C0084/00X013 |
+Mortsel |
+EDUARD ARSENSTR 33/ 35 |
+
+Locatie 21 |
+11513C0084/00Y005 |
+Mortsel |
+EDUARD ARSENSTR 17 |
+
+Locatie 21 |
+11513C0084/00Y008 |
+Mortsel |
+EDEGEMSESTR 108 |
+
+Locatie 21 |
+11513C0084/00Y012 |
+Mortsel |
+EDUARD ARSENSTR 29 |
+
+Locatie 21 |
+11513C0084/00Y013 |
+Mortsel |
+EDEGEMSESTR 96 |
+
+Juridisch kader:
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het besluit van de waarnemend administrateur-generaal van de Openbare Vlaamse Afvalstoffenmaatschappij van 1 april 2022 tot regeling van de delegatie van handtekening aan sommige personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij, artikel 15;
+
+HET AFDELINGSHOOFD BODEMBEHEER VAN DE OVAM BESLUIT:
+
+### Artikel 1.
+
+De site 'Voormalige stortplaats 'vijf aprilwarande' op particuliere gronden in Mortsel' wordt gewijzigd.
+
+De volgende gronden worden aan de site toegevoegd:
+
+Locatie |
+Perceel |
+Gemeente |
+Adres |
+
+Locatie 21 |
+11013A0063/00C002 |
+Edegem |
+VOLHARDINGSTR 77 |
+
+Locatie 21 |
+11013A0063/00F002 |
+Edegem |
+VOLHARDINGSTR 75 |
+
+Locatie 21 |
+11013A0064/00A002 |
+Edegem |
+VOLHARDINGSTR 73 |
+
+Locatie 21 |
+11013A0064/00B002 |
+Edegem |
+VOLHARDINGSTR 69 |
+
+Locatie 21 |
+11013A0064/00S000 |
+Edegem |
+VOLHARDINGSTR 67 |
+
+Locatie 21 |
+11013A0064/00T000 |
+Edegem |
+VOLHARDINGSTR 65 |
+
+Locatie 21 |
+11013A0064/00V000 |
+Edegem |
+VOLHARDINGSTR 71 |
+
+Locatie 21 |
+11013A0064/00W000 |
+Edegem |
+VOLHARDINGSTR 63 |
+
+Locatie 21 |
+11013A0064/00X000 |
+Edegem |
+VOLHARDINGSTR 59 |
+
+Locatie 21 |
+11013A0064/00Y000 |
+Edegem |
+VOLHARDINGSTR 61 |
+
+Locatie 21 |
+11013A0064/00Z000 |
+Edegem |
+VOLHARDINGSTR 55 |
+
+Locatie 21 |
+11013A0066/00C002 |
+Edegem |
+OMHEININGSLEI 9 |
+
+Locatie 21 |
+11013A0066/00D002 |
+Edegem |
+OMHEININGSLEI 7 |
+
+Locatie 21 |
+11013A0066/00E003 |
+Edegem |
+OMHEININGSLEI 31 |
+
+Locatie 21 |
+11013A0066/00K002 |
+Edegem |
+OMHEININGSLEI 15 |
+
+Locatie 21 |
+11013A0066/00M002 |
+Edegem |
+OMHEININGSLEI 5 |
+
+Locatie 21 |
+11013A0066/00S002 |
+Edegem |
+OMHEININGSLEI 13 |
+
+Locatie 21 |
+11013A0066/00V000 |
+Edegem |
+OMHEININGSLEI 23 |
+
+Locatie 21 |
+11013A0066/00W000 |
+Edegem |
+OMHEININGSLEI 21 |
+
+Locatie 21 |
+11013A0066/00X000 |
+Edegem |
+OMHEININGSLEI 19 |
+
+Locatie 21 |
+11013A0066/00X002 |
+Edegem |
+OMHEININGSLEI 11 |
+
+Locatie 21 |
+11013A0066/00Y000 |
+Edegem |
+OMHEININGSLEI 17 |
+
+Locatie 21 |
+11013A0066/00Y002 |
+Edegem |
+OMHEININGSLEI 25 |
+
+Locatie 21 |
+11013A0066/00Z002 |
+Edegem |
+OMHEININGSLEI 29 |
+
+Locatie 21 |
+11013A0066/02A003 |
+Edegem |
+VOLHARDINGSTR 23 |
+
+Locatie 21 |
+11013A0066/02B003 |
+Edegem |
+VOLHARDINGSTR 21 |
+
+Locatie 21 |
+11013A0066/02C003 |
+Edegem |
+VOLHARDINGSTR 47 |
+
+Locatie 21 |
+11013A0066/02D003 |
+Edegem |
+VOLHARDINGSTR 37 |
+
+Locatie 21 |
+11013A0066/02F003 |
+Edegem |
+VOLHARDINGSTR 29 |
+
+Locatie 21 |
+11013A0066/02G003 |
+Edegem |
+VOLHARDINGSTR 27 |
+
+Locatie 21 |
+11013A0066/02H003 |
+Edegem |
+VOLHARDINGSTR 35 |
+
+Locatie 21 |
+11013A0066/02K003 |
+Edegem |
+VOLHARDINGSTR 45 |
+
+Locatie 21 |
+11013A0066/02L003 |
+Edegem |
+VOLHARDINGSTR 43 |
+
+Locatie 21 |
+11013A0066/02M003 |
+Edegem |
+VOLHARDINGSTR 25 |
+
+Locatie 21 |
+11013A0066/02N003 |
+Edegem |
+VOLHARDINGSSTR |
+
+Locatie 21 |
+11013A0066/02P003 |
+Edegem |
+VOLHARDINGSTR 51 |
+
+Locatie 21 |
+11013A0066/02R000 |
+Edegem |
+VOLHARDINGSTR 47 |
+
+Locatie 21 |
+11013A0066/02R002 |
+Edegem |
+VOLHARDINGSTR 41 |
+
+Locatie 21 |
+11013A0066/02T000 |
+Edegem |
+VOLHARDINGSTR 49 |
+
+Locatie 21 |
+11013A0066/02V002 |
+Edegem |
+VOLHARDINGSTR 33 |
+
+Locatie 21 |
+11013A0066/02W002 |
+Edegem |
+VOLHARDINGSTR 31 |
+
+Locatie 21 |
+11013A0066/02X002 |
+Edegem |
+VOLHARDINGSTR 29 |
+
+Locatie 21 |
+11013A0066/02Y002 |
+Edegem |
+VOLHARDINGSTR 21/ 23 |
+
+Locatie 21 |
+11013A0066/02Z000 |
+Edegem |
+VOLHARDINGSTR 39 |
+
+Locatie 21 |
+11513C0074/00A009 |
+Mortsel |
+VAN PEBORGHLEI 83 |
+
+Locatie 21 |
+11513C0074/00A011 |
+Mortsel |
+VAN PEBORGHLEI 125 + |
+
+Locatie 21 |
+11513C0074/00B007 |
+Mortsel |
+VAN PEBORGHLEI 85 |
+
+Locatie 21 |
+11513C0074/00B008 |
+Mortsel |
+VAN PEBORGHLEI 111 |
+
+Locatie 21 |
+11513C0074/00C008 |
+Mortsel |
+VAN PEBORGHLEI 91 |
+
+Locatie 21 |
+11513C0074/00D002 |
+Mortsel |
+VAN PEBORGHLEI 113 |
+
+Locatie 21 |
+11513C0074/00D008 |
+Mortsel |
+VAN PEBORGHLEI 93 |
+
+Locatie 21 |
+11513C0074/00D010 |
+Mortsel |
+VAN PEBORGHLEI 127 |
+
+Locatie 21 |
+11513C0074/00D011 |
+Mortsel |
+VAN PEBORGHLEI 115 |
+
+Locatie 21 |
+11513C0074/00E008 |
+Mortsel |
+VAN PEBORGHLEI 97 |
+
+Locatie 21 |
+11513C0074/00E010 |
+Mortsel |
+VAN PEBORGHLEI 81 |
+
+Locatie 21 |
+11513C0074/00E011 |
+Mortsel |
+VAN PEBORGHLEI 117 |
+
+Locatie 21 |
+11513C0074/00F008 |
+Mortsel |
+VAN PEBORGHLEI 87 |
+
+Locatie 21 |
+11513C0074/00G010 |
+Mortsel |
+VAN PEBORGHLEI |
+
+Locatie 21 |
+11513C0074/00H003 |
+Mortsel |
+VAN PEBORGHLEI 101/ 1 |
+
+Locatie 21 |
+11513C0074/00K008 |
+Mortsel |
+VAN PEBORGHLEI 99 |
+
+Locatie 21 |
+11513C0074/00L008 |
+Mortsel |
+VAN PEBORGHLEI 103 |
+
+Locatie 21 |
+11513C0074/00M010 |
+Mortsel |
+VAN PEBORGHLEI 77 |
+
+Locatie 21 |
+11513C0074/00N009 |
+Mortsel |
+VAN PEBORGHLEI 105 |
+
+Locatie 21 |
+11513C0074/00N010 |
+Mortsel |
+VAN PEBORGHLEI 131 |
+
+Locatie 21 |
+11513C0074/00N011 |
+Mortsel |
+VAN PEBORGHLEI 79 |
+
+Locatie 21 |
+11513C0074/00T007 |
+Mortsel |
+VAN PEBORGHLEI 109 |
+
+Locatie 21 |
+11513C0074/00T010 |
+Mortsel |
+VAN PEBORGHLEI 123 |
+
+Locatie 21 |
+11513C0074/00V008 |
+Mortsel |
+VAN PEBORGHLEI 107 |
+
+Locatie 21 |
+11513C0074/00X006 |
+Mortsel |
+VAN PEBORGHLEI 129 |
+
+Locatie 21 |
+11513C0074/00X007 |
+Mortsel |
+VAN PEBORGHLEI 95 |
+
+Locatie 21 |
+11513C0074/00Y007 |
+Mortsel |
+VAN PEBORGHLEI 89 |
+
+Locatie 21 |
+11513C0074/00Z000 |
+Mortsel |
+VAN PEBORGHLEI 121 |
+
+Locatie 21 |
+11513C0074/00Z005 |
+Mortsel |
+VAN PEBORGHLEI 119 |
+
+Locatie 21 |
+11513C0074/00Z010 |
+Mortsel |
+VAN PEBORGHLEI 125 |
+
+Locatie 21 |
+11513C0075/00A002 |
+Mortsel |
+VIJF APRILWARANDE 73/ 75 |
+
+Locatie 21 |
+11513C0075/00B002 |
+Mortsel |
+VIJF APRILWARANDE 69 |
+
+Locatie 21 |
+11513C0075/00B003 |
+Mortsel |
+VIJF APRILWARANDE 53/ 55 |
+
+Locatie 21 |
+11513C0075/00F002 |
+Mortsel |
+VIJF APRILWARANDE 67 |
+
+Locatie 21 |
+11513C0075/00G002 |
+Mortsel |
+VIJF APRILWARANDE 67 + |
+
+Locatie 21 |
+11513C0075/00H002 |
+Mortsel |
+VIJF APRILWARANDE 51 + |
+
+Locatie 21 |
+11513C0075/00P000 |
+Mortsel |
+VAN PEBORGHLEI 131 + |
+
+Locatie 21 |
+11513C0075/00R000 |
+Mortsel |
+VAN PEBORGHLEI 131 + |
+
+Locatie 21 |
+11513C0075/00T000 |
+Mortsel |
+VIJF APRILWARANDE 57/ 59 |
+
+Locatie 21 |
+11513C0075/00V000 |
+Mortsel |
+VIJF APRILWARANDE 61/ 63 |
+
+Locatie 21 |
+11513C0075/00W000 |
+Mortsel |
+VIJF APRILWARANDE 65 |
+
+Locatie 21 |
+11513C0075/00W002 |
+Mortsel |
+VAN PEBORGHLEI 131 + |
+
+Locatie 21 |
+11513C0075/00X002 |
+Mortsel |
+VIJF APRILWARANDE 79 |
+
+Locatie 21 |
+11513C0076/00E006 |
+Mortsel |
+VIJF APRILWARANDE 81 + |
+
+Locatie 21 |
+11513C0076/00F003 |
+Mortsel |
+EDUARD ARSENSTR 103 |
+
+Locatie 21 |
+11513C0076/00G005 |
+Mortsel |
+EDUARD ARSENSTR 97 + |
+
+Locatie 21 |
+11513C0076/00H003 |
+Mortsel |
+EDUARD ARSENSTR 101 |
+
+Locatie 21 |
+11513C0076/00H005 |
+Mortsel |
+VIJF APRILWARANDE |
+
+Locatie 21 |
+11513C0076/00R003 |
+Mortsel |
+VIJF APRILWARANDE 79 + |
+
+Locatie 21 |
+11513C0076/00X006 |
+Mortsel |
+VIJF APRILWARANDE 81 + |
+
+Locatie 21 |
+11513C0076/00Y006 |
+Mortsel |
+EDUARD ARSENSTR 97 |
+
+Locatie 21 |
+11513C0079/00A003 |
+Mortsel |
+EDUARD ARSENSTR 55 |
+
+Locatie 21 |
+11513C0079/00B003 |
+Mortsel |
+EDUARD ARSENSTR 49 |
+
+Locatie 21 |
+11513C0079/00N002 |
+Mortsel |
+EDUARD ARSENSTR 57 |
+
+Locatie 21 |
+11513C0079/00R002 |
+Mortsel |
+EDUARD ARSENSTR 59 |
+
+Locatie 21 |
+11513C0079/00S002 |
+Mortsel |
+EDUARD ARSENSTR 45 |
+
+Locatie 21 |
+11513C0079/00T002 |
+Mortsel |
+EDUARD ARSENSTR 47 |
+
+Locatie 21 |
+11513C0079/00V002 |
+Mortsel |
+EDUARD ARSENSTR 51 |
+
+Locatie 21 |
+11513C0079/00X003 |
+Mortsel |
+EDUARD ARSENSTR 43 |
+
+Locatie 21 |
+11513C0079/00Z002 |
+Mortsel |
+EDUARD ARSENSTR 53 |
+
+Locatie 21 |
+11513C0080/00B002 |
+Mortsel |
+EDUARD ARSENSTR 37 |
+
+Locatie 21 |
+11513C0080/00D002 |
+Mortsel |
+EDUARD ARSENSTR 41 |
+
+Locatie 21 |
+11513C0080/00E002 |
+Mortsel |
+EDUARD ARSENSTR 39 |
+
+Locatie 21 |
+11513C0081/00B003 |
+Mortsel |
+VIJF APRILWARANDE 17 + |
+
+Locatie 21 |
+11513C0081/00C002 |
+Mortsel |
+VIJF APRILWARANDE 17 + |
+
+Locatie 21 |
+11513C0081/00C003 |
+Mortsel |
+VIJF APRILWARANDE 17 + |
+
+Locatie 21 |
+11513C0081/00F002 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0081/00G002 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0081/00H002 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0081/00L000 |
+Mortsel |
+VIJF APRILWARANDE 128 + |
+
+Locatie 21 |
+11513C0082/00B003 |
+Mortsel |
+EDEGEMSESTR 128 |
+
+Locatie 21 |
+11513C0082/00D003 |
+Mortsel |
+EDEGEMSESTR 116 |
+
+Locatie 21 |
+11513C0082/00H003 |
+Mortsel |
+EDEGEMSESTR 132 |
+
+Locatie 21 |
+11513C0082/00H004 |
+Mortsel |
+ARMAND SEGERSLEI 148 |
+
+Locatie 21 |
+11513C0082/00K003 |
+Mortsel |
+EDEGEMSESTR 120 |
+
+Locatie 21 |
+11513C0082/00K004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00L004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00M004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00N004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00P004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00R004 |
+Mortsel |
+ARMAND SEGERSLEI 132 + |
+
+Locatie 21 |
+11513C0082/00S004 |
+Mortsel |
+EDEGEMSESTR 122 |
+
+Locatie 21 |
+11513C0082/00V002 |
+Mortsel |
+EDEGEMSESTR 130 |
+
+Locatie 21 |
+11513C0082/00W002 |
+Mortsel |
+EDEGEMSESTR 126 |
+
+Locatie 21 |
+11513C0082/00X002 |
+Mortsel |
+EDEGEMSESTR 118 |
+
+Locatie 21 |
+11513C0082/00Z002 |
+Mortsel |
+EDEGEMSESTR 124 |
+
+Locatie 21 |
+11513C0082/02_000 |
+Mortsel |
+OMHEININGSLEI |
+
+Locatie 21 |
+11513C0082/03_000 |
+Mortsel |
+OMHEININGSLEI |
+
+Locatie 21 |
+11513C0083/00G000 |
+Mortsel |
+EDEGEMSESTR 98 |
+
+Locatie 21 |
+11513C0084/00B006 |
+Mortsel |
+EDEGEMSESTR 94 |
+
+Locatie 21 |
+11513C0084/00B014 |
+Mortsel |
+EDUARD ARSENSTR 21 |
+
+Locatie 21 |
+11513C0084/00C005 |
+Mortsel |
+EDEGEMSESTR 88 |
+
+Locatie 21 |
+11513C0084/00D004 |
+Mortsel |
+EDUARD ARSENSTR 5 |
+
+Locatie 21 |
+11513C0084/00F002 |
+Mortsel |
+EDUARD ARSENSTR 11 |
+
+Locatie 21 |
+11513C0084/00F005 |
+Mortsel |
+EDUARD ARSENSTR 7 |
+
+Locatie 21 |
+11513C0084/00F006 |
+Mortsel |
+EDEGEMSESTR 90 |
+
+Locatie 21 |
+11513C0084/00G002 |
+Mortsel |
+EDUARD ARSENSTR 9 |
+
+Locatie 21 |
+11513C0084/00G008 |
+Mortsel |
+EDEGEMSESTR 100 |
+
+Locatie 21 |
+11513C0084/00H008 |
+Mortsel |
+EDEGEMSESTR 102 |
+
+Locatie 21 |
+11513C0084/00K007 |
+Mortsel |
+EDUARD ARSENSTR 19 |
+
+Locatie 21 |
+11513C0084/00L008 |
+Mortsel |
+EDEGEMSESTR 92 |
+
+Locatie 21 |
+11513C0084/00M014 |
+Mortsel |
+EDUARD ARSENSTR 13 |
+
+Locatie 21 |
+11513C0084/00N005 |
+Mortsel |
+EDEGEMSESTR 104 |
+
+Locatie 21 |
+11513C0084/00N014 |
+Mortsel |
+EDEGEMSESTR 86 |
+
+Locatie 21 |
+11513C0084/00R008 |
+Mortsel |
+EDUARD ARSENSTR 31 |
+
+Locatie 21 |
+11513C0084/00S005 |
+Mortsel |
+EDEGEMSESTR 110 |
+
+Locatie 21 |
+11513C0084/00S008 |
+Mortsel |
+EDUARD ARSENSTR 15 |
+
+Locatie 21 |
+11513C0084/00V005 |
+Mortsel |
+EDEGEMSESTR 84 |
+
+Locatie 21 |
+11513C0084/00V006 |
+Mortsel |
+EDUARD ARSENSTR 3 |
+
+Locatie 21 |
+11513C0084/00V009 |
+Mortsel |
+EDEGEMSESTR 106 |
+
+Locatie 21 |
+11513C0084/00V010 |
+Mortsel |
+EDUARD ARSENSTR 23/ 25 |
+
+Locatie 21 |
+11513C0084/00W006 |
+Mortsel |
+EDEGEMSESTR 82 |
+
+Locatie 21 |
+11513C0084/00X013 |
+Mortsel |
+EDUARD ARSENSTR 33/ 35 |
+
+Locatie 21 |
+11513C0084/00Y005 |
+Mortsel |
+EDUARD ARSENSTR 17 |
+
+Locatie 21 |
+11513C0084/00Y008 |
+Mortsel |
+EDEGEMSESTR 108 |
+
+Locatie 21 |
+11513C0084/00Y012 |
+Mortsel |
+EDUARD ARSENSTR 29 |
+
+Locatie 21 |
+11513C0084/00Y013 |
+Mortsel |
+EDEGEMSESTR 96 |
