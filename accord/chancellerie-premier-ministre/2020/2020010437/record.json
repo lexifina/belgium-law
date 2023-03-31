@@ -1,20 +1,23 @@
 {
   "id": "2020010437",
-  "title": "25 août 2020. - Accord de coopération entre l'Etat fédéral, la Communauté flamande, la Région wallonne, la Communauté germanophone et la Commission communautaire commune, concernant le traitement conjoint de données par Sciensano et les centres de contact désignés par les entités fédérées compétentes ou par les agences compétentes, par les services d'inspections d'hygiène et par les équipes mobiles dans le cadre d'un suivi des contacts auprès des personnes (présumées) infectées par le coronavirus COVID-19 se fondant sur une base de données auprès de Sciensano",
-  "act": "NUMAC 2020010437",
+  "title": "25 AOUT 2020. - Accord de coopération entre l'Etat fédéral, la Communauté flamande, la Région wallonne, la Communauté germanophone et la Commission communautaire commune, concernant le traitement conjoint de données par Sciensano et les centres de contact désignés par les entités fédérées compétentes ou par les agences compétentes, par les services d'inspections d'hygiène et par les équipes mobiles dans le cadre d'un suivi des contacts auprès des personnes (présumées) infectées par le coronavirus COVID-19 se fondant sur une base de données auprès de Sciensano",
+  "act": "NUMAC 2020010437, dossier 2020-08-25/03",
   "made": "2020-08-25",
   "published": "2020-10-15",
-  "in_force": "2020-10-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 octobre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 mars 2023)",
-  "kind": "enactment",
-  "text_as_of": "2020-10-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2020010437.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-03-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 mars 2023 (En vigueur : 31-03-2023); entrée en vigueur du texte : 4 mai 2020 29 juin 2020",
+  "kind": "consolidation",
+  "text_as_of": "2023-03-31",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020010437&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-03-31"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "15 octobre 2020",
+    "Numéro": "2020010437",
+    "page": "74507",
+    "Dossier numéro": "2020-08-25/03",
+    "Entrée en vigueur": "4 mai 2020 29 juin 2020",
+    "Fin de validité": "0 x"
   },
   "history": "current-only"
 }
