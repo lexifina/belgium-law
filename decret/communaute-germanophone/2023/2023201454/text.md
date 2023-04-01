@@ -1,0 +1,3 @@
+# 27 FEVRIER 2023. - Décret portant assentiment à la Convention n° 131 concernant la fixation des salaires minima, notamment en ce qui concerne les pays en voie de développement, adoptée à Genève le 22 juin 1970 par la Conférence générale de l'Organisation internationale du travail à sa 54e session
+
+Article 1. Article unique - La Convention n° 131 concernant la fixation des salaires minima, notamment en ce qui concerne les pays en voie de développement, adoptée à Genève le 22 juin 1970 par la Conférence générale de l'Organisation internationale du travail à sa 54e session, sortira son plein et entier effet.
