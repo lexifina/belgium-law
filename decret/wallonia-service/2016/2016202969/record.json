@@ -1,20 +1,24 @@
 {
   "id": "2016202969",
-  "title": "26 mai 2016. - Décret relatif aux trains de véhicules plus longs et plus lourds (VLL ou écocombis) dans le cadre de projets-pilotes",
-  "act": "NUMAC 2016202969",
+  "title": "26 MAI 2016. - Décret relatif aux trains de véhicules plus longs et plus lourds (VLL ou écocombis) dans le cadre de projets-pilotes",
+  "act": "NUMAC 2016202969, dossier 2016-05-26/19",
   "made": "2016-05-26",
   "published": "2016-06-09",
-  "in_force": "2016-06-09",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 9 juin 2016; première version, avant le texte consolidé Justel déjà publié (en vigueur 30 avril 2023)",
-  "kind": "enactment",
-  "text_as_of": "2016-06-09",
-  "source_url": "https://etaamb.openjustice.be/fr/2016202969.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-04-30",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 30 avril 2023 (En vigueur : 30-04-2023); entrée en vigueur du texte : 19 juin 2016",
+  "kind": "consolidation",
+  "text_as_of": "2023-04-30",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2016/05/26/2016202969/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016202969.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-04-30"
+    "Source": "Service public de Wallonie",
+    "Publication": "2016-06-09",
+    "Numéro": "2016202969",
+    "page": "35059",
+    "Dossier numéro": "2016-05-26/19",
+    "Entrée en vigueur": "19 juin 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
