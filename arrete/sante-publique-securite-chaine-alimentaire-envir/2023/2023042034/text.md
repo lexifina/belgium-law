@@ -1,0 +1,35 @@
+# 28 avril 2023. - Arrêté royal modifiant l'arrêté royal du 13 novembre 2011 fixant les rétributions et cotisations dues au Fonds budgétaire des matières premières et des produits
+
+28 AVRIL 2023. - Arrêté royal modifiant l'arrêté royal du 13 novembre 2011 fixant les rétributions et cotisations dues au Fonds budgétaire des matières premières et des produits
+
+PHILIPPE, Roi des Belges, A tous, présents et à venir, Salut.
+
+Vu la loi du 24 janvier 1977Documents pertinents retrouvés type loi prom. 24/01/1977 pub. 28/03/2023 numac 2023040887 source service public federal interieur Loi relative à la protection de la santé des consommateurs en ce qui concerne les denrées alimentaires et les autres produits. - Traduction allemande de dispositions modificatives fermer relative à la protection de la santé des consommateurs en ce qui concerne les denrées alimentaires et les autres produits, l'article 10, alinéa 1er, modifié par la loi du 9 février 1994, et alinéa 4, inséré par la loi du 10 avril 2014;
+
+Vu l'arrêté royal du 13 novembre 2011 fixant les rétributions et cotisations dues au Fonds budgétaire des matières premières et des produits;
+
+Vu l'avis de l'Inspecteur des Finances, donné le 9 juin 2022;
+
+Vu l'accord de la Secrétaire d'Etat au Budget, donné le 28 octobre 2022;
+
+Vu la demande d'avis dans un délai de 30 jours, adressée au Conseil d'Etat le 2 février 2023, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Considérant l'absence de communication de l'avis dans ce délai;
+
+Vu l'article 84, § 4, alinéa 2, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+
+Considérant la directive (CE) 2002/46 du Parlement européen et du Conseil du 10 juin 2002 relative au rapprochement des législations des Etats membres concernant les compléments alimentaires, l'article 10;
+
+Considérant la directive (UE) 2014/40 du Parlement européen et du Conseil du 3 avril 2014 relative au rapprochement des dispositions législatives, réglementaires et administratives des Etats membres en matière de fabrication, de présentation et de vente des produits du tabac et des produits connexes, et abrogeant la directive 2001/37/CE, les articles 19 et 20;
+
+Sur la proposition du Ministre de la Santé publique et du Ministre de l'Agriculture, Nous avons arrêté et arrêtons :
+
+Article 1er.Dans l'article 10 de l'arrêté royal du 13 novembre 2011 fixant les rétributions et cotisations dues au Fonds budgétaire des matières premières et des produits, confirmé par la loi du 29 mars 2012Documents pertinents retrouvés type loi prom. 29/03/2012 pub. 26/02/2014 numac 2014015002 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à l'Accord modifiant, pour la deuxième fois, l'Accord de partenariat entre les Membres du Groupe des Etats d'Afrique, des Caraïbes et du Pacifique, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, signé à Cotonou le 23 juin 2000 et modifié une première fois à Luxembourg le 25 juin 2005, et à l'Acte final, ouverts à la signature à Ouagadougou le 22 juin 2010 et à Bruxelles du 1er juillet au 31 octobre 2010 (2) type loi prom. 29/03/2012 pub. 30/03/2012 numac 2012021057 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer et modifié par l'arrêté royal du 4 août 2014, les modifications suivantes sont apportées: 1° le paragraphe 1ier est remplacé par ce qui suit: « § 1.Toute personne qui soumet un dossier au SPF SSE, en vue d'obtenir un numéro de notification pour un complément alimentaire, en application des arrêtés d'exécution de la loi du 24 janvier 1977Documents pertinents retrouvés type loi prom. 24/01/1977 pub. 28/03/2023 numac 2023040887 source service public federal interieur Loi relative à la protection de la santé des consommateurs en ce qui concerne les denrées alimentaires et les autres produits. - Traduction allemande de dispositions modificatives fermer relative à la protection de la santé des consommateurs en ce qui concerne les denrées alimentaires et les autres produits, est tenue de payer une rétribution de 350 EUR au Fonds budgétaire des matières premières et des produits. Si le dossier est introduit par voie électronique via l'application FOODSUP sur le site www.sante.belgique.be, la rétribution est de 295 EUR ». 2° le paragraphe 3, abrogé par l'arrêté royal du 4 août 2014, est rétabli dans la rédaction suivante : « § 3.Les rétributions visées au paragraphe 1 sont irrécupérables. ».
+
+Art. 2. Dans l'article 11 du même arrêté, confirmé par la loi du 29 mars 2012Documents pertinents retrouvés type loi prom. 29/03/2012 pub. 26/02/2014 numac 2014015002 source service public federal affaires etrangeres, commerce exterieur et cooperation au developpement Loi portant assentiment à l'Accord modifiant, pour la deuxième fois, l'Accord de partenariat entre les Membres du Groupe des Etats d'Afrique, des Caraïbes et du Pacifique, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, signé à Cotonou le 23 juin 2000 et modifié une première fois à Luxembourg le 25 juin 2005, et à l'Acte final, ouverts à la signature à Ouagadougou le 22 juin 2010 et à Bruxelles du 1er juillet au 31 octobre 2010 (2) type loi prom. 29/03/2012 pub. 30/03/2012 numac 2012021057 source service public federal chancellerie du premier ministre Loi portant des dispositions diverses (1) fermer et modifié par les arrêtés royaux des 4 août 2014 et 16 mai 2016, les modifications suivantes sont apportées: 1° le paragraphe 1er est remplacé par ce qui suit: « § 1er.1° Toute personne qui soumet une notification pour un produit à base de tabac ou un produit à fumer à base de plantes conformément à l'article 4 de l'arrêté royal du 5 février 2016 relatif à la fabrication et à la mise dans le commerce des produits à base de tabac et des produits à fumer à base de plantes est tenue de payer une rétribution de 200 EUR pour chaque nouvelle notification, une rétribution de 100 EUR pour chaque modification substantielle d'un dossier de notification et une rétribution de 50 EUR pour la soumission des données annuelles. 2° Toute personne qui soumet une notification pour une cigarette électronique, un flacon de recharge, une cigarette électronique sans nicotine ou flacon de recharge sans nicotine conformément à l'article 3 de l'arrêté royal du 28 octobre 2016 relatif à la fabrication et à la mise dans le commerce des cigarettes électroniques est tenue de payer une rétribution de 200 EUR pour chaque nouvelle notification, une rétribution de 100 EUR pour chaque modification substantielle d'un dossier de notification et une rétribution de 50 EUR pour la soumission des données annuelles.».
+
+Art. 3. Le ministre qui a la Santé publique dans ses attributions et le ministre qui a l'Agriculture dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Donné à Bruxelles, le 28 avril 2023.
+
+PHILIPPE Par le Roi : Le Ministre de la Santé publique, F. VANDENBROUCKE Le Ministre de l'Agriculture, D. CLARINVAL
