@@ -1,0 +1,15 @@
+# 9 FEVRIER 2023. - Décret portant confirmation de l'arrêté du Gouvernement de la Communauté française du 5 mai 2022 modifiant l'arrêté du Gouvernement de la Communauté française du 5 juin 2014 relatif aux fonctions, titres de capacité et barèmes portant exécution des articles 7, 16, 50 et 263 du décret du 11 avril 2014 règlementant les titres et fonctions dans l'enseignement fondamental et secondaire organisé et subventionné par la Communauté française et de l'arrêté du Gouvernement de la Communauté française du 5 mai 2022 modifiant l'arrêté du Gouvernement de la Communauté française du 5 juin 2014 relatif aux accroches cours-fonction pris en exécution de l'article 10 du décret du 11 avril 2014 réglementant les titres et les fonctions dans l'enseignement fondamental et secondaire organisé et subventionné par la Communauté française
+
+Article 1er. L'arrêté du Gouvernement de la Communauté française du 5 mai 2022 modifiant l'arrêté du Gouvernement de la Communauté française du 5 juin 2014 relatif aux fonctions, titres de capacité et barèmes portant exécution des articles 7, 16, 50 et 263 du décret du 11 avril 2014 règlementant les titres et fonctions dans l'enseignement fondamental et secondaire organisé et subventionné par la Communauté française est confirmé conformément aux articles 7, 16 et 263 du décret du 11 avril 2014 règlementant les titres et fonctions dans l'enseignement fondamental et secondaire organisé et subventionné par la Communauté française.
+
+Article 2. L'arrêté du Gouvernement de la Communauté française du 5 mai 2022 modifiant l'arrêté du Gouvernement de la Communauté française du 5 juin 2014 relatif aux accroches cours-fonction pris en exécution de l'article 10 du décret du 11 avril 2014 réglementant les titres et les fonctions dans l'enseignement fondamental et secondaire organisé et subventionné par la Communauté française est confirmé conformément à l'article 10 du décret du 11 avril 2014 règlementant les titres et fonctions dans l'enseignement fondamental et secondaire organisé et subventionné par la Communauté française.
+
+### ANNEXES.
+
+Article N1. Arrêté du Gouvernement de la Communauté française modifiant larrêté du Gouvernement de la Communauté française du 5 juin 2014 relatif aux fonctions, titres de capacité et barèmes portant exécution des articles 7, 16, 50 et 263 du décret du 11 avril 2014 réglementant les titres et fonctions dans lenseignement fondamental et secondaire organisé et subventionné par la Communauté française
+
+(NOTE : pour l'Arrêté, voir [2022-05-05/40](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2022050540))
+
+Article N2. Arrêté du Gouvernement de la Communauté française modifiant larrêté du Gouvernement de la Communauté française du 5 juin 2014 relatif aux accroches cours-fonction pris en exécution de larticle 10 du décret du 11 avril 2014 réglementant les titres et les fonctions dans lenseignement fondamental et secondaire organisé et subventionné par la Communauté française
+
+(NOTE : pour l'Arrêté, voir [2022-05-05/41](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2022050541))
