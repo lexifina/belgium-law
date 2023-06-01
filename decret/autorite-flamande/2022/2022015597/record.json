@@ -1,20 +1,24 @@
 {
   "id": "2022015597",
-  "title": "8 juillet 2022. - Décret portant création de la plate-forme Vitalink",
-  "act": "NUMAC 2022015597",
+  "title": "8 JUILLET 2022. - Décret portant création de la plate-forme Vitalink",
+  "act": "NUMAC 2022015597, dossier 2022-07-08/17",
   "made": "2022-07-08",
   "published": "2022-09-16",
-  "in_force": "2022-09-16",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 16 septembre 2022; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juin 2023)",
-  "kind": "enactment",
-  "text_as_of": "2022-09-16",
-  "source_url": "https://etaamb.openjustice.be/fr/2022015597.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-06-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juin 2023 (En vigueur : 01-06-2023); entrée en vigueur du texte : 1 janvier 2023 indéterminée",
+  "kind": "consolidation",
+  "text_as_of": "2023-06-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2022/07/08/2022015597/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2022015597.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-06-01"
+    "Source": "Autorité flamande",
+    "Publication": "2022-09-16",
+    "Numéro": "2022015597",
+    "page": "67517",
+    "Dossier numéro": "2022-07-08/17",
+    "Entrée en vigueur": "1 janvier 2023 indéterminée",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
