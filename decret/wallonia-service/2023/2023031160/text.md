@@ -1,0 +1,5 @@
+# 20 AVRIL 2023. - Décret portant assentiment, pour les matières réglées en vertu de l'article 138 de la Constitution, à l'accord de coopération du 30 novembre 2022 entre l'Etat fédéral, la Région flamande, la Région wallonne, la Région de Bruxelles-Capitale, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire française et la Commission communautaire commune visant à instaurer un mécanisme de filtrage des investissements directs étrangers
+
+Article 1er. Le présent décret règle, en vertu de l'article 138 de la Constitution, des matières visées aux articles 127, § 1er, et 128, § 1er, de celle-ci.
+
+Article 2. Assentiment est donné à l'accord de coopération du 30 novembre 2022 entre l'Etat fédéral, la Région flamande, la Région wallonne, la Région de Bruxelles-Capitale, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire française et la Commission communautaire commune, visant à instaurer un mécanisme de filtrage des investissements directs étrangers.
