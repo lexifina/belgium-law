@@ -1,20 +1,24 @@
 {
   "id": "2019041094",
-  "title": "25 avril 2019. - Ordonnance relative à la réparation de certains dommages causés par des calamités publiques",
-  "act": "NUMAC 2019041094",
+  "title": "25 AVRIL 2019. - Ordonnance relative à la réparation de certains dommages causés par des calamités publiques",
+  "act": "NUMAC 2019041094, dossier 2019-04-25/03",
   "made": "2019-04-25",
   "published": "2019-05-06",
-  "in_force": "2019-05-06",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 6 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 27 juin 2023)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-06",
-  "source_url": "https://etaamb.openjustice.be/fr/2019041094.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-06-27",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 27 juin 2023 (En vigueur : 27-06-2023); entrée en vigueur du texte : 30 octobre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2023-06-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2019/04/25/2019041094/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019041094.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-06-27"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2019-05-06",
+    "Numéro": "2019041094",
+    "page": "43585",
+    "Dossier numéro": "2019-04-25/03",
+    "Entrée en vigueur": "30 octobre 2019",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
