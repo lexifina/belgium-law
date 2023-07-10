@@ -1,20 +1,22 @@
 {
   "id": "2020040462",
-  "title": "24 janvier 2020. - Arrêté du Gouvernement flamand portant désignation du service chargé de l'opérationnalisation de la carte sociale",
-  "act": "NUMAC 2020040462",
+  "title": "24 JANVIER 2020. - Arrêté du Gouvernement flamand portant désignation du service chargé de l'opérationnalisation de la carte sociale",
+  "act": "NUMAC 2020040462, dossier 2020-01-24/05",
   "made": "2020-01-24",
   "published": "2020-03-05",
-  "in_force": "2020-03-05",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 5 mars 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 juillet 2023)",
-  "kind": "enactment",
-  "text_as_of": "2020-03-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2020040462.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-07-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 juillet 2023 (En vigueur : 10-07-2023); entrée en vigueur du texte : 15 mars 2020",
+  "kind": "consolidation",
+  "text_as_of": "2023-07-10",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020040462&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-07-10"
+    "Source": "Autorité flamande",
+    "Publication": "5 mars 2020",
+    "Numéro": "2020040462",
+    "page": "13496",
+    "Dossier numéro": "2020-01-24/05",
+    "Entrée en vigueur": "15 mars 2020"
   },
   "history": "current-only"
 }
