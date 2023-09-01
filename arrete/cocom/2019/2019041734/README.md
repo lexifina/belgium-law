@@ -1,11 +1,13 @@
-# 9 juillet 2019. - Arrêté du Collège réuni de la Commission communautaire commune fixant les conditions d'octroi des allocations familiales au bénéfice d' enfants qui suivent des cours ou sont engagés dans une formation
+# 9 JUILLET 2019. - Arrêté du Collège réuni de la Commission communautaire commune fixant les conditions d'octroi des allocations familiales au bénéfice d' enfants qui suivent des cours ou sont engagés dans une formation
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2019041734.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Commission communautaire commune.
 
-Text as Justel publishes it, dated 2019-08-08. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019041734&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2023-09-01), dated 2023-09-01, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2019-07-09. Published: 2019-08-08.
 
-In-force basis: texte tel que publié au Moniteur belge le 8 août 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2023)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2023 (En vigueur : 01-09-2023); entrée en vigueur du texte : 1 janvier 2020
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
