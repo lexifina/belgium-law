@@ -1,0 +1,11 @@
+# Besluit van de Vlaamse Regering van 25 februari 2022 tot vastlegging van de lijst van de bachelor- en masteropleidingen die per instelling worden aangeboden in het hoger onderwijs in het academiejaar 2022-2023
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1036982&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2023-09-01), dated 2023-09-01, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2022-02-25. Published: 2022-05-04.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 1 september 2023; inwerkingtreding van het document: 1 september 2022
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
