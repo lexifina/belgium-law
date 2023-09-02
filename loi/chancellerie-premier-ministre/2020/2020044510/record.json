@@ -1,20 +1,22 @@
 {
   "id": "2020044510",
-  "title": "20 décembre 2020. - Loi portant des mesures de soutien temporaires en raison de la pandémie du COVID-19",
-  "act": "NUMAC 2020044510",
+  "title": "20 DECEMBRE 2020. - Loi portant des mesures de soutien temporaires en raison de la pandémie du COVID-19",
+  "act": "NUMAC 2020044510, dossier 2020-12-20/10",
   "made": "2020-12-20",
   "published": "2020-12-30",
-  "in_force": "2020-12-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 2 septembre 2023)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044510.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-09-02",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 2 septembre 2023 (En vigueur : 02-09-2023); entrée en vigueur du texte : 30 décembre 2020 9 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2023-09-02",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020044510&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-09-02"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "30 décembre 2020",
+    "Numéro": "2020044510",
+    "page": "96102",
+    "Dossier numéro": "2020-12-20/10",
+    "Entrée en vigueur": "30 décembre 2020 9 janvier 2021"
   },
   "history": "current-only"
 }
