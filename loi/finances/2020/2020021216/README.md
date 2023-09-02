@@ -1,11 +1,13 @@
-# 29 mai 2020. - Loi portant diverses mesures fiscales urgentes en raison de la pandémie du COVID-19
+# 29 MAI 2020. - Loi portant diverses mesures fiscales urgentes en raison de la pandémie du COVID-19
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2020021216.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Finances.
 
-Text as Justel publishes it, dated 2020-06-11. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020021216&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2023-09-02), dated 2023-09-02, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2020-05-29. Published: 2020-06-11.
 
-In-force basis: texte tel que publié au Moniteur belge le 11 juin 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 2 septembre 2023)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 2 septembre 2023 (En vigueur : 02-09-2023); entrée en vigueur du texte : 11 juin 2020
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
