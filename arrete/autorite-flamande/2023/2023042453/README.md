@@ -1,0 +1,11 @@
+# Besluit van de administrateur-generaal van 11 mei 2023 tot benoeming van de leden van de erkenningscommissie podologie
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1038352&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2023-09-12), dated 2023-09-12, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2023-05-11. Published: 2023-09-07.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 12 september 2023; inwerkingtreding van het document: 8 september 2023
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
