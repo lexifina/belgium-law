@@ -1,20 +1,24 @@
 {
   "id": "2016029347",
-  "title": "30 juin 2016. - Décret organisant l'enseignement supérieur en alternance",
-  "act": "NUMAC 2016029347",
+  "title": "30 JUIN 2016. - Décret organisant l'enseignement supérieur en alternance",
+  "act": "NUMAC 2016029347, dossier 2016-06-30/18",
   "made": "2016-06-30",
   "published": "2016-09-12",
-  "in_force": "2016-09-12",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 12 septembre 2016; première version, avant le texte consolidé Justel déjà publié (en vigueur 14 septembre 2023)",
-  "kind": "enactment",
-  "text_as_of": "2016-09-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2016029347.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-09-14",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 14 septembre 2023 (En vigueur : 14-09-2023); entrée en vigueur du texte : 15 septembre 2016",
+  "kind": "consolidation",
+  "text_as_of": "2024-01-31",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2016/06/30/2016029347/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2016029347.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-09-14"
+    "Source": "Communauté française",
+    "Publication": "2016-09-12",
+    "Numéro": "2016029347",
+    "page": "61277",
+    "Dossier numéro": "2016-06-30/18",
+    "Entrée en vigueur": "15 septembre 2016",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
