@@ -1,0 +1,3 @@
+# 27 AVRIL 2023. - Décret portant confirmation de l'arrêté du Gouvernement de la Communauté française du 25 août 2022 fixant la correspondance entre les cours et les fonctions dans l'enseignement secondaire artistique à horaire réduit subventionné par la Communauté française
+
+Article 1. Article unique. L'arrêté du Gouvernement de la Communauté française du 25 août 2022 fixant la correspondance entre les cours et les fonctions dans l'enseignement secondaire artistique à horaire réduit subventionné par la Communauté française est confirmé, conformément à l'article 4, § 3bis, du décret du 2 juin 1998 organisant l'enseignement secondaire artistique à horaire réduit subventionné par la Communauté française.
