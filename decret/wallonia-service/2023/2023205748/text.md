@@ -1,0 +1,15 @@
+# 28 septembre 2023. - Décret du 28 septembre 2023 portant assentiment à l'accord de coopération du 5 janvier 2021 entre les Ministres de l'Agriculture de l'Etat fédéral et des Régions concernant la répartition des missions pour l'application des mesures de protection contre les organismes nuisibles aux végétaux
+
+SERVICE PUBLIC DE WALLONIE
+
+28 SEPTEMBRE 2023. - Décret portant assentiment à l' accord de coopération du 5 janvier 2021Documents pertinents retrouvés type accord de coopération prom. 05/01/2021 pub. 13/01/2021 numac 2020044068 source autorite flamande Accord de coopération entre les Ministres de l'Agriculture de l'Etat fédéral et des Régions concernant la répartition des missions pour l'application des mesures de protection contre les organismes nuisibles aux végétaux fermer entre les Ministres de l'Agriculture de l'Etat fédéral et des Régions concernant la répartition des missions pour l'application des mesures de protection contre les organismes nuisibles aux végétaux (1)
+
+Le Parlement wallon a adopté et Nous, Gouvernement wallon, sanctionnons ce qui suit : Article unique. Assentiment est donné à l' accord de coopération du 5 janvier 2021Documents pertinents retrouvés type accord de coopération prom. 05/01/2021 pub. 13/01/2021 numac 2020044068 source autorite flamande Accord de coopération entre les Ministres de l'Agriculture de l'Etat fédéral et des Régions concernant la répartition des missions pour l'application des mesures de protection contre les organismes nuisibles aux végétaux fermer entre les Ministres de l'Agriculture de l'Etat fédéral et des Régions concernant la répartition des missions pour l'application des mesures de protection contre les organismes nuisibles aux végétaux.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
+
+Namur, le 28 septembre 2023.
+
+Le Ministre-Président, E. DI RUPO Le Vice-Président et Ministre de l'Economie, du Commerce extérieur, de la Recherche et de l'Innovation, du Numérique, de l'Aménagement du territoire, de l'Agriculture, de l'IFAPME et des Centres de compétences, W. BORSUS Le Vice-Président et Ministre du Climat, de l'Energie, de la Mobilité et des Infrastructures, Ph. HENRY La Vice-Présidente et Ministre de l'Emploi, de la Formation, de la Santé, de l'Action sociale et de l'Economie sociale, de l'Egalité des chances et des Droits des femmes, Ch. MORREALE La Ministre de la Fonction publique, de l'Informatique, de la Simplification administrative, en charge des allocations familiales, du Tourisme, du Patrimoine et de la Sécurité routière, V. DE BUE Le Ministre du Logement, des Pouvoirs locaux et de la Ville, Ch. COLLIGNON Le Ministre du Budget et des Finances, des Aéroports et des Infrastructures sportives, A. DOLIMONT La Ministre de l'Environnement, de la Nature, de la Forêt, de la Ruralité et du Bien-être animal, C. TELLIER _______ Note (1) Session 2023-2024. Documents du Parlement wallon, 1391 (2022-2023) Nos 1 à 3 Compte rendu intégral, séance plénière du 28 septembre 2023 Discussion.
+
+Vote.
