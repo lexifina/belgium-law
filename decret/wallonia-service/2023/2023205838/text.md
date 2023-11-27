@@ -1,0 +1,3 @@
+# 28 SEPTEMBRE 2023. - Décret portant assentiment à l'accord de coopération du 19 mars 2021 entre la Région wallonne, la Région flamande, la Région de Bruxelles-Capitale et la Communauté germanophone portant sur la coordination du contrôle et de la surveillance des législations régionales relatives à l'emploi
+
+Article 1. Article unique.Assentiment est donné à l'accord de coopération du 19 mars 2021 entre la Région wallonne, la Région flamande, la Région de Bruxelles-Capitale et la Communauté germanophone portant sur la coordination du contrôle et de la surveillance des législations régionales relatives à l'emploi.
