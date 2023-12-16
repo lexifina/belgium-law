@@ -1,20 +1,24 @@
 {
   "id": "2014201026",
-  "title": "29 janvier 2014. - Loi portant des dispositions relatives à la carte d'identité sociale et la carte ISI",
-  "act": "NUMAC 2014201026",
+  "title": "29 JANVIER 2014. - Loi portant des dispositions relatives à la carte d'identité sociale et la carte ISI",
+  "act": "NUMAC 2014201026, dossier 2014-01-29/11",
   "made": "2014-01-29",
   "published": "2014-02-12",
-  "in_force": "2014-02-12",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 12 février 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 16 décembre 2023)",
-  "kind": "enactment",
-  "text_as_of": "2014-02-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2014201026.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-12-16",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 16 décembre 2023 (En vigueur : 16-12-2023); entrée en vigueur du texte : 1 janvier 2014",
+  "kind": "consolidation",
+  "text_as_of": "2023-12-16",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/01/29/2014201026/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014201026.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal securite sociale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-12-16"
+    "Source": "Sécurité sociale",
+    "Publication": "2014-02-12",
+    "Numéro": "2014201026",
+    "page": "12214",
+    "Dossier numéro": "2014-01-29/11",
+    "Entrée en vigueur": "1 janvier 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
