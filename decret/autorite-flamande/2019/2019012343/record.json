@@ -1,20 +1,22 @@
 {
   "id": "2019012343",
-  "title": "29 mars 2019. - Décret portant diverses dispositions dans le domaine politique de la culture",
-  "act": "NUMAC 2019012343",
+  "title": "29 MARS 2019. - Décret portant diverses dispositions dans le domaine politique de la culture",
+  "act": "NUMAC 2019012343, dossier 2019-03-29/41",
   "made": "2019-03-29",
   "published": "2019-05-17",
-  "in_force": "2019-05-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 décembre 2023)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2019012343.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2023-12-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 décembre 2023 (<Abrogé par DCFL 2023-06-30/07 , art. 5, 003; En vigueur : 31-12-2023); entrée en vigueur du texte : 27 mai 2019",
+  "kind": "consolidation",
+  "text_as_of": "2023-12-31",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019012343&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2023-12-31"
+    "Source": "Autorité flamande",
+    "Publication": "17 mai 2019",
+    "Numéro": "2019012343",
+    "page": "47421",
+    "Dossier numéro": "2019-03-29/41",
+    "Entrée en vigueur": "27 mai 2019"
   },
   "history": "current-only"
 }
