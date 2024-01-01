@@ -1,20 +1,24 @@
 {
   "id": "2019201338",
-  "title": "25 février 2019. - Décret relatif à la reconnaissance de la langue des signes allemande",
-  "act": "NUMAC 2019201338",
+  "title": "25 FEVRIER 2019. - Décret relatif à la reconnaissance de la langue des signes allemande",
+  "act": "NUMAC 2019201338, dossier 2019-02-25/04",
   "made": "2019-02-25",
   "published": "2019-03-27",
-  "in_force": "2019-03-27",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 27 mars 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2024)",
-  "kind": "enactment",
-  "text_as_of": "2019-03-27",
-  "source_url": "https://etaamb.openjustice.be/fr/2019201338.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2024 (En vigueur : 01-01-2024); entrée en vigueur du texte : 6 avril 2019",
+  "kind": "consolidation",
+  "text_as_of": "2024-02-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2019/02/25/2019201338/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019201338.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute germanophone",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-01-01"
+    "Source": "Communauté germanophone",
+    "Publication": "2019-03-27",
+    "Numéro": "2019201338",
+    "page": "31347",
+    "Dossier numéro": "2019-02-25/04",
+    "Entrée en vigueur": "6 avril 2019",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
