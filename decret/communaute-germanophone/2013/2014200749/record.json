@@ -1,20 +1,24 @@
 {
   "id": "2014200749",
-  "title": "18 novembre 2013. - Décret instaurant un cadre des certifications pour la Communauté germanophone",
-  "act": "NUMAC 2014200749",
+  "title": "18 NOVEMBRE 2013. - Décret instaurant un cadre des certifications pour la Communauté germanophone",
+  "act": "NUMAC 2014200749, dossier 2013-11-18/13",
   "made": "2013-11-18",
   "published": "2014-02-13",
-  "in_force": "2014-02-13",
-  "in_force_basis": "publication tardive au Moniteur belge le 13 février 2014 (acte du 18 novembre 2013); texte tel que publié au Moniteur belge le 13 février 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2024)",
-  "kind": "enactment",
-  "text_as_of": "2014-02-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2014200749.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2024 (En vigueur : 01-01-2024); entrée en vigueur du texte : 1 septembre 2013",
+  "kind": "consolidation",
+  "text_as_of": "2024-02-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2013/11/18/2014200749/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014200749.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute germanophone",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-01-01"
+    "Source": "Communauté germanophone",
+    "Publication": "2014-02-13",
+    "Numéro": "2014200749",
+    "page": "12531",
+    "Dossier numéro": "2013-11-18/13",
+    "Entrée en vigueur": "1 septembre 2013",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
