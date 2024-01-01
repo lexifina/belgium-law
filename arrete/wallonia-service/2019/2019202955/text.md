@@ -1,69 +1,117 @@
-# 4 avril 2019. - Arrêté ministériel portant exécution partielle, en matière d'économie circulaire, de l'arrêté du Gouvernement wallon du 23 février 2017 portant exécution des chapitres 1e, 3 et 4 du décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré
+### CHAPITRE Ier. - Dispositions générales
 
-4 AVRIL 2019. - Arrêté ministériel portant exécution partielle, en matière d'économie circulaire, de l'arrêté du Gouvernement wallon du 23 février 2017 portant exécution des chapitres 1e, 3 et 4 du décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré
+Article 1er.Pour l'application du présent arrêté ministériel, l'on entend par :
+1° le décret du 21 décembre 2016: le décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré;
+2° l'arrêté du Gouvernement wallon du 23 février 2017 : l'arrêté du Gouvernement wallon du 23 février 2017 portant exécution des chapitres 1er, 3 et 4 du décret du 21 décembre 2016 relatif portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré;
+3° le SPW EER : le Service Public de Wallonie Economie, Emploi, Recherche;
+4° le référent économie circulaire : tout opérateur spécialisé en économie circulaire du réseau des opérateurs d'animation économique coordonné par la [¹ Société wallonne d'Acquisition et de Cession d'entreprises (SOWACCESS)]¹;
+5° l'entreprise : l'entreprise définie à l'article 1er, § 1er, alinéa 1er, 2°, du décret du 21 décembre 2016;
+6° [¹ ...]¹
+7° NOVALLIA : la société anonyme NOVALLIA;
+8° le siège d'exploitation : l'unité d'établissement telle que visée à l'article I.2, 16°, du Code de droit économique.
 
-Le Ministre de l'Economie, Vu le décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré, les articles 1er, § 3, 1°, 3° et 4°, 2, alinéa 1er, 6, § 1er, alinéa 3, et § 2, alinéas 1er et 2, 1° et 2°, 7, § 1er, alinéa 1er, et § 2, alinéas 1er et 3, 1° et 2°, 9, § 1er, alinéa 1er, et § 2, 10, § 2, alinéas 1er et 2, et § 3, alinéa 1er, 11, 12, 14, alinéas 1er, 1°, 2°, 3°, 5° et 6°, et 2, 37 et 38, alinéa 2;
+----------
+(1)<ARW 2023-04-27/11, art. 34, 003; En vigueur : 09-01-2023>
 
-Vu l'arrêté du Gouvernement wallon du 23 février 2017 portant exécution des chapitres 1er, 3 et 4 du décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré, les article 5, 6 et 20;
+Art. 2. § 1er. L'aide du portefeuille intégré visée par le présent arrêté est le " chèque économie circulaire ".
+Cette aide est gérée par le SPW EER, sans préjudice de toute décision du Gouvernement wallon qui viserait à confier certaines tâches y afférentes à une autre entité.
+§ 2. Sous réserve de ce qui est prévu à l'alinéa 2 du paragraphe 1er ci-avant, les dossiers relatifs aux aides du portefeuille intégré visées au paragraphe 1er sont traités par tout agent de niveau A, B, C ou D tel que défini dans l'arrêté du Gouvernement wallon du 18 décembre 2003 portant le Code de la Fonction publique wallonne, désigné par le directeur général du SPW EER.
+Sous réserve de ce qui est prévu à l'alinéa 2 du paragraphe 1er ci-avant, la décision de recevabilité, de paiement, du contrôle et du recouvrement des aides du portefeuille intégré visées au paragraphe 1er relève de tout agent de niveau A tel que défini dans l'arrêté du Gouvernement wallon du 18 décembre 2003 portant le Code de la Fonction publique wallonne, désigné par le directeur général du SPW EER.
 
-Vu le rapport du 12 décembre 2018 établi conformément à l'article 3, 2°, du décret du 11 avril 2014 visant à la mise en oeuvre des résolutions de la Conférence des Nations unies sur les femmes à Pékin de septembre 1995 et intégrant la dimension du genre dans l'ensemble des politiques régionales;
+### CHAPITRE II. - Chèque " économie circulaire "
 
-Vu l'avis de l'Inspecteur des Finances, donné le 31 janvier 2019;
+Art. 3. Sans préjudice des conditions fixées par le décret du 21 décembre 2016 et l'arrêté du Gouvernement wallon du 23 février 2017, le chèque " économie circulaire " a pour finalité d'assurer un soutien à la mise en oeuvre d'actions en entreprise ayant pour objectif l'optimisation de l'usage des ressources matérielles et immatérielles dans une optique de transition durable des activités des entreprises dont le siège d'exploitation est situé sur le territoire de la Région wallonne vers une économie plus circulaire.
 
-Vu l'accord du Ministre du Budget, donné le 15 mars 2019;
+Art. 4. L'entreprise relevant des secteurs suivants, conformément à l'article 1er du règlement (UE) n ° 1407/2013 de la Commission du 18 décembre 2013 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis, est exclue du bénéfice des chèques " économie circulaire " :
+1° le secteur de la pêche et l'aquaculture (code NACE-BEL 2008 : 03.);
+2° le secteur de la production primaire de produits agricoles (code NACE-BEL 2008 : 01.1 à 01.5);
 
-Vu la demande d'avis dans un délai de 30 jours, adressée au Conseil d'Etat le 5 février 2019, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973;
+Art. 5. Lors de l'introduction, le dossier contient les documents suivants :
+1° la demande de chèque générée par la plateforme;
+2° la convention entre bénéficiaire et prestataire générée par la plateforme. Cette dernière peut être complétée par des éléments spécifiques à l'aide sollicitée;
+3° l'attestation de minimis téléchargeable sur la plateforme;
+4° l'attestation PME téléchargeable sur la plateforme.
+Lors de la clôture du chèque, le dossier contient les documents suivants :
+1° le rapport de prestations généré par la plateforme. Ce dernier peut être complétée par des éléments spécifiques à l'aide sollicitée;
+2° la facture émise par le prestataire,
+le cas échéant complété par toute information utile à l'appréciation du SPW EER, ou de toute autre entité à laquelle cette tâche aurait été confiée conformément à l'article 2, § 1er, alinéa 2 du présent arrêté.
 
-Considérant l'absence de communication de l'avis dans ce délai;
+Art. 6. Les coûts admissibles couverts par le chèque " économie circulaire ", à destination de l'entreprise, relèvent du pilier " conseil " du portefeuille électronique de l'entreprise.
 
-Vu l'article 84, § 4, alinéa 2, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973, Arrête : CHAPITRE Ier. - Dispositions générales
+Art. 7.[¹ § 1er. Les types de coûts admissibles au travers du chèque économie circulaire sont les coûts relatifs aux services d'experts spécialisés afin d'assister l'entreprise dans l'écoconception et la mise au point de produits et services durables mais aussi dans l'optimisation et l'amélioration de procédés industriels et de processus organisationnels voire même de les accompagner dans la réflexion sur l'évolution de leur modèle d'affaires dans une logique de fonctionnalité.
+La prestation relève d'une des catégories suivantes :
+1° l'étude de la faisabilité économique du projet d'économie circulaire ou d'évolution du business vers plus de circularité :
+a) la détection des actions d'économie circulaire pouvant être mises en oeuvre dans les processus organisationnels et le business model de l'entreprise, en visant notamment l'évolution du business model vers l'économie de fonctionnalité et de la coopération (EFC);
+b) l'analyse de l'impact des actions d'économie circulaire sur les prix de revient, les coûts opérationnels de l'entreprise et les modes organisationnels;
+c) l'analyse des freins et contraintes normatives, administratives et législatives et l'identification des conditions économiques ou pratiques à rencontrer ou de la stratégie à adopter pour assurer la réussite du projet;
+d) l'analyse du marché potentiel et de la concurrence tenant compte du caractère circulaire de la nouvelle " activité ", nouveau " service ";
+e) les démarches et frais liés à la mobilisation d'une masse critique suffisante des flux entrants nécessaires sur le long terme pour assurer la pérennité du projet;
+f) l'étude du déploiement du projet et définition de la stratégie : identification des phases critiques du projet dans le temps, des ressources et moyens à y affecter;
+g) les frais liés à l'étude de réseaux de collecte permettant d'atteindre des masses critiques ou de mutualiser les réseaux, les frais liés à l'étude de la mise en place d'un réseau de distribution et de logistique de retours;
+h) les frais liés à l'étude de l'impact économique de la dématérialisation de certains processus organisationnels en vue d'optimiser l'utilisation de ressources physiques;
+i) un business plan et un montage financier permettant de concrétiser le projet d'économie circulaire;
+2° les études de la faisabilité technique du projet d'économie circulaire :
+a) la cartographie, dans l'entreprise ou à l'extérieur de celle-ci, des gisements ou flux, notamment des matières premières, de l'énergie, de l'eau, de leur disponibilité, de la manière de les mobiliser, de les partager ou de les mutualiser; identification et approche des partenaires concernés par cette mutualisation; les services ne sont pas inclus dans cette démarche;
+b) l'analyse des freins et contraintes normatives, administratives et législatives et l'identification des conditions techniques ou pratiques à rencontrer ou de la stratégie à adopter pour assurer la réussite du projet;
+c) les démarches liées aux autorisations techniques et systèmes qualité à mettre en place en amont ou en aval;
+d) l'écoconception de produits :
+(1) la cartographie de matériaux durables et circulaires, déjà existants sur le marché, pouvant se substituer à une matière utilisée par l'entreprise et actuellement non recyclable ou non circulaire et identification des fournisseurs potentiels;
+(2) les frais de design et d'études permettant d'utiliser moins de matériaux ou d'emballages, de démonter plus facilement le produit pour le recycler ou en changer les composants, de prolonger sa durée de vie et de le réutiliser, de séparer plus facilement les éléments de l'emballage aux fins de pouvoir le recycler plus facilement;
+e) l'identification des technologies existantes et équipements disponibles sur le marché et permettant la mise en oeuvre ou mise en production du projet d'économie circulaire;
+f) les frais liés à la production de séries test ou pilotes, éventuellement en sous-traitance chez un industriel;
+3° analyse de cycle de vie (ACV) basée sur une méthode reconnue et pour laquelle l'expert attestera de ses compétences et maitrise. Cette ACV doit avoir pour objectifs l'identification de " hot spot " (=les postes des principales sources d'émissions identifiées dans le périmètre défini, dont on a évalué l'importance. Ils feront l'objet d'une attention plus particulière étant donné que la mise en oeuvre de solutions alternatives seront les plus impactantes sur le périmètre défini) et la définition d'un plan d'actions d'économie circulaire portant sur ces hot spot. Elle contiendra une estimation de leurs impacts complétée et documentée par une analyse critique:
+a) Analyse du cycle de vie d'un produit ou d'un service clairement identifié et défini, ayant pour objectif l'identification de " hot spot " et des pistes d'actions d'économie circulaire (s'inscrivant sur au moins 1 des 4 piliers d'économie circulaire suivant : écoconception, logistique inversée, symbioses industrielles et nouveaux business models) ainsi qu'une estimation de leurs impacts. L'étude comportera une " photo " de la situation actuelle pour le périmètre défini et une estimation chiffrée des impacts attendus de la mise en oeuvre des actions identifiées dans l'hypothèse où l'objectif visé est atteint.
+b) Analyse du cycle de vie d'une partie significative de l'activité de l'entreprise ayant pour objectif l'identification de " hot spot " et des pistes d'actions d'économie circulaire (s'inscrivant sur au moins 1 des 4 piliers d'EC suivant : écoconception, logistique inversée, symbioses industrielles et nouveaux business models) et estimation de leurs impacts.
+L'étude comportera une " photo " de la situation actuelle pour le périmètre défini et une estimation chiffrée des impacts attendus de la mise en oeuvre des actions identifiées dans l'hypothèse où l'objectif visé est atteint.
+c) Analyse du cycle de vie de l'activité globale de l'entreprise ayant pour objectif l'identification de " hot spot " et des pistes d'actions d'économie circulaire (s'inscrivant sur au moins 1 des 4 piliers d'EC suivant : écoconception, logistique inversée, symbioses industrielles et nouveaux business models) et estimation de leurs impacts.
+L'étude comportera une " photo " de la situation actuelle pour le périmètre défini et une estimation chiffrée des impacts attendus de la mise en oeuvre des actions identifiées dans l'hypothèse où l'objectif visé est atteint.
+§ 2. Seule l'entreprise établie en société à forme commerciale au sens du code des sociétés est éligible pour les coûts admissibles visés au paragraphe 1er.]¹
 
-Article 1er.Pour l'application du présent arrêté ministériel, l'on entend par : 1° le décret du 21 décembre 2016: le décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré;2° l'arrêté du Gouvernement wallon du 23 février 2017 : l'arrêté du Gouvernement wallon du 23 février 2017 portant exécution des chapitres 1er, 3 et 4 du décret du 21 décembre 2016 relatif portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré;3° le SPW EER : le Service Public de Wallonie Economie, Emploi, Recherche;4° le référent économie circulaire : tout opérateur spécialisé en économie circulaire du réseau des opérateurs d'animation économique coordonné par la SOWALFIN;5° l'entreprise : l'entreprise définie à l'article 1er, § 1er, alinéa 1er, 2°, du décret du 21 décembre 2016;6° la SOWALFIN : la société anonyme Société wallonne de financement et de garantie des petites et moyennes entreprises;7° NOVALLIA : la société anonyme NOVALLIA; 8° le siège d'exploitation : l'unité d'établissement telle que visée à l'article I.2, 16°, du Code de droit économique.
+----------
+(1)<AM 2022-10-03/04, art. 1, 002; En vigueur : 27-10-2022>
 
-Art. 2. § 1er. L'aide du portefeuille intégré visée par le présent arrêté est le « chèque économie circulaire ".
-
-Cette aide est gérée par le SPW EER, sans préjudice de toute décision du Gouvernement wallon qui viserait à confier certaines tâches y afférentes à une autre entité. § 2. Sous réserve de ce qui est prévu à l'alinéa 2 du paragraphe 1er ci-avant, les dossiers relatifs aux aides du portefeuille intégré visées au paragraphe 1er sont traités par tout agent de niveau A, B, C ou D tel que défini dans l'arrêté du Gouvernement wallon du 18 décembre 2003 portant le Code de la Fonction publique wallonne, désigné par le directeur général du SPW EER. Sous réserve de ce qui est prévu à l'alinéa 2 du paragraphe 1er ci-avant, la décision de recevabilité, de paiement, du contrôle et du recouvrement des aides du portefeuille intégré visées au paragraphe 1er relève de tout agent de niveau A tel que défini dans l'arrêté du Gouvernement wallon du 18 décembre 2003 portant le Code de la Fonction publique wallonne, désigné par le directeur général du SPW EER. CHAPITRE II. - Chèque « économie circulaire »
-
-Art. 3. Sans préjudice des conditions fixées par le décret du 21 décembre 2016 et l'arrêté du Gouvernement wallon du 23 février 2017, le chèque « économie circulaire » a pour finalité d'assurer un soutien à la mise en oeuvre d'actions en entreprise ayant pour objectif l'optimisation de l'usage des ressources matérielles et immatérielles dans une optique de transition durable des activités des entreprises dont le siège d'exploitation est situé sur le territoire de la Région wallonne vers une économie plus circulaire.
-
-Art. 4. L'entreprise relevant des secteurs suivants, conformément à l'article 1er du règlement (UE) n ° 1407/2013 de la Commission du 18 décembre 2013 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis, est exclue du bénéfice des chèques « économie circulaire » : 1° le secteur de la pêche et l'aquaculture (code NACE-BEL 2008 : 03.); 2° le secteur de la production primaire de produits agricoles (code NACE-BEL 2008 : 01.1 à 01.5);
-
-Art. 5. Lors de l'introduction, le dossier contient les documents suivants : 1° la demande de chèque générée par la plateforme;2° la convention entre bénéficiaire et prestataire générée par la plateforme.Cette dernière peut être complétée par des éléments spécifiques à l'aide sollicitée; 3° l'attestation de minimis téléchargeable sur la plateforme;4° l'attestation PME téléchargeable sur la plateforme. Lors de la clôture du chèque, le dossier contient les documents suivants : 1° le rapport de prestations généré par la plateforme.Ce dernier peut être complétée par des éléments spécifiques à l'aide sollicitée; 2° la facture émise par le prestataire, le cas échéant complété par toute information utile à l'appréciation du SPW EER, ou de toute autre entité à laquelle cette tâche aurait été confiée conformément à l'article 2, § 1er, alinéa 2 du présent arrêté.
-
-Art. 6. Les coûts admissibles couverts par le chèque « économie circulaire », à destination de l'entreprise, relèvent du pilier " conseil " du portefeuille électronique de l'entreprise.
-
-Art. 7. § 1er. Les types de coûts admissibles au travers du chèque économie circulaire sont les coûts relatifs aux services d'experts spécialisés afin d'assister l'entreprise dans l'écoconception et la mise au point de produits et services durables mais aussi dans l'optimisation et l'amélioration de procédés industriels et de processus organisationnels voire même de les accompagner dans la réflexion sur l'évolution de leur modèle d'affaires dans une logique de fonctionnalité.
-
-La prestation relève d'une des catégories suivantes : 1° l'étude de la faisabilité économique du projet d'économie circulaire ou d'évolution du business vers plus de circularité : a) la détection des actions d'économie circulaire pouvant être mises en oeuvre dans les processus organisationnels et le business model de l'entreprise, en visant notamment l'évolution du business model vers l'économie de fonctionnalité et de la coopération (EFC);b) l'analyse de l'impact des actions d'économie circulaire sur les prix de revient, les coûts opérationnels de l'entreprise et les modes organisationnels;c) l'analyse du marché potentiel et de la concurrence tenant compte du caractère circulaire de la nouvelle " activité ", nouveau " service ";d) les démarches et frais liés à la mobilisation d'une masse critique suffisante des flux entrants nécessaires sur le long terme pour assurer la pérennité du projet;e) l'étude du déploiement du projet et stratégie : identification des phases critiques du projet dans le temps, des ressources et moyens à y affecter;f) les frais liés à l'étude de réseaux de collecte permettant d'atteindre des masses critiques ou de mutualiser, frais liés à l'étude de la mise en place d'un réseau de distribution et de logistique de retours;g) les frais liés à l'étude de l'impact économique de la dématérialisation de certains processus organisationnels en vue d'optimiser l'utilisation de ressources physiques; h- un business plan et un montage financier permettant de concrétiser le projet d'économie circulaire; 2° les études de la faisabilité technique du projet d'économie circulaire : a) la cartographie, dans l'entreprise ou à l'extérieur de celle-ci, des gisements ou flux, notamment matières premières, énergie, eau, de leur disponibilité, de la manière de les mobiliser ou les partager ou les mutualiser, identification et approche des partenaires concernés, en ce qui concerne la mutualisation : les services sont exclus;b) l'analyse des freins et contraintes normatives, administratives et législatives et identification des conditions à rencontrer ou de la stratégie à adopter pour assurer la réussite du projet;c) les frais liés aux autorisations techniques et systèmes qualité à mettre en place en amont ou en aval;d) l'écoconception de produits : (1) la cartographie de matériaux durables et circulaires, déjà existants sur le marché, pouvant se substituer à une matière utilisée par l'entreprise et actuellement non recyclable ou non circulaire, identification des fournisseurs potentiels;(2) les frais de design et d'études permettant d'utiliser moins de matériaux, de démonter plus facilement le produit pour le recycler ou en changer les composants, de prolonger sa durée de vie et de le réutiliser;e) l'identification des technologies existantes et équipements disponibles sur le marché et permettant la mise en oeuvre ou la production du projet d'économie circulaire;f) les frais liés à la production de séries test ou pilotes, éventuellement en sous-traitance chez un industriel. § 2. Seule l'entreprise établie en société à forme commerciale au sens du code des sociétés est éligible pour les coûts admissibles visés au paragraphe 1er.
-
-Art. 8. Pour bénéficier de l'aide visée à l'article 3, l'entreprise remplit au préalable le questionnaire d'évaluation de son projet économie circulaire, disponible sur le site internet de NOVALLIA (SOWALFIN), ou fait l'objet d'un « diagnostic économie circulaire »; service fourni par un référent économie circulaire qui a détecté des opportunités d'action en phase avec les principes de l'économie circulaire au sein de l'entreprise.
-
+Art. 8.Pour bénéficier de l'aide visée à l'article 3, l'entreprise remplit au préalable le questionnaire d'évaluation de son projet économie circulaire, disponible sur le site internet de NOVALLIA [¹ ...]¹, ou fait l'objet d'un " diagnostic économie circulaire "; service fourni par un référent économie circulaire qui a détecté des opportunités d'action en phase avec les principes de l'économie circulaire au sein de l'entreprise.
 Ce questionnaire d'évaluation du projet économie circulaire ou le diagnostic économie circulaire réalisé par un référent économie circulaire est joint à la demande d'aide, complémentairement aux documents dont question à l'article 5.
 
-Art. 9. Les projets sélectionnés contribuent aux résultats attendus de la mesure 1.3.1.2 du PO FEDER 2014-2020 et ce, dans un calendrier compatible avec celui de la programmation.
+----------
+(1)<ARW 2023-04-27/11, art. 35, 003; En vigueur : 09-01-2023>
 
+Art. 9.[¹ ...]¹
 Les projets d'entreprise concernés participent aux priorités stratégiques wallonnes.
-
 Une priorité est accordée aux projets dont les résultats ou les retombées mesurables s'inscrivent dans le cours ou le moyen terme mais en tout cas pas dans un calendrier excédant la durée de la programmation (règle de désengagement N+3).
 
-Art. 10. § 1er. Les coûts admissibles visés à l'article 7, § 1er, ne peuvent pas être identiques. § 2. Les prestations de services relatifs aux coûts admissibles visés à l'art.7, § 1er, sont réalisées dans les douze mois à dater de la recevabilité du dossier.
+----------
+(1)<AM 2023-10-23/15, art. 1, 004; En vigueur : 01-01-2024>
 
-Art. 11. L'aide représente maximum septante-cinq pourcents du montant total des coûts admissibles et le montant maximal de l'intervention publique dans la prise en charge des coûts admissibles visés à l'art. 7, § 1er, est de 45.000 euros sur trois années.
+Art. 10. § 1er. Les coûts admissibles visés à l'article 7, § 1er, ne peuvent pas être identiques.
+§ 2. Les prestations de services relatifs aux coûts admissibles visés à l'art.7, § 1er, sont réalisées dans les douze mois à dater de la recevabilité du dossier.
 
-Art. 12. L'aide visée à l'article 3 fait l'objet d'un cofinancement européen (FEDER).
+Art. 11.L'aide représente maximum [¹ cinquante pour cent ]¹ du montant total des coûts admissibles et le montant maximal de l'intervention publique dans la prise en charge des coûts admissibles visés à l'art. 7, § 1er, est de [¹ 35.000 euros]¹ sur trois années.
 
-Art. 13. § 1er. Les prestataires de services sont, pour le chèque « économie circulaire », les prestataires de services agréés dans le cadre des articles 32 et 34 du décret du 21 décembre 2016 dont les compétences et expertises sont en adéquation avec les coûts admissibles visés à l'article 7, § 1er. § 2. A partir du 1er janvier 2019, conformément à l'article 10 du décret du 21 décembre 2016 et aux articles 12 à 14 de l'arrêté du Gouvernement wallon du 23 février 2017, seuls les prestataires labellisés par le SPW EER, après avis du centre de référence et d'un centre d'avis spécifique, peuvent réaliser les prestations pour le chèque « économie circulaire ».
+----------
+(1)<AM 2023-10-23/15, art. 2, 004; En vigueur : 01-01-2024>
 
-Dans le cadre du chèque économie circulaire, le centre d'avis spécifique est entendu comme étant le Pôle environnement de la SOWALFIN.
+Art. 12.
+<Abrogé par AM 2023-10-23/15, art. 3, 004; En vigueur : 01-01-2024>
 
-Art. 14. Dans le cadre du chèque « économie circulaire », outre les éléments minimaux repris à l'article 20 de l'arrêté du Gouvernement wallon du 23 février 2017, le prestataire joint à sa facture un rapport d'exécution qui contient au moins les informations suivantes : 1° le planning détaillé des jours effectifs de prestation;2° en cas de sous-traitance, l'identité du sous-traitant ainsi que ses dates de prestation;3° le cas échéant, une distinction entre les prestations effectuées dans le cadre de la convention et celles qui sont en dehors de la convention; 4° la mention : "Le montant de .....euros, correspondant au chèque n° [numéro du chèque], sera acquitté par l'émetteur de chèque, ventilé entre une intervention publique de ..... euros et une quote-part versée par e bénéficiaire de .... euros.
+Art. 13.§ 1er. [¹ Les prestataires de services sont, pour le chèque " économie circulaire ", les prestataires de services agréés dans le cadre des articles 10 et 11 du décret du 21 décembre 2016 dont les compétences et expertises sont en adéquation avec les coûts admissibles visés à l'article 7, § 1er.]¹
+§ 2. A partir du 1er janvier 2019, conformément à l'article 10 du décret du 21 décembre 2016 et aux articles 12 à 14 de l'arrêté du Gouvernement wallon du 23 février 2017, seuls les prestataires labellisés par le SPW EER, après avis du centre de référence et d'un centre d'avis spécifique, peuvent réaliser les prestations pour le chèque " économie circulaire ".
+Dans le cadre du chèque économie circulaire, le centre d'avis spécifique est entendu comme étant le Pôle environnement de la [² Société wallonne d'acquisition et de cession d'entreprises (SOWACCESS)]².
 
+----------
+(1)<AM 2022-10-03/04, art. 2, 002; En vigueur : 27-10-2022>
+(2)<ARW 2023-04-27/11, art. 36, 003; En vigueur : 09-01-2023>
+
+Art. 14. Dans le cadre du chèque " économie circulaire ", outre les éléments minimaux repris à l'article 20 de l'arrêté du Gouvernement wallon du 23 février 2017, le prestataire joint à sa facture un rapport d'exécution qui contient au moins les informations suivantes :
+1° le planning détaillé des jours effectifs de prestation;
+2° en cas de sous-traitance, l'identité du sous-traitant ainsi que ses dates de prestation;
+3° le cas échéant, une distinction entre les prestations effectuées dans le cadre de la convention et celles qui sont en dehors de la convention;
+4° la mention :
+"Le montant de .....euros, correspondant au chèque n° [numéro du chèque], sera acquitté par l'émetteur de chèque, ventilé entre une intervention publique de ..... euros et une quote-part versée par e bénéficiaire de .... euros.
 Le solde à payer s'élève donc à.... euros et correspond à......... (ex. : la TVA, les frais de déplacement,...)."
 
-Art. 15. Conformément au décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, dans le cadre du contrôle et du recouvrement prévu à la section 6, chapitre 1er, du décret du 21 décembre 2016, le « Service public de Wallonie Economie, emploi, recherche », ou toute autre entité à laquelle cette tâche aurait été confiée conformément à l'article 2, § 1er, alinéa 2, du présent arrêté, peut demander tout document utile prouvant que l'aide est utilisée aux fins pour lesquelles elle est accordée. CHAPITRE III. - Disposition finale
+Art. 15. Conformément au décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, dans le cadre du contrôle et du recouvrement prévu à la section 6, chapitre 1er, du décret du 21 décembre 2016, le " Service public de Wallonie Economie, emploi, recherche ", ou toute autre entité à laquelle cette tâche aurait été confiée conformément à l'article 2, § 1er, alinéa 2, du présent arrêté, peut demander tout document utile prouvant que l'aide est utilisée aux fins pour lesquelles elle est accordée.
+
+### CHAPITRE III. - Disposition finale
 
 Art. 16. Le présent arrêté entre en vigueur le 8 avril 2019.
-
-Namur, le 4 avril 2019.
-
-P.-Y. JEHOLET
