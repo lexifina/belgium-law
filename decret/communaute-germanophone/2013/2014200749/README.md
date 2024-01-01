@@ -1,11 +1,13 @@
-# 18 novembre 2013. - Décret instaurant un cadre des certifications pour la Communauté germanophone
+# 18 NOVEMBRE 2013. - Décret instaurant un cadre des certifications pour la Communauté germanophone
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2014200749.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Communauté germanophone.
 
-Text as Justel publishes it, dated 2014-02-13. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/eli/decret/2013/11/18/2014200749/justel) (legalize-be (copie de Justel) (copy: legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014200749.md (CC0 copy of Justel))).
+
+Current consolidated text as Justel publishes it (updated to 2024-02-07), dated 2024-01-01, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2013-11-18. Published: 2014-02-13.
 
-In-force basis: publication tardive au Moniteur belge le 13 février 2014 (acte du 18 novembre 2013); texte tel que publié au Moniteur belge le 13 février 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2024)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2024 (En vigueur : 01-01-2024); entrée en vigueur du texte : 1 septembre 2013
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
