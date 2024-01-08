@@ -1,20 +1,24 @@
 {
   "id": "2020044541",
-  "title": "20 décembre 2020. - Loi-programme",
-  "act": "NUMAC 2020044541",
+  "title": "20 DECEMBRE 2020. - Loi-programme",
+  "act": "NUMAC 2020044541, dossier 2020-12-20/09",
   "made": "2020-12-20",
   "published": "2020-12-30",
-  "in_force": "2020-12-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 8 janvier 2024)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044541.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-01-08",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 8 janvier 2024 (En vigueur : 08-01-2024); entrée en vigueur du texte : 9 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2024-01-08",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2020/12/20/2020044541/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2020044541.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-01-08"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "2020-12-30",
+    "Numéro": "2020044541",
+    "page": "96068",
+    "Dossier numéro": "2020-12-20/09",
+    "Entrée en vigueur": "9 janvier 2021",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
