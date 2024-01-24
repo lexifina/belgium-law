@@ -1,0 +1,33 @@
+# Ministerieel besluit van 12 januari 2024 tot wijziging van het ministerieel besluit van 29 augustus 2022 tot bepaling van nadere regels voor de samenstelling en werking van het Wetenschappelijk Comité Luchtemissies Veeteelt, vermeld in artikel 2.17.1 van het besluit van de Vlaamse regering van 1 juni 1995 houdende algemene en sectorale bepalingen inzake milieuhygiëne
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- de bijzondere wet van 8 augustus 1980 tot hervorming der instellingen, artikel 20;
+
+- het besluit van de Vlaamse regering van 1 juni 1995 houdende algemene en sectorale bepalingen inzake milieuhygiëne, artikel 2.17.1, toegevoegd bij het besluit van de Vlaamse Regering van 21 mei 2021.
+
+Vormvereisten
+
+De volgende vormvereisten zijn vervuld:
+
+- De Inspectie van Financiën heeft advies gegeven op 20 december 2023.
+
+- De Raad van State heeft overeenkomstig artikel 84, §5 van de wetten op de Raad van State, gecoördineerd op 12 januari 1973, op 4 januari 2024 besloten geen advies te verlenen.
+
+Motivering
+
+Dit besluit is gebaseerd op het volgende motief:
+
+- Dat het initieel voorziene maximumplafond voor de toe te kennen vergoedingen aan de vaste leden van het Wetenschappelijke Comité Luchtemissies Veeteelt, geenszins in verhouding staat met de hoge vergaderfrequentie die het Wetenschappelijk Comité Luchtemissies Veeteelt ervaart, en dat zich een wijziging noopt middels dewelke een totaal aan vergoedingen kan worden toegekend die in verhouding staat met de ervaren werklast, en zo ook verzekert dat de benoemde experten, gelet op hun uiterst specifieke expertise, in het Comité blijven zetelen.
+
+DE VLAAMSE MINISTER VAN JUSTITIE EN HANDHAVING, OMGEVING, ENERGIE EN TOERISME BESLUIT:
+
+### Artikel 1.
+
+In artikel 6 van het ministerieel besluit van 29 augustus 2022 tot bepaling van nadere regels voor de samenstelling en werking van het Wetenschappelijk Comité Luchtemissies Veeteelt, vermeld in artikel 2.17.1 van het besluit van de Vlaamse regering van 1 juni 1995 houdende algemene en sectorale bepalingen inzake milieuhygiëne, wordt het bedrag “1200” vervangen door het bedrag “5400”.
+
+### Artikel 2.
+
+Dit besluit treedt in werking op 1 januari 2023.
