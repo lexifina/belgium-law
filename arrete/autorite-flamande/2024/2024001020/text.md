@@ -1,0 +1,25 @@
+# Besluit van de administrateur-generaal van 25 januari 2024 tot wijziging van het besluit van de administrateur-generaal tot aanstelling van de toezichthouders, vermeld in artikel 12, 9°, van het besluit van de Vlaamse Regering van 12 december 2008 tot uitvoering van titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid, en tot aanstelling van de toezichthoudend ambtenaar Leefmilieu, vermeld in artikel 1, 3° van het besluit van de Vlaamse Regering van 13 mei 2011 tot uitvoering van diverse bepalingen van het decreet van 18 juli 2003 betreffende het integraal waterbeleid, gecoördineerd op 15 juni 2018, en tot wijziging van het besluit van de Vlaamse Regering van 13 december 2002 houdende reglementering inzake de kwaliteit en levering van water, bestemd voor menselijke consumptie
+
+Rechtsgrond(en)
+
+Dit besluit is gebaseerd op:
+
+- het besluit van de Vlaamse Regering van 12 december 2008 tot uitvoering van titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid, art. 12, 9°, ingevoegd via het besluit van de Vlaamse Regering van 11 december 2015 en vervangen bij het besluit van de Vlaamse Regering van 21 mei 2021;
+
+- het besluit van de Vlaamse Regering van 13 mei 2011 tot uitvoering van diverse bepalingen van het decreet van 18 juli 2003 betreffende het integraal waterbeleid, gecoördineerd op 15 juni 2018, en tot wijziging van het besluit van de Vlaamse Regering van 13 december 2002 houdende reglementering inzake de kwaliteit en levering van water, bestemd voor menselijke consumptie, artikel 1, 3°, vervangen bij het besluit van de Vlaamse Regering van 21 mei 2021.
+
+DE ADMINISTRATEUR-GENERAAL VAN DE VLAAMSE MILIEUMAATSCHAPPIJ BESLUIT:
+
+### Artikel 1.
+
+In artikel 1 van het besluit van de administrateur-generaal tot aanstelling van de toezichthouders, vermeld in artikel 12, 9°, van het besluit van de Vlaamse Regering van 12 december 2008 tot uitvoering van titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid, en tot aanstelling van de toezichthoudend ambtenaar Leefmilieu, vermeld in artikel 1, 3° van het besluit van de Vlaamse Regering van 13 mei 2011 tot uitvoering van diverse bepalingen van het decreet van 18 juli 2003 betreffende het integraal waterbeleid, gecoördineerd op 15 juni 2018, en tot wijziging van het besluit van de Vlaamse Regering van 13 december 2002 houdende reglementering inzake de kwaliteit en levering van water, bestemd voor menselijke consumptie wordt punt 3° opgeheven.
+
+### Artikel 2.
+
+In artikel 2 van hetzelfde besluit wordt punt 2° vervangen door wat volgt:
+
+“2° Van Geit Hanne.”.
+
+### Artikel 3.
+
+Dit besluit heeft uitwerking met ingang van 25 januari 2024.
