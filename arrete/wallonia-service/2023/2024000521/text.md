@@ -1,0 +1,113 @@
+# 14 décembre 2023. - Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 3 juillet 2008 portant organisation de l'Agence wallonne de l'Air et du Climat
+
+14 DECEMBRE 2023. - Arrêté du Gouvernement wallon modifiant l'arrêté du Gouvernement wallon du 3 juillet 2008 portant organisation de l'Agence wallonne de l'Air et du Climat
+
+Le Gouvernement wallon, Vu la loi spéciale du 8 août 1980 de réformes institutionnelles, l'article 87, § 3, remplacé par la loi spéciale du 8 août 1988 et modifié par la loi spéciale du 6 janvier 2014 ;
+
+Vu la loi du 28 décembre 1964Documents pertinents retrouvés type loi prom. 28/12/1964 pub. 18/06/2010 numac 2010000336 source service public federal interieur Loi relative à la lutte contre la pollution atmosphérique fermer relative à la lutte contre la pollution atmosphérique, l'article 5 rétabli par le décret-programme du 17 juillet 2018 ;
+
+Vu le décret du 10 novembre 2004 instaurant un système d'échange de quotas d'émission de gaz à effet de serre, créant un Fonds wallon Kyoto et relatif aux mécanismes de flexibilité du Protocole de Kyoto, les articles 13, §§ 3 et 4, modifié en dernier lieu par le décret du 23 janvier 2020, 14 et 15, remplacés par le décret du 6 octobre 2010 ;
+
+Vu le décret du 5 mars 2008 portant constitution de l'Agence wallonne de l'air et du climat, modifié en dernier lieu par le décret du 22 décembre 2021 ;
+
+Vu l'arrêté du Gouvernement wallon du 3 juillet 2008 portant organisation de l'Agence wallonne de l'Air et du Climat ;
+
+Vu l'avis de l'Inspection des Finances, donné le 10 juin 2022 ;
+
+Vu l'avis de la Ministre de la Fonction publique, donné le 13 juillet 2022;
+
+Vu le rapport du 25 août 2022 établi conformément à l'article 3, 2°, du décret du 11 avril 2014 visant à la mise en oeuvre des résolutions de la Conférence des Nations unies sur les femmes à Pékin de septembre 1995 et intégrant la dimension du genre dans l'ensemble des politiques régionales ;
+
+Vu le protocole n° 837 du Comité de Secteur XVI du 17 mars 2023 ;
+
+Vu la demande d'avis dans un délai de 30 jours, adressée au Conseil d'Etat, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973 ;
+
+Considérant qua la demande d'avis a été inscrite le 2 mai 2023 au rôle de la section législation du Conseil d'Etat sous le numéro 73.560/4 ;
+
+Vu la décision de la section législation du 1er juin 2023 de ne pas donner d'avis dans le délai demandé, en application de l'article 84, § 5, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973 ;
+
+Sur la proposition du Ministre du Climat et de la Ministre de l'Environnement ;
+
+Après délibération, Arrête :
+
+Article 1er.Dans l'article 1er de l'arrêté du Gouvernement wallon du 3 juillet 2008 portant organisation de l'Agence wallonne de l'Air et du Climat, les modifications suivantes sont apportées : 1° au 1°, les mots « en service à gestion séparée, » sont abrogés ;2° le 2° est remplacé par ce qui suit : « 2° le ministre : le ou les ministres qui ont l'Environnement et le Climat dans leurs attributions ;» ; 3° le 3° est abrogé.
+
+Art. 2. Dans l'article 2 du même arrêté, les mots « Ministère de la Région wallonne » sont remplacés par les mots « Service public de Wallonie ».
+
+Art. 3. Dans l'article 3 du même arrêté, les modifications suivantes sont apportées : 1° le paragraphe 1er est remplacé par ce qui suit : « § 1er.L'Agence a pour missions : 1° de concourir à la mise en oeuvre cohérente, à la coordination et au suivi du Plan Air Climat Energie ;elle élabore également les budgets d'émission conformément à ce même décret, organise les procédures de participation citoyenne et coordonne les travaux du comité des experts ; 2° d'assurer la gestion administrative et financière du Fonds wallon Kyoto et du Fonds bas carbone et résilience dans les limites des délégations accordées par le Gouvernement ;3° d'assurer la gestion des comptes de parties et des comptes de personnes de la Région wallonne et, dans ce cadre, de délivrer des avis sur l'opportunité d'acheter ou de vendre des unités telles que visées à l'article 2, 1° et 15° à 18°, du décret du 10 novembre 2004 instaurant un système d'échange de quotas d'émission de gaz à effet de serre, créant un Fonds wallon Kyoto et relatif aux mécanismes de flexibilité du Protocole de Kyoto, ainsi que les unités du quota annuel d'émissions ;4° dans le cadre des relations internationales de la Belgique ainsi que des relations entre les entités belges, en matière de politique de l'air et du climat : a) de réaliser des expertises ;b) de préparer et de participer aux négociations des traités, conventions, instruments et accords de coopération fixant les obligations applicables à la Région wallonne en matière de politique de l'air et du climat ;c) d'assurer les participations financières de la Région wallonne aux organismes issus de ces traités, conventions, instruments et accords de coopération ;d) de contribuer au financement climatique international de la Wallonie ;5° de réaliser des études et des analyses afférentes à la qualité de l'air ambiant et intérieur et à l'évolution du climat, et en particulier : a) récolter des informations et les stocker sous la forme de bases de données ;b) réaliser des cartographies et des inventaires réguliers d'émissions conformément aux obligations européennes et internationales, en coordination avec les entités compétentes de la Région en matière de géomatique ;c) établir des études de perspective sur l'évolution des émissions et de la qualité de l'air et du climat à moyen et à long terme et assurer la rédaction de rapports ;6° de réaliser des études relatives aux effets de la pollution de l'air ambiant et intérieur sur la santé humaine et la qualité de l'environnement, d'assurer la diffusion de l'information et de proposer, en collaboration avec les autres services concernés, des stratégies d'adaptation aux changements climatiques ;7° de mettre en oeuvre et de coordonner l'observation systématique des changements climatiques en collaboration avec la plateforme wallonne pour le GIEC ;8° de s'assurer de la mise en oeuvre d'une transition juste en collaboration avec l'Institut wallon de l'évaluation, de la prospective et de la statistique ;9° d'assurer la mise en oeuvre et la gestion des obligations applicables à la Région wallonne en matière de politique de l'air ainsi qu'en matière de climat, notamment : a) rédiger les projets de textes assurant la transposition ou la mise en oeuvre en Région wallonne de la réglementation internationale et européenne et, de manière générale, participer à l'élaboration de la législation wallonne en matière de politique de l'air et du climat et à en poursuivre sa mise en oeuvre cohérente dans les autres politiques ;b) concevoir et développer des projets de plans et programmes visant à exécuter la réglementation internationale et à atteindre les objectifs assignés à la Région wallonne, les soumettre à enquête publique, et le cas échéant faire procéder à l'évaluation de leurs incidences, conformément à la réglementation en vigueur ;c) formuler des avis et des propositions de mesures et instruments réglementaires, incitatifs, économiques ou autres, participant à cette mise en oeuvre ;d) proposer et quantifier des objectifs spécifiques à la Région wallonne ;e) participer activement au développement du réseau de stations de mesures conformément à l'article 32, alinéa 1er, de l'arrêté du Gouvernement wallon du 15 juillet 2010 relatif à la gestion de la qualité de l'air ambiant, y compris l'utilisation du réseau mobile ;f) assurer le suivi et la promotion des technologies de réduction des émissions ;g) fournir tous avis requis par les autorités compétentes dans le cadre des procédures de délivrance de permis et autorisations liés à l'exploitation d'activités à risque ;h) apporter aux autorités publiques et aux entreprises l'assistance technique et les conseils pour la réalisation de mesures ponctuelles tendant à limiter la pollution ;10° dans le cadre de la gestion des pollutions existantes et des situations de crise : a) de mettre à jour l'inventaire des zones particulièrement affectées par la pollution en raison d'émissions chroniques de gaz provenant d'installations ou de phénomènes clairement déterminés et d'élaborer des plans de gestion pour ces zones particulières ;b) en cas de pollution importante et inopinée, d'élaborer en urgence, en étroite collaboration avec le service SOS Environnement Nature du Département de la Police et des Contrôles du Service public de Wallonie Agriculture, Ressources naturelles et Environnement et, à la requête du ministre, des solutions visant à limiter l'importance et/ou la durée de l'épisode de pollution et de veiller à leur mise en oeuvre immédiate ;c) d'assurer un rôle d'intermédiation, aux côtés des autorités compétentes, entre les auteurs de la pollution et les personnes ayant subi un préjudice du fait de celle-ci ;11° dans le cadre du contrôle de la pollution de l'air et des émissions polluantes ainsi qu'en matière d'émissions de gaz à effet de serre : a) d'apporter son expertise aux organismes de contrôle sous la forme de toute aide spécialisée requise par ceux-ci ;b) d'assurer la gestion, la validation et l'alimentation des bases de données relatives aux émissions atmosphériques ;c) d'assurer les missions afférentes à la gestion du système d'échange des quotas qui lui sont confiées par le décret du 10 novembre 2004 instaurant un système d'échange de quotas d'émission de gaz à effet de serre, créant un Fonds wallon Kyoto et relatif aux mécanismes de flexibilité du Protocole de Kyoto, et par ses arrêtés d'exécution ;d) de tenir les comptes de la Région wallonne dans le registre belge de gaz à effet de serre ;e) d'approuver les projets réalisés au titre de la mise en oeuvre conjointe et des projets réalisés au titre du mécanisme pour un développement propre (, en exécution de l'article 15 du décret du 10 novembre 2004 instaurant un système d'échange de quotas d'émission de gaz à effet de serre, créant un Fonds wallon Kyoto et relatif aux mécanismes de flexibilité du Protocole de Kyoto ;f) de participer à des activités de projet en application de l'article 16, du décret du 10 novembre 2004 instaurant un système d'échange de quotas d'émission de gaz à effet de serre, créant un Fonds wallon Kyoto et relatif aux mécanismes de flexibilité du Protocole de Kyoto, en coordination avec les entités compétentes de la Région wallonne en matière de financement de projet et le cas échéant, des entités chargées des relations internationales ;g) d'approuver les projets et les mécanismes flexibles réalisés au titre de la mise en oeuvre de l'Accord de Paris sur le Climat ;h) de proposer un programme et de mettre en oeuvre la décision du Gouvernement relative au financement climatique international, pour des projets de coopération bilatérale ou multilatérale, découlant des engagements pris dans le cadre de la Convention cadre des Nations-Unies sur les changements climatiques et de l'Accord de Paris sur le Climat ;i) d'assurer les missions visées à l'article 1er de la loi du 28 décembre 1964Documents pertinents retrouvés type loi prom. 28/12/1964 pub. 18/06/2010 numac 2010000336 source service public federal interieur Loi relative à la lutte contre la pollution atmosphérique fermer relative à la lutte contre la pollution atmosphérique ;j) d'assurer les missions qui lui sont confiées par l'arrêté du Gouvernement wallon du 15 juillet 2010 relatif à l'évaluation et la gestion de la qualité de l'air ambiant ;k) de procéder à l'interprétation des données récoltées dans le cadre de ses missions ;12° d'exercer une veille sur les projets de recherche, programmes et plans d'action en matière d'air et de climat ;13° de réaliser la mission de temporisation de certificats verts visée à l'article 42/1 du décret du 12 avril 2001 relatif à l'organisation du marché régional de l'électricité.» ; 2° au § 2, le mot « future » est remplacé par les mots « en cours d'élaboration » ;3° au § 3, alinéa 1er, les mots « « Air/Climat » » sont abrogés ;4° au § 3, l'alinéa 2 est complété par les mots : «, y compris les aspects liés aux zones basse émission ».
+
+Art. 4. L'article 4 du même arrêté est abrogé.
+
+Art. 5. L'intitulé du chapitre III du même arrêté est remplacé par ce qui suit : « CHAPITRE 3. - La plateforme de coordination transversale ».
+
+Art. 6. L'article 5 du même arrêté est remplacé par ce qui suit : «
+
+Art. 5. Il est créé une plateforme de coordination transversale au sein de l'Agence.
+
+La plateforme de coordination transversale est composée par : 1° le Président de l'Agence ;2° les directeurs. Dans les six mois qui suivent la désignation du Président, la plateforme de coordination transversale établit le règlement d'ordre intérieur de l'Agence et transmet au ministre le projet de programme de travail de l'Agence, qui vaut pour cinq années.
+
+La plateforme de coordination transversale facilite la mise en oeuvre et le suivi des projets de l'Agence.
+
+La plateforme de coordination transversale peut inviter toute personne à participer à ses travaux en raison de son expérience dans les matières traitées.
+
+La plateforme de coordination transversale est présidée par le Président de l'Agence et se réunit au minimum quatre fois par an.
+
+Les décisions de la plateforme de coordination transversale sont prises au consensus. En cas de parité de voix, la voix du Président est prépondérante. ».
+
+Art. 7. L'article 6 du même arrêté est remplacé par ce qui suit : «
+
+Art. 6. Chaque année civile, la plateforme de coordination transversale soumet au ministre une proposition de programme de travail pour l'année suivante, établi au regard des missions assignées à l'Agence par l'article 3. ».
+
+Art. 8. L'article 7 du même arrêté est abrogé.
+
+Art. 9. L'article 8 du même arrêté est remplacé par ce qui suit : «
+
+Art. 8. La plateforme de coordination transversale soumet au ministre ses besoins en personnel en fonction de l'évolution des missions de l'Agence. ».
+
+Art. 10. L'intitulé du chapitre IV du même arrêté est remplacé par ce qui suit : « CHAPITRE 4. - Le Président et le Comité d'accompagnement ».
+
+Art. 11. L'article 9 du même arrêté est remplacé par ce qui suit : «
+
+Art. 9. L'Agence est dirigée par un Président, qui relève du grade d'inspecteur général de rang A3, conformément à l'arrêté du Gouvernement wallon du 18 décembre 2003 portant le Code de la fonction publique wallonne.
+
+Le Président de l'Agence préside la plateforme de coordination transversale.
+
+Le Président est chargé de la gestion quotidienne. Il prend toutes les décisions relatives à l'organisation des travaux et au bon fonctionnement de l'Agence.
+
+Le Président de l'Agence fait partie intégrante du Comité de direction du Service public de Wallonie Agriculture, Ressources naturelles et Environnement et, à ce titre, participe, ou son délégué, aux délibérations.
+
+Le Président transmet au Gouvernement wallon, par l'intermédiaire du ministre, le rapport annuel qu'il établit. Ce rapport reprend l'état des lieux des missions exercées par l'Agence au cours de l'année précédente ainsi que le rapport de suivi du Plan Air Climat Energie à la suite des dernières données disponibles, dont les derniers inventaires d'émissions disponibles. Une fois approuvé, ce rapport est publié sur le site internet de l'Agence.
+
+En dehors de ces rapports périodiques, le ministre peut exiger à tout moment du président et de la plateforme de coordination transversale de l'Agence la production ou la communication d'informations relatives à l'exercice de leurs responsabilités. ».
+
+Art. 12. L'article 10 du même arrêté est remplacé par ce qui suit : « Art.10. § 1er. Il est créé un Comité d'accompagnement au sein de l'Agence visant principalement à optimiser les tâches et les dossiers entre les différents organismes.
+
+Le Comité d'accompagnement ne participe pas à l'établissement du budget, mais peut rendre un avis sur celui-ci. § 2. Le Comité d'accompagnement de l'Agence est composé : 1° du Président de l'Agence ;2° du Directeur général du Service public de Wallonie Agriculture, Ressources naturelles et Environnement, ou son délégué ;3° du Directeur général du Service public de Wallonie Territoire, Logement, Patrimoine et Energie, ou son délégué ;4° du Directeur général de l'Institut Scientifique de Service Public, ou son délégué ;5° du ou des représentants du ministre qui a les compétences de l'Agence dans ses attributions. Le Comité d'accompagnement est présidé par le Président de l'Agence et se réunit au minimum deux fois par an. ».
+
+Art. 13. Dans le même arrêté sont abrogés : 1° les articles 11, 12, 13 et 14 ;2° l'article 15, alinéa 1er ;3° l'article 16.
+
+Art. 14. L'article 17 du même arrêté est remplacé par ce qui suit : «
+
+Art. 17. La plateforme de coordination transversale établit annuellement une proposition budgétaire, accompagnée, le cas échéant, des modifications à apporter au programme de travail visé à l'article 5. Le projet de budget est transmis au ministre. La plateforme de coordination transversale peut, concomitamment à l'établissement de la proposition budgétaire visée à l'alinéa 1er, soumettre au ministre une proposition d'accroissement du cadre du personnel. ».
+
+Art. 15. Dans le même arrêté, sont abrogés : 1° la section 2 du chapitre V comportant les articles 18, 19 et 20 ;2° les articles 21 et 22.
+
+Art. 16. L'article 23 du même arrêté est remplacé par ce qui suit : «
+
+Art. 23. Dans le cadre de la gestion des plans et programmes visés à l'article 3, § 1er, 8°, b), l'Agence gère des comptes bancaires spécifiques ouverts auprès du caissier de la Région wallonne, sous la direction opérationnelle du Président. Les intérêts créditeurs de ces comptes sont également gérés par l'Agence au moyen d'un compte bancaire spécifique sous la direction opérationnelle du Président.
+
+Le Président décide de l'affectation des produits financiers découlant de la gestion des comptes spécifiques ouverts par l'Agence pour gérer les fonds de tiers obtenus dans le cadre des plans et programmes qu'elle met en oeuvre. ».
+
+Art. 17. L'article 24 du même arrêté est remplacé par ce qui suit : «
+
+Art. 24. Le ministre délégué à cette fin par le Gouvernement wallon met à la disposition de l'Agence un trésorier justiciable de la Cour des comptes chargé de la garde des fonds et des valeurs de l'Agence. ».
+
+Art. 18. Dans le même arrêté, sont abrogés : 1° l'article 25 ;2° la section IV du chapitre V comportant les articles 26 et 27.
+
+Art. 19. Les articles 28 à 31 du même arrêté sont abrogés.
+
+Art. 20. Le Ministre qui a le climat dans ses attributions et le Ministre qui a l'environnement dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+Namur, le 14 décembre 2023.
+
+Pour le Gouvernement : Le Ministre-Président, E. DI RUPO Le Ministre du Climat, de l'Energie, de la Mobilité et des Infrastructures, Ph. HENRY La Ministre de l'Environnement, de la Nature, de la Forêt, de la Ruralité et du Bien-être animal, C. TELLIER
