@@ -1,20 +1,22 @@
 {
   "id": "2020204244",
-  "title": "1 octobre 2020. - [Arrêté du Gouvernement wallon du 1er octobre 2020 fixant les modalités d'octroi d'une subvention pour l'achat d'un vélo de service et pour l'achat d'un vélo ou d'une remorque de vélo pour des activités de cyclologistique.] (Intitulé remplacé par ARW 2023-12-01/17 , art. 1, 003; En vigueur : 16-02-2024)",
-  "act": "NUMAC 2020204244",
+  "title": "1 OCTOBRE 2020. - [Arrêté du Gouvernement wallon du 1er octobre 2020 fixant les modalités d'octroi d'une subvention pour l'achat d'un vélo de service et pour l'achat d'un vélo ou d'une remorque de vélo pour des activités de cyclologistique.] (Intitulé remplacé par ARW 2023-12-01/17 , art. 1, 003; En vigueur : 16-02-2024)",
+  "act": "NUMAC 2020204244, dossier 2020-10-01/22",
   "made": "2020-10-01",
   "published": "2020-10-23",
-  "in_force": "2020-10-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 octobre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 16 février 2024)",
-  "kind": "enactment",
-  "text_as_of": "2020-10-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2020204244.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-02-16",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 16 février 2024 (En vigueur : 16-02-2024); entrée en vigueur du texte : 2 novembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2024-02-16",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020204244&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-02-16"
+    "Source": "Service public de Wallonie",
+    "Publication": "23 octobre 2020",
+    "Numéro": "2020204244",
+    "page": "76970",
+    "Dossier numéro": "2020-10-01/22",
+    "Entrée en vigueur": "2 novembre 2020"
   },
   "history": "current-only"
 }
