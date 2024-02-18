@@ -1,0 +1,3 @@
+# 13 DECEMBRE 2023. - Décret portant assentiment à l'Accord entre le Royaume de Belgique et l'Organisation des Nations Unies pour l'Education, la Science et la Culture sur l'établissement en Belgique par cette organisation d'un Bureau de Liaison auprès des institutions de l'Union Européenne, avec Annexe, faits à Paris le 3 juillet 2013
+
+Article 1. Article unique. L'Accord entre le Royaume de Belgique et l'Organisation des Nations Unies pour l'Education, la Science et la Culture sur l'établissement en Belgique par cette organisation d'un Bureau de Liaison auprès des institutions de l'Union Européenne, avec Annexe, faits à Paris le 3 juillet 2013, sortiront leur plein et entier effet.
