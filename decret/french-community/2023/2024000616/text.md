@@ -1,0 +1,9 @@
+# 20 DECEMBRE 2023. - Décret portant assentiment à l'Accord établissant une association entre l'Union européenne et ses Etats membres, d'une part, et l'Amérique centrale, d'autre part, fait à Tegucigalpa le 29 juin 2012
+
+Article 1er. L'Accord établissant une association entre l'Union européenne et ses Etats membres, d'une part, et l'Amérique centrale, d'autre part, fait à Tegucigalpa le 29 juin 2012, sortira son plein et entier effet.
+
+Article 2. Les modifications des Annexes à l'Accord, décidées conformément à l'article 345 de ce même Accord, sortiront leur plein et entier effet.
+
+Le Gouvernement de la Communauté française notifie à bref délai tout projet de modification des Annexes à l'Accord au Parlement de la Communauté française.
+
+Dans un délai de deux mois suivant la notification du Gouvernement de la Communauté française, visée à l'alinéa 2, le Parlement de la Communauté française peut, par dérogation à l'alinéa 1er, s'opposer à ce que toute modification des Annexes à l'Accord sorte ses pleins et entiers effets.
