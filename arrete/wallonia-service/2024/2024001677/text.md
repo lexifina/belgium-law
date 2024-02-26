@@ -1,0 +1,35 @@
+# 15 janvier 2024. - Arrêté ministériel relatif à l'approbation des référentiels de validation des compétences associés au métier de " Vendeur/Vendeuse en magasin "
+
+15 JANVIER 2024. - Arrêté ministériel relatif à l'approbation des référentiels de validation des compétences associés au métier de « Vendeur/Vendeuse en magasin »
+
+La Vice-Présidente et Ministre de l'Emploi, de la Formation, de la Santé, de l'Action sociale, de l'Egalité des Chances et des Droits des Femmes, Vu l'accord de coopération du 21 mars 2019 entre la Communauté française, la Région wallonne et la Commission communautaire française relatif à la validation des compétences ;
+
+Vu le décret du 2 mai 2019 portant assentiment à l'accord de coopération du 21 mars 2019 entre la Communauté française, la Région wallonne et la Commission communautaire française relatif à la validation des compétences ;
+
+Considérant l'approbation du Comité directeur du Consortium de validation des compétences du 11 octobre 2023, Arrête :
+
+Article 1er.Les référentiels de validation des compétences suivants sont approuvés :
+
+Métier
+
+Titre
+
+Code
+
+Vendeur/Vendeuse en magasin
+
+UC1 : Mener un entretien de vente
+
+VENDMAG1
+
+UC2 : Assurer le réassort, gérer la caisse et entretenir la surface de vente
+
+VENDMAG2
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa signature.
+
+Namur, le 15 janvier 2024.
+
+Ch. MORREALE
+
+Pour la consultation du tableau, voir image
