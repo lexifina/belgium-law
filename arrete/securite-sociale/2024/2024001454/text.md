@@ -1,0 +1,12 @@
+# 2 FEVRIER 2024. - Arrêté ministériel modifiant la liste jointe à l'arrêté royal du 23 novembre 2021 fixant les procédures, délais et conditions dans lesquelles l'assurance obligatoire soins de santé et indemnités intervient dans le coût des prestations pharmaceutiques visées à l'article 34, alinéa 1er, 5° a), 19°, 20° et 20bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994
+
+Article 1er. Dans la liste partie I, titre 1, chapitre II, section 5 de l'arrêté royal du 23 novembre 2021 fixant les procédures, délais et conditions dans lesquelles l'assurance obligatoire soins de santé et indemnités intervient dans le coût des prestations pharmaceutiques visées à l'article 34, alinéa 1er, 5° a), 19°, 20° et 20bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, les moyens suivants sont supprimés :
+
+(Image non reprise pour des raisons techniques, voir M.B. du 19-02-2024, p. 23559)
+
+Art. 2. Dans la Partie I, Titre 2, Chapitre I de la liste annexée au même arrêté, les modifications suivantes sont apportées :
+1° au § 10000, les dispositions suivantes sont supprimées :
+
+(Image non reprise pour des raisons techniques, voir M.B. du 19-02-2024, p. 23560)
+
+Art. 3. Le présent arrêté entre en vigueur le premier jour du mois qui suit l'expiration d'un délai de dix jours prenant cours le jour suivant sa publication au Moniteur belge.
