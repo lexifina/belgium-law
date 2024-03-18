@@ -1,0 +1,5 @@
+# 26 FEVRIER 2024. - Décret portant assentiment aux accords internationaux suivants : 1° l'Accord d'étape vers un accord de partenariat économique entre la Communauté européenne et ses Etats membres, d'une part, et la partie Afrique centrale, d'autre part, fait à Yaoundé et à Bruxelles le 22 janvier 2009; 2° l'Accord de partenariat économique d'étape entre la Côte d'Ivoire, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, fait à Abidjan le 26 novembre 2008 et à Bruxelles le 22 janvier 2009
+
+Article 1er. L'Accord d'étape vers un accord de partenariat économique entre la Communauté européenne et ses Etats membres, d'une part, et la partie Afrique centrale, d'autre part, fait à Yaoundé et à Bruxelles le 22 janvier 2009, sortira son plein et entier effet.
+
+Article 2. L'Accord de partenariat économique d'étape entre la Côte d'Ivoire, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, fait à Abidjan le 26 novembre 2008 et à Bruxelles le 22 janvier 2009, sortira son plein et entier effet.
