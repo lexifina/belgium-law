@@ -1,20 +1,24 @@
 {
   "id": "2022015053",
-  "title": "19 juin 2022. - Loi transposant la directive (UE) 2019/790 du Parlement européen et du Conseil du 17 avril 2019 sur le droit d'auteur et les droits voisins dans le marché unique numérique et modifiant les directives 96/9/CE et 2001/29/CE",
-  "act": "NUMAC 2022015053",
+  "title": "19 JUIN 2022. - Loi transposant la directive (UE) 2019/790 du Parlement européen et du Conseil du 17 avril 2019 sur le droit d'auteur et les droits voisins dans le marché unique numérique et modifiant les directives 96/9/CE et 2001/29/CE",
+  "act": "NUMAC 2022015053, dossier 2022-06-19/03",
   "made": "2022-06-19",
   "published": "2022-08-01",
-  "in_force": "2022-08-01",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 1er août 2022; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 mars 2024)",
-  "kind": "enactment",
-  "text_as_of": "2022-08-01",
-  "source_url": "https://etaamb.openjustice.be/fr/2022015053.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-03-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 mars 2024 (En vigueur : 21-03-2024); entrée en vigueur du texte : 1 août 2022",
+  "kind": "consolidation",
+  "text_as_of": "2024-03-21",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2022/06/19/2022015053/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2022015053.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-03-21"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2022-08-01",
+    "Numéro": "2022015053",
+    "page": "60173",
+    "Dossier numéro": "2022-06-19/03",
+    "Entrée en vigueur": "1 août 2022",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
