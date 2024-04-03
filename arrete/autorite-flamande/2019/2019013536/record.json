@@ -1,20 +1,22 @@
 {
   "id": "2019013536",
-  "title": "5 avril 2019. - Arrêté ministériel portant l'établissement des caractéristiques de la biomasse",
-  "act": "NUMAC 2019013536",
+  "title": "5 AVRIL 2019. - Arrêté ministériel portant l'établissement des caractéristiques de la biomasse",
+  "act": "NUMAC 2019013536, dossier 2019-04-05/49",
   "made": "2019-04-05",
   "published": "2019-07-12",
-  "in_force": "2019-07-12",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 12 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 3 avril 2024)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2019013536.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-04-03",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 3 avril 2024 (En vigueur : 03-04-2024); entrée en vigueur du texte : 22 juillet 2019",
+  "kind": "consolidation",
+  "text_as_of": "2024-04-03",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019013536&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-04-03"
+    "Source": "Autorité flamande",
+    "Publication": "12 juillet 2019",
+    "Numéro": "2019013536",
+    "page": "70838",
+    "Dossier numéro": "2019-04-05/49",
+    "Entrée en vigueur": "22 juillet 2019"
   },
   "history": "current-only"
 }
