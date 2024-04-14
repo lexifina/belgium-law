@@ -1,20 +1,24 @@
 {
   "id": "2019011778",
-  "title": "4 avril 2019. - Ordonnance portant sur la plate-forme d'échange électronique des données de santé",
-  "act": "NUMAC 2019011778",
+  "title": "4 AVRIL 2019. - Ordonnance portant sur la plate-forme d'échange électronique des données de santé",
+  "act": "NUMAC 2019011778, dossier 2019-04-04/38",
   "made": "2019-04-04",
   "published": "2019-05-02",
-  "in_force": "2019-05-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 14 avril 2024)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011778.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-04-14",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 14 avril 2024 (En vigueur : 14-04-2024); entrée en vigueur du texte : 12 mai 2019",
+  "kind": "consolidation",
+  "text_as_of": "2024-04-14",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2019/04/04/2019011778/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019011778.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "commission communautaire commune de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-04-14"
+    "Source": "Commission communautaire commune",
+    "Publication": "2019-05-02",
+    "Numéro": "2019011778",
+    "page": "42710",
+    "Dossier numéro": "2019-04-04/38",
+    "Entrée en vigueur": "12 mai 2019",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
