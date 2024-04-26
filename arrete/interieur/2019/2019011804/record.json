@@ -1,20 +1,22 @@
 {
   "id": "2019011804",
-  "title": "5 mai 2019. - Arrêté royal déterminant le modèle des lettres de convocation pour les élections du Parlement européen, de la Chambre des représentants, du Parlement wallon, du Parlement flamand, du Parlement de la Région de Bruxelles-Capitale, des membres bruxellois du Parlement flamand et du Parlement de la Communauté germanophone",
-  "act": "NUMAC 2019011804",
+  "title": "5 MAI 2019. - Arrêté royal déterminant le modèle des lettres de convocation pour les élections du Parlement européen, de la Chambre des représentants, du Parlement wallon, du Parlement flamand, du Parlement de la Région de Bruxelles-Capitale, des membres bruxellois du Parlement flamand et du Parlement de la Communauté germanophone",
+  "act": "NUMAC 2019011804, dossier 2019-05-05/01",
   "made": "2019-05-05",
   "published": "2019-05-09",
-  "in_force": "2019-05-09",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 9 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 26 avril 2024)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-09",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011804.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-04-26",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 26 avril 2024 (En vigueur : 26-04-2024); entrée en vigueur du texte : 9 mai 2019",
+  "kind": "consolidation",
+  "text_as_of": "2024-04-26",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019011804&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-04-26"
+    "Source": "Intérieur",
+    "Publication": "9 mai 2019",
+    "Numéro": "2019011804",
+    "page": "45212",
+    "Dossier numéro": "2019-05-05/01",
+    "Entrée en vigueur": "9 mai 2019"
   },
   "history": "current-only"
 }
