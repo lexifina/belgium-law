@@ -1,0 +1,11 @@
+# 21 MARS 2024. - Décret portant assentiment à l'accord de coopération du 22 décembre 2023 entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire commune, la Région wallonne et la Commission communautaire française concernant le traitement de données relatives à CoBRHA+
+
+Article 1er. Le présent décret règle des matières visées aux articles 127 et 128 de la Constitution, en vertu de l'article 138 de la Constitution.
+
+Article 2. Assentiment est donné à l'accord de coopération du 22 décembre 2023 entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire commune, la Région wallonne et la Commission communautaire française concernant le traitement de données relatives à CoBRHA+.
+
+### ANNEXE.
+
+Article N.
+
+(Image non reprise pour des raisons techniques, voir M.B. du 18-04-2024, p. 43855)
