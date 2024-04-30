@@ -1,0 +1,37 @@
+# Besluit van het afdelingshoofd van 12 april 2024 van de Afdeling Bodembeheer tot regeling van de delegatie van handtekening met het oog op de ondertekening van een akte tot vestiging van een hypotheek ten voordele van de OVAM
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het bestuursdecreet van 7 december 2018, artikel III.6, eerste lid;
+
+- het besluit van de administrateur-generaal van de Openbare Vlaamse Afvalstoffenmaatschappij van 1 december 2022 tot regeling van de delegatie van handtekening aan sommige personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij, artikel 3 en 16, 4°.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- het afdelingshoofd van de Afdeling Bodembeheer mevrouw Ann Cuyckens kan met oog op een efficiënte en resultaatgerichte organisatie en werking van de afdeling aan haar gedelegeerde aangelegenheden subdelegeren aan personeelsleden van de afdeling;
+
+- mevrouw Wendy Seghers, deskundige en mevrouw Ingrid van Ceulebroeck, adjunct van de directeur zijn personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij;
+
+- passend in een voorgenomen overdracht door mevrouw Marie Pepels en mevrouw Nadine Leijser, aanvaardt de OVAM als financiële zekerheid, zoals bedoeld in artikel 104, §2 of 109, §2 van het Bodemdecreet van 27 oktober 2006 de vestiging van een hypotheek in eerste rang in haar voordeel.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het Bodemdecreet van 27 oktober 2006;
+
+- het VLAREBO-besluit van 14 december 2007.
+
+HET AFDELINGSHOOFD VAN DE AFDELING BODEMBEHEER BESLUIT:
+
+### Artikel 1.
+
+Mevrouw Wendy Seghers en mevrouw Ingrid Van Ceulebroeck krijgen elk delegatie van handtekening om in het kantoor van Notaris Charly Van Cauwelaert met standplaats te Maaseik, Venlosesteenweg 17 de akte tot vestiging van een hypotheek ten voordele van de OVAM te ondertekenen. De hypotheek heeft betrekking op de gronden gelegen aan de Nagelstraat 14 en 14+ in Kinrooi, met volgende kadastrale gegevens: afdelingsnummer 72026, sectie B, perceelnummers 373 D en 373 E.
+
+### Artikel 2.
+
+Dit besluit treedt in werking op de dag van de bekendmaking ervan in het Belgisch Staatsblad.
