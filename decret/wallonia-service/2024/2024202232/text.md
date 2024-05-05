@@ -1,0 +1,3 @@
+# 14 MARS 2024. - Décret portant assentiment à l'Accord entre le Royaume de Belgique et le Grand-Duché de Luxembourg sur l'exercice des activités à but lucratif par certains membres de la famille du personnel de missions diplomatiques et de postes consulaires, signé à Bruxelles le 17 novembre 2021
+
+Article 1. Article unique. L'Accord entre le Royaume de Belgique et le Grand-Duché de Luxembourg sur l'exercice des activités à but lucratif par certains membres de la famille du personnel de missions diplomatiques et de postes consulaires, signé à Bruxelles le 17 novembre 2021, sortira son plein et entier effet.
