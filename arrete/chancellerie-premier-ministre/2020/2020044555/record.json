@@ -1,20 +1,22 @@
 {
   "id": "2020044555",
-  "title": "22 décembre 2020. - Arrêté royal portant création du Conseil national de sécurité, du Comité stratégique du renseignement et de la sécurité et du Comité de coordination du renseignement et de la sécurité",
-  "act": "NUMAC 2020044555",
+  "title": "22 DECEMBRE 2020. - Arrêté royal portant création du Conseil national de sécurité, du Comité stratégique du renseignement et de la sécurité et du Comité de coordination du renseignement et de la sécurité",
+  "act": "NUMAC 2020044555, dossier 2020-12-22/08",
   "made": "2020-12-22",
   "published": "2020-12-29",
-  "in_force": "2020-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 6 mai 2024)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044555.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-05-06",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 6 mai 2024 (En vigueur : 06-05-2024); entrée en vigueur du texte : 29 décembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2024-05-06",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020044555&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-05-06"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "29 décembre 2020",
+    "Numéro": "2020044555",
+    "page": "95769",
+    "Dossier numéro": "2020-12-22/08",
+    "Entrée en vigueur": "29 décembre 2020"
   },
   "history": "current-only"
 }
