@@ -1,0 +1,21 @@
+# 11 mars 2024. - Règlement modifiant le règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, repris dans la liste des prestations des implants et des dispositifs médicaux invasifs remboursables
+
+11 MARS 2024. - Règlement modifiant le règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, repris dans la liste des prestations des implants et des dispositifs médicaux invasifs remboursables
+
+Le Comité de l'assurance soins de santé de l'Institut national d'assurance maladie-invalidité, Vu la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, l'article 22, 11° ;
+
+Vu l'annexe I de l'Arrêté royal du 25 juin 2014 fixant les procédures, délais et conditions en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs ;
+
+Après en avoir délibéré au cours de sa réunion du 11 mars 2024, Arrête :
+
+Article 1er.A l'annexe du règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs concernant la procédure de demande pour les prestations relatives au remboursemt après l'attribution d'un numéro de suivi, les formulaires F-Form-I-06, F-Form-I-08, F-Form-I-12, F-Form-I-13, F-Form-I-19, F-Form-II-03, F-Form-II-05, F-Form-II-07 et F-Form-II-08 aux quels il est fait référence au chapitre « F. Chirurgie thoracique et cardiologie » de la liste, sont modifiés.
+
+Les formulaires F-Form-I-06, F-Form-I-08, F-Form-I-12, F-Form-I-13, F-Form-I-19, F-Form-II-03, F-Form-II-05, F-Form-II-07 et F-Form-II-08 suivent en annexe de ce règlement.
+
+Art. 2. Le présent règlement produit ses effets le 1er juin 2024.
+
+Bruxelles, le 11 mars 2024.
+
+Le Fonctionnaire Dirigeant, Mickaël DAUBIE, Directeur-général des soins de santé La Présidente, Anne KIRSCH,
+
+Pour la consultation du tableau, voir image
