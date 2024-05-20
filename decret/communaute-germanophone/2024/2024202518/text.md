@@ -1,0 +1,3 @@
+# 22 AVRIL 2024. - Décret portant assentiment au Protocole, fait à Kinshasa le 16 juillet 2010, modifiant la Convention entre le Royaume de Belgique et la République Démocratique du Congo en vue d'éviter la double imposition et de prévenir la fraude et l'évasion fiscales en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 23 mai 2007
+
+Article unique. - Le Protocole, fait à Kinshasa le 16 juillet 2010, modifiant la Convention entre le Royaume de Belgique et la République Démocratique du Congo en vue d'éviter la double imposition et de prévenir la fraude et l'évasion fiscales en matière d'impôts sur le revenu et sur la fortune, signée à Bruxelles le 23 mai 2007, sortira son plein et entier effet.
