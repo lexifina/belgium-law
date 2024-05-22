@@ -1,20 +1,24 @@
 {
   "id": "2017012747",
-  "title": "16 juin 2017. - Ordonnance relative aux enquêtes parlementaires de l'Assemblée réunie de la Commission communautaire commune",
-  "act": "NUMAC 2017012747",
+  "title": "16 JUIN 2017. - Ordonnance relative aux enquêtes parlementaires de l'Assemblée réunie de la Commission communautaire commune",
+  "act": "NUMAC 2017012747, dossier 2017-06-16/07",
   "made": "2017-06-16",
   "published": "2017-06-21",
-  "in_force": "2017-06-21",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 21 juin 2017; première version, avant le texte consolidé Justel déjà publié (en vigueur 22 mai 2024)",
-  "kind": "enactment",
-  "text_as_of": "2017-06-21",
-  "source_url": "https://etaamb.openjustice.be/fr/2017012747.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-05-22",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 22 mai 2024 (En vigueur : 22-05-2024); entrée en vigueur du texte : 21 juin 2017",
+  "kind": "consolidation",
+  "text_as_of": "2024-05-22",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2017/06/16/2017012747/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2017012747.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "commission communautaire commune de la region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-05-22"
+    "Source": "Commission communautaire commune - Région de Bruxelles-Capitale",
+    "Publication": "2017-06-21",
+    "Numéro": "2017012747",
+    "page": "67237",
+    "Dossier numéro": "2017-06-16/07",
+    "Entrée en vigueur": "21 juin 2017",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
