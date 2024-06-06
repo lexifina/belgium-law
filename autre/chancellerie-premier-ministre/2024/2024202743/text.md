@@ -1,0 +1,47 @@
+# 18 MAI 2024. - Déclaration de révision de la Constitution
+
+Article M. Déclaration de révision de la Constitution (1)
+Les Chambres déclarent qu'il y a lieu à révision:
+- de l'article 7bis de la Constitution;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau qui élargit l'accès et la garantie des droits prévus par la Constitution à l'ensemble des personnes se trouvant sous la juridiction de l'Etat belge;
+- du titre II de la Constitution, en vue d'y insérer des articles nouveaux contenant les droits déjà reconnus dans les conventions européennes et internationales ayant force obligatoire en Belgique;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau relatif à l'interprétation qui doit être donnée aux droits reconnus dans le titre II en conformité avec les traités internationaux et européens de protection des droits fondamentaux, ratifiés par la Belgique;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau visant à consacrer que l'interprétation de la Constitution ne peut viser la destruction des droits et libertés;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau relatif à la garantie des droits reconnus par le titre II;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau relatif aux conditions que doivent remplir les restrictions apportées aux droits reconnus par le titre II, pour autant que les dispositions de ce titre n'en disposent pas autrement;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau garantissant le droit à la sécurité;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau garantissant le droit à la vie et l'interdiction de la torture et de l'esclavage;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau garantissant de façon complète le droit à un procès équitable;
+- du titre II de la Constitution, en vue d'y insérer un article nouveau garantissant la liberté de circuler;
+- de l'article 10, alinéa 2, deuxième membre de phrase, de la Constitution;
+- de l'article 11bis, alinéa 2, de la Constitution, en vue de garantir une représentation plus équilibrée des genres dans les gouvernements;
+- de l'article 12, alinéa 3, de la Constitution, afin de respecter la jurisprudence européenne en ce qui concerne l'assistance d'un avocat dès la première audition;
+- de l'article 21 de la Constitution, en vue d'y ajouter, après l'alinéa 1er, un alinéa afin d'étendre la protection accordée aux ministres des cultes aux délégués des organisations reconnues par la loi qui offrent une assistance morale selon une conception philosophique non confessionnelle, visés à l'article 181, § 2;
+- de l'article 22 de la Constitution, en vue d'y ajouter un alinéa afin de conférer un effet direct horizontal aux règles relatives à la protection des données à caractère personnel; actuellement, en vertu de la jurisprudence de la Cour européenne des droits de l'homme, les règles relatives à la protection des données à caractère personnel ne produisent dans l'ordre juridique interne qu'un effet vertical, ces règles ne s'appliquent donc que dans les rapports entre les particuliers et l'Etat. Or, il s'indique de prévoir qu'elles s'appliquent également dans les rapports entre particuliers (effet horizontal);
+- de l'article 23 de la Constitution, en vue d'y ajouter un alinéa concernant le droit du citoyen à un service universel en matière de poste, de communication et de mobilité;
+- de l'article 25 de la Constitution, en vue d'élargir les garanties de la presse aux autres moyens d'information;
+- de l'article 28 de la Constitution;
+- de l'article 29 de la Constitution;
+- du titre III de la Constitution, en vue d'y insérer un article nouveau relatif à la décentralisation par service;
+- de l'article 43, § 2, de la Constitution;
+- de l'article 44 de la Constitution;
+- de l'article 46 de la Constitution, en vue d'y ajouter un alinéa pour offrir une solution lorsque les formations de gouvernement s'éternisent;
+- de l'article 48 de la Constitution;
+- de l'article 49 de la Constitution;
+- de l'article 56, alinéa 2, de la Constitution;
+- des dispositions du titre III, chapitre 1er, section II, de la Constitution;
+- de l'article 75 de la Constitution;
+- de l'article 77 de la Constitution;
+- de l'article 78 de la Constitution;
+- de l'article 82 de la Constitution;
+- de l'article 83 de la Constitution;
+- de l'article 96 de la Constitution, en vue d'y ajouter un alinéa sur l'octroi de la confiance, en vue d'offrir une solution lorsque les formations de gouvernement s'éternisent;
+- de l'article 100, alinéa 2, deuxième phrase, de la Constitution;
+- de l'article 111 de la Constitution;
+- de l'article 119, deuxième phrase, de la Constitution;
+- de l'article 142, alinéa 5, de la Constitution;
+- de l'article 150 de la Constitution;
+- de l'article 151, § 2, alinéa 2, deuxième phrase, de la Constitution;
+- de l'article 151, § 6, de la Constitution, afin de permettre également l'évaluation des chefs de corps du siège;
+- de l'article 174 de la Constitution;
+- de l'article 195 de la Constitution.
