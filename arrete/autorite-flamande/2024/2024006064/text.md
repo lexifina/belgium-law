@@ -1,0 +1,57 @@
+# Besluit van de administrateur-generaal van 7 juni 2024 van de Openbare Vlaamse Afvalstoffenmaatschappij tot wijziging van het besluit van de administrateur-generaal van de Openbare Vlaamse Afvalstoffenmaatschappij van 1 december 2022 tot regeling van de delegatie van handtekening aan sommige personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het bestuursdecreet van 7 december 2018, artikel III.6, eerste lid;
+
+- het besluit van de Vlaamse Regering van 30 oktober 2015 tot regeling van de delegatie van beslissingsbevoegdheden aan de hoofden van de departementen en van de intern verzelfstandigde agentschappen, artikel 20, §1.
+
+Motivering
+
+Dit besluit is gebaseerd op het volgende motief:
+
+- De delegaties van de administrateur-generaal worden op sommige punten aangepast enerzijds als gevolg van nieuwe of gewijzigde regelgeving die na 1 december 2022 in werking is getreden, anderzijds als gevolg van de veranderde praktijkwerking.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid;
+
+- het Bodemdecreet van 27 oktober 2006;
+
+- het decreet van 23 december 2011 betreffende het duurzaam beheer van materiaalkringlopen en afvalstoffen;
+
+- het besluit van de Vlaamse Regering van 20 mei 2005 tot vaststelling van de bijzondere regelen inzake de erkenning en de subsidiëring van kringloopcentra;
+
+- het besluit van de Vlaamse Regering van 13 januari 2006 houdende vaststelling van de rechtspositie van het personeel van de diensten van de Vlaamse overheid;
+
+- het VLAREBO-besluit van 14 december 2007;
+
+- het besluit van de Vlaamse Regering van 12 december 2008 tot uitvoering van titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid;
+
+- het VLAREL van 19 november 2010;
+
+- het VLAREMA-besluit van 17 februari 2012;
+
+- het besluit van de Vlaamse Regering van 21 juni 2013 betreffende de dierlijke bijproducten en afgeleide producten;
+
+- het besluit van de Vlaamse Regering van 15 juli 2022 over de subsidiëring van lokale besturen voor het afval- en materialenbeheer en tot opheffing van het besluit van de Vlaamse Regering van 23 januari 2004 betreffende de subsidiëring van bepaalde werken, leveringen en diensten die in het Vlaamse Gewest door of op initiatief van lokale besturen of ermee gelijkgestelde rechtspersonen worden uitgevoerd.
+
+DE ADMINISTRATEUR-GENERAAL VAN DE OPENBARE VLAAMSE AFVALSTOFFENMAATSCHAPPIJ BESLUIT:
+
+### Artikel 1.
+
+In artikel 8 van het besluit van de administrateur-generaal van de Openbare Vlaamse Afvalstoffenmaatschappij van 1 december 2022 tot regeling van de delegatie van handtekening aan sommige personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij wordt in punt 4° tussen de woorden “met uitzondering van” en de zinsnede “buitenlandse reizen,” het woord “meerdaagse” ingevoegd.
+
+### Artikel 2.
+
+Aan artikel 17 van hetzelfde besluit wordt een punt 32° toegevoegd, dat luidt als volgt:
+
+“32° de ontvankelijkheid en de gegrondheid van de subsidieaanvragen te beoordelen conform artikel 15 tot en met 18 van het besluit van de Vlaamse Regering van 15 juli 2022 over de subsidiëring van lokale besturen voor het afval- en materialenbeheer en tot opheffing van het besluit van de Vlaamse Regering van 23 januari 2004 betreffende de subsidiëring van bepaalde werken, leveringen en diensten die in het Vlaamse Gewest door of op initiatief van lokale besturen of ermee gelijkgestelde rechtspersonen worden uitgevoerd.”.
+
+### Artikel 3.
+
+Dit besluit treedt in werking op de dag van de ondertekening ervan.
