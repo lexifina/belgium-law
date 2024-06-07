@@ -1,20 +1,24 @@
 {
   "id": "2024002950",
-  "title": "28 mars 2024. - Loi portant dispositions en matière de digitalisation de la justice et dispositions diverses Ibis",
-  "act": "NUMAC 2024002950",
+  "title": "28 MARS 2024. - Loi portant dispositions en matière de digitalisation de la justice et dispositions diverses Ibis",
+  "act": "NUMAC 2024002950, dossier 2024-03-28/60",
   "made": "2024-03-28",
   "published": "2024-03-29",
-  "in_force": "2024-03-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 mars 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 7 juin 2024)",
-  "kind": "enactment",
-  "text_as_of": "2024-03-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2024002950.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-06-07",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 7 juin 2024 (En vigueur : 07-06-2024); entrée en vigueur du texte : 8 avril 2024",
+  "kind": "consolidation",
+  "text_as_of": "2024-06-07",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2024/03/28/2024002950/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2024002950.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-06-07"
+    "Source": "Justice",
+    "Publication": "2024-03-29",
+    "Numéro": "2024002950",
+    "page": "38622",
+    "Dossier numéro": "2024-03-28/60",
+    "Entrée en vigueur": "8 avril 2024",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
