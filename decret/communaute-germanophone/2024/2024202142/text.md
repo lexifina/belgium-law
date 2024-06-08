@@ -1,0 +1,3 @@
+# 25 MARS 2024. - Décret portant assentiment à l'Accord de coopération du 22 décembre 2023 entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire commune, la Région wallonne et la Commission communautaire française concernant le traitement de données relatives à CoBRHA+
+
+Article 1. Article unique - Assentiment est donné à l'Accord de coopération du 22 décembre 2023 entre l'Etat fédéral, la Communauté flamande, la Communauté française, la Communauté germanophone, la Commission communautaire commune, la Région wallonne et la Commission communautaire française concernant le traitement de données relatives à CoBRHA+.
