@@ -1,0 +1,5 @@
+# 18 MAI 2024. - Loi portant assentiment à l'accord de coopération du 21 mars 2024 entre l'Etat fédéral et la Communauté française relatif à la reconnaissance de la Caisse auxiliaire d'assurance maladie-invalidité et de la Caisse des soins de santé de HR Rail en qualité d'organismes assureurs de la Communauté française, et au contrôle des organismes assureurs de la Communauté française par l'Office de contrôle des mutualités et des unions nationales de mutualités
+
+Article 1er. La présente loi règle une matière visée à l'article 74 de la Constitution.
+
+Article 2. Assentiment est donné à l'accord de coopération du 21 mars 2024 entre l'Etat fédéral et la Communauté française relatif à la reconnaissance de la Caisse auxiliaire d'assurance maladie-invalidité et de la Caisse des soins de santé de HR Rail en qualité d'organismes assureurs de la Communauté française, et au contrôle des organismes assureurs de la Communauté française par l'Office de contrôle des mutualités et des unions nationales de mutualités.
