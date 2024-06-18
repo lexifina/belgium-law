@@ -1,0 +1,11 @@
+# 22 février 2024. - Arrêté ministériel déterminant le modèle de la demande d'agrément en qualité d'auteur d'études d'incidences sur l'environnement
+
+[Official consolidated text](https://etaamb.openjustice.be/fr/2024005021.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+
+Text as Justel publishes it, dated 2024-06-18. Justel notes no dated amendment.
+
+Made: 2024-02-22. Published: 2024-06-18.
+
+In-force basis: date de publication au Moniteur belge (18 juin 2024); texte tel que publié au Moniteur belge
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
