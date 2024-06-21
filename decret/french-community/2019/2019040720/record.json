@@ -1,20 +1,22 @@
 {
   "id": "2019040720",
-  "title": "21 février 2019. - Décret visant à renforcer la qualité et l'accessibilité de l'accueil de la petite enfance en Communauté française",
-  "act": "NUMAC 2019040720",
+  "title": "21 FEVRIER 2019. - Décret visant à renforcer la qualité et l'accessibilité de l'accueil de la petite enfance en Communauté française",
+  "act": "NUMAC 2019040720, dossier 2019-02-21/08",
   "made": "2019-02-21",
   "published": "2019-03-18",
-  "in_force": "2019-03-18",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 18 mars 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 juin 2024)",
-  "kind": "enactment",
-  "text_as_of": "2019-03-18",
-  "source_url": "https://etaamb.openjustice.be/fr/2019040720.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-06-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 juin 2024 (En vigueur : 21-06-2024); entrée en vigueur du texte : 1 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2024-06-21",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019040720&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-06-21"
+    "Source": "Communauté française",
+    "Publication": "18 mars 2019",
+    "Numéro": "2019040720",
+    "page": "27406",
+    "Dossier numéro": "2019-02-21/08",
+    "Entrée en vigueur": "1 septembre 2019"
   },
   "history": "current-only"
 }
