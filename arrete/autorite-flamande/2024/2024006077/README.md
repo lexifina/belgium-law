@@ -1,0 +1,11 @@
+# Besluit van het afdelingshoofd van 6 juni 2024 Bodembeheer tot het vaststellen van gronden gelegen in Herne als site 'Particuliere gronden met historische activiteiten in Herne'
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1039832&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Text as Justel publishes it, dated 2024-07-04. Justel notes no dated amendment.
+
+Made: 2024-06-06. Published: 2024-07-04.
+
+In-force basis: Vlaamse Codex: inwerkingtreding 4 juli 2024 (Belgisch Staatsblad 4 juli 2024)
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
