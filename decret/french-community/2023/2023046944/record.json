@@ -1,20 +1,24 @@
 {
   "id": "2023046944",
-  "title": "5 octobre 2023. - Décret relatif à la gouvernance, à la transparence, à l'autonomie et au contrôle des organismes, des sociétés de bâtiments scolaires et des sociétés de gestion patrimoniale qui dépendent de la Communauté française",
-  "act": "NUMAC 2023046944",
+  "title": "5 OCTOBRE 2023. - Décret relatif à la gouvernance, à la transparence, à l'autonomie et au contrôle des organismes, des sociétés de bâtiments scolaires et des sociétés de gestion patrimoniale qui dépendent de la Communauté française",
+  "act": "NUMAC 2023046944, dossier 2023-10-05/21",
   "made": "2023-10-05",
   "published": "2024-01-12",
-  "in_force": "2024-01-12",
-  "in_force_basis": "publication tardive au Moniteur belge le 12 janvier 2024 (acte du 5 octobre 2023); texte tel que publié au Moniteur belge le 12 janvier 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 16 juillet 2024)",
-  "kind": "enactment",
-  "text_as_of": "2024-01-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2023046944.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-07-16",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 16 juillet 2024 (En vigueur : 16-07-2024); entrée en vigueur du texte : 1 janvier 2024",
+  "kind": "consolidation",
+  "text_as_of": "2024-07-16",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2023/10/05/2023046944/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2023046944.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-07-16"
+    "Source": "Communauté française",
+    "Publication": "2024-01-12",
+    "Numéro": "2023046944",
+    "page": "4732",
+    "Dossier numéro": "2023-10-05/21",
+    "Entrée en vigueur": "1 janvier 2024",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
