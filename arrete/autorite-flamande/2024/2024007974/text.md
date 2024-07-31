@@ -1,0 +1,81 @@
+# Besluit van het afdelingshoofd van 31 juli 2024 van de afdeling Woonbeleid tot wijziging van het besluit van het afdelingshoofd van de afdeling Woonbeleid van het agentschap Wonen in Vlaanderen van 3 januari 2023 houdende de subdelegatie van de beslissingsbevoegdheden aan personeelsleden van de afdeling Woonbeleid
+
+Rechtsgronden
+
+- het besluit van de Vlaamse Regering van 16 december 2005 tot oprichting van het intern verzelfstandigd agentschap zonder rechtspersoonlijkheid Wonen in Vlaanderen, artikel 7, derde lid, gewijzigd bij het besluit van de Vlaamse Regering van 10 mei 2019;
+
+- het besluit van de Vlaamse Regering van 30 oktober 2015 tot regeling van de delegatie van beslissingsbevoegdheden aan de hoofden van de departementen en van de intern verzelfstandigde agentschappen, artikel 19;
+
+- het ministerieel besluit van 27 juli 2016 houdende delegatie van specifieke en aanvullende bevoegdheden aan de administrateur-generaal van het intern verzelfstandigd agentschap Wonen-Vlaanderen, artikel 2;
+
+- het besluit van de administrateur-generaal van 2 januari 2023 houdende de organisatie van het intern verzelfstandigd agentschap Wonen in Vlaanderen en houdende delegatie van bevoegdheden aan personeelsleden van het agentschap, artikel 6, eerste lid.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- de bijzondere wet van 8 augustus 1980 tot hervorming der instellingen, artikel 87, §1, gewijzigd bij de bijzondere wet van 16 juli 1993;
+
+- het decreet Bestuursdecreet van 7 december 2018, artikel III.4 en III.5;
+
+- de Vlaamse Codex Wonen van 2021, artikel 4.8 en 4.9;
+
+- het besluit van de Vlaamse Regering van 3 juni 2005 met betrekking tot de organisatie van de Vlaamse administratie, het laatst gewijzigd bij het besluit van de Vlaamse Regering van 3 mei 2024.
+
+HET AFDELINGSHOOFD VAN DE AFDELING WOONBELEID BESLUIT:
+
+### Artikel 1.
+
+In artikel 2 van het besluit van het afdelingshoofd van de afdeling Woonbeleid van het agentschap Wonen in Vlaanderen van 3 januari 2023 houdende de subdelegatie van de beslissingsbevoegdheden aan personeelsleden van de afdeling Woonbeleid, worden de volgende wijzigingen aangebracht:
+
+1° in paragraaf 1 wordt de tabel vervangen door wat volgt:
+
+“
+
+Naam |
+Functietitel |
+
+Veerle Geurts |
+Diensthoofd |
+
+”;
+
+2° in paragraaf 2, 1°, wordt de tabel vervangen door wat volgt:
+
+“
+
+Naam |
+Functietitel |
+
+Anita Smets |
+Beleidscoördinator |
+
+”;
+
+3° in paragraaf 2, 2°, wordt de tabel vervangen door wat volgt:
+
+“
+
+Naam |
+Functietitel |
+
+Anita Smets |
+Beleidscoördinator |
+
+”;
+
+4° in paragraaf 3 wordt de tabel vervangen door wat volgt:
+
+“
+
+Naam |
+Functietitel |
+
+Diederik Vermeir |
+Beleidscoördinator |
+
+”.
+
+### Artikel 2.
+
+Dit besluit heeft uitwerking met ingang van 31 juli 2024.
