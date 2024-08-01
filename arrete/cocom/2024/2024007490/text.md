@@ -1,0 +1,175 @@
+# 26 JUIN 2024. - Arrêté des Membres du Collège réuni de la Commission communautaire commune relatif aux descriptions de fonction des membres du personnel des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale
+
+Article 1er. Les descriptions de fonction des emplois suivants des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale sont annexées au présent arrêté :
+1. Direction 'Contrôle' (18)
+Contrôle_A1_Attaché_ContrôleAdministratif_FR
+Contrôle_A1_Attaché_ContrôleAdministratif_NL
+Contrôle_A1_Attaché_ContrôleFinancier_FR
+Contrôle_A1_Attaché_ContrôleFinancier_NL
+Contrôle_A2_PA_ContrôleAdm_FR
+Contrôle_A2_PA_ContrôleAdm_NL
+Contrôle_A2_PA_ContrôleFin_FR
+Contrôle_A2_PA_ContrôleFin_NL
+Contrôle_A3_Directeur_FR
+Contrôle_A3_Directeur_NL
+Contrôle_B1_Ass.Comptable_CtrlFinanc_FR
+Contrôle_B1_Ass.Comptable_CtrlFinanc_NL
+Contrôle_B1_Ass.Social_CtrlAdmin_FR
+Contrôle_B1_Ass.Social_CtrlAdmin_NL
+Contrôle_B1_Assistant_Contôleur_FR
+Contrôle_B1_Assistant_Contôleur_NL
+Contrôle_B1_Infiparamedical_FR
+Contrôle_B1_Infiparamedical_NL
+2. Direction 'Budget et Finances' (14)
+Budfin_A1_AttachéFinancier_FR
+Budfin_A1_AttachéFinancier_NL
+Budfin_A2_PAE_BudgetContrBudg_FR
+Budfin_A2_PAE_BudgetContrBudg_NL
+Budfin_A2_PAE_ComptaGestFin_FR
+Budfin_A2_PAE_ComptaGestFin_NL
+Budfin_A3_Directeur_FR
+Budfin_A3_Directeur_NL
+Budfin_B1_AssistantAdmin_FR
+Budfin_B1_AssistantAdmin_NL
+Budfin_B1_AssistantFinancier_FR
+Budfin_B1_AssistantFinancier_NL
+Budfin_C1_AdjointAdmin_FR
+Budfin_C1_AdjointAdmin_NL
+3. Direction 'Santé et Aide aux Personnes' (54)
+Beleid_A1_1èreLigne_FR
+Beleid_A1_1èreLigne_NL
+Beleid_A1_AideJusticiables_FR
+Beleid_A1_AideJusticiables_NL
+Beleid_A1_BusinessAnalyst_ExpertDonnées_FR
+Beleid_A1_BusinessAnalyst_ExpertDonnées_NL
+Beleid_A1_FonctionnaireMaintien_FR
+Beleid_A1_FonctionnaireMaintien_NL
+Beleid_A1_Généraliste_FR
+Beleid_A1_Généraliste_NL
+Beleid_A1_GestionnaireHospitalier_FR
+Beleid_A1_GestionnaireHospitalier_NL
+Beleid_A1_Inburgering_FR
+Beleid_A1_Inburgering_NL
+Beleid_A1_Juriste_FR
+Beleid_A1_Juriste_NL
+Beleid_A1_Médecin_FR
+Beleid_A1_Médecin_NL
+Beleid_A1_MPG_FR
+Beleid_A1_MPG_NL
+Beleid_A1_NonMarchand_FR
+Beleid_A1_NonMarchand_NL
+Beleid_A1_PremierMédecinExpert_FR
+Beleid_A1_PremierMédecinExpert_NL
+Beleid_A1_ProjectManagerIT_FR
+Beleid_A1_ProjectManagerIT_NL
+Beleid_A1_SantéMentale_FR
+Beleid_A1_SantéMentale_NL
+Beleid_A1_SpécialisteCrise_PlansDurgence_FR
+Beleid_A1_SpécialisteCrise_PlansDurgence_NL
+Beleid_A2_PA_APSuiviBudgétaire_FR
+Beleid_A2_PA_APSuiviBudgétaire_NL
+Beleid_A2_PA_ConseilConsultatif_FR
+Beleid_A2_PA_ConseilConsultatif_NL
+Beleid_A2_PA_MPG_FR
+Beleid_A2_PA_MPG_NL
+Beleid_A2_PAE_1L&AJ_FR
+Beleid_A2_PAE_1L&AJ_NL
+Beleid_A2_PAE_eHealth&AP_FR
+Beleid_A2_PAE_eHealth&AP_NL
+Beleid_A2_PAE_MPG_FR
+Beleid_A2_PAE_MPG_NL
+Beleid_A2_PAE_PlanificateurCrise_FR
+Beleid_A2_PAE_PlanificateurCrise_NL
+Beleid_A3_Directeur_FR
+Beleid_A3_Directeur_NL
+Beleid_B1_Ass.Admin_AntiDopage_FR
+Beleid_B1_Ass.Admin_AntiDopage_NL
+Beleid_B1_Ass.Admin_FR
+Beleid_B1_Ass.Admin_NL
+Beleid_B1_Infirmier_FR
+Beleid_B1_Infirmier_NL
+Beleid_C1_AdjointAdmin_FR
+Beleid_C1_AdjointAdmin_NL
+4. Direction 'Coordination en Procédures' (28)
+Process_A3_Directeur_FR
+Process_A3_Directeur_NL
+Process_B1_AssistantAdmin_FR Process_B1_AssistantAdmin_NL
+Process_CAT_A1_Généraliste_FR
+Process_CAT_A1_Généraliste_NL
+Process_CAT_A2_PA_FR
+Process_CAT_A2_PA_NL
+Process_CAT_B1_AssistantAdmin_FR
+Process_CAT_B1_AssistantAdmin_NL
+Process_CAT_C1_AdjointAdmin_FR
+Process_CAT_C1_AdjointAdmin_NL
+Process_Infra_A1_Ingénieur_FR Process_Infra_A1_Ingénieur_NL
+Process_PAJ_A1_Juriste_FR
+Process_PAJ_A1_Juriste_NL
+Process_PAJ_SRH_A2_PAE_FR
+Process_PAJ_SRH_A2_PAE_NL
+Process_SRH_A1_Equal_FR
+Process_SRH_A1_Equal_NL
+Process_SRH_A1_Généraliste_FR
+Process_SRH_A1_Généraliste_NL
+Process_SRH_B1_Ass.Admin_FR Process_SRH_B1_Ass.Admin_NL
+Process_SRH_C1_AdjointAdmin_FR
+Process_SRH_C1_AdjointAdmin_NL
+Process_SRH_D1_Commis_FR
+Process_SRH_D1_Commis_NL
+5. Observatoire de la Santé et du Social (26)
+OBS_A1_ChargéMissions_FR
+OBS_A1_ChargéMissions_NL
+OBS_A1_Coll.Scientifique_Datamanager_FR
+OBS_A1_Coll.Scientifique_Datamanager_NL
+OBS_A1_Coll.Scientifique_Evaluation_FR
+OBS_A1_Coll.Scientifique_Evaluation_NL
+OBS_A1_Coll.Scientifique_Qualitatif_FR
+OBS_A1_Coll.Scientifique_Qualitatif_NL
+OBS_A1_Coll.Scientifique_Quantitatif_FR
+OBS_A1_Coll.Scientifique_Quantitatif_NL
+OBS_A1_ProductOwnerBruSo_FR
+OBS_A1_ProductOwnerBruSo_NL
+OBS_A1_MédecinChercheur_FR
+OBS_A1_MédecinChercheur_NL
+OBS_A2_PA_CoordinateurScientifique_FR
+OBS_A2_PA_CoordinateurScientifique_NL
+OBS_A3_Directeur_FR
+OBS_A3_Directeur_NL
+OBS_B1_AssistantAdmin1_FR
+OBS_B1_AssistantAdmin1_NL
+OBS_B1_AssistantAdmin2_FR
+OBS_B1_AssistantAdmin2_NL
+OBS_B1_Documentaliste_FR
+OBS_B1_Documentaliste_NL
+OBS_C1_GestionnaireDonnéesBruSo_FR
+OBS_C1_GestionnaireDonnéesBruSo_NL
+6. Direction générale (14)
+DG_A1_DPO_FR
+DG_A1_DPO_NL
+DG_A1_ExpertCommunicationExterne_FR
+DG_A1_ExpertCommunicationExterne_NL
+DG_A1_PMO_FR
+DG_A1_PMO_NL
+DG_A2_PAE_PorteParole_RelationsExterieures_FR
+DG_A2_PAE_Stratégie&GrandsProjets_FR
+DG_A2_PAE_Stratégie&GrandsProjets_NL
+DG_A2_PAE_PorteParole_RelationsExterieures_NL
+DG_B1_AssistantCommunication_FR
+DG_B1_AssistantCommunication_NL
+DG_B1_AssistantDirection_FR
+DG_B1_AssistantDirection_NL
+
+Art. 2. Sont abrogés:
+1° l'arrêté ministériel de 20 janvier 2010 fixant la description de fonction des membres du personnel contractuels des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale;
+2° l'arrêté ministériel de 20 janvier 2010 fixant la description de fonction des commis auprès des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale;
+3° l'arrêté ministériel de 20 janvier 2010 fixant la description de fonction des adjoints auprès des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale;
+4° l'arrêté ministériel de 20 janvier 2010 fixant la description de fonction des assistants auprès des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale;
+5° l'arrêté ministériel de 20 janvier 2010 fixant la description de fonction des attachés, médecins et ingénieur auprès des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale;
+6° l'arrêté ministériel de 20 janvier 2010 fixant la description de fonction des Directeurs des Services du Collège réuni de la Commission communautaire commune de Bruxelles-Capitale.
+
+Art. 3. Le présent arrêté entre en vigueur le 1er août 2024.
+
+### ANNEXE.
+
+Art. N.
+(annexe non reprise pour des raisons techniques, voir M.B. du 30-07-2024, p. 90733)
