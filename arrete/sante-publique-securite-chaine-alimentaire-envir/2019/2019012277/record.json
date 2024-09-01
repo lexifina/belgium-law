@@ -1,20 +1,22 @@
 {
   "id": "2019012277",
-  "title": "26 avril 2019. - Arrêté royal fixant les critères d'agrément des psychologues cliniciens, ainsi que des maîtres de stage et services de stage",
-  "act": "NUMAC 2019012277",
+  "title": "26 AVRIL 2019. - Arrêté royal fixant les critères d'agrément des psychologues cliniciens, ainsi que des maîtres de stage et services de stage",
+  "act": "NUMAC 2019012277, dossier 2019-04-26/14",
   "made": "2019-04-26",
   "published": "2019-05-22",
-  "in_force": "2019-05-22",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 22 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2024)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-22",
-  "source_url": "https://etaamb.openjustice.be/fr/2019012277.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2024 (En vigueur : 01-09-2024); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2024-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019012277&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal sante publique, securite de la chaine alimentaire et environnement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-09-01"
+    "Source": "Sante Publique, Sécurité de la Chaine Alimentaire et Environnement",
+    "Publication": "22 mai 2019",
+    "Numéro": "2019012277",
+    "page": "48616",
+    "Dossier numéro": "2019-04-26/14",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
