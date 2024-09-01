@@ -1,0 +1,77 @@
+# Ministerieel besluit van 7 augustus 2024 tot vaststelling van de codes van goede praktijk voor de afbakening van een kadastrale werkzone en voor het gebruik van bodemmaterialen binnen een kadastrale werkzone, en van de standaardprocedure voor de opmaak van het technisch verslag voor het gebruik van bodemmaterialen
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het Bodemdecreet van 27 oktober 2006, artikel 138, gewijzigd bij de decreten van 28 maart 2014 en 8 december 2017;
+
+- het VLAREBO-besluit van 14 december 2007, artikel 7, artikel 163, vervangen bij het besluit van de Vlaamse Regering van 21 september 2018 en gewijzigd bij het besluit van de Vlaamse Regering van 22 december 2023, artikel 164, 2°, c), en artikel 180, vervangen bij het besluit van de Vlaamse Regering van 21 september 2018.
+
+Vormvereiste
+
+De volgende vormvereisten zijn vervuld:
+
+- Gelet op het voorstel van 1 maart 2024 van de OVAM van een code van goede praktijk voor de afbakening van een kadastrale werkzone;
+
+- Gelet op het voorstel van 1 maart 2024 van de OVAM van een code van goede praktijk voor het gebruik van bodemmaterialen binnen een kadastrale werkzone;
+
+- Gelet op het voorstel van 1 maart 2024 van de OVAM van een standaardprocedure voor de opmaak van een technisch verslag;
+
+- Het ontwerp van ministerieel besluit werd op 5 april 2024 onder het nummer ID BE-1406 meegedeeld aan de Europese Commissie overeenkomstig artikel 5, lid 1, van richtlijn (EU) 2015/1535 van het Europees Parlement en de Raad van 9 september 2015 ‘betreffende een informatieprocedure op het gebied van technische voorschriften en regels betreffende de diensten van de informatiemaatschappij’;
+
+- De Raad van State heeft advies nr. 76.661/16 gegeven op 4 juli 2024, met toepassing van artikel 84, §1, eerste lid, 2°, van de wetten op de Raad van State, gecoördineerd op 12 januari 1973.
+
+Juridisch kader
+
+Dit ministerieel besluit sluit aan bij de volgende regelgeving:
+
+- het ministerieel besluit van 16 mei 2020 tot vaststelling van de standaardprocedure voor het technisch verslag in de regeling over het gebruik van bodemmaterialen;
+
+- het ministerieel besluit van 27 maart 2019 tot vaststelling van de code van goede praktijk en van standaardprocedures voor het gebruik van bodemmaterialen in het kader van de regeling van het Bodemdecreet van 27 oktober 2006 en het VLAREBO-besluit van 14 december 2007.
+
+DE VLAAMSE MINISTER VAN JUSTITIE, HANDHAVING, OMGEVING, ENERGIE EN TOERISME BESLUIT:
+
+### Artikel 1.
+
+De code van goede praktijk voor de afbakening van een kadastrale werkzone, vermeld in artikel 163 van het VLAREBO-besluit van 14 december 2007, is vastgesteld in bijlage 1, gevoegd bij dit besluit.
+
+### Artikel 2.
+
+De code van goede praktijk voor het gebruik van bodemmaterialen binnen een kadastrale werkzone, vermeld in artikel 164, 2°, c), van het VLAREBO-besluit van 14 december 2007, is vastgesteld in bijlage 2, gevoegd bij dit besluit.
+
+### Artikel 3.
+
+De standaardprocedure voor de opmaak van een technisch verslag, vermeld in artikel 180 van het VLAREBO-besluit van 14 december 2007, is vastgesteld in bijlage 3, gevoegd bij dit besluit.
+
+### Artikel 4.
+
+Artikel 3 en bijlage 3 van het ministerieel besluit van 27 maart 2019 tot vaststelling van de codes van goede praktijk en van standaardprocedures voor het gebruik van bodemmaterialen in het kader van de regeling van het Bodemdecreet van 27 oktober 2006 en het VLAREBO-besluit van 14 december 2007, wordt opgeheven.
+
+### Artikel 5.
+
+Artikel 4 en bijlage 4 van het ministerieel besluit van 27 maart 2019 tot vaststelling van de codes van goede praktijk en van standaardprocedures voor het gebruik van bodemmaterialen in het kader van de regeling van het Bodemdecreet van 27 oktober 2006 en het VLAREBO-besluit van 14 december 2007, wordt opgeheven.
+
+### Artikel 6.
+
+Artikel 1 en bijlage 1 van het ministerieel besluit van 16 mei 2020 tot vaststelling van de standaardprocedure voor het technisch verslag in de regeling over het gebruik van bodemmaterialen, wordt opgeheven.
+
+### Artikel 7.
+
+Technische verslagen die voor de inwerkingtreding van dit besluit bij een erkende bodembeheerorganisatie, tussentijdse opslagplaats, grondreinigingscentrum en inrichting voor de opslag en behandeling van bagger- en ruimingsspecie worden ingediend en die na de inwerkingtreding ervan worden beoordeeld, worden getoetst aan de hand van de standaardprocedure voor de opmaak van een technisch verslag die gold op het ogenblik dat het technisch verslag werd ingediend.
+
+### Artikel 8.
+
+Dit besluit treedt in werking op 1 september 2024.
+
+### Bijlage 1
+
+Code van goede praktijk voor de afbakening van een kadastrale werkzone
+
+### Bijlage 2
+
+Code van goede praktijk voor het gebruik van bodemmaterialen binnen een kadastrale werkzone
+
+### Bijlage 3
+
+Standaardprocedure voor de opmaak van het technisch verslag
