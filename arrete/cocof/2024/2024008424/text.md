@@ -1,0 +1,83 @@
+# 29 août 2024. - Arrêté 2024/723 du Collège de la Commission communautaire française portant modification de diverses dispositions réglementaires applicables aux fonctionnaires des organismes d'intérêt public de la Commission communautaire française pour l'intégration d'un plan de personnel à l'Institut bruxellois francophone pour la formation professionnelle
+
+29 AOUT 2024. - Arrêté 2024/723 du Collège de la Commission communautaire française portant modification de diverses dispositions réglementaires applicables aux fonctionnaires des organismes d'intérêt public de la Commission communautaire française pour l'intégration d'un plan de personnel à l'Institut bruxellois francophone pour la formation professionnelle
+
+Le Collège de la Commission communautaire française, Vu le décret de la Commission communautaire française du 17 mars 1994 portant création de l'Institut bruxellois francophone pour la formation professionnelle, l'article 22, alinéa 1er, remplacé par le décret du 19 juillet 2012 et modifié par le décret du 28 avril 2016;
+
+Vu l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 portant le statut des fonctionnaires des organismes d'intérêt public de la Commission communautaire française ;
+
+Vu l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 relatif à l'exercice d'une fonction supérieure dans les organismes d'intérêt public communautaire française ;
+
+Vu l'arrêté du Collège de la Commission communautaire française du 21 février 2019 relatif à la carrière des fonctionnaires de l'Institut bruxellois francophone pour la formation professionnelle ;
+
+Vu l'arrêté 2019/559 du Collège de la Commission communautaire française du 23 mai 2019 fixant le cadre organique de l'Institut bruxellois francophone pour la formation professionnelle ;
+
+Vu l'avis du Comité de gestion de l'Institut bruxellois francophone pour la Formation professionnelle, donné le 26 avril 2024 ;
+
+Vu le rapport d'évaluation de l'impact du présent arrêté sur la situation respective des femmes et des hommes du 15 mai 2024 ;
+
+Vu le rapport d'évaluation de l'impact du présent arrêté sur la situation de la personne handicapée du 15 mai 2024 ;
+
+Vu l'accord du Membre du Collège chargé du budget donné en Collège le 30 mai 2024 ;
+
+Vu l'accord du Membre du Collège chargé de la fonction publique donné en Collège le 30 mai 2024 ;
+
+Vu le protocole n° 2024/18 du 19 juin 2024 du Comité de Secteur XV de la Commission communautaire française ;
+
+Vu l'avis 76.901/2/V du Conseil d'Etat, donné le 6 août 2024 en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973 ;
+
+Sur proposition du Membre du Collège chargé de la Formation professionnelle ;
+
+Après délibération, Arrête : CHAPITRE Ier. - Disposition générale
+
+Article 1er.Le présent arrêté règle une matière visée aux articles 127 et 128 de la Constitution en vertu de l'article 138 de celle-ci. CHAPITRE II. - Modifications de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 portant le statut des fonctionnaires des organismes d'intérêt public de la Commission communautaire française
+
+Art. 2. Dans la partie II de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 portant le statut des fonctionnaires des organismes d'intérêt public de la Commission communautaire française, l'article 5, modifié par l'arrêté 2017/1351 du Collège de la Commission communautaire française du 21 février 2019, article 11, est abrogé.
+
+Art. 3. Dans la partie II du même arrêté, sont insérés les articles 5/1 à 5/3 rédigés comme suit : «
+
+Art. 5/1.A des fins d'organisation du travail, le Conseil de direction élabore le plan de personnel et l'organigramme de l'Institut.
+
+Art. 5/2.§ 1er. Le plan de personnel est un plan dans lequel est déterminé, par niveau, par rang et par grade, le nombre de membres du personnel statutaires et contractuels exprimé en équivalents temps plein jugés nécessaires à l'exécution des missions assignées à l'Institut.
+
+Le Conseil de direction recommande au Collège au moins un plan de personnel par année budgétaire et le lui soumet au plus tard le 28 février de l'année d'exécution dudit plan. La recommandation du plan de personnel est accompagnée de l'avis du Comité de gestion dans le cadre de l'adoption du budget et des avis motivés qui clôturent la concertation du plan de personnel avec les organisations syndicales.
+
+La recommandation de plan de personnel doit être compatible avec les moyens budgétaires disponibles exprimés en année complète pour tous les emplois. § 2. Le Collège fixe le plan de personnel.
+
+En l'absence de recommandation du Conseil de direction dans les délais impartis, le Collège peut d'initiative fixer un plan de personnel.
+
+En l'absence de fixation par le Collège du plan de personnel, le dernier plan fixé reste d'application. § 3. Hormis pour les emplois de mandataires, la fixation par le Collège du plan de personnel implique l'autorisation d'occupation des emplois y prévus par recrutement, promotion, mutation ou engagement.
+
+Le plan de personnel est communiqué à tous les membres du personnel et publié au Moniteur belge.
+
+Art. 5/3.L'organigramme représente les liens fonctionnels, organisationnels et hiérarchiques au sein de l'Institut.
+
+Le Conseil de direction fixe l'organigramme en prenant en considération les missions confiées par le Collège ainsi que ses recommandations. Cet organigramme, ainsi que toutes les modifications qui y sont apportées, sont communiqués à tous les membres du personnel. »
+
+Art. 4. Dans la partie VI du même arrêté, l'article 53, modifié par l'arrêté 2017/1351 du Collège de la Commission communautaire française du 21 février 2019, article 43, est remplacé par ce qui suit : «
+
+Art. 53. Le plan de personnel visé à l'article 5/2 implique l'autorisation d'occupation des emplois y prévus par recrutement, promotion, mutation ou engagement. Le plan de personnel vaut déclaration de vacance par le Collège de tout emploi inoccupé ou de tout emploi qui cessera d'être occupé dans les six mois à venir, qui fait suite au départ du titulaire de l'emploi ou parce qu'il s'agit d'un nouveau besoin identifié ou d'une inoccupation temporaire.
+
+Le présent article n'est pas d'application aux emplois de mandataires. ».
+
+Art. 5. Dans l'article 62 alinéa 1er du même arrêté, modifié par l'arrêté 2017/1351 du Collège de la Commission communautaire française du 21 février 2019, article 48, le mot « cadre » est remplacé par les mots « plan de personnel ».
+
+Art. 6. Dans l'article 96, § 2, du même arrêté, les mots « cadre organique » sont remplacés par les mots « plan de personnel ». CHAPITRE III. - Modification de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 relatif à l'exercice d'une fonction supérieure dans les organismes d'intérêt public communautaire française
+
+Art. 7. Dans l'article 2 de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 relatif à l'exercice d'une fonction supérieure dans les organismes d'intérêt public communautaire française, le mot « cadre » est remplacé par les mots « plan de personnel ». CHAPITRE IV. - Modifications de l'arrêté du Collège de la Commission communautaire française du 21 février 2019 relatif à la carrière des fonctionnaires de l'Institut bruxellois francophone pour la formation professionnelle
+
+Art. 8. Dans l'article 2 de l'arrêté du Collège de la Commission communautaire française du 21 février 2019 relatif à la carrière des fonctionnaires de l'Institut bruxellois francophone pour la formation professionnelle, le 3° est abrogé.
+
+Art. 9. Dans l'article 8 du même arrêté, les modifications suivantes sont apportées : 1° Dans le paragraphe 1er, alinéa 1er, les mots « portée par note de service à la connaissance des » sont remplacés par les mots « envoyée par lettre recommandée électronique aux » ;2° Dans le paragraphe 1er, alinéa 2, les mots « La note de service » sont remplacés par le mot « Celle-ci » ;3° Dans le paragraphe 1er, les alinéas 3 et 4 sont abrogés ;4° Dans le paragraphe 2, les mots « ou par courrier électronique » sont insérés entre les mots « par lettre recommandée » et les mots « au Fonctionnaire dirigeant » ;5° Dans le paragraphe 2, les mots « soit le 1er jour ouvrable qui suit celui de la remise à l'intéressé ou celui de la présentation par la poste de la déclaration de vacance d'emploi.Le récépissé de la poste fait foi. » sont remplacés par les mots « le premier jour ouvrable qui suit la réception de la lettre recommandée électronique ». 6° Le paragraphe 3 est remplacé par ce qui suit : « § 3.Les propositions de promotion sont envoyées par lettre recommandée électronique aux fonctionnaires qui ont introduit leur candidature dans les formes et les délais prescrits ». 7° Dans le paragraphe 5, les mots « ou par courrier électronique » sont insérés entre les mots « par courrier recommandé » et les mots « adressé au Fonctionnaire dirigeant » ;8° Dans le paragraphe 5, in fine, sont ajouté les mots « ou de ce courrier électronique ». CHAPITRE V. - Dispositions finales
+
+Art. 10. L'arrêté du 23 mai 2019 du Collège de la Commission communautaire française fixant le cadre organique de l'Institut bruxellois francophone pour la formation professionnelle est abrogé.
+
+Art. 11. Les articles 3 et 4 entrent en vigueur le premier jour du mois qui suit un délai de dix jours à compter de la publication au Moniteur belge du présent arrêté.
+
+Les autres dispositions entrent en vigueur le jour de la publication au Moniteur belge du plan de personnel pour l'année 2025.
+
+Art. 12. Le Membre du Collège chargé de la Formation professionnelle est chargé de l'exécution du présent arrêté.
+
+Bruxelles, le 29 août 2024.
+
+La Présidente du Collège, Le Membre du Collège, chargé de la Formation professionnelle, B. TRACHTE B. CLERFAYT
