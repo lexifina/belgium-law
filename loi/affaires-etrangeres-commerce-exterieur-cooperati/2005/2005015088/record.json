@@ -1,20 +1,24 @@
 {
   "id": "2005015088",
-  "title": "25 mai 2005. - Loi portant assentiment au Protocole à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux polluants organiques persistants, et aux Annexes, faits à Aarhus le 24 juin 1998",
-  "act": "NUMAC 2005015088",
+  "title": "25 MAI 2005. - Loi portant assentiment au Protocole à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux polluants organiques persistants, et aux Annexes, faits à Aarhus le 24 juin 1998",
+  "act": "NUMAC 2005015088, dossier 2005-05-25/38",
   "made": "2005-05-25",
   "published": "2006-06-13",
-  "in_force": "2006-06-13",
-  "in_force_basis": "publication tardive au Moniteur belge le 13 juin 2006 (acte du 25 mai 2005); texte tel que publié au Moniteur belge le 13 juin 2006; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 septembre 2024)",
-  "kind": "enactment",
-  "text_as_of": "2006-06-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2005015088.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-09-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 septembre 2024 (En vigueur : 21-09-2024); entrée en vigueur du texte : 23 juin 2006",
+  "kind": "consolidation",
+  "text_as_of": "2024-09-21",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2005/05/25/2005015088/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2005015088.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal affaires etrangeres, commerce exterieur et cooperation au developpement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-09-21"
+    "Source": "Affaires étrangères, Commerce extérieur et Coopération au développement",
+    "Publication": "2006-06-13",
+    "Numéro": "2005015088",
+    "page": "30013",
+    "Dossier numéro": "2005-05-25/38",
+    "Entrée en vigueur": "23 juin 2006",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
