@@ -1,0 +1,11 @@
+# Besluit van de Vlaamse Regering van 18 maart 2011 tot regeling van de alternatieve investeringssubsidies, verstrekt door het Vlaams Infrastructuurfonds voor Persoonsgebonden Aangelegenheden
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1020321&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Current consolidated text as Justel publishes it (updated to 2024-09-21), dated 2024-09-21, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 2011-03-18. Published: 2011-06-16.
+
+In-force basis: Vlaamse Codex: geconsolideerde tekst; de jongste artikelversie is van kracht sinds 21 september 2024; inwerkingtreding van het document: 1 juli 2011
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
