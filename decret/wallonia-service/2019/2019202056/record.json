@@ -1,20 +1,24 @@
 {
   "id": "2019202056",
-  "title": "28 février 2019. - Décret relatif au contrôle des législations et réglementations relatives à la politique économique, à la politique de l'emploi et à la recherche scientifique ainsi qu'à l'instauration d'amendes administratives applicables en cas d'infraction à ces législations et réglementations",
-  "act": "NUMAC 2019202056",
+  "title": "28 FEVRIER 2019. - Décret relatif au contrôle des législations et réglementations relatives à la politique économique, à la politique de l'emploi et à la recherche scientifique ainsi qu'à l'instauration d'amendes administratives applicables en cas d'infraction à ces législations et réglementations",
+  "act": "NUMAC 2019202056, dossier 2019-02-28/25",
   "made": "2019-02-28",
   "published": "2019-05-03",
-  "in_force": "2019-05-03",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 3 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 27 septembre 2024)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-03",
-  "source_url": "https://etaamb.openjustice.be/fr/2019202056.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-09-27",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 27 septembre 2024 (En vigueur : 27-09-2024); entrée en vigueur du texte : 1 juillet 2019",
+  "kind": "consolidation",
+  "text_as_of": "2024-09-27",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2019/02/28/2019202056/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2019202056.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-09-27"
+    "Source": "Service public de Wallonie",
+    "Publication": "2019-05-03",
+    "Numéro": "2019202056",
+    "page": "43144",
+    "Dossier numéro": "2019-02-28/25",
+    "Entrée en vigueur": "1 juillet 2019",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
