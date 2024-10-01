@@ -1,20 +1,24 @@
 {
   "id": "2018031809",
-  "title": "30 juillet 2018. - Loi portant création de cellules de sécurité intégrale locales en matière de radicalisme, d'extrémisme et de terrorisme",
-  "act": "NUMAC 2018031809",
+  "title": "30 JUILLET 2018. - Loi portant création de cellules de sécurité intégrale locales en matière de radicalisme, d'extrémisme et de terrorisme",
+  "act": "NUMAC 2018031809, dossier 2018-07-30/50",
   "made": "2018-07-30",
   "published": "2018-09-14",
-  "in_force": "2018-09-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 septembre 2018; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er octobre 2024)",
-  "kind": "enactment",
-  "text_as_of": "2018-09-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2018031809.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2024-10-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er octobre 2024 (En vigueur : 01-10-2024); entrée en vigueur du texte : 24 septembre 2018",
+  "kind": "consolidation",
+  "text_as_of": "2024-10-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018031809/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2018031809.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal interieur",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2024-10-01"
+    "Source": "Intérieur",
+    "Publication": "2018-09-14",
+    "Numéro": "2018031809",
+    "page": "70835",
+    "Dossier numéro": "2018-07-30/50",
+    "Entrée en vigueur": "24 septembre 2018",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
