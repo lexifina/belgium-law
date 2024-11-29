@@ -1,0 +1,7 @@
+# 26 MARS 1968. - Arrêté royal relatif à la mise en vigueur de la loi au 28 décembre 1967 relative aux cours d'eau non navigables.
+
+Article 1. La loi du 28 décembre 1967 relative aux cours d'eau non navigables entre en vigueur le 1er novembre 1968.
+
+Art. 2. Les dispositions des règlements provinciaux approuvés conformément aux dispositions de la loi du 7 mai 1877 sur la police des cours d'eau non navigables ni flottables, qui ne sont pas contraires à la loi du 28 décembre 1967 ni aux règlements pris en exécution de cette loi, restent en vigueur jusqu'au jour de leur abrogation par les nouveaux règlements provinciaux pris en exécution de la loi du 28 décembre 1967.
+
+Art. 3. Le Ministre de l'Agriculture est chargé de l'exécution du présent arrêté.
