@@ -1,0 +1,3 @@
+# 16 JUIN 1970. - Arrêté ministériel fixant la compétence des provinces respectives en matière d'exécution de travaux de curage, d'entretien et de réparation à faire aux cours d'eau ou parties de cours d'eau de deuxième catégorie qui forment la limite de deux provinces.
+
+Article 1. Article unique. Les travaux de curage, d'entretien et de réparation à faire à un cours d'eau ou partie de cours d'eau de deuxième catégorie qui forme la limite de deux provinces sont exécutés par la province sur le territoire de laquelle coule le cours d'eau, immédiatement en amont du point à partir duquel il devient limitrophe, et, au cas où le début de la partie limitrophe coïnciderait avec l'origine du cours d'eau, par la province dont le gouverneur est compétent pour fixer cette origine.
