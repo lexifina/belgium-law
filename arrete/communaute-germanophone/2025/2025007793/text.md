@@ -1,0 +1,14 @@
+# 25 SEPTEMBRE 2025. - Arrêté du Gouvernement portant modification de l'arrêté du Gouvernement du 22 mai 2014 relatif aux accueillants autonomes
+
+Article 1er. L'article 29.2 de l'arrêté du Gouvernement du 22 mai 2014 relatif aux accueillants autonomes, inséré par l'arrêté du Gouvernement du 20 mai 2021 et modifié par les arrêtés du Gouvernement des 22 décembre 2022 et 14 décembre 2023, est complété par un § 4 rédigé comme suit :
+" § 4 - Si les accueillants autonomes changent de statut social avant le 1er août d'une année en cours, ils peuvent, sans préjudice des §§ 2 et 3, pour l'ensemble de leur activité d'accueillants autonomes au cours de l'année du changement, obtenir le subside auquel ils ont droit au 31 décembre de la même année. "
+
+Art. 2. Dans l'article 32 du même arrêté, modifié par les arrêtés du Gouvernement des 20 mai 2021, 22 décembre 2022 et 14 décembre 2023, il est inséré entre les alinéas 3 et 4, qui devient l'alinéa 5, un alinéa rédigé comme suit :
+" Par dérogation à l'alinéa 3, si les accueillants autonomes changent de statut social avant le 1er août d'une année en cours conformément à l'article 29.2, § 4, ils doivent en apporter la preuve dans les 30 jours suivant le changement. "
+
+Art. 3. Dans le même arrêté, il est inséré un article 58.4 rédigé comme suit :
+" Art. 58.4 - Par dérogation à l'article 32, alinéa 4, les accueillants autonomes qui ont changé de statut social au cours de l'année 2025, avant le 1er août, doivent en apporter la preuve au plus tard jusqu'au 31 décembre 2025. "
+
+Art. 4. Le présent arrêté produit ses effets le 1er janvier 2025.
+
+Art. 5. Le Ministre compétent en matière de Famille est chargé de l'exécution du présent arrêté.
