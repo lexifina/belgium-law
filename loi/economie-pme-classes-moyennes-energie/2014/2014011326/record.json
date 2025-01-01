@@ -1,20 +1,24 @@
 {
   "id": "2014011326",
-  "title": "8 mai 2014. - Loi portant des dispositions diverses en matière d'énergie",
-  "act": "NUMAC 2014011326",
+  "title": "8 MAI 2014. - Loi portant des dispositions diverses en matière d'énergie",
+  "act": "NUMAC 2014011326, dossier 2014-05-08/23",
   "made": "2014-05-08",
   "published": "2014-06-04",
-  "in_force": "2014-06-04",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 4 juin 2014; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2025)",
-  "kind": "enactment",
-  "text_as_of": "2014-06-04",
-  "source_url": "https://etaamb.openjustice.be/fr/2014011326.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2025 (En vigueur : 01-01-2025); entrée en vigueur du texte : 14 juin 2014",
+  "kind": "consolidation",
+  "text_as_of": "2025-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2014/05/08/2014011326/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2014011326.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-01-01"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "2014-06-04",
+    "Numéro": "2014011326",
+    "page": "42605",
+    "Dossier numéro": "2014-05-08/23",
+    "Entrée en vigueur": "14 juin 2014",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
