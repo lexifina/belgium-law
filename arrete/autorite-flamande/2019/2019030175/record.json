@@ -1,20 +1,22 @@
 {
   "id": "2019030175",
-  "title": "25 janvier 2019. - Arrêté du Gouvernement flamand portant autorisation et subvention d'une organisation qui fournit et gère une plate-forme numérique offrant des soins aux personnes handicapées",
-  "act": "NUMAC 2019030175",
+  "title": "25 JANVIER 2019. - Arrêté du Gouvernement flamand portant autorisation et subvention d'une organisation qui fournit et gère une plate-forme numérique offrant des soins aux personnes handicapées",
+  "act": "NUMAC 2019030175, dossier 2019-01-25/36",
   "made": "2019-01-25",
   "published": "2019-03-07",
-  "in_force": "2019-03-07",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 7 mars 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-03-07",
-  "source_url": "https://etaamb.openjustice.be/fr/2019030175.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2025 (En vigueur : 01-01-2025); entrée en vigueur du texte : 17 mars 2019",
+  "kind": "consolidation",
+  "text_as_of": "2025-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019030175&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "7 mars 2019",
+    "Numéro": "2019030175",
+    "page": "24514",
+    "Dossier numéro": "2019-01-25/36",
+    "Entrée en vigueur": "17 mars 2019"
   },
   "history": "current-only"
 }
