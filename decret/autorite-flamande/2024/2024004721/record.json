@@ -1,20 +1,24 @@
 {
   "id": "2024004721",
-  "title": "19 avril 2024. - Décret relatif à la fusion volontaire des communes de Lokeren et Moerbeke et portant modification de l'article 19septies decies du décret du 5 juillet 2002 réglant la dotation et la répartition du Fonds flamand des Communes, en ce qui concerne la désignation de la nouvelle commune, et de l'annexe au Décret électoral local et provincial du 8 juillet 2011 [...] (Intitulé modifié par <DCFL 2024-05-03/14 , art. 10, 002; En vigueur : 01-01-2025>)",
-  "act": "NUMAC 2024004721",
+  "title": "19 AVRIL 2024. - Décret relatif à la fusion volontaire des communes de Lokeren et Moerbeke et portant modification de l'article 19septies decies du décret du 5 juillet 2002 réglant la dotation et la répartition du Fonds flamand des Communes, en ce qui concerne la désignation de la nouvelle commune, et de l'annexe au Décret électoral local et provincial du 8 juillet 2011 [...] (Intitulé modifié par <DCFL 2024-05-03/14, art. 10, 002; En vigueur : 01-01-2025>)",
+  "act": "NUMAC 2024004721, dossier 2024-04-19/39",
   "made": "2024-04-19",
   "published": "2024-05-24",
-  "in_force": "2024-05-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 mai 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2025)",
-  "kind": "enactment",
-  "text_as_of": "2024-05-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2024004721.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2025 (En vigueur : 01-01-2025); entrée en vigueur du texte : 3 juin 2024",
+  "kind": "consolidation",
+  "text_as_of": "2025-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2024/04/19/2024004721/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2024004721.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2024-05-24",
+    "Numéro": "2024004721",
+    "page": "65028",
+    "Dossier numéro": "2024-04-19/39",
+    "Entrée en vigueur": "3 juin 2024",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
