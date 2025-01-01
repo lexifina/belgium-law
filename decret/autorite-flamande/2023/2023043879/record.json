@@ -1,20 +1,24 @@
 {
   "id": "2023043879",
-  "title": "23 juin 2023. - Décret portant subventionnement structurel des organisations clé pour mener le processus de transformation numérique du secteur culturel",
-  "act": "NUMAC 2023043879",
+  "title": "23 JUIN 2023. - Décret portant subventionnement structurel des organisations clé pour mener le processus de transformation numérique du secteur culturel",
+  "act": "NUMAC 2023043879, dossier 2023-06-23/11",
   "made": "2023-06-23",
   "published": "2023-08-08",
-  "in_force": "2023-08-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 août 2023; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2025)",
-  "kind": "enactment",
-  "text_as_of": "2023-08-08",
-  "source_url": "https://etaamb.openjustice.be/fr/2023043879.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2025 (En vigueur : 01-01-2025); entrée en vigueur du texte : 18 août 2023",
+  "kind": "consolidation",
+  "text_as_of": "2025-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2023/06/23/2023043879/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2023043879.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2023-08-08",
+    "Numéro": "2023043879",
+    "page": "65984",
+    "Dossier numéro": "2023-06-23/11",
+    "Entrée en vigueur": "18 août 2023",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
