@@ -1,20 +1,22 @@
 {
   "id": "2019011845",
-  "title": "4 avril 2019. - Arrêté royal relatif à la mise à disposition sur le marché et à l'utilisation des produits biocides",
-  "act": "NUMAC 2019011845",
+  "title": "4 AVRIL 2019. - Arrêté royal relatif à la mise à disposition sur le marché et à l'utilisation des produits biocides",
+  "act": "NUMAC 2019011845, dossier 2019-04-04/31",
   "made": "2019-04-04",
   "published": "2019-04-23",
-  "in_force": "2019-04-23",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 23 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-23",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011845.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2025 (En vigueur : 01-01-2025); entrée en vigueur du texte : 3 mai 2019",
+  "kind": "consolidation",
+  "text_as_of": "2025-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019011845&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal sante publique, securite de la chaine alimentaire et environnement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-01-01"
+    "Source": "Sante Publique, Sécurité de la Chaine Alimentaire et Environnement",
+    "Publication": "23 avril 2019",
+    "Numéro": "2019011845",
+    "page": "39911",
+    "Dossier numéro": "2019-04-04/31",
+    "Entrée en vigueur": "3 mai 2019"
   },
   "history": "current-only"
 }
