@@ -1,0 +1,3 @@
+# 24 MARS 2025. - Décret portant assentiment au Protocole, fait à Hanoi le 12 mars 2012, modifiant la Convention entre le Royaume de Belgique et la République socialiste du Vietnam tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et le Protocole, signés à Hanoi le 28 février 1996
+
+Article 1. Article unique - Le Protocole, fait à Hanoi le 12 mars 2012, modifiant la Convention entre le Royaume de Belgique et la République socialiste du Vietnam tendant à éviter les doubles impositions et à prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune, et le Protocole, signés à Hanoi le 28 février 1996, sortira son plein et entier effet.
