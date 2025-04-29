@@ -1,0 +1,19 @@
+# 27 mars 2025. - Arrêté 2024/2315 des Membres du Collège de la Commission communautaire française respectivement chargés de la fonction publique et de la formation professionnelle fixant le modèle de CV standardisé en application de l'article 43 § 3 de l'arrêté du Collège de la Commission communautaire française du 21 février 2019 relatif à la carrière des fonctionnaires des organismes d'intérêt public de la Commission communautaire française et de l'article 3 § 2 de l'arrêté du Collège de la Commission communautaire française du 20 septembre 2012 fixant les modalités de désignation de mandataires contractuels dans les organismes d'intérêt public de la Commission communautaire française au titre de l'article 26/1, alinéa 4, de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 portant le statut des fonctionnaires des organismes d'intérêt public de la Commission communautaire française
+
+27 MARS 2025. - Arrêté 2024/2315 des Membres du Collège de la Commission communautaire française respectivement chargés de la fonction publique et de la formation professionnelle fixant le modèle de CV standardisé en application de l'article 43 § 3 de l'arrêté du Collège de la Commission communautaire française du 21 février 2019 relatif à la carrière des fonctionnaires des organismes d'intérêt public de la Commission communautaire française et de l'article 3 § 2 de l'arrêté du Collège de la Commission communautaire française du 20 septembre 2012 fixant les modalités de désignation de mandataires contractuels dans les organismes d'intérêt public de la Commission communautaire française au titre de l'article 26/1, alinéa 4, de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 portant le statut des fonctionnaires des organismes d'intérêt public de la Commission communautaire française
+
+Les Membres du Collège chargés de la fonction publique et de la formation professionnelle, Vu l'arrêté du Collège de la Commission communautaire française du 21 février 2019 relatif à la carrière des fonctionnaires des organismes d'intérêt public de la Commission communautaire française, l'article 43 § 3;
+
+Vu l'arrêté du Collège de la Commission communautaire française du 20 septembre 2012 fixant les modalités de désignation de mandataires contractuels dans les organismes d'intérêt public de la Commission communautaire française au titre de l'article 26/1, alinéa 4, de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 portant le statut des fonctionnaires des organismes d'intérêt public de la Commission communautaire française, l'article 3 § 2 ;
+
+Arrêtent :
+
+Article 1er.En application de l'article 43 § 3 de l'arrêté du Collège de la Commission communautaire française du 21 février 2019 relatif à la carrière des fonctionnaires des organismes d'intérêt public de la Commission communautaire française et de l'article 3 § 2 de l'arrêté du Collège de la Commission communautaire française du 20 septembre 2012 fixant les modalités de désignation de mandataires contractuels dans les organismes d'intérêt public de la Commission communautaire française au titre de l'article 26/1, alinéa 4, de l'arrêté du Collège de la Commission communautaire française du 20 octobre 1994 portant le statut des fonctionnaires des organismes d'intérêt public de la Commission communautaire française, tout acte de candidature à un emploi de mandat à Bruxelles Formation doit comporter un CV standardisé, conformément au modèle figurant en annexe du présent arrêté.
+
+Art. 2. Le présent arrêté entre en vigueur le 1er mai 2025.
+
+Bruxelles, le 27 mars 2025.
+
+Pour le Collège : La Présidente du Collège, Le Membre du Collège, chargée de la fonction publique, chargé de la Formation professionnelle, B. TRACHTE B. CLERFAYT
+
+Pour la consultation du tableau, voir image
