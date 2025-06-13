@@ -1,20 +1,22 @@
 {
   "id": "2019030598",
-  "title": "22 mai 2019. - Arrêté du Gouvernement de la Communauté française portant exécution des articles 3, § 2, alinéas 3 et 5, 5, § 2, 7, § 2, 26, et 144, § 4, du décret du 13 septembre 2018 portant création du Service général de Pilotage des Ecoles et centres psycho-médico-sociaux et fixant le statut des directeurs de zone et délégués au contrat d'objectifs",
-  "act": "NUMAC 2019030598",
+  "title": "22 MAI 2019. - Arrêté du Gouvernement de la Communauté française portant exécution des articles 3, § 2, alinéas 3 et 5, 5, § 2, 7, § 2, 26, et 144, § 4, du décret du 13 septembre 2018 portant création du Service général de Pilotage des Ecoles et centres psycho-médico-sociaux et fixant le statut des directeurs de zone et délégués au contrat d'objectifs",
+  "act": "NUMAC 2019030598, dossier 2019-05-22/24",
   "made": "2019-05-22",
   "published": "2019-07-10",
-  "in_force": "2019-07-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 13 juin 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2019030598.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-06-13",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 13 juin 2025 (En vigueur : 13-06-2025); entrée en vigueur du texte : 23 avril 2019",
+  "kind": "consolidation",
+  "text_as_of": "2025-06-27",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019030598&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-06-13"
+    "Source": "Communauté française",
+    "Publication": "10 juillet 2019",
+    "Numéro": "2019030598",
+    "page": "69863",
+    "Dossier numéro": "2019-05-22/24",
+    "Entrée en vigueur": "23 avril 2019"
   },
   "history": "current-only"
 }
