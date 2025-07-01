@@ -1,0 +1,7 @@
+# 19 NOVEMBRE 2025. - Arrêté ministériel modifiant la liste jointe à l'arrêté royal du 23 novembre 2021 fixant les procédures, délais et conditions dans lesquelles l'assurance obligatoire soins de santé et indemnités intervient dans le coût des prestations pharmaceutiques visées à l'article 34, alinéa 1er, 5° a), 19°, 20° et 20° bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994
+
+Article 1er. Dans la partie II, titre 1, chapitre II, de la liste jointe comme annexe à l'arrêté royal du 23 novembre 2021 fixant les procédures, délais et conditions dans lesquelles l'assurance obligatoire soins de santé et indemnités intervient dans le coût des prestations pharmaceutiques visées à l'article 34, alinéa 1er, 5° a), 19°, 20° et 20bis de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, les mots " 27, § 5 et 29, § 9 " sont remplacés par les mots " 27/1, H.5., 29/1,A.5. et B.5.et 28/1, A.16., B.5. et C.2.2. " :
+
+Art. 2. Dans partie II, titre 1, chapitre II, de la liste jointe comme annexe au même arrêté, dans la version néerlandaise de la liste relative au " moulage ", les mots " ortopedische " et " schoeinen " sont respectivement remplacés par les mots " orthopedische " et " schoenen " ".
+
+Art. 3. Le présent arrêté entre en vigueur le 1er juillet 2025.
