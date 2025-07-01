@@ -1,0 +1,4 @@
+# 16 JUIN 2025. - Décision portant prolongation de la soumission de l'exportation des médicaments Zypadhera 405 mg susp. inj. lib. prol. (pdr. + solv.) i.m. flac. 405 mg + 3 ml, Zypadhera 300 mg susp. inj. lib. prol. (pdr. + solv.) i.m. flac. 300 mg + 3 ml et Zypadhera 210 mg susp. inj. lib. prol. (pdr. + solv.) i.m. flac. 210 mg + 3 ml destinés au marché belge à une autorisation préalable
+
+Article M.
+Decision de prolonger la soumission de l'exportation des médicaments Zypadhera 405 mg susp. inj. lib. prol. (pdr. + solv.) i.m. flac. 405 mg + 3 ml, Zypadhera 300 mg susp. inj. lib. prol. (pdr. + solv.) i.m. flac. 300 mg + 3 ml et Zypadhera 210 mg susp. inj. lib. prol. (pdr. + solv.) i.m. flac. 210 mg + 3 ml destinés au marché belge à une autorisation préalable jusqu'au 31 décembre 2025 inclus.Cette décision entre en vigueur le jour de sa notification aux distributeurs en gros.
