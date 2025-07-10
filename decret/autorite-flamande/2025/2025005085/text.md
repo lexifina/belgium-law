@@ -1,0 +1,7 @@
+# 27 JUIN 2025. - Décret portant assentiment à l'accord de coopération entre l'Etat fédéral, la Région wallonne, la Région flamande, la Région de Bruxelles-Capitale et la Communauté germanophone portant création d'une plateforme électronique dans le cadre de la procédure de demande unique de séjour à des fins d'emploi des travailleurs salariés étrangers, la procédure de demande pour les travailleurs salariés et les travailleurs indépendants étrangers et dans le cadre de la coordination de la politique relative à l'emploi et au séjour des travailleurs salariés et des travailleurs indépendants étrangers
+
+Article 1er. Le présent décret règle une matière régionale.
+
+Article 2. Assentiment est porté à l'accord de coopération du 31 janvier 2025 entre l'Etat fédéral, la Région wallonne, la Région flamande, la Région de Bruxelles-Capitale et la Communauté germanophone portant création d'une plateforme électronique dans le cadre de la procédure de demande unique de séjour à des fins d'emploi des travailleurs salariés étrangers, la procédure de demande pour les travailleurs salariés et les travailleurs indépendants étrangers et dans le cadre de la coordination de la politique relative à l'emploi et au séjour des travailleurs salariés et des travailleurs indépendants étrangers.
+
+Article 3. Le présent décret entre en vigueur le jour après la publication au Moniteur belge du dernier acte d'approbation des parties.
