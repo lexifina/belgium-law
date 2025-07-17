@@ -1,0 +1,31 @@
+# Besluit van de secretaris-generaal van 17 juni 2025 tot wijziging van het besluit van de secretaris-generaal van 22 januari 2024 tot toekenning van de erkenning als begeleider arbeidsmatige activiteiten in het kader van het gezondheids- en welzijnsbeleid aan Sint-Annendael Grauwzusters vanaf 1 januari 2024, wat betreft de naamswijziging van Sint-Annendael Grauwzusters
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- de bijzondere wet van 8 augustus 1980 tot hervorming der instellingen, artikel 20, gewijzigd bij de bijzondere wet van 16 juli 1993;
+
+- het decreet over de werk- en zorgtrajecten van 8 juli 2022, artikel 30;
+
+- het besluit van de Vlaamse Regering van 30 oktober 2015 tot regeling van de delegatie van beslissingsbevoegdheden aan de hoofden van de departementen en van de intern verzelfstandigde agentschappen, artikel 17, 5°;
+
+- het besluit van de Vlaamse Regering van 18 november 2022 houdende de uitvoering van het decreet van 8 juli 2022 over de werk- en zorgtrajecten, artikel 46 en 49, §1;
+
+- het besluit van de Vlaamse Regering van 12 mei 2023 over het Departement Zorg, artikel 12, eerste lid.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- de vaststelling dat de organisatie Sint-Annendael Grauwzusters van naam gewijzigd is;
+
+- dit dient administratief te worden rechtgezet en te worden aangepast in het erkenningsbesluit;
+
+- na onderzoek blijkt dat de naamswijziging geen impact heeft op de toegekende erkenning, het gaat louter om het aanpassen van een feitelijk identificatiegegeven van de organisatie.
+
+DE SECRETARIS-GENERAAL VAN HET DEPARTEMENT ZORG BESLUIT:
+
+### Enig artikel.
+
+In artikel 2 van het besluit van de secretaris-generaal van 22 januari 2024 tot toekenning van de erkenning als begeleider arbeidsmatige activiteiten in het kader van het gezondheids- en welzijnsbeleid aan Sint-Annendael Grauwzusters vanaf 1 januari 2024, worden de woorden “Sint-Annendael Grauwzusters” vervangen door de woorden “Zorggroep Annendael”.
