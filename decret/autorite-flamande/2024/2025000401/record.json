@@ -1,20 +1,24 @@
 {
   "id": "2025000401",
-  "title": "20 décembre 2024. - Décret contenant le budget des dépenses de la Communauté flamande pour l'année budgétaire 2025",
-  "act": "NUMAC 2025000401",
+  "title": "20 DECEMBRE 2024. - Décret contenant le budget des dépenses de la Communauté flamande pour l'année budgétaire 2025",
+  "act": "NUMAC 2025000401, dossier 2024-12-20/99",
   "made": "2024-12-20",
   "published": "2025-01-24",
-  "in_force": "2025-01-24",
-  "in_force_basis": "publication tardive au Moniteur belge le 24 janvier 2025 (acte du 20 décembre 2024); texte tel que publié au Moniteur belge le 24 janvier 2025; première version, avant le texte consolidé Justel déjà publié (en vigueur 16 août 2025)",
-  "kind": "enactment",
-  "text_as_of": "2025-01-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2025000401.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-08-16",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 16 août 2025 (En vigueur : 16-08-2025); entrée en vigueur du texte : 1 janvier 2025",
+  "kind": "consolidation",
+  "text_as_of": "2025-08-16",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2024/12/20/2025000401/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2025000401.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-08-16"
+    "Source": "Autorité flamande",
+    "Publication": "2025-01-24",
+    "Numéro": "2025000401",
+    "page": "8895",
+    "Dossier numéro": "2024-12-20/99",
+    "Entrée en vigueur": "1 janvier 2025",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
