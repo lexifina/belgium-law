@@ -1,20 +1,24 @@
 {
   "id": "2024006226",
-  "title": "16 mai 2024. - Décret portant sur les exclusions définitives et instituant des chambres inter-réseaux compétentes pour connaitre des recours à l'égard des décisions d'exclusion définitive",
-  "act": "NUMAC 2024006226",
+  "title": "16 MAI 2024. - Décret portant sur les exclusions définitives et instituant des chambres inter-réseaux compétentes pour connaitre des recours à l'égard des décisions d'exclusion définitive",
+  "act": "NUMAC 2024006226, dossier 2024-05-16/72",
   "made": "2024-05-16",
   "published": "2024-07-22",
-  "in_force": "2024-07-22",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 22 juillet 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 août 2025)",
-  "kind": "enactment",
-  "text_as_of": "2024-07-22",
-  "source_url": "https://etaamb.openjustice.be/fr/2024006226.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-08-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 août 2025 (En vigueur : 25-08-2025); entrée en vigueur du texte : 26 août 2024",
+  "kind": "consolidation",
+  "text_as_of": "2025-08-25",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2024/05/16/2024006226/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2024006226.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-08-25"
+    "Source": "Communauté française",
+    "Publication": "2024-07-22",
+    "Numéro": "2024006226",
+    "page": "87357",
+    "Dossier numéro": "2024-05-16/72",
+    "Entrée en vigueur": "26 août 2024",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
