@@ -1,20 +1,24 @@
 {
   "id": "2023042216",
-  "title": "13 avril 2023. - Décret relatif à l'organisation des jurys en charge des examens linguistiques et portant diverses mesures sur la capacité linguistique",
-  "act": "NUMAC 2023042216",
+  "title": "13 AVRIL 2023. - Décret relatif à l'organisation des jurys en charge des examens linguistiques et portant diverses mesures sur la capacité linguistique",
+  "act": "NUMAC 2023042216, dossier 2023-04-13/14",
   "made": "2023-04-13",
   "published": "2023-07-05",
-  "in_force": "2023-07-05",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 5 juillet 2023; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 août 2025)",
-  "kind": "enactment",
-  "text_as_of": "2023-07-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2023042216.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-08-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 août 2025 (En vigueur : 25-08-2025); entrée en vigueur du texte : 28 août 2023 14 septembre 2023",
+  "kind": "consolidation",
+  "text_as_of": "2025-08-25",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2023/04/13/2023042216/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2023042216.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-08-25"
+    "Source": "Communauté française",
+    "Publication": "2023-07-05",
+    "Numéro": "2023042216",
+    "page": "58845",
+    "Dossier numéro": "2023-04-13/14",
+    "Entrée en vigueur": "28 août 2023 14 septembre 2023",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
