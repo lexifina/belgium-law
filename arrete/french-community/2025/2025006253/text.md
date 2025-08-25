@@ -1,0 +1,41 @@
+# 18 JUILLET 2025. - Arrêté du Gouvernement de la Communauté française accordant, pour l'année 2025-2026, dérogation à diverses normes dans l'enseignement secondaire
+
+Article 1er. Conformément à l'article 19 du décret du 29 juillet 1992 portant organisation de l'enseignement secondaire de plein exercice, il est dérogé, pour l'année scolaire 2025-2026, aux normes de maintien pour les options, degrés et années d'études dans les établissements scolaires qui sont repris à l'annexe I du présent arrêté.
+
+Art. 2. Conformément à l'article 19 du décret du 29 juillet 1992 précité, il est dérogé, pour l'année scolaire 2025-2026, aux normes de maintien pour les options, degrés et années d'études dans les établissements scolaires qui sont repris à l'annexe II du présent arrêté, sur la base des indicateurs entraînant la délivrance automatique de la dérogation.
+
+Art. 3. Conformément à l'article 22, § 1er, alinéas 5 à 10, du décret du 29 juillet 1992 précité, il est accordé aux établissements scolaires qui sont repris à l'annexe III du présent arrêté, une dérogation à la globalisation du comptage des élèves pour une durée de cinq années scolaires consécutives à partir de l'année scolaire 2025-2026.
+
+Art. 4. Conformément à l'article 5, alinéa 4, de l'arrêté royal du 15 avril 1977 fixant les règles et les conditions de calcul du nombre d'emplois dans certaines fonctions du personnel auxiliaire d'éducation et du personnel administratif des établissements d'enseignement secondaire, il est dérogé à la condition de l'article 5, alinéa 1er, 1°, pour une période de cinq ans à partir de l'année scolaire 2025-2026 pour les établissements repris en annexe IV.
+
+Art. 5. Conformément à l'article 5quater, § 2, alinéa 3, du décret du 29 juillet 1992 précité, il est dérogé, pour l'année scolaire 2025-2026, à la disposition du même article § 2, alinéa 1er, pour les établissements scolaires qui sont repris à l'annexe V du présent arrêté, sur la base des critères et indicateurs fixés conformément à l'article 5sexies du même décret.
+
+Art. 6. Le présent arrêté entre en vigueur le 25 août 2025.
+
+Art. 7. Le Ministre qui a l'Education dans ses attributions est chargé de l'exécution du présent arrêté.
+
+### ANNEXES.
+
+Art. N1. Annexe 1.
+
+(Image non reprise pour des raisons techniques, voir M.B. du 25-08-2025, p. 67929)
+Vu pour être annexé à l'arrêté du Gouvernement de la Communauté française accordant, pour l'année 2025-2026, dérogation à diverses normes dans l'enseignement secondaire.
+Bruxelles, le 18 juillet 2025.
+La Ministre-Présidente, en charge du Budget, de l'Enseignement supérieur, de la Culture et des Relations internationales et intra-francophones,
+E. DEGRYSE
+La Ministre de l'Education et de l'Enseignement de promotion sociale,
+V. GLATIGNY
+
+Art. N2. Annexe 2.
+
+(Image non reprise pour des raisons techniques, voir M.B. du 25-08-2025, p. 67931)
+Vu pour être annexé à l'arrêté du Gouvernement de la Communauté française accordant, pour l'année 2025-2026, dérogation à diverses normes dans l'enseignement secondaire.
+Bruxelles, le 18 juillet 2025.
+La Ministre-Présidente, en charge du Budget, de l'Enseignement supérieur, de la Culture et des Relations internationales et intra-francophones,
+E. DEGRYSE
+La Ministre de l'Education et de l'Enseignement de promotion sociale,
+V. GLATIGNY
+
+Art. N3. Annexe 3.
+
+(Image non reprise pour des raisons techniques, voir M.B. du 25-08-2025, p. 67934)
