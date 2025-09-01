@@ -1,0 +1,5 @@
+# 29 AOUT 2025. - Indexation des seuils d'accès à l'aide juridique de deuxième ligne
+
+Article M.
+Conformément à l'article 508/13/4, § 2, du Code judiciaire, les montants fixés à l'article 508/13/1, alinéa 1er, 1° et 2° et à l'article 508/13/2, alinéa 1er, 1° et 2° sont adaptés, à chaque 1er septembre, compte tenu de l'évolution de l'indice des prix à la consommation calculé et nommé à cet effet, du mois de juillet de chaque année. Les alinéas 3 et 4 de la même disposition énoncent que " le nouveau montant est égal au montant de base, multiplié par le nouvel indice et divisé par l'indice de départ. Le résultat est arrondi à l'euro supérieur. "
+A partir du 1er septembre 2025, le montant prévu à l'article 508/13/1, paragraphe 1er, alinéa 1er, 1°, du Code judiciaire est de 1 612 euros ; le montant prévu à l'article 508/13/1 du Code judiciaire, paragraphe 1er, alinéa 1er, 2° est de 1 920 euros ; les montants prévus à l'article 508/13/2 du Code judiciaire, alinéa 1er, 1°, sont de 1 612 et 1 920 euros et les montants prévus à l'article 508/13/2 du Code judiciaire, alinéa 1er, 2°, sont de 1 920 et 2 226 euros.
