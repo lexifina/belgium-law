@@ -1,0 +1,21 @@
+# 21 MARS 2025. - Décret relatif aux objectifs finaux de remplacement dans le premier degré de l'enseignement secondaire, en ce qui concerne les compétences clés " compétences en mathématiques, sciences exactes et technologie " et " compétences en matière de conscience historique ", à l'initiative de la Federatie Steinerscholen Vlaanderen vzw
+
+Article 1er. Le présent décret règle une matière communautaire.
+
+Article 2. La demande d'objectifs finaux de remplacement dans le premier degré de l'enseignement secondaire, introduite par la Federatie Steinerscholen Vlaanderen vzw, Diksmuidelaan 127 à 2600 Berchem pour les compétences clés suivantes, est recevable :
+
+1° compétences en mathématiques, sciences exactes et technologie ;
+
+2° compétences en matière de conscience historique.
+
+Les objectifs finaux de remplacement visés à l'alinéa 1er sont déclarés équivalents.
+
+Article 3. Les objectifs finaux de remplacement visés à l'alinéa 2 figurent à l'annexe jointe au présent décret.
+
+Article 4. Le présent décret entre en vigueur le 1er septembre 2025.
+
+### ANNEXE.
+
+Article N.
+
+(Image non reprise pour des raisons techniques, voir M.B. du 03-04-2025, p. 41130)
