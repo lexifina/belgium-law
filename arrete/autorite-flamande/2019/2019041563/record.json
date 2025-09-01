@@ -1,20 +1,22 @@
 {
   "id": "2019041563",
-  "title": "26 avril 2019. - Arrêté du Gouvernement flamand portant les mesures d'exécution concernant la formation duale dans l'enseignement secondaire spécial des formes d'enseignement 3 et 4 et diverses autres mesures",
-  "act": "NUMAC 2019041563",
+  "title": "26 AVRIL 2019. - Arrêté du Gouvernement flamand portant les mesures d'exécution concernant la formation duale dans l'enseignement secondaire spécial des formes d'enseignement 3 et 4 et diverses autres mesures",
+  "act": "NUMAC 2019041563, dossier 2019-04-26/51",
   "made": "2019-04-26",
   "published": "2019-08-02",
-  "in_force": "2019-08-02",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 2 août 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-08-02",
-  "source_url": "https://etaamb.openjustice.be/fr/2019041563.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2025 (<Abrogé par AGF 2022-07-15/44 , art. 113,2°, 003; En vigueur : 01-09-2025); entrée en vigueur du texte : 1 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2025-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019041563&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-09-01"
+    "Source": "Autorité flamande",
+    "Publication": "2 août 2019",
+    "Numéro": "2019041563",
+    "page": "75860",
+    "Dossier numéro": "2019-04-26/51",
+    "Entrée en vigueur": "1 septembre 2019"
   },
   "history": "current-only"
 }
