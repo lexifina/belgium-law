@@ -1,0 +1,12 @@
+# 26 JUIN 2025. - Arrêté du Gouvernement modifiant l'arrêté du Gouvernement du 7 février 2019 fixant les épreuves pour lesquelles une dispense de l'examen final C est possible
+
+Article 1er. A l'article 1er de l'arrêté du Gouvernement du 7 février 2019 fixant les épreuves pour lesquelles une dispense de l'examen final C est possible, modifié par les arrêtés du Gouvernement des 18 juin 2020 et 9 septembre 2021, les modifications suivantes sont apportées :
+1° l'article est complété par un 3.1° rédigé comme suit :
+" 3.1° programme d'apprentissage traiteur-organisateur de banquets (A13) :
+a) épreuve "cuisine";
+b) épreuve "travail théorique"; "
+2° le 21° est abrogé.
+
+Art. 2. Le présent arrêté entre en vigueur le 1er septembre 2025.
+
+Art. 3. Le Ministre compétent en matière de Formation est chargé de l'exécution du présent arrêté.
