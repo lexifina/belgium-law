@@ -1,20 +1,24 @@
 {
   "id": "2022031670",
-  "title": "25 mars 2022. - Décret réglant certains aspects des formations duales dans l'éducation des adultes",
-  "act": "NUMAC 2022031670",
+  "title": "25 MARS 2022. - Décret réglant certains aspects des formations duales dans l'éducation des adultes",
+  "act": "NUMAC 2022031670, dossier 2022-03-25/15",
   "made": "2022-03-25",
   "published": "2022-05-31",
-  "in_force": "2022-05-31",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 31 mai 2022; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2022-05-31",
-  "source_url": "https://etaamb.openjustice.be/fr/2022031670.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2025 (En vigueur : 01-09-2025); entrée en vigueur du texte : 10 juin 2022",
+  "kind": "consolidation",
+  "text_as_of": "2025-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2022/03/25/2022031670/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2022031670.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-09-01"
+    "Source": "Autorité flamande",
+    "Publication": "2022-05-31",
+    "Numéro": "2022031670",
+    "page": "45682",
+    "Dossier numéro": "2022-03-25/15",
+    "Entrée en vigueur": "10 juin 2022",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
