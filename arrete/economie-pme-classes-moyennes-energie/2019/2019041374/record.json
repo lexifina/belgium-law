@@ -1,20 +1,22 @@
 {
   "id": "2019041374",
-  "title": "4 juillet 2019. - Arrêté ministériel déterminant les modèles de formulaires destinés à la collecte de données relatives à l'établissement du bilan du gaz naturel, de l'hydrogène, de l'électricité et de la chaleur et l'établissement des statistiques concernant les prix du gaz et de l'électricité",
-  "act": "NUMAC 2019041374",
+  "title": "4 JUILLET 2019. - Arrêté ministériel déterminant les modèles de formulaires destinés à la collecte de données relatives à l'établissement du bilan du gaz naturel, de l'hydrogène, de l'électricité et de la chaleur et l'établissement des statistiques concernant les prix du gaz et de l'électricité",
+  "act": "NUMAC 2019041374, dossier 2019-07-04/05",
   "made": "2019-07-04",
   "published": "2019-07-15",
-  "in_force": "2019-07-15",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 15 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 12 septembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-15",
-  "source_url": "https://etaamb.openjustice.be/fr/2019041374.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-09-12",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 12 septembre 2025 (En vigueur : 12-09-2025); entrée en vigueur du texte : 25 juillet 2019",
+  "kind": "consolidation",
+  "text_as_of": "2025-09-12",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019041374&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal economie, p.m.e., classes moyennes et energie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-09-12"
+    "Source": "Economie, PME, Classes moyennes et Energie",
+    "Publication": "15 juillet 2019",
+    "Numéro": "2019041374",
+    "page": "71066",
+    "Dossier numéro": "2019-07-04/05",
+    "Entrée en vigueur": "25 juillet 2019"
   },
   "history": "current-only"
 }
