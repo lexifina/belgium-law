@@ -1,20 +1,24 @@
 {
   "id": "2025002542",
-  "title": "21 mars 2025. - Ordonnance modifiant l'ordonnance du 2 mai 2013 portant le Code bruxellois de l'Air, du Climat et de la Maîtrise de l'Energie en vue d'autoriser, jusqu'au 31 décembre 2026, l'accès de certains véhicules à la zone de basses émissions",
-  "act": "NUMAC 2025002542",
+  "title": "21 MARS 2025. - Ordonnance modifiant l'ordonnance du 2 mai 2013 portant le Code bruxellois de l'Air, du Climat et de la Maîtrise de l'Energie en vue d'autoriser, jusqu'au 31 décembre 2026, l'accès de certains véhicules à la zone de basses émissions",
+  "act": "NUMAC 2025002542, dossier 2025-03-21/05",
   "made": "2025-03-21",
   "published": "2025-03-28",
-  "in_force": "2025-03-28",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 28 mars 2025; première version, avant le texte consolidé Justel déjà publié (en vigueur 16 septembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2025-03-28",
-  "source_url": "https://etaamb.openjustice.be/fr/2025002542.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-09-16",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 16 septembre 2025 (En vigueur : 16-09-2025); entrée en vigueur du texte : 1 janvier 2025",
+  "kind": "consolidation",
+  "text_as_of": "2025-09-16",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2025/03/21/2025002542/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2025002542.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-09-16"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "2025-03-28",
+    "Numéro": "2025002542",
+    "page": "39473",
+    "Dossier numéro": "2025-03-21/05",
+    "Entrée en vigueur": "1 janvier 2025",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
