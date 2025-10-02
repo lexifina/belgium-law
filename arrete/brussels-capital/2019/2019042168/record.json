@@ -1,20 +1,22 @@
 {
   "id": "2019042168",
-  "title": "26 septembre 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale déterminant les grades des agents de Bruxelles Environnement qui constituent un même degré de la hiérarchie, en application de l'article 43 des lois sur l'emploi des langues en matière administrative, coordonnées le 18 juillet 1966",
-  "act": "NUMAC 2019042168",
+  "title": "26 SEPTEMBRE 2019. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale déterminant les grades des agents de Bruxelles Environnement qui constituent un même degré de la hiérarchie, en application de l'article 43 des lois sur l'emploi des langues en matière administrative, coordonnées le 18 juillet 1966",
+  "act": "NUMAC 2019042168, dossier 2019-09-26/08",
   "made": "2019-09-26",
   "published": "2019-12-24",
-  "in_force": "2019-12-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 décembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 2 octobre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-12-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2019042168.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-10-02",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 2 octobre 2025 (<Abrogé par ARR 2025-07-10/18 , art. 3, 002; En vigueur : 02-10-2025); entrée en vigueur du texte : 3 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2025-10-02",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019042168&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "region de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-10-02"
+    "Source": "Région de Bruxelles-Capitale",
+    "Publication": "24 décembre 2019",
+    "Numéro": "2019042168",
+    "page": "116395",
+    "Dossier numéro": "2019-09-26/08",
+    "Entrée en vigueur": "3 janvier 2020"
   },
   "history": "current-only"
 }
