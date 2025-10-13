@@ -1,0 +1,3 @@
+# 22 SEPTEMBRE 2025. - Arrêté royal remplaçant l'annexe de l'arrêté royal du 23 octobre 2022 relatif aux zones sensibles dans le cadre de la loi du 17 février 2022 introduisant des mesures de sécurité supplémentaires pour la fourniture de services mobiles 5G
+
+Article M. Le 22 septembre 2025 a été adopté l'arrêté royal remplaçant l'annexe de l'arrêté royal du 23 octobre 2022 relatif aux zones sensibles dans le cadre de la loi du 17 février 2022 introduisant des mesures de sécurité supplémentaires pour la fourniture de services mobiles 5G. Cet arrêté exécute l'article 105, § 4, alinéa 8 de la loi du 13 juin 2005 relative aux communications électroniques.
