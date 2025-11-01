@@ -1,20 +1,24 @@
 {
   "id": "2021031828",
-  "title": "8 juillet 2021. - Décret transposant la directive (UE) 2018/958 du Parlement européen et du Conseil du 28 juin 2018 relative à un contrôle de proportionnalité avant l'adoption d'une nouvelle réglementation de professions pour les matières réglées par l'article 138 de la Constitution",
-  "act": "NUMAC 2021031828",
+  "title": "8 JUILLET 2021. - Décret transposant la directive (UE) 2018/958 du Parlement européen et du Conseil du 28 juin 2018 relative à un contrôle de proportionnalité avant l'adoption d'une nouvelle réglementation de professions pour les matières réglées par l'article 138 de la Constitution",
+  "act": "NUMAC 2021031828, dossier 2021-07-08/04",
   "made": "2021-07-08",
   "published": "2021-07-14",
-  "in_force": "2021-07-14",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 14 juillet 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er novembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2021-07-14",
-  "source_url": "https://etaamb.openjustice.be/fr/2021031828.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-11-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er novembre 2025 (En vigueur : 01-11-2025); entrée en vigueur du texte : 24 juillet 2021",
+  "kind": "consolidation",
+  "text_as_of": "2025-11-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2021/07/08/2021031828/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2021031828.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-11-01"
+    "Source": "Service public de Wallonie",
+    "Publication": "2021-07-14",
+    "Numéro": "2021031828",
+    "page": "70539",
+    "Dossier numéro": "2021-07-08/04",
+    "Entrée en vigueur": "24 juillet 2021",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
