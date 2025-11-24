@@ -1,20 +1,22 @@
 {
   "id": "2019041354",
-  "title": "23 mai 2019. - Arrêté du Gouvernement wallon relatif aux délégations de pouvoirs au Service public de Wallonie",
-  "act": "NUMAC 2019041354",
+  "title": "23 MAI 2019. - Arrêté du Gouvernement wallon relatif aux délégations de pouvoirs au Service public de Wallonie",
+  "act": "NUMAC 2019041354, dossier 2019-05-23/31",
   "made": "2019-05-23",
   "published": "2019-07-17",
-  "in_force": "2019-07-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 24 novembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2019041354.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-11-24",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 24 novembre 2025 (En vigueur : 24-11-2025); entrée en vigueur du texte : 1 juin 2019",
+  "kind": "consolidation",
+  "text_as_of": "2025-12-22",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019041354&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-11-24"
+    "Source": "Service public de Wallonie",
+    "Publication": "17 juillet 2019",
+    "Numéro": "2019041354",
+    "page": "71584",
+    "Dossier numéro": "2019-05-23/31",
+    "Entrée en vigueur": "1 juin 2019"
   },
   "history": "current-only"
 }
