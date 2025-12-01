@@ -1,0 +1,23 @@
+# Besluit van de Vlaamse Regering van 10 december 2004 houdende vaststelling van de categorieën van projecten onderworpen aan milieueffectrapportage
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+### Artikel 3.
+
+...
+
+### Artikel 4.
+
+...
+
+...
+
+...
+
+...
