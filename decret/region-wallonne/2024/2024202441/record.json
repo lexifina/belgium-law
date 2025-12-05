@@ -1,20 +1,24 @@
 {
   "id": "2024202441",
-  "title": "14 mars 2024. - Décret modifiant la loi du 8 juillet 1976 organique des centres publics d'action sociale en ce qui concerne la fonction publique locale",
-  "act": "NUMAC 2024202441",
+  "title": "14 MARS 2024. - Décret modifiant la loi du 8 juillet 1976 organique des centres publics d'action sociale en ce qui concerne la fonction publique locale",
+  "act": "NUMAC 2024202441, dossier 2024-03-14/16",
   "made": "2024-03-14",
   "published": "2024-05-08",
-  "in_force": "2024-05-08",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 8 mai 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 5 décembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2024-05-08",
-  "source_url": "https://etaamb.openjustice.be/fr/2024202441.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-12-05",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 5 décembre 2025 (En vigueur : 05-12-2025); entrée en vigueur du texte : 1 juin 2024",
+  "kind": "consolidation",
+  "text_as_of": "2025-12-05",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2024/03/14/2024202441/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2024202441.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-12-05"
+    "Source": "Région Wallonne",
+    "Publication": "2024-05-08",
+    "Numéro": "2024202441",
+    "page": "51869",
+    "Dossier numéro": "2024-03-14/16",
+    "Entrée en vigueur": "1 juin 2024",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
