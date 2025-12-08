@@ -1,20 +1,22 @@
 {
   "id": "2020010024",
-  "title": "13 décembre 2019. - Arrêté du Gouvernement flamand fixant la subvention d'investissement et les normes techniques et physiques de la construction pour certaines structures de soins résidentiels, modifiant diverses dispositions y afférentes suite au décret sur les soins résidentiels du 15 février 2019 et modifiant l'article 5 de l'arrêté du Gouvernement flamand du 5 juin 2009 portant création d'une commission technique pour la sécurité incendie dans les structures du Bien-être, de la Santé publique et de la Famille",
-  "act": "NUMAC 2020010024",
+  "title": "13 DECEMBRE 2019. - Arrêté du Gouvernement flamand fixant la subvention d'investissement et les normes techniques et physiques de la construction pour certaines structures de soins résidentiels, modifiant diverses dispositions y afférentes suite au décret sur les soins résidentiels du 15 février 2019 et modifiant l'article 5 de l'arrêté du Gouvernement flamand du 5 juin 2009 portant création d'une commission technique pour la sécurité incendie dans les structures du Bien-être, de la Santé publique et de la Famille",
+  "act": "NUMAC 2020010024, dossier 2019-12-13/06",
   "made": "2019-12-13",
   "published": "2020-01-10",
-  "in_force": "2020-01-10",
-  "in_force_basis": "publication tardive au Moniteur belge le 10 janvier 2020 (acte du 13 décembre 2019); texte tel que publié au Moniteur belge le 10 janvier 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 8 décembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2020-01-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2020010024.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-12-08",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 8 décembre 2025 (En vigueur : 08-12-2025); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2025-12-08",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020010024&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-12-08"
+    "Source": "Autorité flamande",
+    "Publication": "10 janvier 2020",
+    "Numéro": "2020010024",
+    "page": "458",
+    "Dossier numéro": "2019-12-13/06",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
