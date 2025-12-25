@@ -1,20 +1,22 @@
 {
   "id": "2019041053",
-  "title": "7 avril 2019. - Arrêté royal désignant les organisations centralisatrices et les points de contact uniques au regard du point de contact central des comptes et contrats financiers",
-  "act": "NUMAC 2019041053",
+  "title": "7 AVRIL 2019. - Arrêté royal désignant les organisations centralisatrices et les points de contact uniques au regard du point de contact central des comptes et contrats financiers",
+  "act": "NUMAC 2019041053, dossier 2019-04-07/13",
   "made": "2019-04-07",
   "published": "2019-04-30",
-  "in_force": "2019-04-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 25 décembre 2025)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2019041053.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2025-12-25",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 25 décembre 2025 (En vigueur : 25-12-2025); entrée en vigueur du texte : 10 mai 2019",
+  "kind": "consolidation",
+  "text_as_of": "2025-12-25",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019041053&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2025-12-25"
+    "Source": "Finances",
+    "Publication": "30 avril 2019",
+    "Numéro": "2019041053",
+    "page": "41456",
+    "Dossier numéro": "2019-04-07/13",
+    "Entrée en vigueur": "10 mai 2019"
   },
   "history": "current-only"
 }
