@@ -1,11 +1,13 @@
-# 4 décembre 2020. - Arrêté du Gouvernement flamand relatif au cycle de politique et de gestion de la Commission communautaire flamande
+# 4 DECEMBRE 2020. - Arrêté du Gouvernement flamand relatif au cycle de politique et de gestion de la Commission communautaire flamande
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2021040568.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Autorité flamande.
 
-Text as Justel publishes it, dated 2021-03-08. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2021040568&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2026-01-01), dated 2026-01-01, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2020-12-04. Published: 2021-03-08.
 
-In-force basis: publication tardive au Moniteur belge le 8 mars 2021 (acte du 4 décembre 2020); texte tel que publié au Moniteur belge le 8 mars 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2026)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2026 (En vigueur : 01-01-2026); entrée en vigueur du texte : 1 janvier 2022
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
