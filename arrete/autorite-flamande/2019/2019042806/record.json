@@ -1,20 +1,22 @@
 {
   "id": "2019042806",
-  "title": "29 novembre 2019. - Arrêté ministériel établissant la liste des interdictions, visée à l'article 9 du décret antidopage du 25 mai 2012",
-  "act": "NUMAC 2019042806",
+  "title": "29 NOVEMBRE 2019. - Arrêté ministériel établissant la liste des interdictions, visée à l'article 9 du décret antidopage du 25 mai 2012",
+  "act": "NUMAC 2019042806, dossier 2019-11-29/08",
   "made": "2019-11-29",
   "published": "2019-12-13",
-  "in_force": "2019-12-13",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 13 décembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-12-13",
-  "source_url": "https://etaamb.openjustice.be/fr/2019042806.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2026 (<AM 2025-12-04/02 , art. 1, 007; En vigueur : 01-01-2026); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2026-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019042806&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "13 décembre 2019",
+    "Numéro": "2019042806",
+    "page": "113240",
+    "Dossier numéro": "2019-11-29/08",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
