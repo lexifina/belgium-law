@@ -1,0 +1,288 @@
+# 15 JANVIER 1962. - Arrêté royal fixant le régime d'indemnisation applicable aux militaires accomplissant des déplacements de service à l'extérieur du Royaume.
+
+Article 1.<AR 08-04-1974, art. 8> Le présent arrêté est applicable aux militaires accomplissant des déplacements de service à l'extérieur du Royaume [¹ ...]¹
+1° (...) <AR 2003-11-13/32, art. 1, 004; En vigueur : 01-09-2003>
+2° [¹ ...]¹
+
+----------
+(1)<AR 2019-01-18/07, art. 6, 008; En vigueur : 07-03-2019>
+
+Art. 2.[¹ Pour l'application du présent arrêté, il faut entendre par:
+1° militaire: le militaire et la personne assimilée au militaire;
+2° conjoint:
+(a) le conjoint ou la conjointe;
+(b) la personne qui cohabite au sens des articles 1475 à 1479 du Code civil [³ et avec laquelle il n'existe pas d'obstacle au mariage au sens des articles 143 à 164 du Code civil]³;
+3° [² enfant à charge: tout enfant âgé de moins de 25 ans qui ne dispose pas de revenus professionnels propres et dont, conformément aux dispositions du Code civil:
+b) la filiation est établie à l'égard du militaire ou de son conjoint;
+c) le militaire ou son conjoint a été désigné comme parent adoptif;
+d) le militaire ou son conjoint a été désigné comme responsable de l'accueil;
+e) le militaire ou son conjoint a été désigné tuteur;]²
+4° service permanent: un déplacement de service à l'étranger, dans la sous-position "en service normal" [² ou dans la sous-position "en formation"]², dont il apparaît d'emblée que sa durée sera d'au moins cinq mois sans interruption ]¹;
+[³ 5° arrêté royal du 19 avril 2024 : l'arrêté royal du 19 avril 2024 portant le statut administratif et financier des agents de la carrière extérieure et de la carrière consulaire.]³
+
+----------
+(1)<AR 2020-11-15/02, art. 1, 010; En vigueur : 01-01-2021>
+(2)<AR 2023-12-20/09, art. 1, 011; En vigueur : 01-09-2023>
+(3)<AR 2025-12-22/07, art. 1, 012; En vigueur : 01-01-2026>
+
+Art. 3.Les régimes d'indemnisation prévus ci-après peuvent être appliqués sur décision du [¹ ministre de la Défense]¹ aux personnes étrangères à l'armée [² et aux membres du personnel civil]² qui effectuent des déplacements de service hors du Royaume pour les besoins du Ministère de la Défense nationale ou des forces armées.
+
+----------
+(1)<AR 2016-01-29/11, art. 15, 007; En vigueur : 11-03-2016>
+(2)<AR 2025-12-22/07, art. 2, 012; En vigueur : 01-01-2026>
+
+### CHAPITRE I. - Régime d'indemnisation applicable à l'occasion des missions temporaires.
+
+Art. 4.Les missions temporaires accomplies hors du Royaume donnent lieu au remboursement des sommes dépensées au titre de frais de [² transport, de frais de logement]², de frais de nourriture et de menues dépenses dans la limite d'un montant maximum [² et des mesures complémentaires fixées]² par le Ministre de la Défense [¹ ...]¹.
+
+----------
+(1)<AR 2016-01-29/11, art. 16, 007; En vigueur : 11-03-2016>
+(2)<AR 2020-11-15/02, art. 2, 010; En vigueur : 01-01-2021>
+
+### CHAPITRE II. - Régime d'indemnisation applicable aux militaires en service permanent [¹ ...]¹.
+
+----------
+(1)<AR 2020-11-15/02, art. 3, 010; En vigueur : 01-01-2021>
+
+### Section I. - Indemnité [¹ pour service permanent]¹.
+
+----------
+(1)<AR 2020-11-15/02, art. 4, 010; En vigueur : 01-01-2021>
+
+Art. 5.[¹ § 1er. Le militaire en service permanent bénéficie d'une indemnité pour service permanent.
+Tenant compte de la situation personnelle et familiale du militaire, l'indemnité pour service permanent est subdivisée en:
+1° une indemnité de poste;
+2° une indemnité pour frais de logement;
+3° une indemnité pour frais de scolarité;
+4° une indemnité pour courtage.
+[² Toutefois, le militaire en service permanent, dont il apparaît d'emblée que la durée du déplacement de service sera d'au moins cinq mois ininterrompus, sans excéder dix-huit mois, peut choisir de ne pas bénéficier du régime d'indemnisation applicable aux militaires en service permanent visé au chapitre II du présent arrêté, mais de bénéficier du régime d'indemnisation applicable à l'occasion des missions temporaires visé aux chapitre 1er du présent arrêté. Ce choix doit être fait avant le début de la mission et est irrévocable.
+En dérogation à l'alinéa 3, le directeur général human resources peut, dans des circonstances particulières, sur demande motivée du militaire, autoriser que l'intéressé change le choix précité après le début de la mission.]²
+§ 2. Le Ministre de la Défense détermine les mesures complémentaires des indemnités visées au § 1er, alinéa 2.
+L'indemnité de poste et l'indemnité pour frais de logement sont payables mensuellement, à terme échu ]¹.
+
+----------
+(1)<AR 2020-11-15/02, art. 5, 010; En vigueur : 01-01-2021>
+(2)<AR 2023-12-20/09, art. 2, 011; En vigueur : 01-09-2023>
+
+Art. 6.[¹ L'indemnité pour service permanent est due]¹ depuis la date de la prise des fonctions jusqu'à celle où il est mis officiellement fin à celle-ci.
+[¹ ...]¹
+
+----------
+(1)<AR 2020-11-15/02, art. 6, 010; En vigueur : 01-01-2021>
+
+Art. 7.Lorsque l'indemnité [¹ pour service permanent]¹ n'est due que pour une fraction de mois, elle est fractionnée en trentièmes :
+1° si le nombre réel des journées payables est égal ou inférieur à quinze, le nombre de trentièmes dus est égal au nombre réel des journées payables;
+2° si le nombre réel des journées payables est supérieur à quinze, le nombre de trentièmes dus est égal à la différence entre trente et le nombre réel des journées non payables.
+
+----------
+(1)<AR 2020-11-15/02, art. 7, 010; En vigueur : 01-01-2021>
+
+Art. 8.[¹ es missions temporaires accomplies à l'intérieur ou à l'extérieur du pays de service permanent par le militaire en service permanent donnent lieu au remboursement des sommes dépensées au titre de frais de transport, de frais de logement, de frais de nourriture et de menues dépenses dans la limite d'un montant maximum et des mesures complémentaires fixées par le Ministre de la Défense.
+L'indemnité pour service permanent est maintenue entièrement pendant la période de mission temporaire ]¹.
+
+----------
+(1)<AR 2020-11-15/02, art. 8, 010; En vigueur : 01-01-2021>
+
+Art. 9. Lorsqu'un militaire en service permanent est désigné pour être attaché en permanence à un organisme ayant son siège dans un autre pays, l'indemnité de service permanent fixée pour le pays de son nouveau poste est due à partir du jour du départ vers le nouveau poste.
+
+### Section II. - Remboursement des frais de parcours.
+
+Art. 10.§ 1er. [³ Les militaires en service permanent peuvent se faire accompagner ou rejoindre par leur famille.
+Par famille, il faut entendre le conjoint et les enfants à charge]³.
+Exceptionnellement et moyennant autorisation spéciale et préalable du Ministre de la Défense [2 ...]2, [⁴ ...]⁴ d'autres personnes à charge pourront être considérées comme faisant partie de la famille.
+§ 2.[³ Le déplacement de service pour rejoindre le lieu de stationnement à l'étranger effectué par le militaire, ainsi que le déplacement de service pour le retour sont indemnisés conformément aux dispositions applicables pour une mission temporaire.]³
+Les frais de parcours des membres de la famille pour le voyage de la résidence effective jusqu'au lieu de stationnement à l'étranger et retour sont à charge de l'Etat dans les mêmes conditions que pour le militaire.
+§ 3. [¹ Sont également remboursés les frais de parcours encourus par le futur conjoint ainsi que, le cas échéant, par les enfants mineurs à charge du futur conjoint, en vue d'accompagner ou de rejoindre le militaire à l'étranger, pour autant que le mariage soit contracté, ou la cohabitation légale déclarée, dans un délai maximum de trois mois après l'arrivée à l'étranger du futur conjoint. Dans les cas exceptionnels, le ministre de la Défense peut prolonger la durée de ce délai.]¹
+Si la résidence effective [¹ du futur conjoint]¹ se trouve ailleurs qu'en Belgique, le remboursement des frais de parcours est limité à une somme qui ne peut dépasser le montant des frais d'un voyage de Belgique vers le pays où le militaire séjourne. Toutefois, [¹ si le futur conjoint]¹ réside dans le pays où le militaire est en service, l'Etat n'intervient pas dans les frais de parcours.
+
+----------
+(1)<AR 2010-04-18/10, art. 2, 005; En vigueur : 01-01-2011>
+(2)<AR 2016-01-29/11, art. 16, 007; En vigueur : 11-03-2016>
+(3)<AR 2020-11-15/02, art. 9, 010; En vigueur : 01-01-2021>
+(4)<AR 2025-12-22/07, art. 3, 012; En vigueur : 01-01-2026>
+
+Art. 11.[² Les militaires en service permanent]² bénéficient pour eux et leur famille d'un voyage aller et retour aux frais de l'Etat à l'occasion d'un congé passé en Belgique entre deux périodes de service.
+[² La période de service au terme de laquelle le voyage aller et retour est accordé, est fixée conformément aux dispositions applicables en la matière aux agents expatriés reprises [³ dans l'arrêté royal du 19 avril 2024]³]².
+
+----------
+(1)<AR 2016-01-29/11, art. 18, 007; En vigueur : 11-03-2016>
+(2)<AR 2020-11-15/02, art. 10, 010; En vigueur : 01-01-2021>
+(3)<AR 2025-12-22/07, art. 4, 012; En vigueur : 01-01-2026>
+
+### CHAPITRE III. [¹ - indemnisation pour service permanent ]¹
+
+----------
+(1)<AR 2020-11-15/02, art. 11, 010; En vigueur : 01-01-2021>
+
+Art. 12.[¹ Les militaires en service permanent ont droit mensuellement à une indemnité de poste, qui est égale à la somme des montants suivants, visés aux articles 195, 197 et 198 de l'arrêté royal du 19 avril 2024 :
+1° le montant pour la mobilité internationale ;
+2° le montant pour l'éloignement;
+3° le montant pour la pénibilité.
+Les officiers qui occupent un poste diplomatique bénéficient en plus du montant pour la fonction exercée et la disponibilité visé à l'article 196 de l'arrêté royal du 19 avril 2024.
+Le directeur général human resources fixe la liste des postes diplomatiques.
+Pour l'application du code fonction, du coefficient du coût de la vie ou d'autres rangs repris dans l'arrêté royal du 19 avril 2024, un tableau d'équivalence en fonction du poste occupé par le militaire est établi par le directeur général human resources.
+Lorsque deux conjoints sont mis en place dans un organisme international ou poste diplomatique identique ou voisin et bénéficient de l'indemnité de poste, et disposent d'une résidence commune, les suppléments pour la présence du conjoint sur le lieu du service permanent ne sont pris en compte pour aucun des deux conjoints.
+Lorsque deux conjoints sont mis en place dans un organisme international ou poste diplomatique identique ou voisin et bénéficient de l'indemnité de poste, et disposent d'une résidence commune, les suppléments pour enfant à charge ne sont octroyés qu'à l'un des deux conjoints.]¹
+
+----------
+(1)<AR 2025-12-22/07, art. 5, 012; En vigueur : 01-01-2026>
+
+Art. 12/1.[¹ Le militaire en service permanent pour lequel les frais de logement ne sont pas pris en charge par le ministère de la Défense ou pour qui le logement n'est pas mis à disposition gratuitement, a droit à une indemnité mensuelle pour frais de logement.
+Selon le cas, l'indemnité pour frais de logement est forfaitaire ou basée sur les frais réellement supportés.
+Le montant mensuel forfaitaire de l'indemnité pour frais de logement est déterminée par le montant de base applicable à ce moment pour le pays ou la ville du service permanent et par la composition familiale du militaire dans le pays du service permanent. ]¹
+[² Lorsque deux conjoints sont mis en place dans un organisme international ou poste diplomatique identique ou voisin et disposent d'une résidence commune, l'indemnité pour frais de logement ne sera octroyée qu'à l'un des deux conjoints.]²
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 12, 010; En vigueur : 01-01-2021>
+(2)<AR 2025-12-22/07, art. 6, 012; En vigueur : 01-01-2026>
+
+Art. 12/2. [¹ Le montant de base visé à l'article 12/1, alinéa 3, est repris par pays ou par ville en euros ou le cas échéant, en monnaie étrangère dans le tableau en annexe au présent arrêté.
+Cette annexe est adaptée annuellement par le directeur général human resources ou l'autorité qu'il désigne, selon l'évolution des prix de location nationaux diffusés par l'Organisation de Coopération et Développement Economiques. ]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 12, 010; En vigueur : 01-01-2021>
+
+Art. 12/3.[¹ Le montant mensuel forfaitaire visé à l'article 12/1, alinéa 3, est déterminé par le montant de base du pays ou de la ville du service permanent applicable à la date de la prise de la fonction, augmenté de 10 pour cent par conjoint et/ou enfant à charge qui séjourne sur le lieu de résidence du militaire en service permanent.
+Pour bénéficier du montant forfaitaire majoré, le conjoint et l'enfant à charge doivent séjourner pendant une période d'au moins huit mois par année civile ou calculé selon sur une période proportionnelle si l'occupation du poste ne porte pas sur une année complète, sur le lieu de résidence du militaire dans le pays de service permanent.
+Toute modification de la composition familiale à un autre jour que le premier jour du mois, produit ses effets le premier jour du mois suivant. ]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 12, 010; En vigueur : 01-01-2021>
+
+Art. 12/4. [¹ e militaire doit pouvoir justifier à tout moment au moins 80 pour cent de l'indemnité mensuelle forfaitaire pour frais de logement comme frais réellement supportés. Les documents justificatifs doivent, si demandés par la direction générale human resources être fournis pour une période d'une année ou calculée sur une période proportionnelle si l'occupation du poste ne porte pas sur une année complète. Ces documents justificatifs sont exprimés dans, pour le pays ou ville concerné, la monnaie mentionnée dans le tableau repris en annexe au présent arrêté. Les frais réellement supportés sont le prix de location, les charges locatives et les taxes de séjour.
+Dans le cas où le militaire constate, avant la mise en vigueur du contrat de location qu'il ne pourra pas justifier au moins 80 pour cent de l'indemnité mensuelle forfaitaire, visée à l'article 12/3, l'intéressé a droit à une indemnisation des frais réellement supportés.
+Dans le cas où, à l'occasion d'un contrôle, le militaire ne peut justifier au moins 80 pour cent de l'indemnité mensuelle, visée à l'article 12/3, comme frais réellement supportés, l'intéressé remboursera la différence entre l'indemnité mensuelle forfaitaire perçue et les frais réellement supportés à la Défense et ceci, pour la période pendant laquelle il ne peut pas justifier ces frais.
+Le militaire peut également choisir de recevoir 40 pour cent du montant de base visé à l'article 12/2 comme indemnité forfaitaire sans devoir justifier aucun frais.
+Le payement de l'indemnité pour frais de logement passe avec l'indemnité de poste et ceci en euro selon le taux de change de la période de référence comme visé à l'article 1ter de l'arrêté ministériel du 3 février 1975. ]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 12, 010; En vigueur : 01-01-2021>
+
+Art. 12/5. [¹ Une indemnité pour frais de scolarité est accordée au militaire en service permanent pour chaque enfant à charge scolarisé ou accueilli dans une crèche ou une institution assimilée:
+1° en Belgique;
+2° dans le pays où le militaire en service permanent réside en famille;
+3° en raisons de circonstances particulières, dans un pays frontalier du pays du service permanent moyennant l'accord préalable du directeur général human resources;
+4° dans le pays où le militaire a été en service au cours de l'année scolaire considérée et où il a résidé en famille.
+Les institutions scolaires et d'accueil fréquentées par les enfants doivent être reconnues par les pouvoirs publics du pays compétents en la matière.
+Sont visés l'enseignement maternel, primaire, secondaire, supérieur et spécialisé.
+L'accueil de l'enfant dans une crèche ou une institution assimilée est limité aux jours ouvrables. ]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 12, 010; En vigueur : 01-01-2021>
+
+Art. 12/6.[¹ § 1er. L'indemnité pour frais de scolarité est calculé sur la base des frais de scolarité globaux qui, pendant l'année scolaire considérée, sont encourus pour chaque enfant à concurrence d'un montant maximum de [³ 10.000 euros]³.
+§ 2. Les dépenses qui sont prises en considération sont:
+1° les frais d'inscription aux cours et examens;
+2° en vue du retour en Belgique, les frais pour les cours dans une des langues nationales belges pour les enfants qui suivent l'enseignement primaire et secondaire, ainsi que la dernière année de l'enseignement maternel et qui résident dans le pays du service permanent. Ces frais [² peuvent être pris en charge jusqu'à et y compris l'année scolaire suivant la période de service permanent et]² sont limités à 1.000 euros par enfant par année scolaire;
+[² 2° /1 en vue de faciliter le passage du système scolaire du pays de service permanent au système scolaire en Belgique, les frais pour des cours préparatoires ou de rattrapage. Ces frais sont limités à 2.000 euros par enfant et par période complète de service permanent et peuvent être pris en charge jusqu'à et y compris l'année scolaire suivant la période de service permanent;]²
+3° en vue de faciliter le passage vers un autre système scolaire dans le pays du service permanent ou l'apprentissage d'une autre langue, les frais pour des cours préparatoires ou de rattrapages. Ces frais sont limités à 2.000 euros par enfant par période complète de service permanent;
+4° [³ les frais de crèche pour les enfants jusqu'à l'âge de 3 ans compris et d'accueil avant et après l'école pour les enfants jusqu'à l'âge de 12 ans compris, uniquement pendant les jours ouvrables, dans le pays du service permanent]³;
+5° les frais pour les repas lorsque l'enfant reste en Belgique pour un montant forfaitaire de 1.450 euros par année scolaire;
+6° les frais de logement lorsque l'enfant reste en Belgique et moyennant la présentation d'un document justificatif, limité à 1.450 euros par année scolaire.
+§ 3. Sur le montant total des frais de scolarité visé au § 2, le militaire prend à sa charge une franchise de 830 euros par enfant et par année scolaire. Si pour un enfant considéré, une allocation d'étude [² est octroyée ou les frais de scolarité sont partiellement ou totalement pris en charge par un tiers]², le montant de celle-ci est pris également en diminution.
+[³ Par dérogation à l'alinéa 1er, la franchise prise en charge par le militaire dans le cadre de frais de crèche correspond au tarif pratiqué par les crèches militaires en Belgique.]³
+[² La franchise [³ ...]³ [³ visée à l'alinéa 1er]³ n'est toutefois pas d'application aux indemnités pour frais de scolarité visés au § 2, 2° et 2° /1, encourus pendant l'année scolaire suivant la période de service permanent.]²
+Moyennant l'accord préalable du Ministre de la Défense, sur la base de documents justificatifs, le plafond de [³ 10.000 euros]³ de l'indemnité pour frais de scolarité visé au § 1er, peut exceptionnellement être dépassé par enfant scolarisé dans l'enseignement maternel, primaire, secondaire ou spécialisé ou accueilli dans une crèche ou institution assimilée et ce, dans l'agglomération du lieu du service permanent.
+§ 4. [³ En outre, les frais de parcours supportés dans le cadre du regroupement familial sont indemnisés dans les cas suivants :
+1° quand l'enfant ne réside pas dans le pays de service permanent :
+a) soit pour l'enfant afin de rejoindre le lieu de la résidence dans le pays du service permanent;
+b) soit pour le militaire ou son conjoint pour rendre visite à l'enfant en Belgique;
+2° quand le conjoint ne réside pas dans le pays de service permanent, pour le conjoint afin de rejoindre le lieu de la résidence dans le pays du service permanent.
+Les frais visés à l'alinéa 1er, 1°, a) et b), sont limités à un voyage par année scolaire et par enfant.
+Les frais visés à l'alinéa 1er, 2°, sont limités à un voyage par année.]³]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 12, 010; En vigueur : 01-01-2021>
+(2)<AR 2023-12-20/09, art. 4, 011; En vigueur : 01-09-2023>
+(3)<AR 2025-12-22/07, art. 7, 012; En vigueur : 01-01-2026>
+
+Art. 12/7. [¹ Le militaire perçoit, sur présentation d'un document justificatif appuyé de factures, le remboursement du montant réellement payé des frais de courtage limité à un montant maximum égal à trois fois le loyer mensuel déterminé contractuellement.]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 12, 010; En vigueur : 01-01-2021>
+
+Art. 12/8. [¹ Pour couvrir les frais de représentation active, une intervention mensuelle provisoire est accordée collectivement au bureau où un ou plusieurs officiers occupent un poste diplomatique.
+Le montant de base mensuel provisoire de 577,52 euros est fixé par officier présent au bureau.
+Ce montant de base est majoré de 25 pourcent si le conjoint réside au domicile de l'officier en service permanent, multiplié par un coefficient du coût de la vie déterminé par le Service public fédéral Affaires étrangères, Commerce extérieur et Coopération au Développement et un coefficient de représentation active déterminé par le directeur général human resources.
+Le montant de l'intervention provisoire dans les frais de représentation active peut être temporairement ajusté par l'autorité budgétaire du Service Général du Renseignement et de la Sécurité pour tenir compte d'occasions particulières dans le pays de service permanent.]¹
+
+----------
+(1)<Inséré par AR 2023-12-20/09, art. 5, 011; En vigueur : 01-09-2023>
+
+### CHAPITRE IV.
+
+<Abrogé par AR 2020-11-15/02, art. 13, 010; En vigueur : 01-01-2021>
+
+Art. 13.
+<Abrogé par AR 2020-11-15/02, art. 13, 010; En vigueur : 01-01-2021>
+
+Art. 14.
+<Abrogé par AR 2020-11-15/02, art. 13, 010; En vigueur : 01-01-2021>
+
+Art. 15.
+<Abrogé par AR 2020-11-15/02, art. 13, 010; En vigueur : 01-01-2021>
+
+Art. 16.
+<Abrogé par AR 2020-11-15/02, art. 13, 010; En vigueur : 01-01-2021>
+
+### CHAPITRE V. - Régime d'indemnisation applicable aux militaires embarqués à bord de bâtiments de mer commissionnés.
+
+Art. 17. Les militaires embarqués à bord de bâtiments de mer commissionnés bénéficient de la nourriture et du logement à charge de l'Etat.
+Cette disposition est également applicable lorsque le bâtiment de mer commissionné se trouve dans les eaux territoriales ou intérieures belges.
+
+Art. 18.Les militaires à bord de bâtiments de mer commissionnés sont remboursés des menues dépenses qu'ils exposent pendant les journées de navigation et les journées d'escale dans un port étranger, dans les conditions et dans la limite d'un montant maximum fixées par le Ministre de la Défense [¹ ...]¹.
+
+----------
+(1)<AR 2016-01-29/11, art. 18, 007; En vigueur : 11-03-2016>
+
+### CHAPITRE VI. - Régime d'indemnisation applicable aux militaires participant à des exercices, manoeuvres, périodes de tir, échanges et redéploiement d'unités.
+
+Art. 19.Les militaires participant à des exercices, manoeuvres, périodes de tir, échanges ou redéploiements d'unités, obtiennent le remboursement des dépenses exposées dans la limite d'un montant maximum fixé par le Ministre de la Défense [¹ ...]¹ en tenant compte des conditions particulières propres à ces prestations.
+
+----------
+(1)<AR 2016-01-29/11, art. 18, 007; En vigueur : 11-03-2016>
+
+Art. 20. (abrogé) <AR 2000-01-20/33, art. 6, 003; En vigueur : 01-01-1998>
+
+Art. 21. Aucune indemnité n'est versée pour la nourriture et le logement des militaires visés à l'article 19, lorsque ces services sont fournis par les autorités étrangères qui en demandent directement le remboursement au Ministère de la Défense nationale.
+
+Art. 22.Le Ministre de la Défense [¹ ...]¹ est autorisé à étendre les dispositions du présent chapitre à toute autre prestation de service à l'extérieur du Royaume qui n'est pas prévue ou ne peut être classée dans les déplacement faisant l'objet des autres chapitres du présent arrêté.
+
+----------
+(1)<AR 2016-01-29/11, art. 18, 007; En vigueur : 11-03-2016>
+
+### CHAPITRE VII. - Dispositions générales.
+
+Art. 23.Le Ministre de la Défense [¹ ...]¹ est autorisé à arrêter sur avis favorable de l'inspecteur des finances des taux forfaitaires journaliers pour les déplacements faisant l'objet des chapitres I, IV, V et VI.
+
+----------
+(1)<AR 2016-01-29/11, art. 18, 007; En vigueur : 11-03-2016>
+
+Art. 24.[¹ Des frais exceptionnels, notamment les frais (para)médicaux et pharmaceutiques, sont remboursés sur production d'un mémoire justificatif par décision du Ministre de la Défense, si ce dernier les estime justifiés. Ce mémoire justificatif est introduit par le militaire concerné et reprend les frais (para)médicaux et pharmaceutiques justifiés et accompagnés des preuves de paiement.
+En dérogation à l'alinéa 1er, le chef de la section tarification médicale de la direction générale budget et finances est compétent à hauteur d'un montant maximum de 50.000 euros, par mémoire justificatif.
+Par frais exceptionnels visés à l'alinéa 1er, on entend les frais (para)médicaux et pharmaceutiques personnels, nécessaires, inévitables et imprévisibles qui découlent d'événements fortuits ou inhabituels et dont le remboursement ne peut pas se faire sur la base de la législation existante, mais qui à cause de leur caractère médical sont quand-même susceptibles d'entraîner une intervention.]¹
+
+----------
+(1)<AR 2019-07-20/01, art. 1, 009; En vigueur : 13-09-2019>
+
+Art. 25. Sont abrogés :
+1. l'arrêté royal du 25 septembre 1950 fixant le régime d'indemnisation applicable aux militaires et aux personnes assimilées aux militaires, accomplissant des missions à l'étranger modifié par les arrêtés royaux des 14 juillet 1951, 29 octobre 1951, 5 décembre 1953, 11 mars 1954, 3 février 1955 et 7 février 1955;
+2. l'arrêté royal du 9 octobre 1950 relatif aux frais de logement et de nourriture des militaires appointés de la Force navale.
+
+Art. 26. Le présent arrêté entre en vigueur le 1er janvier 1962.
+
+Art. 27. Notre Ministre de la Défense nationale est chargé de l'exécution du présent arrêté.
+
+### ANNEXE. [¹ Annexe à l'arrêté royal du 15 janvier 1962 fixant le régime d'indemnisation applicable aux militaires accomplissant des déplacements de service à l'étranger du Royaume]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 14, 010; En vigueur : 01-01-2021>
+
+Art. N.[¹ Le montant de base mensuel de l'indemnité pour frais de logement visé à l'article 12/1, alinéa 3
+
+Land / Pays Stad / Ville Bedrag / Montant Munt / Monnaie Austria 1000 EUR Austria - Vienna 2000 EUR Benin 2000 EUR Burkina Faso 2000 EUR Burundi 1800 EUR Cameroun 2400 EUR Canada 2500 CAD Congo 3000 EUR Egypt 3000 EUR Estonia 1800 EUR France 1100 EUR France - Paris 2700 EUR Germany 1000 EUR Germany - Berlin 2000 EUR Israel 2500 EUR Italy 1500 EUR Italy - Rome 2000 EUR Jordan 2500 EUR Kenia 2500 EUR Kuweit 2000 EUR Latvia 1500 EUR Lebanon 2000 EUR Lituania 1500 EUR Luxembourg 1600 EUR Morocco 2500 EUR Netherlands 1000 EUR Netherlands - The Hague 2000 EUR Poland 1000 EUR Portugal 1200 EUR Russian Federation 3500 EUR Rwanda 2000 EUR Serbia 1100 EUR South Africa 2000 EUR Spain 1000 EUR Switzerland 2800 CHF Tunisia 2000 EUR Turkey 2000 EUR Ukraine 2500 EUR United Arab Emirates 3500 EUR United Kingdom 1800 GBP United Kingdom - London 2700 GBP United States 2300 USD United States - New York 6300 USD United States - Washington 2600 USD
+
+]¹
+
+----------
+(1)<Inséré par AR 2020-11-15/02, art. 14, 010; En vigueur : 01-01-2021>
