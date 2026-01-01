@@ -1,0 +1,32 @@
+# 19 MAI 2026. - Arrêté ministériel du 19 mai 2026 fixant, pour chaque zone de secours et le Service d'incendie et d'aide médicale urgente de la Région de Bruxelles-Capitale, le montant maximal, exprimé en pourcentage, de la composante fonctionnement opérationnel de la dotation fédérale complémentaire
+
+Article 1er. Le montant, pour chaque zone de secours et le Service d'incendie et d'aide médicale urgente de la Région de Bruxelles-Capitale, exprimé en pourcentage, de la composante fonctionnement opérationnel de la dotation fédérale complémentaire est fixé à l'annexe.
+
+Art. 2. L'arrêté ministériel du 21 février 2018 fixant, pour chaque zone, le montant maximal, exprimé en pourcentage, de la dotation fédérale complémentaire et relatif au fonctionnement opérationnel de la zone de secours est abrogé.
+
+Art. 3. Le présent arrêté produit ses effets le 1er janvier 2026.
+
+### ANNEXE.
+
+Art. N.
+ANNEXE : Pourcentage maximal pour chaque zone de secours et le Service d'incendie et d'aide médicale urgente de la Région de Bruxelles-Capitale de la composante fonctionnement opérationnel de la dotation fédérale complémentaire
+
+Province Zone Pourcentage Anvers Brandweer Zone Antwerpen 4,11% Brandweerzone Rivierenland 3,42%
+Brandweer Zone Rand 3,34%
+Taxandria 1,80%
+Brandweer zone Kempen 2,35% Brabant-Flamand Oost Vlaams-Brabant 4,61% Brandweerzone Vlaams-Brabant West 4,99% Flandre orientale Brandweerzone Centrum 4,82% Meetjesland 0,84%
+Brandweerzone Oost 1,65%
+Brandweerzone Vlaamse Ardennen 1,62%
+Waasland 2,03%
+Zuid-Oost 1,93% Flandre occidentale Zone 1 3,68% Zone Midwest 1,97%
+Brandweer Fluvia 2,52%
+Brandweer Westhoek 2,25% Limbourg Noord-Limburg 1,44% Brandweerzone Oost-Limburg 2,81%
+Zuidwest 3,45%
+Région de Bruxelles-Capitale Service d'incendie et d'aide médicale urgente de la Région de Bruxelles-Capitale 8,82% Brabant Wallon Brabant wallon 3,52% Liège Hesbaye 0,77% Liège Zone 2 IILE-SRI 4,31%
+HEMECO 1,09%
+Vesdre - Hoëgne & Plateau 2,11%
+5 Warche Amblève Lienne (ZS5 W.A.L.) 0,72%
+Zone DG 1,04% Namur NAGE 2,13% DINAPHI 2,71%
+Val de Sambre 0,81% Hainaut Wallonie Picarde 2,95% Hainaut-Est 4,05%
+Hainaut-Centre 4,70%
+Luxembourg Luxembourg 4,64%
