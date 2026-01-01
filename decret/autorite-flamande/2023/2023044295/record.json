@@ -1,20 +1,24 @@
 {
   "id": "2023044295",
-  "title": "30 juin 2023. - Décret-Programme portant des dispositions accompagnant l'ajustement budgétaire 2023",
-  "act": "NUMAC 2023044295",
+  "title": "30 JUIN 2023. - Décret-Programme portant des dispositions accompagnant l'ajustement budgétaire 2023",
+  "act": "NUMAC 2023044295, dossier 2023-06-30/07",
   "made": "2023-06-30",
   "published": "2023-08-29",
-  "in_force": "2023-08-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 août 2023; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er janvier 2026)",
-  "kind": "enactment",
-  "text_as_of": "2023-08-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2023044295.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-01-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er janvier 2026 (En vigueur : 01-01-2026); entrée en vigueur du texte : 8 septembre 2023",
+  "kind": "consolidation",
+  "text_as_of": "2026-01-01",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2023/06/30/2023044295/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2023044295.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-01-01"
+    "Source": "Autorité flamande",
+    "Publication": "2023-08-29",
+    "Numéro": "2023044295",
+    "page": "70639",
+    "Dossier numéro": "2023-06-30/07",
+    "Entrée en vigueur": "8 septembre 2023",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
