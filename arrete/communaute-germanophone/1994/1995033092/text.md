@@ -1,0 +1,353 @@
+# 9 NOVEMBRE 1994. - Arrêté du Gouvernement de la Communauté germanophone relatif à l'interruption de la carrière professionnelle dans l'enseignement et les centres psycho-médico-sociaux (TRADUCTION).
+
+Article 1. <ACG 1995-03-15/47, art. 1, 002; En vigueur : 01-09-1994> L'article 12bis, § 3, de la loi du 29 mai 1959 modifiant certaines dispositions de la législation de l'enseignement produit ses effets au 1er septembre 1994.
+
+Art. 2.<ACG 2001-08-30/38, art. 1, 005; En vigueur : 01-08-2001> Le présent arrêté est applicable aux membres du personnel mentionnés dans :
+1° [¹ ...]¹
+2° la loi du 1er avril 1960 sur les centres psycho-médico-sociaux;
+3° la loi du 22 juin 1964 relative au statut des membres du personnel de l'enseignement de l'Etat;
+4° le décret du 14 décembre 1998 fixant le statut des membres du personnel subsidiés de l'enseignement libre subventionné et du centre PMS libre subventionné [¹ ...]¹
+[¹ 5° dans le décret du 29 mars 2004 fixant le statut des membres du personnel subsidié de l'enseignement officiel subventionné et des centres psycho-médico-sociaux officiels subventionnés;
+6° dans le décret du 27 juin 2005 portant création d'une haute école autonome;]¹
+[² 7° dans le décret du 31 mars 2014 relatif au centre pour le développement sain des enfants et des jeunes;]²
+[³ 8° dans le décret du 25 juin 2012 relatif à l'inspection scolaire, la guidance en développement scolaire et la guidance pour l'inclusion et l'intégration.]³
+[⁴ Le présent arrêté s'applique aux membres du personnel de maîtrise, gens de métier et de service engagés dans les liens d'un contrat au sein du service à gestion séparée "Service et Logistique dans l'enseignement communautaire.]⁴
+
+----------
+(1)<DCG 2012-07-16/05, art. 9, 013; En vigueur : 01-01-2012>
+(2)<DCG 2015-06-29/19, art. 29, 016; En vigueur : 01-09-2014>
+(3)<DCG 2021-06-28/11, art. 133, 020; En vigueur : 01-09-2021>
+(4)<DCG 2025-06-30/15, art. 23, 024; En vigueur : 01-09-2025>
+
+Art. 2.1.
+<Abrogé par DCG 2025-06-30/15, art. 24, 024; En vigueur : 01-09-2025>
+
+Art. 3.<ACG 2001-08-30/38, art. 2, 005; En vigueur : 01-08-2001> § 1er. Les membres du personnel mentionnés [³ à l'article 2, alinéa 1er,]³ qui sont nommés ou engagés à titre définitif [¹ ainsi que les membres du personnel désignés ou engagés à titre temporaire pour une durée indéterminée]¹ peuvent obtenir, à leur demande, l'interruption complète de leur carrière professionnelle s'ils exercent une fonction qui peut être considérée comme principale au sens de l'article 5 de l'arrêté royal du 15 avril 1958 portant statut pécuniaire du personnel enseignant, scientifique et assimilé du Ministère de l'Instruction publique. [² Le présent article ne s'applique pas aux membres du personnel mentionnés à l'article 2 qui sont désignés ou engagés pour une durée indéterminée dès leur entrée en service.]²
+Les membres du personnel mentionnés [³ à l'article 2, alinéa 1er,]³ qui sont nommés ou engagés à titre définitif [¹ ainsi que les membres du personnel désignés ou engagés à titre temporaire pour une durée indéterminée]¹ peuvent obtenir, à leur demande, l'interruption partielle de leur carrière professionnelle si les conditions suivantes sont remplies :
+1° ils exercent une fonction qui peut être considérée comme principale au sens de l'article 5 de l'arrêté royal du 15 avril 1958 portant statut pécuniaire du personnel enseignant, scientifique et assimilé du Ministère de l'Instruction publique;
+2° le nombre d'heures ou de périodes afférent à la (aux) fonction(s) pour laquelle (lesquelles) ils sont nommés ou engagés à titre définitif représente au moins la moitié du nombre d'heures ou de périodes prévu pour des prestations complètes.
+§ 2. Les membres du personnel en disponibilité par défaut d'emploi ou demandeurs d'un complément de charge sont supposés exercer le nombre d'heures ou de périodes exercé avant leur mise en disponibilité par défaut d'emploi ou leur demande d'un complément de charge.
+[³ § 3 - Les membres du personnel mentionnés à l'article 2, alinéa 2, peuvent interrompre leur carrière de manière complète ou partielle s'ils présentent une ancienneté de service d'au moins douze mois au sein du service à gestion séparée "Service et Logistique dans l'enseignement communautaire".]³
+
+----------
+(1)<DCG 2008-04-21/31, art. 68, 009; En vigueur : 01-09-2008>
+(2)<DCG 2021-06-28/11, art. 135, 020; En vigueur : 01-09-2021>
+(3)<DCG 2025-06-30/15, art. 25, 024; En vigueur : 01-09-2025>
+
+Art. 3bis.<Inséré par ACG 2001-08-30/38, art. 3; En vigueur : 01-08-2001> § 1er. En cas d'interruption partielle de la carrière professionnelle, les prestations des membres du personnel mentionnés [⁹ à l'article 2, alinéa 1er,]⁹ [¹ nommés ou engagés à titre définitif ainsi que celles des membres du personnel désignés ou engagés à titre temporaire pour une durée indéterminée]¹, sont ramenées soit à la moitié, il est alors question ci-après d'interruption de carrière à mi-temps, soit aux trois quarts ou aux quatre cinquièmes d'un temps plein. [⁶ Le présent article ne s'applique pas aux membres du personnel mentionnés à l'article 2 qui sont désignés ou engagés pour une durée indéterminée dès leur entrée en service.]⁶
+[⁸ ...]⁸
+Est pris en considération comme nombre diviseur le nombre minimal d'heures ou périodes requis pour constituer la fonction à prestations complètes. Si la fraction de la réduction visée au premier alinéa ne donne pas un nombre entier, elle est arrondie à l'unité supérieure [⁷ en ce qui concerne les membres du personnel de la catégorie du personnel enseignant, à l'exception des pédagogues de soutien dans l'enseignement fondamental ordinaire et du personnel enseignant occupé au sein de la haute école autonome]⁷.
+§ 2. Les membres du personnel qui exercent une fonction de promotion ne peuvent demander qu'une interruption de carrière à temps plein.
+Les membres du personnel qui exercent une fonction de sélection ne peuvent demander qu'une interruption de carrière à temps plein ou à mi-temps. [² Ceci ne vaut pas pour les membres du personnel qui exercent la fonction de secrétaire de direction [⁵ , la fonction de gestionnaire financier et immobilier]⁵ [³ , la fonction de conseiller en pédagogie de soutien [⁴ dans une école fondamentale et secondaire, [⁶ la fonction d'auxiliaire d'intégration scolaire en pédagogie de soutien,]⁶ la fonction de chargé de recherches, d'évaluateur externe, d'adjoint,]⁴]³ ou celle d'instituteur auprès d'une école fondamentale d'application.]²
+Par dérogation à l'alinéa 1, les membres du personnel qui exercent une fonction de promotion peuvent également demander une interruption de carrière à mi-temps dans les cas mentionnés aux articles 4bis, 4ter et 4quater.
+[⁹ § 3 - Dans le cadre de l'interruption partielle de la carrière professionnelle, une réduction des prestations à la moitié, aux deux tiers, aux trois quarts ou aux quatre cinquièmes d'une occupation à temps plein est autorisée pour les membres du personnel mentionnés à l'article 2, alinéa 2, qui sont engagés à temps plein. Pour les membres du personnel mentionnés dans le même alinéa qui sont engagés à temps partiel pour au moins les trois quarts d'une occupation à temps plein, seule une réduction des prestations à la moitié d'une occupation à temps plein est autorisée dans le cadre d'une interruption partielle de la carrière professionnelle.]⁹
+
+----------
+(1)<DCG 2008-04-21/31, art. 69, 009; En vigueur : 01-09-2008>
+(2)<DCG 2013-06-24/47, art. 81, 015; En vigueur : 01-09-2013>
+(3)<DCG 2016-06-20/09, art. 51, 017; En vigueur : 01-09-2016>
+(4)<DCG 2019-05-06/10, art. 105, 018; En vigueur : 01-09-2019>
+(5)<DCG 2020-06-22/15, art. 50, 019; En vigueur : 01-09-2020>
+(6)<DCG 2021-06-28/11, art. 136, 020; En vigueur : 01-09-2021>
+(7)<ACG 2022-06-27/13, art. 38, 021; En vigueur : 01-09-2022>
+(8)<DCG 2023-06-26/12, art. 61, 022; En vigueur : 01-09-2023>
+(9)<DCG 2025-06-30/15, art. 26, 024; En vigueur : 01-09-2025>
+
+Art. 4.<ACG 2001-08-30/38, art. 4, 005; En vigueur : 01-08-2001> Les membres du personnel mentionnés [⁴ à l'article 2, alinéas 1er et 2,]⁴ qui sont [³ désignés ou engagés à titre temporaire ou à durée indéterminée dès l'entrée en service]³ [⁴ ...]⁴ ne peuvent obtenir, à leur demande, l'interruption complète de leur carrière professionnelle que dans les cas mentionnés aux articles 4bis, [³ 4ter, 4quater et 4sexies]³ et si les conditions suivantes sont remplies :
+1° ils exercent une fonction qui peut être considérée comme principale au sens de l'article 5 de l'arrêté royal du 15 avril 1958 portant statut pécuniaire du personnel enseignant, scientifique et assimilé du Ministère de l'Instruction publique;
+2° [² leur désignation ou engagement]² court à partir du 1er septembre ou du 1er octobre pour toute une année scolaire ou de service.
+Les membres du personnel mentionnés [⁴ à l'article 2, alinéas 1er et 2, ]⁴ qui sont [³ désignés ou engagés à titre temporaire ou à durée indéterminée dès l'entrée en service]³ [⁴ ...]⁴ ne peuvent obtenir, à leur demande, l'interruption à mi-temps de leur carrière professionnelle que dans les cas mentionnés aux articles 4bis, [³ 4ter, 4quater; 4quinquies et 4sexies]³ et si les conditions suivantes sont remplies :
+1° ils exercent une fonction qui peut être considérée comme principale au sens de l'article 5 de l'arrêté royal du 15 avril 1958 portant statut pécuniaire du personnel enseignant, scientifique et assimilé du Ministère de l'Instruction publique;
+2° le nombre d'heures ou de périodes afférent à la (aux) fonction(s) pour laquelle (lesquelles) ils sont nommés ou engagés à titre définitif représente au moins la moitié du nombre d'heures ou de périodes prévu pour des prestations complètes;
+*(NOTE : La modification dans l'article 4, L2, 2°, apportée par DCG 2012-07-16/05, art. 10, 3°, 013; En vigueur : 01-01-2012, n'a pas pu être effectuée)*
+3° [² leur désignation ou engagement]² court à partir du 1er septembre ou du 1er octobre pour toute une année scolaire ou de service.
+
+----------
+(1)<DCG 2012-01-16/06, art. 22, 012; En vigueur : 01-01-2012>
+(2)<DCG 2012-07-16/05, art. 10, 013; En vigueur : 01-01-2012>
+(3)<DCG 2021-06-28/11, art. 137, 020; En vigueur : 01-09-2021>
+(4)<DCG 2025-06-30/15, art. 27, 024; En vigueur : 01-09-2025>
+
+Art. 4bis.<Inséré par ACG 2001-08-30/38, art. 5; En vigueur : 01-08-2001> § 1er. Les membres du personnel visés [³ à l'article 2, alinéa 2, à l'article 3, § 1er, ou à l'article 4]³ qui, conformément aux dispositions des articles 100bis et 102bis de la loi de redressement du 22 janvier 1985 contenant des dispositions sociales, procurent des soins palliatifs, peuvent interrompre leur carrière de manière complète ou à mi-temps [² ...]².
+[³ Sans préjudice de l'alinéa 1er, les membres du personnel mentionnés à l'article 2, alinéa 2, peuvent réduire leurs prestations d'un cinquième également.
+Pour les membres du personnel mentionnés à l'article 2, alinéa 2, une interruption partielle de la carrière professionnelle d'un cinquième n'est autorisée que si ces derniers sont occupés à temps plein. Une interruption partielle de la carrière professionnelle à la moitié d'une occupation à temps plein leur est autorisée s'ils sont engagés pour au moins les trois quarts d'une occupation à temps plein.]³
+[² ...]²
+§ 2. Pour les [¹ membres du personnel [³ ...]³]¹ désignés ou engagés à titre temporaire, le congé se termine au plus tard le jour où expire la désignation ou l'engagement.
+
+----------
+(1)<DCG 2012-07-16/05, art. 11, 013; En vigueur : 01-01-2012>
+(2)<DCG 2013-06-24/47, art. 82, 015; En vigueur : 01-09-2013>
+(3)<DCG 2025-06-30/15, art. 28, 024; En vigueur : 01-09-2025>
+
+Art. 4ter.<Inséré par ACG 2001-08-30/38, art. 6; En vigueur : 01-08-2001> § 1er [² En cas de naissance ou d'adoption d'un enfant, les membres du personnel visés [⁵ à l'article 2, alinéa 2, à l'article 3, § 1er, ou à l'article 4]⁵ peuvent interrompre leur carrière de manière complète ou à mi-temps en application de l'article 4quater de l'arrêté royal du 12 août 1991 relatif à l'octroi d'allocations d'interruption aux membres du personnel de l'enseignement et des centres psycho-médico-sociaux. Cette interruption de carrière est octroyée pour une période ininterrompue et est appelée "congé parental".]²
+§ 2. [² ...]² [⁵ Sans préjudice du § 1er, les membres du personnel mentionnés à l'article 2, alinéa 2, peuvent interrompre leur carrière professionnelle également de manière partielle en application de l'article 4quater du même arrêté royal du 12 août 1991 et réduire leurs prestations d'un cinquième ou de 10 % d'une occupation à temps plein.
+Une interruption partielle de moitié, d'un cinquième ou de 10 % d'une occupation à temps plein n'est autorisée qu'aux membres du personnel mentionnés à l'article 2, alinéa 2, qui sont engagés à temps plein.]⁵
+§ 3. Pour les [¹ membres du personnel [⁵ ...]⁵]¹ désignés ou engagés à titre temporaire, le congé se termine au plus tard le jour où expire la désignation ou l'engagement.
+§ 4. [⁴ ...]⁴
+[³ § 5. Au terme du congé parental, le membre du personnel peut demander une adaptation de ses temps de travail pour une durée de six mois. Cette adaptation tient compte de l'intérêt du service et de celui du membre du personnel concerné en vue d'une meilleure conciliation entre vie professionnelle et familiale.
+La demande visant à adapter le temps de travail sera introduite par écrit, par l'intermédiaire du chef d'établissement et au moins trois semaines avant le terme du congé parental, auprès du pouvoir organisateur; celui-ci prendra une décision en accord avec le chef d'établissement.
+En cas de rejet de la demande, le motif doit en être communiqué par écrit au membre du personnel concerné au moins une semaine avant la fin du congé parental.]³
+§ 6. [⁴ ...]⁴
+
+----------
+(1)<DCG 2012-07-16/05, art. 12, 013; En vigueur : 01-01-2012>
+(2)<DCG 2012-12-11/25, art. 1, 014; En vigueur : 11-12-2012>
+(3)<DCG 2016-06-20/09, art. 52, 017; En vigueur : 01-09-2016>
+(4)<DCG 2023-06-26/12, art. 62, 022; En vigueur : 01-07-2023>
+(5)<DCG 2025-06-30/15, art. 29, 024; En vigueur : 01-09-2025>
+
+Art. 4quater.<Inséré par ACG 2001-08-30/38, art. 7; En vigueur : 01-08-2001> § 1er. [³ Les membres du personnel visés [⁵ à l'article 2, alinéa 2, à l'article 3, § 1er, ou à l'article 4]⁵ peuvent interrompre leur carrière de manière complète ou à mi-temps conformément à l'article [⁴ 4ter et 4ter/1]⁴ de l'arrêté royal du 12 août 1991 relatif à l'octroi d'allocations d'interruption aux membres du personnel de l'enseignement et des centres psycho-médico-sociaux pour, [⁴ ...]⁴, s'occuper d'un membre du ménage ou de la famille atteint d'une maladie grave.]³
+[⁵ Sans préjudice de l'alinéa 1er, les membres du personnel mentionnés à l'article 2, alinéa 2, peuvent réduire leurs prestations d'un cinquième également.
+Pour les membres du personnel mentionnés à l'article 2, alinéa 2, une interruption partielle de la carrière professionnelle d'un cinquième n'est autorisée que si ces derniers sont occupés à temps plein. Une interruption partielle de la carrière professionnelle à la moitié d'une occupation à temps plein leur est autorisée s'ils sont engagés pour au moins les trois quarts d'une occupation à temps plein.]⁵
+§ 2. [³ ...]³
+§ 3. Pour les [² membres du personnel [⁵ ...]⁵]² désignés ou engagés à titre temporaire, le congé se termine au plus tard le jour où expire la désignation ou l'engagement.
+
+----------
+(1)<DCG 2009-05-25/27, art. 121, 010; En vigueur : 01-09-2008>
+(2)<DCG 2012-07-16/05, art. 13, 013; En vigueur : 01-01-2012>
+(3)<DCG 2013-06-24/47, art. 83, 015; En vigueur : 01-09-2013>
+(4)<DCG 2015-06-29/19, art. 30, 016; En vigueur : 01-09-2015>
+(5)<DCG 2025-06-30/15, art. 30, 024; En vigueur : 01-09-2025>
+
+Art. 4quinquies. [¹ § 1er. Les membres du personnel mentionnés aux articles 3 ou 4 peuvent interrompre leur carrière à mi-temps ou à raison d'un cinquième conformément aux dispositions de l'arrêté royal no 23 pris en exécution de l'article 5, § 1, 5°, de la loi du 27 mars 2020 accordant des pouvoirs au Roi afin de prendre des mesures dans la lutte contre la propagation du coronavirus COVID-19 (II) visant le congé parental corona.
+§ 2. Pour les membres du personnel désignés ou engagés à titre temporaire ainsi que pour les travailleurs contractuels subventionnés, le congé se termine au plus tard le jour où expire la désignation ou l'engagement.]¹
+
+----------
+(1)<Inséré par DCG 2020-06-22/15, art. 51, 019; En vigueur : 01-05-2020>
+
+Art. 4sexies.[¹ § 1er - Les membres du personnel mentionnés [² à l'article 2, alinéa 2, à l'article 3, § 1er, ou à l'article 4]² qui, conformément aux dispositions des articles 100ter et 102ter de la loi de redressement du 22 janvier 1985 contenant des dispositions sociales, qui sont reconnus comme aidants proches d'une personne nécessitant des soins, peuvent bénéficier d'une interruption de carrière complète ou à mi-temps afin de pouvoir s'occuper de cette personne.
+[² Sans préjudice de l'alinéa 1er, les membres du personnel mentionnés à l'article 2, alinéa 2, peuvent réduire leurs prestations d'un cinquième également.
+Pour les membres du personnel mentionnés à l'article 2, alinéa 2, une interruption partielle de la carrière professionnelle d'un cinquième n'est autorisée que si ces derniers sont occupés à temps plein. Une interruption partielle de la carrière professionnelle à la moitié d'une occupation à temps plein leur est autorisée s'ils sont engagés pour au moins les trois quarts d'une occupation à temps plein.]²
+§ 2 - Pour les membres du personnel désignés ou engagés à titre temporaire [² ...]², le congé se termine au plus tard le jour où expire la désignation ou l'engagement.]¹
+
+----------
+(1)<Inséré par DCG 2021-06-28/11, art. 138, 020; En vigueur : 01-09-2021>
+(2)<DCG 2025-06-30/15, art. 31, 024; En vigueur : 01-09-2025>
+
+Art. 5.§ 1er. (L'interruption de la carrière professionnelle est accordée pour une période débutant le 1er septembre ou le 1er octobre et se terminant le 31 août de l'année suivante :
+- aux membres du personnel directeur et enseignant, du personnel auxiliaire d'éducation et du personnel paramédical, du personnel social et psychologique, du personnel d'inspection, aux maîtres, professeurs et inspecteurs de religion;
+- [² ...]²;
+- au personnel technique des centres psycho-médico-sociaux.) <ACG 1995-03-15/47, art. 2, 002; En vigueur : 01-09-1994>
+§ 2. Toutefois, par dérogation aux dispositions qui précèdent, l'interruption de la carrière professionnelle peut débuter le jour qui suit la fin d'un congé de maternité ou d'un congé [² d'adoption ou congé parental d'accueil]².
+Dans ce cas, l'interruption de carrière doit être sollicitée avant le début du congé de maternité [² ou du congé d'adoption ou congé parental d'accueil]².
+§ 3. [¹ ...]¹ [² L'interruption complète de la carrière professionnelle est accordée aux membres du personnel mentionnés à l'article 2, alinéa 2, pour une durée d'au moins trois, au plus douze mois. L'interruption partielle de la carrière professionnelle est accordée aux membres du personnel mentionnés à l'article 2, alinéa 2, qui n'ont pas encore atteint l'âge de 55 ans, et ce, pour une durée d'au moins trois, au plus soixante mois.]²
+(§ 4. [¹ La durée totale de l'interruption de carrière complète ou partielle ainsi que le mode de calcul de la durée totale correspondent [² , pour les membres du personnel mentionnés à l'article 2, alinéa 1er,]² à ceux stipulés dans l'arrêté royal du 12 août 1991 relatif à l'octroi d'allocations d'interruption aux membres du personnel de l'enseignement et des centres psycho-médico-sociaux.]¹
+[¹ Les membres du personnel [² mentionnés à l'article 2, alinéa 1er,]² peuvent interrompre leur carrière en vertu de l'article 3, §§ 2, 3 et 4, de l'arrêté royal du 12 août 1991 relatif à l'octroi d'allocations d'interruption aux membres du personnel de l'enseignement et des centres psycho-médico-sociaux, conformément aux modalités du présent arrêté.]¹
+Pour bénéficier des dispositions de l'article 4, § 3, de l'arrêté royal du 12 août 1991 relatif à l'octroi d'allocations d'interruption aux membres du personnel de l'enseignement et des centres psycho-médico-sociaux, le membre du personnel [² mentionnés à l'article 2, alinéa 1er,]² qui a atteint l'âge de [¹ 55]¹ ans [² introduit]² une demande écrite dans laquelle il sollicite une interruption partielle de la carrière professionnelle et s'engage à interrompre partiellement sa carrière jusqu'à sa retraite de manière irréversible. Il doit obtenir l'autorisation du Ministre.) <ACG 1998-11-04/33, art. 1, 004; En vigueur : 01-09-1996>
+[² § 5 - La durée totale de l'interruption de carrière complète ou partielle ainsi que le mode de calcul de la durée totale correspondent, pour les membres du personnel mentionnés à l'article 2, alinéa 2, à ceux fixés dans l'arrêté royal du 2 janvier 1991 relatif à l'octroi d'allocations d'interruption.
+Les membres du personnel mentionnés à l'article 2, alinéa 2, peuvent, dès qu'ils atteignent l'âge de 55 ans, interrompre leur carrière professionnelle conformément à l'article 8, §§ 2, 3 et 4, de l'arrêté royal du 2 janvier 1991 relatif à l'octroi d'allocations d'interruption, dans le respect des modalités du présent arrêté.]²
+
+----------
+(1)<DCG 2013-06-24/47, art. 84, 015; En vigueur : 01-09-2013>
+(2)<DCG 2025-06-30/15, art. 32, 024; En vigueur : 01-09-2025>
+
+Art. 6.<ACG 2001-08-30/38, art. 9, 005; En vigueur : 01-08-2001> § 1er. (Le membre du personnel [⁵ mentionné à l'article 2, alinéa 1er,]⁵ qui souhaite interrompre sa carrière en informe son pouvoir organisateur et, par l'intermédiaire de celui-ci, introduit une demande écrite auprès du Gouvernement au plus tard [³ quatre mois]³ avant le début de l'interruption. S'il s'agit d'un membre du personnel de l'enseignement communautaire, la demande est introduite par l'intermédiaire du chef d'établissement ou du directeur.
+[⁵ Le membre du personnel mentionné à l'article 2, alinéa 2, qui souhaite interrompre sa carrière professionnelle en informe son supérieur hiérarchique direct et introduit, par l'intermédiaire du directeur du service à gestion séparée "Service et Logistique", une demande écrite auprès du Gouvernement, et ce, au moins trois mois, au plus six mois avant le début de l'interruption de la carrière professionnelle.]⁵
+Dans sa demande, le membre du personnel fait savoir s'il opte pour une interruption complète ou partielle et mentionne la date de début et de fin de cette interruption.
+Par dérogation [⁵ aux alinéas 1er et 2]⁵, le Gouvernement peut accorder l'interruption de carrière après expiration du délai de demande prévu au premier alinéa, pour autant que cela n'affecte pas le bon fonctionnement du service.) <DCG 2006-06-26/38, art. 43, 007; En vigueur : 01-11-2006>
+[⁴ Par dérogation à l'alinéa 1er, les membres du personnel qui occupent une fonction de sélection ou de promotion et qui n'ont pas accès à l'interruption de carrière partielle d'un cinquième d'un temps plein avant le 1er septembre 2023 peuvent introduire leur demande jusqu'au 15 juillet 2023 s'ils souhaitent bénéficier de ce type d'interruption de carrière au 1er septembre 2023.]⁴
+§ 2. Le membre du personnel qui souhaite interrompre sa carrière en application de l'article 4bis pour donner des soins palliatifs en informe son pouvoir organisateur et, par l'intermédiaire de celui-ci, introduit une demande écrite auprès du Ministre compétent en matière d'Enseignement. S'il s'agit d'un membre du personnel de l'enseignement communautaire, la demande est introduite par l'intermédiaire du chef d'établissement ou du directeur. [⁵ Le membre du personnel mentionné à l'article 2, alinéa 2, qui souhaite interrompre sa carrière professionnelle conformément à l'article 4bis en informe son supérieur hiérarchique direct et introduit, par l'intermédiaire du directeur du service à gestion séparée "Service et Logistique", une demande écrite.]⁵
+Dans sa demande, le membre du personnel fait savoir s'il opte pour une interruption à temps plein ou [⁵ à temps partiel]⁵.
+La demande est accompagnée d'une attestation établie par le médecin qui soigne le patient et dont il ressort que le membre du personnel se déclare prêt à prodiguer les soins palliatifs. Le nom du patient n'est pas indiqué.
+Par dérogation à l'article 5, § 1er, l'interruption de carrière débute le premier jour de la semaine qui suit celle où la demande a été introduite.
+Si le membre du personnel envisage de prolonger d'un mois l'interruption de carrière, une nouvelle demande est introduite conformément aux alinéas 1 à 3. Pour un seul et même patient, une seule prolongation est possible.
+§ 3. Le membre du personnel qui souhaite interrompre sa carrière en application de l'article 4ter pour un congé parental en informe son pouvoir organisateur et, par l'intermédiaire de celui-ci, introduit une demande écrite auprès du Ministre compétent en matière d'Enseignement. S'il s'agit d'un membre du personnel de l'enseignement communautaire, la demande est introduite par l'intermédiaire du chef d'établissement ou du directeur. [⁵ Le membre du personnel mentionné à l'article 2, alinéa 2, qui souhaite interrompre sa carrière professionnelle conformément à l'article 4ter en informe son supérieur hiérarchique direct et introduit, par l'intermédiaire du directeur du service à gestion séparée "Service et Logistique", une demande écrite.]⁵
+Dans sa demande, le membre du personnel fait savoir s'il opte pour une interruption à temps plein ou [⁵ à temps partiel]⁵.
+La demande est introduite au moins trente jours avant le début de l'interruption de carrière et mentionne, par dérogation à l'article 5, § 1er, la date à laquelle elle débute et celle à laquelle elle prend fin.
+Avant le début de l'interruption de carrière, le membre du personnel introduit soit un extrait d'acte de naissance ou une attestation d'adoption. De plus, il introduit une attestation de l'inscription de l'enfant dans le registre de la population ou dans le registre des étrangers de la commune où le membre du personnel a son domicile ou sa résidence habituelle, un extrait du registre de la population ou du registre des étrangers prouvant la composition du ménage ainsi que, le cas échéant, une attestation prouvant l'incapacité physique ou mentale de l'enfant d'au moins 66% au sens de la réglementation relative aux allocations familiales.
+(Par dérogation au troisième alinéa, le Gouvernement peut accorder l'interruption de carrière après expiration du délai de demande prévu au troisième alinéa, pour autant que cela n'affecte pas le bon fonctionnement du service.) <DCG 2006-06-26/38, art. 43, 007; En vigueur : 01-11-2006>
+§ 4. Le membre du personnel qui souhaite interrompre sa carrière en application de l'article 4quater pour assister un membre de son ménage ou de sa famille gravement malade ou lui prodiguer des soins en informe son pouvoir organisateur et, par l'intermédiaire de celui-ci, introduit une demande écrite auprès du Ministre compétent en matière d'Enseignement. S'il s'agit d'un membre du personnel de l'enseignement communautaire, la demande est introduite par l'intermédiaire du chef d'établissement ou du directeur. [⁵ Le membre du personnel mentionné à l'article 2, alinéa 2, qui souhaite interrompre sa carrière professionnelle conformément à l'article 4quater en informe son supérieur hiérarchique direct et introduit, par l'intermédiaire du directeur du service à gestion séparée "Service et Logistique", une demande écrite.]⁵
+Dans sa demande, le membre du personnel fait savoir s'il opte pour une interruption à temps plein ou [⁵ à temps partiel]⁵.
+La demande est accompagnée d'une attestation établie par le médecin qui soigne le patient et dont il ressort que le membre du personnel se déclare prêt à prodiguer les soins au patient.
+(La demande est introduite au moins sept jours avant le début de l'interruption de carrière et mentionne, par dérogation à l'article 5, § 1, la date à laquelle elle débute et celle à laquelle elle prend fin.) <DCG 2006-06-26/38, art. 43, 007; En vigueur : 01-11-2006>
+Si le membre du personnel envisage de prolonger l'interruption de carrière, il introduit à nouveau l'attestation visée à l'alinéa 3 et communique la durée de la prolongation. [² Sauf en cas de de reprise du service pendant au moins deux années consécutives, la prolongation suit immédiatement la période de l'interruption de carrière précédente.]²
+[¹ § 5. Le membre du personnel qui souhaite interrompre sa carrière en application de l'article 4quinquies pour un congé parental corona en informe son pouvoir organisateur et, par l'intermédiaire de celui-ci, introduit une demande écrite auprès du Ministre compétent en matière d'Enseignement. S'il s'agit d'un membre du personnel de l'enseignement communautaire, la demande est introduite par l'intermédiaire du chef d'établissement ou du directeur, selon le cas.
+Dans sa demande, le membre du personnel fait savoir s'il opte pour une interruption à mi-temps ou à raison d'un cinquième.
+La demande est introduite au moins trois jours avant le début de l'interruption de carrière et mentionne, par dérogation à l'article 5, § 1er, la date à laquelle elle débute et celle à laquelle elle prend fin. D'un commun accord, le délai d'introduction de la demande peut être raccourci.
+Avant le début de l'interruption de carrière, le membre du personnel introduit soit un extrait d'acte de naissance soit une attestation d'adoption ou de tutelle. De plus, il introduit une attestation de l'inscription de l'enfant dans le registre de la population ou dans le registre des étrangers de la commune où le membre du personnel a son domicile ou sa résidence habituelle, un extrait du registre de la population ou du registre des étrangers prouvant la composition du ménage ainsi que, le cas échéant, une attestation prouvant l'incapacité physique ou mentale de l'enfant au sens de la règlementation relative aux prestations familiales.
+Un membre du personnel qui sollicite l'une des interruptions de carrière mentionnées aux articles 4 à 4quater peut les suspendre en raison d'une demande de congé parental corona.
+Un membre du personnel qui sollicite l'un des congés pour prestations réduites mentionnés à l'article 113, alinéa 2, 2° à 4°, du décret du 26 juin 2006 portant des mesures en matière d'enseignement 2006 peut les suspendre en raison d'une demande de congé parental corona, à condition que le volume de la réduction des prestations reste inchangé.]¹
+[² § 6 - Le membre du personnel qui souhaite interrompre sa carrière en application de l'article 4sexies pour s'occuper d'une personne nécessitant des soins, en informe son pouvoir organisateur et, par l'intermédiaire de celui-ci, introduit une demande écrite auprès du Ministre compétent en matière d'Enseignement. S'il s'agit d'un membre du personnel de l'enseignement communautaire, la demande est introduite par l'intermédiaire du chef d'établissement ou du directeur. [⁵ Le membre du personnel mentionné à l'article 2, alinéa 2, qui souhaite interrompre sa carrière professionnelle conformément à l'article 4sexies en informe son supérieur hiérarchique direct et introduit, par l'intermédiaire du directeur du service à gestion séparée "Service et Logistique", une demande écrite.]⁵
+Dans sa demande, le membre du personnel fait savoir s'il opte pour une interruption à temps plein ou [⁵ à temps partiel]⁵.
+La demande est introduite au moins sept jours avant le début de l'interruption de carrière et mentionne, par dérogation à l'article 5, § 1er, la date à laquelle elle débute et celle à laquelle elle prend fin.
+Par dérogation à l'alinéa 3, le Gouvernement peut accorder lui-même l'interruption de carrière après expiration du délai de demande prévu à l'alinéa précité, pour autant que cela n'affecte pas le bon fonctionnement du service.
+La demande est accompagnée d'une attestation dont il ressort que le membre du personnel est reconnu comme un aidant proche de la personne nécessitant des soins dont il s'occupe dans le cadre de l'interruption de carrière demandée. ]²
+
+----------
+(1)<DCG 2020-06-22/15, art. 52, 019; En vigueur : 01-05-2020>
+(2)<DCG 2021-06-28/11, art. 139,2°-139,3°, 020; En vigueur : 01-09-2021>
+(3)<DCG 2021-06-28/11, art. 139,1°, 020; En vigueur : 01-12-2021>
+(4)<DCG 2023-04-24/06, art. 25, 023; En vigueur : 01-09-2023>
+(5)<DCG 2025-06-30/15, art. 33, 024; En vigueur : 01-09-2025>
+
+Art. 7.§ 1. Pendant l'interruption de sa carrière professionnelle, le membre du personnel ne percoit pas de traitement ou de subvention-traitement. L'interruption de carrière est assimilée à une période d'activité de service.
+Pour les membres du personnel visés à l'article 3, 4ème alinéa, la partie de l'allocation d'interruption couvrant les heures ou périodes de disponibilité par défaut d'emploi ou les heures et périodes perdues de la charge et non sujettes à remplacement, est prise en charge par la Communauté germanophone.
+§ 2. Pendant l'interruption de sa carrière, le membre du personnel reste soumis au statut qui lui est applicable là où le statut existe et, par conséquent, aux dispositions relatives aux devoirs et aux incompatibilités.
+§ 3. Le congé de maternité ou le [¹ congé en vue de l'adoption ou de l'accueil familial]¹ qui intervient en cours d'interruption de la carrière ne met pas fin à celle-ci mais la suspend, même si le congé de maternité est scindé.
+En pareil cas, le membre du personnel bénéficie de la rémunération à laquelle il a droit en vertu de la réglementation applicable en matière de congé de maternité ou de [¹ congé en vue de l'adoption ou de l'accueil familial]¹ accordé aux membres du personnel des établissements d'enseignement organisés ou subventionnes par la Communauté germanophone.
+(§ 4. Si le membre du personnel a bénéficié d'une interruption de carrière au cours de l'année scolaire et y a mis fin anticipativement en application de l'article 8, le traitement qu'il perçoit pendant les mois de vacances juillet et août est réduit au prorata, le pourcentage des prestations effectives par rapport aux prestations à temps plein étant appliqué comme coefficient de réduction.
+Le premier alinéa ne vaut pas pour les interruptions de carrière mentionnées aux articles 4bis, 4ter et 4quater.) <DCG 2004-05-17/49, art. 13, 006; En vigueur : 01-09-2004>
+[¹ L'alinéa 1er ne s'applique pas aux membres du personnel mentionnés à l'article 2, alinéa 2.]¹
+
+----------
+(1)<DCG 2025-06-30/15, art. 34, 024; En vigueur : 01-09-2025>
+
+Art. 8.§ 1 Pour des raisons exceptionnelles et moyennant un préavis d'un mois, le membre du personnel qui a interrompu sa carrière, peut être autorisé à reprendre ses fonctions ou à les exercer à nouveau entièrement.
+[¹ Par dérogation à l'alinéa 1er, le préavis peut, moyennant l'accord du pouvoir organisateur, être inférieur à un mois pour autant que cela n'affecte pas le bon fonctionnement du service.]¹
+La demande doit être introduite par écrit et être communiquée au Ministre compétent en matière d'enseignement ou à son délégué :
+- par l'intermédiaire du chef d'établissement dans l'enseignement de la Communauté germanophone, du directeur en ce qui concerne le centre psycho-medico-social de la Communauté germanophone et de l'autorité hiérarchique pour les membres des services d'inspection;
+- par l'intermédiaire et avec l'accord du pouvoir organisateur dans l'enseignement subventionné et dans les centres psycho-medico-sociaux subventionnés.
+Pour les maîtres, professeurs et inspecteurs de religion dans l'enseignement de la Communauté germanophone et l'enseignement officiel subventionné, cette demande sera accompagnée de l'accord du chef de culte concerné.
+§ 2. Les membres du personnel visés à l'article 5, § 1er du présent arrêté ne peuvent en aucun cas reprendre leurs fonctions ou les exercer à nouveau complètement après le 1er mai de l'année scolaire ou académique.
+§ 3. Dans les quinze jours qui suivent la décision, le Ministère de la Communauté germanophone avise l'Office national de l'Emploi de la date à laquelle le membre du personnel reprend ses fonctions ou les exerce à nouveau complètement.
+[² § 4 - Par dérogation au § 1er, le membre du personnel mentionné à l'article 2, alinéa 2, peut, à sa demande, mettre fin prématurément à son interruption de carrière. Il envoie à cet effet, au moins deux mois avant de mettre fin à l'interruption, un recommandé au ministre compétent en matière d'Enseignement par l'intermédiaire du directeur du service à gestion séparée "Service et Logistique dans l'enseignement communautaire".]²
+
+----------
+(1)<DCG 2013-06-24/47, art. 85, 015; En vigueur : 01-09-2013>
+(2)<DCG 2025-06-30/15, art. 35, 024; En vigueur : 01-09-2025>
+
+Art. 8.1.[¹ Le membre du personnel a le droit, au terme des interruptions de carrière mentionnées aux articles 4bis, 4ter, 4quater et 4sexies, de revenir à son ancien poste ou, si cela est impossible, de se voir attribuer un travail équivalent ou similaire. Cela ne s'applique pas aux membres du personnel désignés ou engagés à titre temporaire [² ...]² dont l'interruption de carrière prend fin le jour où expire la désignation ou l'engagement.]¹
+
+----------
+(1)<Inséré par DCG 2023-06-26/12, art. 63, 022; En vigueur : 01-07-2023>
+(2)<DCG 2025-06-30/15, art. 36, 024; En vigueur : 01-09-2025>
+
+Art. 9.§ 1. Un membre du personnel qui interrompt sa carrière professionnelle est, conformément aux dispositions réglementaires applicables en ce qui concerne la réaffectation et la remise au travail, remplacé prioritairement par un ou plusieurs membre(s) du personnel mis en disponibilité par défaut d'emploi.
+Dans les emplois de sélection et de promotion, un membre du personnel peut toutefois être remplacé temporairement par un membre du personnel nommé à titre définitif dans la fonction de recrutement qui donne accès à la fonction de sélection ou de promotion.
+Dans ce cas, les dispositions du premier alinéa s'appliquent à l'emploi de recrutement temporairement abandonne, soit entièrement, soit partiellement.
+[¹ ...]¹
+[¹ ...]¹
+§ 2. [¹ ...]¹
+§ 3. Le membre du personnel qui interrompt sa carrière à la fin d'un congé de maternité ou d'un [² congé en vue de l'adoption ou de l'accueil familial]² sera remplace par :
+1° soit un membre du personnel mis en disponibilité par défaut d'emploi;
+2° soit un chômeur complet indemnisé pour tous les jours de la semaine;
+3° soit un travailleur qui souhaite occuper un emploi à temps partiel tout en conservant ses droits et obtient des allocations de chômage en application des articles 99 et 107 de l'arrêté royal du 25 novembre 1991 portant réglementation du chômage;
+4° soit un membre du personnel ayant remplacé un membre du personnel durant son congé de maternité et qui, au début de ce remplacement, était chômeur complet indemnisé pour tous les jours de la semaine, ou appartenait à une des catégories de personnel visées au 1° ou au 3°;
+5° soit un chômeur indemnisé qui est en chômage complet dans un régime de travail hebdomadaire moyen comprenant au moins la moitié du nombre d'heures de travail hebdomadaire moyen presté par un travailleur occupé à temps plein dans une fonction analogue dans la même entreprise ou, à défaut, dans la même branche d'activité;
+6° soit une personne désirant s'insérer ou se réinsérer sur le marché du travail, selon les conditions déterminées par le Ministre de l'Emploi et du Travail.
+§ 4. [¹ ...]¹
+
+----------
+(1)<DCG 2013-06-24/47, art. 86, 015; En vigueur : 01-09-2013>
+(2)<DCG 2025-06-30/15, art. 37, 024; En vigueur : 01-09-2025>
+
+Art. 10.
+<Abrogé par DCG 2025-06-30/15, art. 38, 024; En vigueur : 01-09-2025>
+
+Art. 11.
+<Abrogé par DCG 2013-06-24/47, art. 87, 015; En vigueur : 01-09-2013>
+
+Art. 12.Si, par décision de l'Inspecteur régional du chômage, prise en application de l'article 7 de l'arrêté royal du 12 août 1991, un membre du personnel qui interrompt sa carrière professionnelle se voit refuser le droit [³ à une interruption de la carrière professionnelle]³, le chef d'établissement ou le Pouvoir organisateur est tenu d'en informer, sans délai, la Division de la Communauté germanophone dont il relève.
+[¹ A dater [³ du refus du droit à l'interruption de la carrière professionnelle]³, l'interruption de carrière complète est transformée d'office en une mise en disponibilité pour convenance personnelle et l'interruption de carrière partielle, en congé pour prestations réduites justifié par des raisons de convenances personnelles, et ce, jusqu'au terme prévu de ladite interruption de carrière.]¹.
+[² Si, par décision de l'inspecteur régional du chômage, le membre du personnel mentionné à l'article 2, alinéa 2, se voit refuser le droit [³ à une interruption de la carrière professionnelle ]³, l'interruption de carrière complète est transformée de plein droit en un congé non rémunéré et l'interruption de carrière partielle, en une réduction du temps de travail, et ce, à dater [³ du refus du droit à l'interruption de la carrière professionnelle]³ jusqu'au terme prévu de ladite interruption de carrière.]²
+
+----------
+(1)<DCG 2016-06-20/09, art. 53, 017; En vigueur : 01-09-2016>
+(2)<DCG 2025-06-30/15, art. 39, 024; En vigueur : 01-09-2025>
+(3)<DCG 2026-06-01/09, art. 97, 025; En vigueur : 01-01-2026>
+
+Art. 12.1.<Inséré par ACG 2001-08-30/38, art. 11; En vigueur : 01-08-2001> Les prestations des membres du personnel [¹ mentionnés à l'article 2, alinéas 1er et 2, ]¹ qui interrompent leur carrière de manière partielle sont réparties sur au plus 4 jours par semaine. Lors d'une interruption à mi temps, les prestations sont de plus plafonnées à 6 demi-journées par semaine.
+
+----------
+(1)<DCG 2025-06-30/15, art. 40, 024; En vigueur : 01-09-2025>
+
+Art. 12.2. [¹ - Confidentialité
+Sans préjudice de dispositions légales ou décrétales contraires, quiconque, à quelque titre que ce soit, est impliqué dans l'application du présent arrêté et de ses dispositions d'exécution est tenu de traiter confidentiellement les données qui lui sont confiées dans l'exercice de ses missions.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 41, 024; En vigueur : 01-09-2025>
+
+Art. 12.3. [¹ - Traitement des données à caractère personnel
+Le Gouvernement est responsable du traitement des données à caractère personnel au sens de l'article 4, 7), du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données).
+Le Gouvernement collecte et traite des données à caractère personnel en vue de l'exercice de ses missions légales ou décrétales. Il ne peut utiliser les données collectées à d'autres fins que l'exercice de ses missions légales ou décrétales.
+Le Gouvernement informe à cet égard ses collaborateurs et conseillers externes de leurs devoirs en matière de sécurité de l'information et de protection des données.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 42, 024; En vigueur : 01-09-2025>
+
+Art. 12.4. [¹ - Traitement de données relatives à la santé
+Le traitement de données relatives à la santé en vue d'informer de l'existence d'une grossesse s'opère sous la responsabilité d'un professionnel des soins de santé ou d'un autre professionnel soumis au secret professionnel.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 43, 024; En vigueur : 01-09-2025>
+
+Art. 12.5. [¹ - Catégories de données
+En ce qui concerne les membres du personnel des établissements d'enseignement, le Gouvernement peut traiter toutes les données à caractère personnel appropriées, utiles et proportionnées mentionnées aux articles 12.3 et 12.4, relevant des catégories de données suivantes :
+1° les données relatives à l'identité et les données de contact, dont le nom, le prénom, l'adresse, l'adresse électronique, les numéros de téléphone;
+2° le numéro d'identification mentionné à l'article 8, § 1er, 1° ou 2°, de la loi du 15 janvier 1990 relative à l'institution et à l'organisation d'une Banque-carrefour de la Sécurité sociale et le numéro de registre national;
+3° les données relatives aux caractéristiques personnelles, dont la date de naissance, le lieu de naissance, la nationalité, l'état civil, la composition du ménage et le sexe;
+4° les données relatives à la situation familiale, dont, le cas échéant, le nom et la date de naissance des enfants ainsi que l'acte de naissance, l'attestation d'adoption ou d'accueil familial, les données concernant le conjoint, ainsi que l'acte de mariage, de séparation ou de divorce;
+5° les données relatives à la profession et à la fonction, dont le parcours professionnel, l'acte de désignation ou, selon le cas, d'engagement, l'arrêté de nomination, les contrats de travail et les éventuels avenants, la détermination de l'ancienneté financière, les régimes de congé, les documents relatifs à la pension, l'avancement et la promotion, la réduction du temps de travail, le volume de travail et la durée de la désignation ou, selon le cas, de l'engagement;
+6° les données financières, dont les coordonnées bancaires, la situation fiscale, en ce compris les personnes à charge;
+7° les données de santé, dont les certificats médicaux et l'information concernant l'existence d'une grossesse.
+En ce qui concerne les membres du personnel de ses établissements d'enseignement, un pouvoir organisateur ou, selon le cas, un chef d'établissement dans l'enseignement communautaire peut traiter toutes les données à caractère personnel appropriées, utiles et proportionnées mentionnées aux articles 12.3 et 12.4 :
+1° les données relatives à l'identité et les données de contact, dont le nom, le prénom, l'adresse, l'adresse électronique, les numéros de téléphone;
+2° le numéro d'identification mentionné à l'article 8, § 1er, 1° ou 2°, de la loi du 15 janvier 1990 relative à l'institution et à l'organisation d'une Banque-carrefour de la Sécurité sociale et le numéro de registre national;
+3° les données relatives aux caractéristiques personnelles, dont la date de naissance, le lieu de naissance, la nationalité, l'état civil, la composition du ménage et le sexe;
+4° les données relatives à la situation familiale, dont, le cas échéant, le nom et la date de naissance des enfants ainsi que l'acte de naissance, l'attestation d'adoption ou d'accueil familial, les données concernant le conjoint, ainsi que l'acte de mariage, de séparation ou de divorce;
+5° les données relatives à la profession et à la fonction, dont le parcours professionnel, l'acte de désignation ou, selon le cas, d'engagement, l'arrêté de nomination, les contrats de travail et les éventuels avenants, la détermination de l'ancienneté financière, les régimes de congé, les documents relatifs à la pension, l'avancement et la promotion, la réduction du temps de travail, le volume de travail et la durée de la désignation ou, selon le cas, de l'engagement;
+6° les données financières, dont les coordonnées bancaires, la situation fiscale, en ce compris les personnes à charge;
+7° les données de santé, dont les certificats médicaux et l'information concernant l'existence d'une grossesse.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 44, 024; En vigueur : 01-09-2025>
+
+Art. 12.6. [¹ - Transmission de données
+Pour la mise en oeuvre de l'interruption de carrière et le paiement d'une allocation d'interruption conformément à l'arrêté royal du 12 août 1991 relatif à l'octroi d'allocations d'interruption aux membres du personnel de l'enseignement et des centres psycho-médico-sociaux, le Gouvernement ou, selon le cas, le pouvoir organisateur dans l'enseignement subventionné transmet les données ci-après à l'Office national de l'emploi en cas de demande d'interruption de carrière correspondante introduite par le membre du personnel :
+1° les données relatives à l'identité et les données de contact du membre du personnel;
+2° l'interruption de carrière demandée.
+La transmission des données s'effectue au moyen d'un logiciel de portail web qui est mis à disposition par l'Office national de l'emploi.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 45, 024; En vigueur : 01-09-2025>
+
+Art. 12.7. [¹ - Finalités du traitement
+Le Gouvernement collecte et traite des données à caractère personnel aux fins suivantes :
+1° les finalités prévues aux articles 3 à 6 et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 1er, 1° ;
+2° les finalités prévues aux articles 3 à 6 et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 1er, 2° ;
+3° les finalités prévues aux articles 3 à 6 et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 1er, 3° ;
+4° les finalités prévues aux articles 4ter, 4quater, 4quinquies, 5, 6, § 1er, § 3, alinéa 4, § 5, alinéa 4, et § 6, alinéa 5, 8, 8.1 et 9, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 1er, 4° ;
+5° les finalités prévues aux articles 3 à 5, 6, § 1er, et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 1er, 5° ;
+6° les finalités prévues aux articles 7 et 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 1er, 6° ;
+7° les finalités prévues à l'article 6, § 2, alinéa 3, § 4, alinéas 3 et 5, et à l'article 7, § 3, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 1er, 7°.
+Un pouvoir organisateur ou, selon le cas, un chef d'établissement dans l'enseignement communautaire collecte et traite des données à caractère personnel aux fins suivantes :
+1° les finalités prévues aux articles 3 à 6 et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 2, 1° ;
+2° les finalités prévues aux articles 3 à 6 et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 2, 2° ;
+3° les finalités prévues aux articles 3 à 6 et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 2, 3° ;
+4° les finalités prévues aux articles 4ter, 4quater, 4quinquies, 5, 6, § 1er, § 3, alinéa 4, § 5, alinéa 4, et § 6, alinéa 5, 8, 8.1 et 9, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 2, 4° ;
+5° les finalités prévues aux articles 3 à 5, 6, § 1er, et 8 à 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 2, 5° ;
+6° les finalités prévues aux articles 7 et 12, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 2, 6° ;
+7° les finalités prévues à l'article 6, § 2, alinéa 3, § 4, alinéas 3 et 5, et à l'article 7, § 3, pour ce qui est des catégories de données mentionnées à l'article 12.5, alinéa 2, 7°.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 46, 024; En vigueur : 01-09-2025>
+
+Art. 12.8. [¹ - Utilisation de données pour établir des analyses et statistiques
+Le Gouvernement recourt à des données anonymes pour établir des analyses et statistiques en ce qui concerne l'exercice de ses missions.
+Les analyses et statistiques sont établies à la demande du Parlement ou à l'initiative du Gouvernement pour obtenir un aperçu du nombre de membres du personnel se trouvant en interruption de carrière, des différentes formes d'interruption de carrière et de l'étendue et de la durée de l'interruption de carrière auxquelles il est recouru.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 47, 024; En vigueur : 01-09-2025>
+
+Art. 12.9. [¹ - Durée du traitement des données
+Sans préjudice d'autres dispositions légales, décrétales ou réglementaires prévoyant, le cas échéant, un délai de conservation plus long, les données sont conservées pendant trente années calendrier à compter du départ du service, puis détruites.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 48, 024; En vigueur : 01-09-2025>
+
+Art. 12.10. [¹ - Mesures de sécurité
+Le Gouvernement fixe les mesures de sécurité nécessaires pour le traitement des données à caractère personnel prévu par la présente section.]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 49, 024; En vigueur : 01-09-2025>
+
+Art. 12.11. [¹ - Par dérogation à l'article 6, § 1er, alinéa 1er, le membre du personnel mentionné à l'article 2, alinéa 2, qui souhaite interrompre sa carrière professionnelle de manière complète ou partielle avant le 1er octobre 2025 peut introduire la demande auprès du Gouvernement jusqu'au 15 juillet 2025 au plus tard par l'intermédiaire du directeur du service à gestion séparée "Service et Logistique dans l'enseignement communautaire".]¹
+
+----------
+(1)<Inséré par DCG 2025-06-30/15, art. 50, 024; En vigueur : 30-06-2025>
+
+Art. 13. L'arrêté du Gouvernement de la Communauté germanophone du 16 mars 1994 relatif à l'interruption de la carrière professionnelle dans l'enseignement et les centres psycho-médico-sociaux est abrogé.
+
+Art. 14. <ACG 1995-03-15/47, art. 3, 002; En vigueur : 01-09-1994> Le présent arrêté produit ses effets le 1 septembre 1994.
+
+Art. 15. Le Ministre de l'Enseignement et de la Formation, de la Culture, de la Jeunesse et de la Recherche scientifique est chargé de l'exécution du présent arrêté.
