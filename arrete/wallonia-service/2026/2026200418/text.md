@@ -1,0 +1,16 @@
+# 15 JANVIER 2026. - Arrêté ministériel modifiant l'arrêté ministériel du 23 février 2023 exécutant l'arrêté du Gouvernement wallon du 23 février 2023 relatif aux aides couplées au revenu pour les cultures protéagineuses, les bovins femelles viandeux, les vaches mixtes, les vaches laitières et les brebis
+
+Article 1er. Dans l'article 5, alinéa 1er, de l'arrêté ministériel du 23 février 2023 exécutant l'arrêté du Gouvernement wallon du 23 février 2023 relatif aux aides couplées au revenu pour les cultures protéagineuses, les bovins femelles viandeux, les vaches mixtes, les vaches laitières et les brebis, les modifications suivantes sont apportées :
+a) dans la phrase liminaire, les mots " l'article 12, § 4, alinéa 4, " sont remplacés par les mots " l'article 12, § 4, alinéa 3, ";
+b) le 2° est complété par les mots " et 2027 ";
+c) le 3° est abrogé.
+
+Art. 2. Dans l'article 7, 2°, du même arrêté, les mots " 178 euros " sont remplacés par les mots " 215 euros ".
+
+Art. 3. Dans l'article 10, 2°, du même arrêté, les mots " 150 euros " sont remplacés par les mots " 173 euros ".
+
+Art. 4. Dans l'article 13, 2°, du même arrêté, les mots " 25 euros " sont remplacés par les mots " 29 euros ".
+
+Art. 5. Dans l'article 16, 2°, du même arrêté, les mots " 27 euros " sont remplacés par les mots " 33 euros ".
+
+Art. 6. Le présent arrêté produit ses effets le 1er janvier 2026.
