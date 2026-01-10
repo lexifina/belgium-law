@@ -1,20 +1,24 @@
 {
   "id": "2024003880",
-  "title": "12 mai 2024. - Loi visant à digitaliser les relations entre le Service public fédéral Finances, les citoyens, les entreprises, les personnes morales et certains tiers et abrogeant la loi du 26 janvier 2021 sur la dématérialisation des relations entre le Service public fédéral Finances, les citoyens, personnes morales et certains tiers, et modifiant différents codes fiscaux et lois fiscales",
-  "act": "NUMAC 2024003880",
+  "title": "12 MAI 2024. - Loi visant à digitaliser les relations entre le Service public fédéral Finances, les citoyens, les entreprises, les personnes morales et certains tiers et abrogeant la loi du 26 janvier 2021 sur la dématérialisation des relations entre le Service public fédéral Finances, les citoyens, personnes morales et certains tiers, et modifiant différents codes fiscaux et lois fiscales",
+  "act": "NUMAC 2024003880, dossier 2024-05-12/14",
   "made": "2024-05-12",
   "published": "2024-05-30",
-  "in_force": "2024-05-30",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 30 mai 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 janvier 2026)",
-  "kind": "enactment",
-  "text_as_of": "2024-05-30",
-  "source_url": "https://etaamb.openjustice.be/fr/2024003880.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-01-10",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 janvier 2026 (En vigueur : 10-01-2026); entrée en vigueur du texte : indéterminée",
+  "kind": "consolidation",
+  "text_as_of": "2026-01-10",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2024/05/12/2024003880/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2024003880.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-01-10"
+    "Source": "Finances",
+    "Publication": "2024-05-30",
+    "Numéro": "2024003880",
+    "page": "68168",
+    "Dossier numéro": "2024-05-12/14",
+    "Entrée en vigueur": "indéterminée",
+    "Statut": "repealed"
   },
   "history": "current-only"
 }
