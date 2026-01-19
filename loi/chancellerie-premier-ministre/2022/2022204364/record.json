@@ -1,20 +1,24 @@
 {
   "id": "2022204364",
-  "title": "20 juillet 2022. - Loi relative à la certification de cybersécurité des technologies de l'information et des communications et portant désignation d'une autorité nationale de certification de cybersécurité",
-  "act": "NUMAC 2022204364",
+  "title": "20 JUILLET 2022. - Loi relative à la certification de cybersécurité des technologies de l'information et des communications et portant désignation d'une autorité nationale de certification de cybersécurité",
+  "act": "NUMAC 2022204364, dossier 2022-07-20/11",
   "made": "2022-07-20",
   "published": "2022-08-05",
-  "in_force": "2022-08-05",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 5 août 2022; première version, avant le texte consolidé Justel déjà publié (en vigueur 19 janvier 2026)",
-  "kind": "enactment",
-  "text_as_of": "2022-08-05",
-  "source_url": "https://etaamb.openjustice.be/fr/2022204364.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-01-19",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 19 janvier 2026 (En vigueur : 19-01-2026); entrée en vigueur du texte : 5 août 2022",
+  "kind": "consolidation",
+  "text_as_of": "2026-01-19",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2022/07/20/2022204364/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2022204364.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal chancellerie du premier ministre",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-01-19"
+    "Source": "Chancellerie du Premier Ministre",
+    "Publication": "2022-08-05",
+    "Numéro": "2022204364",
+    "page": "60924",
+    "Dossier numéro": "2022-07-20/11",
+    "Entrée en vigueur": "5 août 2022",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
