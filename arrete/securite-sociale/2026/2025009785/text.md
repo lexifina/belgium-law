@@ -1,0 +1,5 @@
+# 7 JANVIER 2026. - Arrêté royal modifiant l'arrêté royal du 8 juin 1967 fixant les taux de remboursement de l'assurance dans les honoraires et prix des prestations de santé effectués par les accoucheuses et les auxiliaires paramédicaux qui n'ont pas adhéré individuellement à une convention nationale qui a obtenu le quorum de 60 p.c. d'adhésions individuelles des praticiens des diverses professions intéressées
+
+Article 1er. Dans l'article 1er de l'arrêté royal du 8 juin 1967 fixant les taux de remboursement de l'assurance dans les honoraires et prix des prestations de santé effectués par les accoucheuses et les auxiliaires paramédicaux qui n'ont pas adhéré individuellement à une convention nationale qui a obtenu le quorum de 60 p.c. d'adhésions individuelles des praticiens des diverses professions intéressées, modifié en dernier lieu par l'arrêté royal du 25 juin 2014, les mots " les orthopédistes, les bandagistes " sont remplacés par les mots " les technologues orthopédiques ".
+
+Art. 2. Le ministre qui a les Affaires sociales dans ses attributions est chargé de l'exécution du présent arrêté.
