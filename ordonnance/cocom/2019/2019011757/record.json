@@ -1,20 +1,22 @@
 {
   "id": "2019011757",
-  "title": "4 avril 2019. - Ordonnance établissant le circuit de paiement des prestations familiales",
-  "act": "NUMAC 2019011757",
+  "title": "4 AVRIL 2019. - Ordonnance établissant le circuit de paiement des prestations familiales",
+  "act": "NUMAC 2019011757, dossier 2019-04-04/07",
   "made": "2019-04-04",
   "published": "2019-04-12",
-  "in_force": "2019-04-12",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 12 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 20 février 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-12",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011757.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-02-20",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 20 février 2026 (En vigueur : 20-02-2026); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2026-02-20",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019011757&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "commission communautaire commune de bruxelles-capitale",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-02-20"
+    "Source": "Commission communautaire commune",
+    "Publication": "12 avril 2019",
+    "Numéro": "2019011757",
+    "page": "37826",
+    "Dossier numéro": "2019-04-04/07",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
