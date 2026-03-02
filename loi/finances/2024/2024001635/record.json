@@ -1,20 +1,24 @@
 {
   "id": "2024001635",
-  "title": "6 février 2024. - Loi modifiant le Code de la taxe sur la valeur ajoutée et le Code des impôts sur les revenus 1992 en ce qui concerne l'introduction de l'obligation de facturation électronique",
-  "act": "NUMAC 2024001635",
+  "title": "6 FEVRIER 2024. - Loi modifiant le Code de la taxe sur la valeur ajoutée et le Code des impôts sur les revenus 1992 en ce qui concerne l'introduction de l'obligation de facturation électronique",
+  "act": "NUMAC 2024001635, dossier 2024-02-06/02",
   "made": "2024-02-06",
   "published": "2024-02-20",
-  "in_force": "2024-02-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 février 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 2 mars 2026)",
-  "kind": "enactment",
-  "text_as_of": "2024-02-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2024001635.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-03-02",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 2 mars 2026 (En vigueur : 02-03-2026); entrée en vigueur du texte : 1 janvier 2026",
+  "kind": "consolidation",
+  "text_as_of": "2026-03-02",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2024/02/06/2024001635/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2024001635.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-03-02"
+    "Source": "Finances",
+    "Publication": "2024-02-20",
+    "Numéro": "2024001635",
+    "page": "24025",
+    "Dossier numéro": "2024-02-06/02",
+    "Entrée en vigueur": "1 janvier 2026",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
