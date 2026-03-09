@@ -1,20 +1,22 @@
 {
   "id": "2019030252",
-  "title": "15 février 2019. - Décret relatif aux soins résidentiels (cité comme : Décret sur les soins résidentiels du 15 février 2019)",
-  "act": "NUMAC 2019030252",
+  "title": "15 FEVRIER 2019. - Décret relatif aux soins résidentiels (cité comme : Décret sur les soins résidentiels du 15 février 2019)",
+  "act": "NUMAC 2019030252, dossier 2019-02-15/21",
   "made": "2019-02-15",
   "published": "2019-05-03",
-  "in_force": "2019-05-03",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 3 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 mars 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-03",
-  "source_url": "https://etaamb.openjustice.be/fr/2019030252.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-03-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 mars 2026 (En vigueur : 09-03-2026); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2026-03-09",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019030252&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-03-09"
+    "Source": "Autorité flamande",
+    "Publication": "3 mai 2019",
+    "Numéro": "2019030252",
+    "page": "43099",
+    "Dossier numéro": "2019-02-15/21",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
