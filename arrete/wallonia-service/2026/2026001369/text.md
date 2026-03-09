@@ -1,0 +1,31 @@
+# 5 FEVRIER 2026. - Arrêté du Gouvernement wallon relatif à la circulation sur les voies publiques dans la réserve naturelle des Hautes Fagnes
+
+Article 1er. Le présent arrêté vise à compléter les règles applicables en matière de circulation sur les voies publiques situées au sein de la réserve naturelle des Hautes Fagnes afin de garantir la conservation de ses habitats naturels, la quiétude des lieux, la préservation des sentiers et des infrastructures ainsi que la sécurité des usagers.
+
+Art. 2. § 1er. Sans préjudice des paragraphes 3 à 5, la circulation sur les voies publiques situées au sein de la réserve naturelle des Hautes Fagnes est régie par les articles 13 à 29 du Code forestier et toute autre réglementation existante en matière de circulation sur les voies publiques.
+§ 2. Les voies publiques de circulation de la réserve naturelle des Hautes Fagnes sont classées en quatre catégories.
+Le Ministre adopte une carte identifiant les voies publiques de circulation soumises aux dispositions du présent arrêté.
+§ 3. Sur les voies relevant de la première catégorie :
+1° la circulation des piétons est autorisée ;
+2° tout autre mode de circulation, en ce compris le cyclisme, l'équitation et le ski, est interdit ;
+3° les chiens tenus en laisse sont autorisés ;
+4° la circulation est autorisée à tout moment.
+§ 4. Sur les voies relevant de la deuxième catégorie :
+1° la circulation des piétons est autorisée ;
+2° tout autre moyen de circulation, en ce compris le cyclisme, l'équitation et le ski, est interdit ;
+3° les chiens sont interdits ;
+4° la circulation est interdite une demi-heure après le coucher du soleil jusqu'à une demi-heure avant le lever du soleil, tel que défini par les éphémérides publiées annuellement par l'Observatoire royal de Belgique.
+§ 5. Sur les voies relevant de la troisième catégorie :
+1° la circulation sur les caillebotis est uniquement réservée aux piétons ;
+2° la circulation des piétons, cyclistes, cavaliers et skieurs est autorisée à côté des caillebotis ;
+3° tout autre mode de circulation est interdit sur ou à côté des caillebotis ;
+4° la présence de chiens tenus en laisse est autorisée ;
+5° la circulation est autorisée à tout moment.
+§ 6. Sur les voies de la quatrième catégorie, sont applicables uniquement les réglementations existantes en matière de circulation sur les voies publiques en ce compris les dispositions prévues par le Code forestier.
+§ 7. Le Chef de cantonnement territorialement compétent peut octroyer des dérogations aux interdictions prévues aux paragraphes 3 à 5 aux personnes soumises à des besoins spécifiques.
+
+Art. 3. Le gestionnaire de la réserve met en place la signalisation nécessaire et diffuse les informations relatives aux restrictions prévues par le présent arrêté via des supports adaptés, sans que cet affichage ne porte atteinte à l'aspect esthétique du paysage.
+
+Art. 4. Le respect du présent arrêté est assuré conformément aux dispositions du Chapitre 8 de l'arrêté du Gouvernement wallon du 2 mai 2024 relatif à la conservation de la nature dans les réserves naturelles et les cavités souterraines d'intérêt scientifique et de le Partie VIII du Livre 1er du Code de l'environnement.
+
+Art. 5. Le Ministre qui a la conservation de la nature dans ses attributions est chargé de l'exécution du présent arrêté.
