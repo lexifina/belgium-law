@@ -1,0 +1,47 @@
+# 29 SEPTEMBRE 2025. - Arrêté ministériel déterminant les valeurs intermédiaires pour les mises aux enchères T-4, T-2 et T-1 de 2026 conformément à l'article 4, § 3, de l'arrêté royal du 28 avril 2021 fixant les paramètres avec lesquels le volume de la capacité à prévoir est déterminé, y compris leurs méthodes de calcul, et les autres paramètres nécessaires pour l'organisation des mises aux enchères, ainsi que la méthode pour et les conditions à l'octroi d'une dérogation individuelle à l'application du ou des plafond(s) de prix intermédiaire(s) dans le cadre du mécanisme de rémunération de capacité
+
+Article 1er. § 1er. Les définitions contenues à l'article 1er de l'arrêté royal du 28 avril 2021 fixant les paramètres permettant de déterminer le volume de capacité à acheter, y compris leur méthode de calcul, et les autres paramètres nécessaires à l'organisation des enchères, ainsi que la méthode et les conditions d'obtention de dérogations individuelles à l'application de la ou des limite(s) de prix intermédiaire(s) dans le cadre du mécanisme de rémunération de la capacité, sont applicables au présent arrêté.
+§ 2. Pour l'application du présent arrêté, il faut entendre par :
+1° " la mise aux enchères T-4 " : la mise aux enchères quatre ans avant la période de fourniture de capacité débutant le 1er novembre 2030 ;
+2° " la mise aux enchères T-2 " : la mise aux enchères deux ans avant la période de fourniture de capacité débutant le 1er novembre 2028 ;
+3° " la mise aux enchères T-1 " : la mise aux enchère un an avant la période de fourniture de capacité débutant le 1er novembre 2027.
+
+Art. 2. Le présent arrêté s'applique à Elia Transmission Belgium SA, ayant son siège social à 1000 Bruxelles, Boulevard de l'Empereur 20, dont le numéro d'entreprise est 0731.852.231.
+
+Art. 3. Elia Transmission Belgium SA utilise pour l'organisation des mises aux enchères T-4, T-2 et T-1 de 2026, en vue de la détermination de la courbe de demande pour la mise aux enchères T-4, la mise aux enchères T-2, et la mise aux enchères T-1, un coût moyen pondéré du capital, ci-après " WACC ", constitué d'un rendement minimal de 2,8 % pour toutes les technologies et d'une prime de risque telle que déterminée dans l'annexe 1redu présent arrêté.
+
+Art. 4. Elia Transmission Belgium SA utilise pour l'organisation de la mise aux enchères T-4, T-2 et T-1, le coût brut d'un nouvel entrant des technologies reprises dans la liste restreinte de technologies telle que déterminée selon l'annexe 1redu présent arrêté.
+
+Art. 5. Elia Transmission Belgium SA utilise pour l'organisation de la mise aux enchères T-4, un facteur de correction X égal 1,25.
+Elia Transmission Belgium SA utilise pour l'organisation de la mise aux enchère T-2, un facteur de correction X égal à 1,25.
+Elia Transmission Belgium SA utilise pour l'organisation de la mise aux enchère T-1, un facteur de correction X égal à 1,1.
+
+Art. 6. Une copie certifiée conforme du présent arrêté est adressée à Elia Transmission Belgium SA et à la Commission de Régulation de l'Electricité et du Gaz.
+
+Art. 7. Le présent arrêté entre en vigueur le 30 septembre 2025.
+
+### ANNEXE.
+
+Art. N.
+ANNEXE 1re
+Tableau 1 : Coût brut pour les technologies de référence pour l'enchère T-4, période de livraison 2030-2031
+
+[¹ Technologie de référenceEAC(/kW/y)Facteur de réduction[%]CONEfixed, RT (DEC 2024/kW/y)Turbine à gaz à cycle ouvert (OCGT >100 MW)101,46092%110,280Turbine à gaz à cycle combiné (CCGT >800 MW)121,09094%128,820Cogénération (CHP <100 MW)158,55094%168,670Photovoltaïque81,81%8180Eolien onshore174,7207%2496Eolien offshore287,3908%3592,380Stockage par batterie (4h)128,28049%261,800Participation active de la demande (0<300 MW)2649%53,06Participation active de la demande (300<600 MW)5249%106,120Participation active de la demande (600<900 MW)7849%159,180Participation active de la demande (900<1200 MW)10549%214,290]¹(1)<AM 2026-02-10/07, art. 2, 002; En vigueur : 14-03-2026>
+
+Tableau 2 : Coût brut pour les technologies de référence pour l'enchère T-2, période de livraison 2028-2029
+
+[¹ Technologie de référenceEAC(/kW/y)Facteur de réduction[%]CONEfixed, RT (/kW/y)OCGT (>100 MW)101,4692%110,28CHP (<100 MW)158,5594%168,67Photovoltaïque81,81%8180Eolien onshore174,728%2184Stockage par batterie (4h)128,2852%246,69Participation active de la demande (0<300 MW)2656%46,43Participation active de la demande (300<600 MW)5256%92,86Participation active de la demande (600<900 MW)7856%139,29Participation active de la demande (900<1200 MW)10556%187,5]¹(1)<AM 2026-02-10/07, art. 2, 002; En vigueur : 14-03-2026>
+
+Tableau 3 : Coût brut pour les technologies de référence pour l'enchère T-1, période de livraison 2027-2028
+
+[¹ Technologie de référenceEAC(/kW/y)Facteur de réduction[%]CONEfixed, RT (/kW/y)Photovoltaïque81,802%4090Eolien onshore174,729%1941,33Stockage par batterie (4h)128,2858%221,17Participation active de la demande (0<300 MW)26,0058%44,83Participation active de la demande (300<600 MW)52,0058%89,66Participation active de la demande (600<900 MW)78,0058%134,48Participation active de la demande (900<1200 MW)105,0058%181,03]¹(1)<AM 2026-02-10/07, art. 2, 002; En vigueur : 14-03-2026>
+
+Tableau 4 : Coût moyen pondéré du capital par technologie, valable pour chaque période livraison
+
+[¹ Technologie de référenceRendement minimumPrime de risqueWACCTurbine à gaz à cycle ouvert (OCGT >100 MW)2,80%5,1%7,9%Turbine à gaz à cycle combiné (CCGT >800 MW)2,80%4,3%7,1%Cogénération (CHP <100 MW)2,80%4,3%7,1%Photovoltaïque2,80%3,2%6,0%Eolien onshore2,80%3,8%6,6%Eolien offshore2,80%3,8%6,6%Stockage par batterie (4h)2,80%2,4%5,2%Participation active de la demande (0<300 MW)2,80%2,6%5,4%Participation active de la demande (300<600 MW)2,80%2,6%5,4%Participation active de la demande (600<900 MW)2,80%2,6%5,4%Participation active de la demande (900<1200 MW)2,80%2,6%5,4%]¹(1)<AM 2026-02-10/07, art. 2, 002; En vigueur : 14-03-2026>
+
+Tableau 5 : Coût moyen pondéré du capital par technologie, valable pour chaque période de fourniture de capacité pour de la capacité existante
+
+Technologie de référence Pas d'investissement Prime de risque additionnelle possible avec des investissements en CAPEX avec une durée de vie économique inférieure à 3 ans Prime de risque additionnelle possible avec des investissements en CAPEX avec une durée de vie économique supérieure à 3 ans Turbine à gaz à cycle ouvert N/A 0% 2,2% Turbine à gaz à cycle combiné N/A 0% 2,6% Cogénération N/A 0% 2,6% Photovoltaïque N/A 0% 3,2% Eolien onshore N/A 0% 3,8% Stockage par batterie à grande échelle N/A 0,56% 2,4% DSR N/A 0,56% 2,6%
+
+¹(1)<inséré AM 2026-02-10/07, art. 2, 002; En vigueur : 14-03-2026>
