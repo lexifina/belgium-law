@@ -1,20 +1,24 @@
 {
   "id": "2024004947",
-  "title": "26 avril 2024. - Décret modifiant le Décret Energie du 8 mai 2009, en ce qui concerne le transfert des tâches du régulateur de l'énergie à la VEKA dans le cadre de la réforme vers un seul régulateur flamand coordinateur des services d'utilité publique",
-  "act": "NUMAC 2024004947",
+  "title": "26 AVRIL 2024. - Décret modifiant le Décret Energie du 8 mai 2009, en ce qui concerne le transfert des tâches du régulateur de l'énergie à la VEKA dans le cadre de la réforme vers un seul régulateur flamand coordinateur des services d'utilité publique",
+  "act": "NUMAC 2024004947, dossier 2024-04-26/27",
   "made": "2024-04-26",
   "published": "2024-05-24",
-  "in_force": "2024-05-24",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 24 mai 2024; première version, avant le texte consolidé Justel déjà publié (en vigueur 21 mars 2026)",
-  "kind": "enactment",
-  "text_as_of": "2024-05-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2024004947.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-03-21",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 21 mars 2026 (En vigueur : 21-03-2026); entrée en vigueur du texte : indéterminée",
+  "kind": "consolidation",
+  "text_as_of": "2026-03-21",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2024/04/26/2024004947/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2024004947.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-03-21"
+    "Source": "Autorité flamande",
+    "Publication": "2024-05-24",
+    "Numéro": "2024004947",
+    "page": "65047",
+    "Dossier numéro": "2024-04-26/27",
+    "Entrée en vigueur": "indéterminée",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
