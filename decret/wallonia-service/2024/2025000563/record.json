@@ -1,20 +1,24 @@
 {
   "id": "2025000563",
-  "title": "18 décembre 2024. - Décret-programme portant des mesures diverses en matière d'emploi, de formation, d'économie, d'industrie, de recherche, d'innovation, de numérique, d'environnement, de transition écologique, d'aménagement du territoire, de travaux publics, de mobilité et de transports, d'énergie, de climat, de tourisme, d'agriculture, de nature et de forêt, de pouvoirs locaux et de logement",
-  "act": "NUMAC 2025000563",
+  "title": "18 DECEMBRE 2024. - Décret-programme portant des mesures diverses en matière d'emploi, de formation, d'économie, d'industrie, de recherche, d'innovation, de numérique, d'environnement, de transition écologique, d'aménagement du territoire, de travaux publics, de mobilité et de transports, d'énergie, de climat, de tourisme, d'agriculture, de nature et de forêt, de pouvoirs locaux et de logement",
+  "act": "NUMAC 2025000563, dossier 2024-12-18/05",
   "made": "2024-12-18",
   "published": "2025-01-24",
-  "in_force": "2025-01-24",
-  "in_force_basis": "publication tardive au Moniteur belge le 24 janvier 2025 (acte du 18 décembre 2024); texte tel que publié au Moniteur belge le 24 janvier 2025; première version, avant le texte consolidé Justel déjà publié (en vigueur 29 mars 2026)",
-  "kind": "enactment",
-  "text_as_of": "2025-01-24",
-  "source_url": "https://etaamb.openjustice.be/fr/2025000563.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-03-29",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 29 mars 2026 (En vigueur : 29-03-2026); entrée en vigueur du texte : 1 janvier 2025",
+  "kind": "consolidation",
+  "text_as_of": "2026-03-29",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2024/12/18/2025000563/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2025000563.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-03-29"
+    "Source": "Service public de Wallonie",
+    "Publication": "2025-01-24",
+    "Numéro": "2025000563",
+    "page": "8977",
+    "Dossier numéro": "2024-12-18/05",
+    "Entrée en vigueur": "1 janvier 2025",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
