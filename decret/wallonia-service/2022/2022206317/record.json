@@ -1,20 +1,24 @@
 {
   "id": "2022206317",
-  "title": "19 octobre 2022. - Décret relatif aux sociétés régionales de développement économique et aux sociétés spécialisées",
-  "act": "NUMAC 2022206317",
+  "title": "19 OCTOBRE 2022. - Décret relatif aux sociétés régionales de développement économique et aux sociétés spécialisées",
+  "act": "NUMAC 2022206317, dossier 2022-10-19/01",
   "made": "2022-10-19",
   "published": "2022-10-26",
-  "in_force": "2022-10-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 octobre 2022; première version, avant le texte consolidé Justel déjà publié (en vigueur 29 mars 2026)",
-  "kind": "enactment",
-  "text_as_of": "2022-10-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2022206317.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-03-29",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 29 mars 2026 (En vigueur : 29-03-2026); entrée en vigueur du texte : 26 octobre 2022",
+  "kind": "consolidation",
+  "text_as_of": "2026-03-29",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/decret/2022/10/19/2022206317/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2022206317.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-03-29"
+    "Source": "Service public de Wallonie",
+    "Publication": "2022-10-26",
+    "Numéro": "2022206317",
+    "page": "78227",
+    "Dossier numéro": "2022-10-19/01",
+    "Entrée en vigueur": "26 octobre 2022",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
