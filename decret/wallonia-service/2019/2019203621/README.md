@@ -1,11 +1,13 @@
-# 4 avril 2019. - Décret relatif aux amendes administratives en matière de sécurité routière
+# 4 AVRIL 2019. - Décret relatif aux amendes administratives en matière de sécurité routière
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2019203621.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Service public de Wallonie.
 
-Text as Justel publishes it, dated 2019-08-13. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019203621&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2026-04-21), dated 2026-04-01, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2019-04-04. Published: 2019-08-13.
 
-In-force basis: texte tel que publié au Moniteur belge le 13 août 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er avril 2026)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er avril 2026 (En vigueur : 01-04-2026); entrée en vigueur du texte : 30 avril 2023
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
