@@ -1,0 +1,39 @@
+# Besluit van de secretaris-generaal van 28 oktober 2022 van het Departement Omgeving betreffende de aanstelling van gewestelijke inspecteurs onroerend erfgoed
+
+Rechtsgrond(en)
+
+Dit besluit is gebaseerd op:
+
+- het Varenderfgoeddecreet van 29 maart 2002, artikel 13/3, ingevoegd bij decreet van 1 januari 2016.
+
+- het Onroerenderfgoeddecreet van 12 juli 2013, artikel 2.1, 29°, artikel 11.3.3, gewijzigd bij decreet van 10 juni 2022, en 11.3.4/1, ingevoegd bij decreet van 10 juni 2022.
+
+- Het Besluit van de Vlaamse Regering van 15 juli 2016 tot wijziging van diverse besluiten wat betreft de integratie van de opdrachten van het agentschap Inspectie RWO in het departement Leefmilieu, Natuur en Energie en in het agentschap Wonen-Vlaanderen, alsook betreffende de begrotingsfondsen, artikel 39.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het besluit van de Vlaamse Regering van 3 juni 2005 met betrekking tot de organisatie van de Vlaamse administratie;
+
+- het besluit van de Vlaamse Regering van 25 juli 2014 tot delegatie van beslissingsbevoegdheden aan de leden van de Vlaamse Regering;
+
+- het besluit van de secretaris-generaal van het departement Omgeving van 1 april 2017 houdende vaststelling van de organisatiestructuur van het Departement Omgeving;
+
+- het besluit van 14 januari 2015 van de administrateur-generaal van het agentschap inspectie RWO tot aanstelling van inspecteurs onroerend erfgoed en ambtenaren bevoegd om misdrijven en inbreuken omschreven in het onroerenderfgoeddecreet vast te stellen;
+
+- het besluit van 1 juli 2015 van de administrateur-generaal van het agentschap inspectie RWO tot aanstelling van inspecteurs onroerend erfgoed.
+
+BESLUIT
+
+### Artikel 1.
+
+...
+
+### Artikel 2.
+
+...
+
+### Artikel 3.
+
+...
