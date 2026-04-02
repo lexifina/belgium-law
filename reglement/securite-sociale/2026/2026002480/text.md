@@ -1,0 +1,5 @@
+# 23 MARS 2026. - Règlement modifiant le règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs, repris dans la liste des prestations des implants et des dispositifs médicaux invasifs remboursables
+
+Article 1er. A l'annexe du règlement du 16 juin 2014 fixant les formulaires relatifs aux procédures de demande en matière d'intervention de l'assurance obligatoire soins de santé et indemnités dans le coût des implants et des dispositifs médicaux invasifs concernant la procédure de demande pour la prestation relative au matériel de consommation pour la réalisation d'une session de dialyse de détoxification en cas de pathologie hépatique, les formulaires E-Form-I-02 et E-Form-I-03 auxquels il est fait référence au chapitre " E. Chirurgie abdominale et pathologie digestive " de la liste, sont supprimés.
+
+Art. 2. Le présent règlement produit ses effets le 1er octobre 2021.
