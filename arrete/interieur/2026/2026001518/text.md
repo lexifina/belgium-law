@@ -1,0 +1,15 @@
+# 5 FEVRIER 2026. - Arrêté royal relatif à la publication des listes des entreprises et services internes autorisés à offrir et/ou exercer des activités visées dans la loi du 2 octobre 2017 réglementant la sécurité privée et particulière
+
+Article 1er. La Direction générale Sécurité et Prévention du SPF Intérieur a la possibilité de publier sur son site internet :
+- une liste des entreprises de gardiennage autorisées, avec mention du numéro d'entreprise, de la dénomination officielle, de l'éventuelle abréviation officielle, de l'éventuel nom commercial, du siège social de l'entreprise et des activités de gardiennage pouvant être offertes et exercées;
+- une liste des entreprises qui sont autorisées à organiser un service interne de gardiennage, avec mention du numéro d'entreprise, de la dénomination officielle, de l'éventuelle abréviation officielle, de l'éventuel nom commercial ou de toute autre dénomination mentionnée dans l'arrêté d'autorisation, du siège social de l'entreprise et des activités de gardiennage pouvant être exercées;
+- une liste des sociétés publiques de transports en commun autorisées à organiser un service de sécurité, avec mention du numéro d'entreprise, de la dénomination officielle, de l'éventuelle abréviation officielle, de l'éventuel nom commercial ou de toute autre dénomination mentionnée dans l'arrêté d'autorisation, du siège social de l'entreprise et des activités de gardiennage pouvant être exercées;
+- une liste des entreprises de systèmes d'alarme autorisées, avec mention du numéro d'entreprise, de la dénomination officielle, de l'éventuelle abréviation officielle, de l'éventuel nom commercial et du siège social de l'entreprise ;
+- une liste des entreprises de systèmes caméras autorisées, avec mention du numéro d'entreprise, de la dénomination officielle, de l'éventuelle abréviation officielle, de l'éventuel nom commercial et du siège social de l'entreprise ;
+- une liste des organismes de formation autorisés, avec mention du numéro d'entreprise, de la dénomination officielle, de l'éventuelle abréviation officielle, de l'éventuel nom commercial, du lieu où l'organisme de formation est établi et où il a ses salles de cours et des formations pour lesquelles l'organisme dispose d'un agrément;
+- une liste des entreprises de sécurité maritime autorisées, avec mention du numéro d'entreprise, de la dénomination officielle, de l'éventuelle abréviation officielle, de l'éventuel nom commercial et du siège social de l'entreprise.
+Les éventuels certificats de compétence que l'entreprise a acquis et qui figurent sur la liste des certificats pertinents, telle que déterminée par le ministre de l'Intérieur en exécution de l'article 23 de la loi du 2 octobre 2017 réglementant la sécurité privée et particulière, sont également mentionnés sur les listes visées à l'alinéa 1er.
+
+Art. 2. Le Service Public Fédéral Intérieur est le responsable du traitement pour ce qui concerne la publication des listes visées à l'article 1er.
+
+Art. 3. Le ministre qui a l'Intérieur dans ses attributions est chargé de l'exécution du présent arrêté.
