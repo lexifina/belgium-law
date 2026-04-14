@@ -1,0 +1,23 @@
+# 14 AVRIL 2026. - Arrêté du Comité de gestion portant fixation du plan de personnel 2026 de l'Office national de sécurité sociale
+
+Article 1er. Le plan de personnel 2026 de l'Office national de sécurité sociale est fixé conformément au tableau annexé.
+
+Art. 2. Les recrutements et les promotions qui résultent du plan du personnel seront réalisés uniquement dans le respect des possibilités budgétaires et dans le respect du crédit maximum autorisé pour les recrutements statutaires.
+
+Art. 3. § 1er. Dans les limites de l'enveloppe budgétaire, fixée dans le contrat d'administration, des agents temporairement absents, peuvent être remplacés par des membres du personnel contractuel.
+§ 2. Dans les limites de l'enveloppe budgétaire, fixée dans le contrat d'administration, des contractuels avec un contrat de premier emploi peuvent être engagés.
+
+Art. 4. En cas de certains départs imprévus (mobilité fédérale, pension anticipée pour maladie, demandes de mises à la retraite qui n'étaient pas encore reprises dans le plan du personnel en cours, licenciement suite au stage,...), dans les limites de l'enveloppe budgétaire accordée, le recours à des recrutements statutaires de remplacement pour les départs mentionnés est autorisé sans modification du plan du personnel.
+
+Art. 5. La décision du Comité de gestion fixant le plan de personnel 2025 de l'Office national de sécurité sociale est abrogé.
+
+Art. 6. Le présent arrêté produit ses effets le 14 avril 2026.
+
+### ANNEXES.
+
+Art. N. Annexe.
+
+Personeelsplan 2026
+Plan de personnel 2026
+
+N N-1 A5 A4 A3 A2-A1 B C D Total Totaal Statutaire/Statutair Managementfuncties Fonctions de management Administrateur-generaal 1 Administrateur général Adjunct-Administrateur-generaal 1 Administrateur général adjoint Directeur-generaal 6 Directeur général Niveau A Niveau A Adviseur-generaal 4 21 Conseiller général Adviseur 86 Conseiller Attaché 419 Attaché Niveau B Niveau B Administratief deskundige 495,2 Expert administratif Technisch deskundige 355 Expert technique ICT deskundige 1 Expert ICT Financieel deskundige 5 Expert financier Niveau C Niveau C Administratief assistent 413 Assistant administratif Technisch assistent 5 Assistant technique Niveau D Niveau D Administratief medewerker 12 Collaborateur administratif Technisch medewerker 2 Collaborateur technique Totaal statutair 2 6 4 21 86 419 856,2 418 14 1826,2 Total statutaire Contractuel/Contractueel Adviserend-arts 1 Médecin-conseil Attaché 1 Attaché Administratief deskundige 1 Expert administratif Administratief assistent 2 Assistant administratif Administratief medewerker 4 Collaborateur administratif Technisch medewerker 3 Collaborateur technique Medewerker schoonmaak 3 Collaborateur nettoyage Totaal contractueel 2 1 2 10 15 Total contractuel ALGEMEEN TOTAAL2 6 4 21 86 421 857,2 420 24 1841,2 TOTAL GENERAL
