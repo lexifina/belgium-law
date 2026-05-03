@@ -1,20 +1,22 @@
 {
   "id": "2019205886",
-  "title": "5 décembre 2019. - Arrêté du Gouvernement wallon relatif au télétravail",
-  "act": "NUMAC 2019205886",
+  "title": "5 DECEMBRE 2019. - Arrêté du Gouvernement wallon relatif au télétravail",
+  "act": "NUMAC 2019205886, dossier 2019-12-05/15",
   "made": "2019-12-05",
   "published": "2019-12-20",
-  "in_force": "2019-12-20",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 20 décembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 3 mai 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-12-20",
-  "source_url": "https://etaamb.openjustice.be/fr/2019205886.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-05-03",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 3 mai 2026 (En vigueur : 03-05-2026); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2026-05-03",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019205886&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public de wallonie",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-05-03"
+    "Source": "Service public de Wallonie",
+    "Publication": "20 décembre 2019",
+    "Numéro": "2019205886",
+    "page": "115925",
+    "Dossier numéro": "2019-12-05/15",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
