@@ -1,0 +1,3 @@
+# 9 AVRIL 2026. - Décret abrogeant l'article 31 du décret du 29 mars 2018 modifiant les décrets des 12 février 2004 relatif au statut de l'administrateur public et du 12 février 2004 relatif aux commissaires du Gouvernement et aux missions de contrôle des réviseurs au sein des organismes d'intérêt public, visant à renforcer la gouvernance et l'éthique au sein des organismes wallons
+
+Article 1. Article unique. L'article 31 du décret du 29 mars 2018 modifiant les décrets des 12 février 2004 relatif au statut de l'administrateur public et du 12 février 2004 relatif aux commissaires du Gouvernement et aux missions de contrôle des réviseurs au sein des organismes d'intérêt public, visant à renforcer la gouvernance et l'éthique au sein des organismes wallons est abrogé.
