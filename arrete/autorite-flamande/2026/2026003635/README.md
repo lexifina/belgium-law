@@ -1,0 +1,11 @@
+# Besluit van de secretaris-generaal van 8 mei 2026 tot wijziging van artikel 1, 2°, c) van het besluit van de secretaris-generaal van 12 december 2023 tot benoeming van de leden van de erkenningscommissie voor artsen-specialisten met de bijzondere beroepstitel van psychiatrie
+
+[Official consolidated text](https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1042008&param=inhoud) (Vlaamse Codex (Vlaamse overheid)).
+
+Text as Justel publishes it, dated 2026-05-18. Justel notes no dated amendment.
+
+Made: 2026-05-08. Published: 2026-05-15.
+
+In-force basis: Vlaamse Codex: inwerkingtreding 18 mei 2026 (Belgisch Staatsblad 15 mei 2026)
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
