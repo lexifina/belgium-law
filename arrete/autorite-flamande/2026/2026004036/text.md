@@ -1,0 +1,57 @@
+# Besluit van de secretaris-generaal van 22 mei 2026 tot aanstelling van de beboetingsinstantie overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, artikel 2, 3°;
+
+- de Vlaamse Codex Ruimtelijke Ordening van 15 mei 2009, artikel 1.4.9, §2;
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid, artikel 16.1.3, §2;
+
+- het Omgevingshandhavingsbesluit van 23 mei 2025, artikel 10;
+
+- het Ministerieel besluit van 10 april 2026 over de machtiging tot aanwijzing van de beboetingsinstantie overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- In dit besluit worden personen aangewezen als beboetingsinstantie overeenkomstig artikel 10 van het Omgevingshandhavingsbesluit van 23 mei 2025. Deze personen zijn personeelsleden van het departement Omgeving.
+
+- De beboetingsinstantie staat in voor de bestuurlijke vervolging en sanctionering in het kader van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid en de Vlaamse Codex Ruimtelijke Ordening van 15 mei 2009.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid;
+
+- de Vlaamse Codex Ruimtelijke Ordening van 15 mei 2009;
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- het besluit van de secretaris-generaal van 13 april 2026 tot aanstelling van de beboetingsinstantie overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025.
+
+DE SECRETARIS-GENERAAL VAN HET DEPARTEMENT OMGEVING BESLUIT:
+
+### Artikel 1.
+
+De volgende personen worden aangewezen tot beboetingsinstantie als vermeld in artikel 10 van het Omgevingshandhavingsbesluit van 23 mei 2025,
+
+1° Sandra SEGAT;
+
+2° Tinneke VANDERWEYEN;
+
+3° Maria VAN DESSEL;
+
+4° Pascale DE PAEPE.
+
+### Artikel 2.
+
+De benoemingen, vermeld in artikel 1, eindigen op de dag dat de functiehouder het departement Omgeving verlaat of ingedeeld wordt bij een andere dienst dan deze bevoegd voor handhaving.
+
+### Artikel 3.
+
+Dit besluit treedt in werking op 26 mei 2026.
