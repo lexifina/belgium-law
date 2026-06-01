@@ -1,0 +1,101 @@
+### CHAPITRE 1er. - Modifications de l'arrêté royal du 22 décembre 2000 relatif au fonctionnement et à l'administration des établissements de jeux de hasard de classe III, aux modalités des demandes et à la forme de la licence de classe C
+
+Article 1er. A la place de l'article 1/1 de l'arrêté royal du 22 décembre 2000 relatif au fonctionnement et à l'administration des établissements de jeux de hasard de classe III, aux modalités des demandes et à la forme de la licence de classe C, inséré par l'arrêté royal du 11 octobre 2018 annulé par l'arrêt n° 249.048 du Conseil d'Etat, il est inséré un article 1/1 rédigé comme suit :
+" Art.1/1. La demande d'une licence de classe C est accompagnée du document-type "AVIS DU BOURGMESTRE SUR LES ETABLISSEMENTS DE JEUX DE HASARD DE CLASSE III" complété et signé par l'instance compétente, dont le modèle est joint en annexe III au présent arrêté.
+En l'absence d'avis dans un délai de deux mois à compter de la date de l'envoi ou de la date de l'accusé de réception par la commune, la procédure peut être poursuivie.
+S'il n'a pas été donné suite à la demande d'avis dans le délai visé à l'alinéa 2, le demandeur doit joindre cette demande d'avis à la demande de licence, ainsi que la preuve de la date d'introduction de la demande d'avis. ".
+
+Art. 2. L'article 10 de l'arrêté royal du 22 décembre 2000 relatif au fonctionnement et à l'administration des établissements de jeux de hasard de classe III, aux modalités des demandes et à la forme de la licence de classe C est remplacé par ce qui suit :
+" Art. 10. Le ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté. ".
+
+Art. 3. Dans le même arrêté, il est inséré une annexe III qui est jointe en annexe 1re au présent arrêté.
+
+### CHAPITRE 2. - Modifications de l'arrêté royal du 22 décembre 2000 fixant la contribution aux frais de fonctionnement, de personnel et d'installation de la commission des jeux de hasard due par les titulaires de licences de classe A, B, C et E
+
+Art. 4. Dans l'article 1er de l'arrêté royal du 22 décembre 2000 fixant la contribution aux frais de fonctionnement, de personnel et d'installation de la commission des jeux de hasard due par les titulaires de licences de classe A, B, C et E, les modifications suivantes sont apportées :
+1° les mots " le Ministre de la Justice " sont remplacés par les mots " le Ministre de l'Economie " ;
+2° les mots " ministère de la Justice " sont remplacés par les mots " Service public fédéral Economie, P.M.E., Classes Moyennes et Energie ".
+
+Art. 5. L'article 4 du même arrêté est remplacé par ce qui suit :
+" Art. 4. Le ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté. ".
+
+### CHAPITRE 3. - Modifications de l'arrêté royal du 26 novembre 2002 relatif à la carte de légitimation des officiers de police judiciaire, officiers auxiliaires du procureur du Roi, de la commission des jeux de hasard et de son secrétariat
+
+Art. 6. Dans l'intitulé de l'arrêté royal du 26 novembre 2002 relatif à la carte de légitimation des officiers de police judiciaire, officiers auxiliaires du procureur du Roi, de la commission des jeux de hasard et de son secrétariat, les mots " de la commission des jeux de hasard et de son secrétariat " sont remplacés par les mots " du secrétariat de la commission des jeux de hasard ".
+
+Art. 7. Dans l'article 1er du même arrêté, les modifications suivantes sont apportées :
+1° l'alinéa 1er est abrogé ;
+2° dans l'alinéa 2, les mots " de la commission et " et le mot " II " sont abrogés.
+
+Art. 8. Dans l'article 2 du même arrêté, les modifications suivantes sont apportées :
+1° les mots " 1 et 2 au " sont remplacés par le mot " du " ;
+2° le nombre " 100 " est remplacé par le nombre " 85 " ;
+3° le nombre " 70 " est remplacé par le nombre " 54 ".
+
+Art. 9. A l'article 4 du même arrêté, les modifications suivantes sont apportées :
+a) le paragraphe 1er est remplacé par ce qui suit :
+" § 1er. La carte de légitimation porte au recto les données suivantes :
+1° sur la partie gauche : une photo d'identité en couleurs du titulaire, d'un format minimum de 20 mm sur 20 mm ;
+2° au-dessus de la photo : le NOM et prénom du titulaire ;
+3° à droite de la photo : la mention " Officier de police judiciaire " ;
+4° sous la mention du 3° : la mention " Commission des jeux de hasard " ;
+5° dans le milieu : la mention " Au nom du Ministre - Président de la Commission des jeux de hasard " ;
+6° dans la partie inférieure gauche : le logo de la Commission des jeux de hasard ;
+7° dans la partie inférieure droite : le sigle " .be ";
+8° entre les deux logos, la signature du président de la Commission des jeux de hasard ;
+9° sur la partie extrême droite : la mention " légitimation " et le n° de l'entreprise : 0314.595.348. " ;
+b) le paragraphe 2 est remplacé par ce qui suit :
+" § 2. Le verso de la carte de légitimation porte les mentions suivantes :
+1° le numéro d'ordre de la carte ;
+2° le texte : " Le titulaire de la présente est agent de l'Etat ou assimilé. Il est autorisé à faire valoir cette qualité dans l'exercice de contrôles au nom de la Commission des jeux de hasard. Les autorités constituées le reconnaîtront en cette qualité : elles sont invitées à lui prêter aide et protection dans l'exercice de ses fonctions. ".
+
+Art. 10. L'article 7 du même arrêté est remplacé par ce qui suit :
+" Art. 7. Le ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté. ".
+
+Art. 11. Dans le même arrêté, l'annexe 1reest abrogée.
+
+Art. 12. Dans le même arrêté, l'annexe 2 est remplacée par l'annexe 2 jointe au présent arrêté.
+
+### CHAPITRE 4. - Modifications de l'arrêté royal du 15 décembre 2004 relatif au mode d'interdiction d'accès aux établissements de jeux de hasard de classe I et II
+
+Art. 13. L'article 4 de l'arrêté royal du 15 décembre 2004 relatif au mode d'interdiction d'accès aux établissements de jeux de hasard de classe I et II est abrogé.
+
+Art. 14. L'article 7 du même arrêté est abrogé.
+
+Art. 15. L'article 11 du même arrêté est remplacé par ce qui suit :
+" Art. 11. Le ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté. ".
+
+### CHAPITRE 5. - Modifications de l'arrêté royal du 22 décembre 2010 concernant la forme de la licence de classe F2, les modalités d'introduction et d'examen des demandes de licence de classe F2 ainsi que les obligations auxquelles doivent satisfaire les titulaires d'une licence de classe F2 en matière d'administration et de comptabilité
+
+Art. 16. L'article 13 de l'arrêté royal du 22 décembre 2010 concernant la forme de la licence de classe F2, les modalités d'introduction et d'examen des demandes de licence de classe F2 ainsi que les obligations auxquelles doivent satisfaire les titulaires d'une licence de classe F2 en matière d'administration et de comptabilité est remplacé par ce qui suit :
+" Art. 13. Le ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté. ".
+
+Art. 17. Dans l'entête de l'annexe II du même arrêté, le mot " Justice " est remplacé par les mots " Economie, P.M.E., Classes moyennes et Energie ".
+
+### CHAPITRE 6. - Modifications de l'arrêté royal du 27 février 2023 déterminant les modalités relatives à la publicité pour les jeux de hasard
+
+Art. 18. Dans l'article 19 de l'arrêté royal du 27 février 2023 déterminant les modalités relatives à la publicité pour les jeux de hasard, les mots " de la Justice " sont remplacés par les mots " de l'Economie ".
+
+Art. 19. Dans l'article 20 du même arrêté royal, les mots " de la Justice " sont remplacés par les mots " de l'Economie ".
+
+Art. 20. Dans l'article 25, alinéas 1er et 2, du même arrêté royal, les mots " de la Justice " sont chaque fois remplacés par les mots " de l'Economie ".
+
+Art. 21. L'article 27 du même arrêté est remplacé par ce qui suit :
+" Art. 27. Le ministre qui a l'Economie dans ses attributions est chargé de l'exécution du présent arrêté. ".
+
+### CHAPITRE 7. - Dispositions finales
+
+Art. 22. Sont abrogés :
+1° l'arrêté royal du 20 juin 2002 relatif à la composition et aux modalités de fonctionnement du comité de concertation de la commission des jeux de hasard ;
+2° l'arrêté royal du 21 juin 2011 concernant la forme de la licence de classe G1, les modalités d'introduction et d'examen des demandes de licence de classe G1, ainsi que les obligations auxquelles doivent satisfaire les titulaires de cette licence ;
+3° l'arrêté royal du 21 juin 2011 fixant les conditions auxquelles doivent satisfaire les jeux proposés dans le cadre de programmes télévisés au moyen de séries de numéros du plan belge de numérotation et qui forment un programme complet de jeu, modifié par la loi du 10 août 2015 ;
+4° l'arrêté ministériel du 14 septembre 2018 relatif aux délégations de pouvoir du Ministre de la Justice à la Commission des Jeux de Hasard en matière de passation et d'exécution des marchés publics de travaux, de fournitures et de services et en matière de dépenses diverses.
+
+Art. 23. Le présent arrêté produit ses effets le 1er juin 2026, à l'exception des articles 1er et 3.
+
+Art. 24. Le ministre qui a l'Economie dans ses attributions, le ministre qui a la Santé publique dans ses attributions, le ministre qui a les Finances dans ses attributions, le ministre qui a la Loterie nationale dans ses attributions, le ministre qui a la Justice dans ses attributions et du ministre qui a l'Intérieur dans ses attributions sont chargés, chacun en ce qui le concerne, de l'exécution du présent arrêté.
+
+### ANNEXE.
+
+Art. N. Annexe.
+(Image non reprise pour des raisons techniques, voir M.B. du 02-12-2026, p. 63596)
