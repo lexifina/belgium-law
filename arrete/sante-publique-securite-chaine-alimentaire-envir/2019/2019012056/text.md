@@ -1,0 +1,102 @@
+### Champ d'application
+
+Article 1er.[¹ Le présent arrêté s'applique aux produits à base de tabac, aux produits à fumer à base de plantes, aux appareils, aux tubes de cigarettes, au papier de cigarettes, au papier pour tabac à rouler, au papier pour produits à fumer à base de plantes et aux filtres. ]¹
+
+----------
+(1)<AM 2025-07-28/11, art. 2, 002; En vigueur : 01-06-2026>
+
+### Unités de conditionnement et emballage extérieur
+
+Art. 2. L'unité de conditionnement et l'emballage extérieur sont de couleur Pantone 448 C, finition mate.
+
+### Mention de la dénomination commerciale, des coordonnées du fabricant et du code-barres
+
+Art. 3.[¹ § 1er. La mention de la dénomination commerciale ne peut figurer qu'une seule fois :
+1° Sur la face avant et sur le dessus et le dessous de l'unité de conditionnement et de l'emballage extérieur ;
+2° Sur la face avant, sur la face arrière et à l'intérieur du rabat ou sur le couvercle pour le produit dont l'unité de conditionnement ou l'emballage extérieur est une pochette ou est de forme cylindrique.
+§ 2. La mention de la dénomination commerciale est imprimée suivant les caractéristiques suivantes :
+1° En caractères alphabétiques et/ou numériques avec, le cas échéant, une esperluette ;
+2° En minuscules, la première lettre d'un mot pouvant être en majuscule ;
+3° Au centre des surfaces mentionnées au paragraphe 1er et, lorsque celles-ci contiennent un avertissement sanitaire, au centre de la surface disponible ;
+4° Parallèlement à l'avertissement sanitaire si elle est imprimée sur une surface où figure également un avertissement sanitaire ;
+5° Sur une ligne, en caractères Helvetica pondérés, normaux et réguliers, de couleur Pantone Cool Gray 2C de finition mate ;
+6° De police 12.
+§ 3. Les coordonnées du fabricant ne peuvent figurer qu'une seule fois sur une seule face au choix à l'exception de la face avant. Ces coordonnées, dont le contenu est défini à l'article 11, § 1er, 2°, de l'arrêté royal du 13 avril 2019 relatif au paquet standardisé des produits à base de tabac et des produits à fumer à base de plantes, sont imprimées suivant les caractéristiques suivantes :
+1° En caractères alphabétiques et/ou numériques Helvetica pondérés, normaux et réguliers ;
+2° Avec le cas échéant une esperluette et le signe @ ;
+3° En couleur Pantone Cool Gray 2C de finition mate ;
+4° En police 10 au maximum ;
+5° En minuscules, la première lettre d'un mot pouvant être en majuscule.
+§ 4. Les unités de conditionnement et les emballages extérieurs peuvent comporter un code-barres mentionné à l'article 11, § 2, de l'arrêté royal susvisé, de couleur soit Pantone 448 C et blanc soit noir et blanc. Ce code-barres ne forme pas une image, un modèle, un motif ou un symbole qui puisse être associé à autre chose qu'à un code-barres.]¹
+[² § 5. Les dispositions des paragraphes 1er et 2 ne s'appliquent pas aux cigares et cigarillos.]²
+
+----------
+(1)<AM 2025-07-28/11, art. 3, 002; En vigueur : 01-06-2026>
+(2)<AM 2026-07-09/07, art. 1, 003; En vigueur : 01-06-2026>
+
+### Intérieur des unités de conditionnement et des emballages extérieurs
+
+Art. 4.§ 1. A l'intérieur d'une unité de conditionnement et d'un emballage extérieur, la nuance de couleur autorisée mentionnée à l'article 5 de l'arrêté royal susvisé est le blanc de finition mate ou le Pantone 448 C finition mate.
+§ 2. [¹ Le revêtement mentionné à l'article 6 de l'arrêté royal susvisé est une feuille de couleur argentée ou blanche, sans variation de ton ou de nuance]¹.
+§ 3. Une texture peut apparaître sur le revêtement si elle est nécessaire au processus de fabrication automatisé. De petits points ou carrés en relief peuvent apparaître s'ils sont équidistants, s'ils sont de la même taille et s'ils ne forment pas une image, un modèle, un motif ou un symbole qui puisse être associé à autre chose qu'à un revêtement.
+
+----------
+(1)<AM 2025-07-28/11, art. 4, 002; En vigueur : 01-06-2026>
+
+### Papier des cigarettes et du tabac à rouler
+
+Art. 5.[¹ Tubes et papier]¹
+§ 1. La nuance de couleur [² des tubes et]² du papier mentionnée à l'article 8, § 1 de l'arrêté royal susvisé est la couleur blanche de finition mate.
+§ 2. L'enveloppe du filtre mentionnée à l'article 8, § 1 de l'arrêté royal susvisé peut être de couleur imitation liège ou de couleur blanche de finition mate.
+
+----------
+(1)<AM 2025-07-28/11, art. 5, 002; En vigueur : 01-06-2026>
+(2)<AM 2025-07-28/11, art. 6, 002; En vigueur : 01-06-2026>
+
+### Opercule d'aluminium
+
+Art. 6.[¹ Opercule]¹
+[² § 1er. L'opercule mentionné à l'article 10, § 3 de l'arrêté royal susvisé est de couleur argentée ou blanche sans variation de ton ou de nuance et sans texture.
+§ 2. L'opercule ne comporte aucune autre texture que celle qui résulte du processus de fabrication et à la condition qu'elle ne forme pas une image, un modèle, un motif ou un symbole qui puisse être associé à autre chose qu'à un opercule]².
+
+----------
+(1)<AM 2025-07-28/11, art. 7, 002; En vigueur : 01-06-2026>
+(2)<AM 2025-07-28/11, art. 8, 002; En vigueur : 01-06-2026>
+
+### Indication du nombre de cigarettes
+
+Art. 7.[¹ Indication du nombre de produits]¹
+§ 1. L'indication du nombre de [² produits]² mentionnée à l'article 11, § 1, 3°, de l'arrêté royal susvisé est imprimée une seule fois de la manière suivante :
+1° En caractères numériques Helvetica pondérés, normaux et réguliers ;
+2° De couleur Pantone Cool Gray 2 C de finition mate ;
+3° De police 10 au maximum pour l'unité de conditionnement et de police 14 au maximum pour l'emballage extérieur ;
+4° [² Exprimé soit par le total de produits soit par le nombre d'unités de conditionnement multiplié par le nombre de produits contenus dans chaque unité de conditionnement, avec le signe " x "]².
+§ 2. [² Ce nombre peut être suivi du mot " cigarettes " ou " cigares " ou " cigarillos " ou " nouveaux produits à base de tabac " ou " produits à fumer à base de plantes " écrit en minuscules, sauf la première lettre qui peut être écrite en minuscule ou en majuscule]².
+
+----------
+(1)<AM 2025-07-28/11, art. 9, 002; En vigueur : 01-06-2026>
+(2)<AM 2025-07-28/11, art. 10, 002; En vigueur : 01-06-2026>
+
+### Indication du poids en gramme du tabac à rouler et du tabac à pipe à eau
+
+Art. 8.[¹ Indication du poids en gramme du produit]¹
+§ 1 L'indication du poids en gramme du [² produit]² mentionnée à l'article 11, § 1, 3°, de l'arrêté royal susvisé est imprimée une seule fois de la manière suivante :
+1° En caractères numériques Helvetica pondérés, normaux et réguliers de couleur Pantone Cool Gray 2 C de finition mate ;
+2° De police 10 au maximum pour l'unité de conditionnement et de police 14 au maximum pour l'emballage extérieur ;
+3° Exprimé soit par le poids total [² du produit]² soit par le nombre d'unités de conditionnement multiplié par le poids [² du produit]² contenu dans chaque unité de conditionnement, avec le signe " x ".
+[² § 2. Ce nombre peut être suivi du mot " tabac à rouler ", " tabac à macher ", " tabac à priser ", " tabac à pipe ", " tabac à pipe à eau ", ou " produit à fumer à base de plantes " écrit en minuscules, sauf la première lettre qui peut être écrite en minuscule ou en majuscule.]²
+
+----------
+(1)<AM 2025-07-28/11, art. 11, 002; En vigueur : 01-06-2026>
+(2)<AM 2025-07-28/11, art. 12, 002; En vigueur : 01-06-2026>
+
+### Unités de conditionnement des tubes de cigarettes ou du papier à cigarette
+
+Art. 9.[¹ Les articles 2, 3, 4 et 7 sont applicables aux emballages extérieurs et aux unités de conditionnement des appareils, des tubes de cigarettes, du papier de cigarettes, du papier pour le tabac à rouler, du papier pour produits à fumer à base de plantes et des filtres.]¹
+
+----------
+(1)<AM 2026-07-09/07, art. 4, 003; En vigueur : 01-06-2026>
+
+### Entrée en vigueur
+
+Art. 10. Le présent arrêté entre en vigueur le 1er janvier 2020, excepté pour le détaillant pour lequel le présent arrêté entre en vigueur le 1er janvier 2021.
