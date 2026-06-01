@@ -1,20 +1,22 @@
 {
   "id": "2019012056",
-  "title": "16 avril 2019. - Arrêté ministériel relatif aux conditions de neutralité et d'uniformisation des unités de conditionnement et des emballages extérieurs des [produits à base de tabac et des produits à fumer à base de plantes] (Intitulé modifié par <AM 2025-07-28/11 , art. 1; En vigueur : 01-06-2026>)",
-  "act": "NUMAC 2019012056",
+  "title": "16 AVRIL 2019. - Arrêté ministériel relatif aux conditions de neutralité et d'uniformisation des unités de conditionnement et des emballages extérieurs des [produits à base de tabac et des produits à fumer à base de plantes] (Intitulé modifié par <AM 2025-07-28/11 , art. 1; En vigueur : 01-06-2026>)",
+  "act": "NUMAC 2019012056, dossier 2019-04-16/01",
   "made": "2019-04-16",
   "published": "2019-05-17",
-  "in_force": "2019-05-17",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 17 mai 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er juin 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-05-17",
-  "source_url": "https://etaamb.openjustice.be/fr/2019012056.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-06-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er juin 2026 (En vigueur : 01-06-2026); entrée en vigueur du texte : 1 janvier 2020 1 janvier 2021",
+  "kind": "consolidation",
+  "text_as_of": "2026-07-17",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019012056&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal sante publique, securite de la chaine alimentaire et environnement",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-06-01"
+    "Source": "Sante Publique, Sécurité de la Chaine Alimentaire et Environnement",
+    "Publication": "17 mai 2019",
+    "Numéro": "2019012056",
+    "page": "47306",
+    "Dossier numéro": "2019-04-16/01",
+    "Entrée en vigueur": "1 janvier 2020 1 janvier 2021"
   },
   "history": "current-only"
 }
