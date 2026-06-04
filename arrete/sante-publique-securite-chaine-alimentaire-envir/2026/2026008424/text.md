@@ -1,0 +1,7 @@
+# 22 OCTOBRE 2026. - Arrêté ministériel modifiant l'arrêté ministériel du 29 janvier 2003 intégrant des fonctions " service mobile d'urgence " agréées dans le fonctionnement de l'aide médicale urgente
+
+Article 1er. Dans l'article 1, alinéa 3, b) de l'arrêté ministériel du 29 janvier 2003 intégrant des fonctions " service mobile d'urgence " agréées dans le fonctionnement de l'aide médicale urgente, remplacé par l'arrêté ministériel du 23 janvier 2004, les mots
+- Association Algemeen Centrum Ziekenhuis Antwerpen et Monica v.z.w. Onze-Lieve-Vrouw Middelares et St.-Vincentiusziekenhuis, Antwerpen - site Stuivenberg et site O.L.Vrouw Middelares Deurne et site St.-Vincentius;
+- Association Algemeen Ziekenhuis Middelheim et Algemeen Ziekenhuis St. Augustinus, Wilrijk - site Algemeen Ziekenhuis Middelheim et site Algemeen Ziekenhuis St. Augustinus " sont remplacés par les mots " 3 SMUR pour l'association BRABO, ayant respectivement pour lieux de départ le site ZAS Vincentius du Ziekenhuis aan de Stroom Augustinus, Vincentius, Sint-Jozef, le site ZAS Cadix du Ziekenhuis aan de Stroom Middelheim, Cadix, Palfijn, Hoge Beuken, Joostens et le site Deurne de l'AZ Monica. ".
+
+Art. 2. Le présent arrêté entre en vigueur le 4 juin 2026.
