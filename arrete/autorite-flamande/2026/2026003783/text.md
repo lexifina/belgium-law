@@ -1,0 +1,89 @@
+# Besluit van de administrateur-generaal van 18 mei 2026 tot aanstelling van de toezichthouders en herstelinstanties overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, artikel 2, 15° en artikel 8, §2 en §4;
+
+- het decreet van 5 april 1995 houdende algemene bepalingen milieubeleid, artikel 16.1.3, § 1, 1°;
+
+- het Omgevingshandhavingsbesluit van 23 mei 2025, artikel 6, §2 en §3 en artikel 11, §1.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- In dit besluit worden personen aangesteld als toezichthouder en herstelinstantie, overeenkomstig artikelen 6, §2 en §3 en 11 §1 van het Omgevingshandhavingsbesluit van 23 mei 2025;
+
+- Deze personen zijn personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij;
+
+- Voor de personen vermeld in artikel 1, geldt het onderstaande:
+
+o Deze personen zijn van rechtswege toezichthouder met toepassing van artikel 107, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023 en zijn bijgevolg in toepassing van artikel 8, §8, derde lid, van het Omgevingshandhavingsbesluit van 23 mei 2025 vrijgesteld van opleidingsvereisten;
+
+- De toezichthouders staan in voor het toezicht in het kader van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid, afgebakend tot het bevoegdheidspakket milieuhygiëneregelgeving, als vermeld in artikel 6, § 3, 1°, c), van het Omgevingshandhavingsbesluit van 23 mei 2025;
+
+- De herstelinstanties staan in voor beveiliging en herstel in het kader van alle door milieuvoorschriften beschermde belangen opgenomen in titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid;
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- het besluit van de administrateur-generaal van 12 juni 2025 tot aanstelling van gewestelijke toezichthouders overeenkomstig artikel 12, 6° van het besluit van de Vlaamse Regering van 12 december 2008 tot uitvoering van titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid.
+
+DE ADMINISTRATEUR-GENERAAL VAN DE OPENBARE VLAAMSE AFVALSTOFFENMAATSCHAPPIJ BESLUIT:
+
+### Artikel 1.
+
+De volgende personen worden aangesteld tot toezichthouder als vermeld in artikel 6, §2 van het Omgevingshandhavingsbesluit van 23 mei 2025, bevoegd voor de handhaving van de milieuhygiëneregelgeving als vermeld in artikel 6, §3 van hetzelfde besluit en worden aangesteld tot herstelinstantie als vermeld in artikel 11, §1, eerste en tweede lid van hetzelfde besluit voor de regelgeving, vermeld in artikel 16.1.1., §1 van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid:
+
+1° Arren Veerle;
+
+2° Bekaert Sabrina;
+
+3° De Cauwer Anneleen;
+
+4° De Gieter Steven;
+
+5° Deleu Robbe;
+
+6° De Wachter Bart;
+
+7° Ferny Lieven;
+
+8° Fonteyne Sam;
+
+9° Jansoone Ariane;
+
+10° Mennes Jacob;
+
+11° Monsieurs Katrien;
+
+12° Peeters Cindy;
+
+13° Roeffaers Elke;
+
+14° Schmit Maya;
+
+15° Schollaert Patrick;
+
+16° Stevens Annelies;
+
+17° Tallon Joris;
+
+18° Vangilbergen Bart;
+
+19° Verlinden Anita.
+
+### Artikel 2.
+
+De benoemingen, vermeld in artikel 1, eindigen op de dag dat de functiehouder de Openbare Vlaamse Afvalstoffenmaatschappij verlaat of ingedeeld wordt bij een andere dienst dan deze bevoegd voor handhaving.
+
+### Artikel 3.
+
+Het besluit van de administrateur-generaal van 12 juni 2025 tot aanstelling van gewestelijke toezichthouders overeenkomstig artikel 12, 6° van het besluit van de Vlaamse Regering van 12 december 2008 tot uitvoering van titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid wordt opgeheven.
