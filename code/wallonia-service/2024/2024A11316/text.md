@@ -1,0 +1,4622 @@
+### Livre 1er. Dispositions générales
+
+Art. R.I.1. Pour l'application du présent arrêté, l'on entend par :
+1° l'abri fixe : infrastructure de logement mise à disposition des touristes par l'exploitant de l'hébergement touristique, présente de manière ininterrompue et immobile au sein d'un hébergement touristique durant toute la période d'ouverture de celui-ci ;
+2° l'accusé de réception : confirmation pouvant prendre l'une des formes suivantes :
+a) un courrier postal simple ou recommandé portant la signature de son émetteur. Dans cette hypothèse, la date du cachet de la poste ou du récépissé du recommandé fait foi ;
+b) un récépissé consécutif au dépôt par une société privée ou au porteur. Dans cette hypothèse, la date de la signature du récépissé fait foi ;
+c) un courrier électronique ou un recommandé électronique accompagné d'une signature conforme au règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l'identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE. Dans cette hypothèse, la date de l'envoi électronique fait foi ;
+d) une notification sur une plateforme électronique. Dans cette hypothèse, la date de la notification électronique fait foi. Le recours à cette modalité nécessite l'accord préalable du demandeur ;
+3° l'envoi certifié : l'envoi qui peut prendre l'une des formes suivantes :
+a) un courrier postal recommandé portant la signature de son émetteur. Dans cette hypothèse, la date du cachet de la poste fait foi ;
+b) un dépôt par une société privée ou par un porteur à la condition qu'ils puissent produire un mandat de l'émetteur, et présenter une pièce d'identité attestant de leur qualité de mandataire ou de la qualité d'émetteur ;
+c) un courrier électronique accompagné d'une signature conforme au règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l'identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE. Dans cette hypothèse, l'envoi du courrier électronique fait foi ;
+d) une notification par tout autre mode de notification autorisé par le Gouvernement permettant d'établir avec certitude la date d'authentification ;
+4° la personne liée :
+a) une personne physique est liée à une autre personne physique lorsqu'elles sont cohabitantes ;
+b) une personne physique est liée à une personne morale lorsqu'elle, ou un de ses cohabitants, est propriétaire, actionnaire, administrateur, ou employé de ladite personne morale ;
+c) une personne morale est liée à une autre personne morale lorsqu'il existe un contrôle entre elles, lorsqu'elles font partie d'un consortium, ou lorsqu'une même personne physique, ou le cas échéant un de ses cohabitants, est indifféremment propriétaire, ou actionnaire, ou administrateur des deux personnes morales en question ;
+5° le score de touristicité : l'indicateur qui donne une information sur le niveau d'activité touristique des communes de la Région et est défini selon une méthodologie et une périodicité, arrêtées par Tourisme Wallonie ;
+6° la partie inondable d'un camping touristique : l'ensemble des zones soumises à l'aléa inondation au sens de l'article D.53-2 du Code de l'Eau ;
+7° les jours ouvrables : tous les jours autres que les jours fériés légaux, samedis et dimanches.
+
+### Livre 2. L'organisation du tourisme
+
+### Titre 1er. Tourisme Wallonie
+
+### CHAPITRE 1er. Dispositions générales
+
+### CHAPITRE 2. Missions
+
+Art. R.II.2. Tourisme Wallonie peut dispenser tout opérateur de lui fournir les informations requises pour l'application du présent Code dès lors qu'il :
+1° dispose d'une ou plusieurs pièces ou renseignements ;
+2° peut en disposer par le biais d'une banque de données de sources authentiques ou par le biais d'une collaboration avec les autorités compétentes.
+
+### CHAPITRE 3. Fonctionnement
+
+### Section 1re. Directeur général au Tourisme et directeur général adjoint au Tourisme
+
+### Section 2. Gestion journalière, délégations et cadre organique
+
+Art. R.II.5-1.§ 1er. En matière de personnel et sans préjudice de l'article 305 du Code de la fonction publique wallonne, délégation est accordée au directeur général, selon les modalités prévues par ou en vertu du Code de la fonction publique wallonne, pour :
+1° procéder à la nomination à titre définitif des stagiaires et recevoir les prestations de serment de ces agents ;
+2° signer, en exécution des décisions du Gouvernement ou du Ministre délégué à cette fin, les contrats de travail et les avenants de ces contrats de travail du personnel non statutaire ;
+3° modifier ou suspendre conventionnellement l'exécution des contrats de travail dans toutes les hypothèses où pareille modification ou suspension a pour objet l'octroi d'un congé visé à l'article 12 bis de l'arrêté du Gouvernement wallon du 18 décembre 2003 relatif aux conditions d'engagement et à la situation administrative et pécuniaire des membres du personnel [¹ contractuel]¹, et signer les avenants aux contrats de travail si nécessaire ;
+4° fixer la résidence administrative des membres du personnel ;
+5° fixer et payer le traitement, les allocations et autres revenus des membres du personnel, en ce compris l'avancement de traitement, l'allocation pour exercice de fonctions supérieures, le paiement de prestations à titre exceptionnel et les allocations et indemnités prévues par le règlement de travail ;
+6° prendre les décisions liées à la vacance des emplois de recrutement dans les limites de l'enveloppe budgétaire des crédits de personnel affectée au fonctionnement de Tourisme Wallonie ;
+7° procéder à la nomination par changement de grade ;
+8° prendre les décisions en matière de :
+a) congé annuel de vacances ;
+b) congé exceptionnel ;
+c) congé de circonstances ;
+d) congé à but philanthropique ;
+e) pause d'allaitement ;
+f) congé pour prestations réduites ;
+g) congé dans le cadre de la protection de la maternité ;
+h) congé de paternité ;
+i) congé d'accueil en vue de l'adoption ;
+j) congé parental ;
+k) congé pour motifs impérieux d'ordre familial ;
+l) dispense de service pour examen de la médecine préventive ;
+m) congé pour convenances personnelles ;
+n) congé pour missions et pour missions à l'étranger ;
+o) mise à disposition ;
+p) congé pour interruption de la carrière professionnelle ;
+q) la semaine volontaire de quatre jours ;
+r) congé de citoyenneté et d'autres congés prévus par le règlement de travail ;
+9° octroyer au personnel des dispenses de service nécessitées par des circonstances de force majeure ;
+10° prendre les décisions de suspension dans l'intérêt du service à l'égard d'un agent ;
+11° prendre les décisions en matière d'accidents de travail et relatives aux maladies professionnelles ;
+12° prendre les décisions relatives aux absences pour maladie ou infirmité, à l'exception des suites à donner aux décisions d'inaptitude physique prises par le Service de santé administratif désigné ;
+13° prendre les décisions en matière de disponibilité ;
+14° prendre les décisions en matière de réaffectation pour les agents, à l'exclusion des emplois d'encadrement de niveau A5 et A4 ;
+15° infliger une sanction disciplinaire de blâme, de retenue de traitement ou de déplacement disciplinaire ;
+16° prendre les décisions en matière de licenciement du personnel non statutaire ;
+17° prendre les décisions relatives à la démission volontaire et à la retraite.
+Le directeur général peut désigner, parmi les membres du personnel de niveau A et de niveau B, les agents constatateurs habilités à contrôler le respect du Code, à rechercher et à constater les infractions visées au Livre 5.
+§ 2. En matière budgétaire, les délégations prévues par le présent arrêté n'ont pas pour effet de dessaisir l'ordonnateur primaire du pouvoir d'engager, d'approuver, de liquider [¹ , de désengager et d'exiger le remboursement de]¹ toute dépense visée par le présent arrêté.
+[¹ Délégation est accordée au directeur général pour approuver, liquider ou désengager les dépenses en matière de subvention quel que soit le montant.]¹
+Pour l'application des délégations visées ci-après, les montants prévus couvrent la totalité de la dépense et s'entendent taxe sur la valeur ajoutée non comprise.
+Délégation est accordée pour engager [¹ ...]¹ toutes les dépenses de fonctionnement et les dépenses imputables sur les articles de base de classe 12, 72 et 74 du budget de Tourisme Wallonie, autres que celles relatives aux marchés publics, [¹ jusqu'à concurrence des montants repris en regard de leur grade :
+1° au directeur général : 50.000 euros ;
+2° au directeur général adjoint : 25.000 euros]¹.
+[¹ Délégation est accordée au directeur général pour approuver, liquider et désengager toutes les dépenses de fonctionnement et les dépenses imputables sur les articles de base de classe 12, 72, et 74, du budget de Tourisme Wallonie, autres que celles relatives aux marchés publics, quel que soit le montant.]¹
+Délégation est accordée au directeur général pour engager, approuver ou liquider les dépenses de rémunérations et d'allocations de personnel.
+Délégation est accordée au directeur général et au directeur général adjoint, dans les matières liées à l'exécution de leurs missions, pour procéder aux engagements provisionnels.
+Délégation est accordée au directeur général et au directeur général adjoint pour [¹ approuver,]¹ liquider ou désengager toute dépense faisant l'objet d'un engagement provisionnel autorisé en application de l'alinéa précédent [¹ ...]¹ [¹ quel que soit le montant]¹.
+Délégation est accordée au directeur général pour désigner les comptables des matières.
+Délégation est accordée au directeur général pour octroyer les subventions dont le montant est inférieur [¹ ou égal]¹ à 25.000 euros en exécution du Code conformément aux procédures et dispositions légales, réglementaires ou administratives applicables en la matière, à l'exception des subventions octroyées pour la promotion des évènements touristiques visées à l'article D.IV.127 et dans le cadre des procédures d'appel à projets.
+Délégation est accordée au directeur général [¹ ...]¹ pour exiger le remboursement du montant de la subvention en exécution du [¹ ...]¹ Code.
+Délégation est accordée au directeur général dans le cadre d'un marché public et pour les marchés subséquents dans les accords-cadres sans remise en concurrence, jusqu'à concurrence des montants visés à l'annexe 1, pour :
+1° choisir le mode de passation ;
+2° adopter les documents du marché ;
+3° engager la procédure ;
+4° sélectionner les candidats ;
+5° attribuer ou ne pas attribuer le marché ;
+6° prendre les décisions relatives à l'exécution du marché ;
+7° engager [¹ ...]¹ les dépenses à charge du budget de Tourisme Wallonie.
+Délégation est accordée au directeur général pour [¹ approuver,]¹ liquider ou désengager les dépenses en matière de marchés publics, quel que soit le montant.
+Délégation est accordée au directeur général pour attester des apports de cofinancement public venant en complément de fonds structurels européens, ainsi que pour établir et signer toute attestation administrative ou financière dans le cadre de projets financés par des fonds structurels.
+[¹ Sans préjudice des délégations prévues à l'article R.II.5-1, § 2, alinéa 2, délégation]¹ est accordée au directeur général dans le cadre de la réglementation européenne en matière d'aides d'état, pour assurer le suivi des qualifications attribuées aux aides au sens de cette réglementation.
+§ 3. En matière immobilière, délégation est accordée au directeur général pour :
+1° représenter le Ministre pour la passation et la conclusion des conventions sous seing privé et les actes authentiques d'acquisition et de ventes d'immeubles, d'acquisition ou de cession de droits réels démembrés ;
+2° conclure des baux à loyer pour les biens appartenant à Tourisme Wallonie ou loués par Tourisme Wallonie pour autant que le loyer annuel ne dépasse pas 125.000 euros ;
+3° conclure les conventions pour la gestion des biens immobiliers et les conventions réglant les indemnités pour dommages et intérêts inférieures à 125.000 euros ;
+4° conclure les conventions de location relatives à l'occupation temporaire ou à la mise à disposition de locaux ;
+5° siéger au sein des assemblées de copropriétaires ainsi que dans les conseils de copropriété avec pouvoir d'engager Tourisme Wallonie dans la limite des actes de base et de règlement de copropriété ;
+6° approuver les plans de mesurage et de bornage, liés ou non à une opération immobilière.
+§ 4. En matière de communication, délégation est accordée au directeur général pour approuver les outils de communication externe et interne.
+§ 5. Délégation est accordée au directeur général, dans les matières relevant de son autorité, pour rejeter une demande de consultation, de communication, de correction ou de réutilisation d'un document administratif.
+§ 6. En matière de propriété intellectuelle, délégation est accordée au directeur général pour procéder au dépôt de tout document ou création de Tourisme Wallonie en vue d'en assurer la protection et pour signer tout document nécessaire à cette fin.
+§ 7. Sans préjudice de l'application des dispositions du Livre 5 du Code, délégation est accordée au directeur général pour exercer toute poursuite à l'égard de tiers, faire citer ou comparaître devant les cours et tribunaux et devant les juridictions administratives, faire procéder à toute saisie ou confier toute affaire litigieuse à un avocat.
+Le directeur général peut :
+1° prendre à concurrence de 300.000 euros, toute décision de recours, d'acquiescement ou de désistement d'instances ou d'actions judiciaires et approuver toute dépense y relative ;
+2° prendre à concurrence de 200.000 euros, toute décision de recours, d'acquiescement ou de désistement d'instances ou d'actions judiciaires relatives aux marchés publics et approuver toute dépense y relative ;
+3° prendre à concurrence de 75.000 euros, toute décision de transaction ou de règlement à l'amiable et approuver toute dépense y relative ;
+4° engager, approuver et liquider toute dépense relative à l'exécution d'une décision juridictionnelle exécutoire, et ce sans limite de montant ;
+5° signer, envoyer au curateur ou déposer au greffe du tribunal de commerce les déclarations relatives à toute créance à charge d'entreprises déclarées en faillite ou en réorganisation judiciaire ;
+6° prendre toute mesure conservatoire en vue de préserver les intérêts de Tourisme Wallonie sans préjudice des dispositions du Livre 5 relatif aux infractions et sanctions.
+§ 8. Délégation est accordée au directeur général pour conclure des conventions de partenariat avec d'autres institutions publiques, pour la mise en commun de ressources mobilières, immobilières, logistiques, humaines, ou financières dans les limites des compétences qui lui sont attribuées en matière d'engagements budgétaires au § 2, alinéa 3, du présent article.
+§ 9. Délégation est accordée au directeur général et au directeur général adjoint pour prendre toutes les mesures urgentes pour assurer la sécurité des biens et des personnes.
+§ 10. Lorsque la compétence de décision pour certaines matières est déléguée explicitement ci-avant, la délégation de pouvoir s'étend :
+1° aux décisions qui doivent être prises dans le cadre de la préparation et de la mise en oeuvre des matières concernées ;
+2° aux décisions de nature complémentaire, indispensables à l'exercice de la compétence ou en faisant partie intégrante ;
+3° à la conclusion des conventions nécessaires.
+
+----------
+(1)<ARW 2025-05-22/09, art. 1, 002; En vigueur : 01-07-2025>
+
+Art. R.II.5. - 2. Subdélégation peut être accordée par le directeur général au directeur général adjoint pour les délégations visées à l'article R.II.5-1.
+Subdélégation peut être accordée par le directeur général ou par le directeur général adjoint à un directeur, au responsable d'une direction ou, à défaut, à tout agent de niveau A pour les délégations visées au § 1er, alinéa 1er, 8°, 9° et 16°, et aux §§ 5 et 9, de l'article R.II.5-1. Dans ce cas, la subdélégation s'exerce dans les mêmes conditions que celles visées à l'article R.II.5-1 et porte sur tout ou partie des pouvoirs et autorisations de signature conférés au directeur général et directeur général adjoint.
+
+### CHAPITRE 4. Gestion financière
+
+### Titre 2. VISITWallonia
+
+### CHAPITRE 1er. Dispositions générales
+
+### CHAPITRE 2. Missions
+
+Art. R.II.9. VISITWallonia communique à Tourisme Wallonie les données anonymisées relatives aux modes de consommation et aux pratiques touristiques issues des différents outils numériques que VISITWallonia développe et qui couvrent l'année précédente.
+A des fins d'analyses spécifiques en lien avec les priorités politiques régionales et sur demande de Tourisme Wallonie, VISITWallonia lui communique, durant l'année, toute donnée issue des outils développés par lui que Tourisme Wallonie jugerait opportune, selon le format précisé par Tourisme Wallonie.
+Les données sont communiquées selon les modalités convenues entre VISITWallonia et Tourisme Wallonie.
+
+### CHAPITRE 3. Structure et gouvernance de VISITWallonia
+
+### Section 1re. Organes de VISITWallonia
+
+### Section 2. Assemblée générale
+
+### Section 3. Conseil d'administration
+
+### Section 4. Bureau
+
+### Section 5. Directeur général
+
+### CHAPITRE 4. Contrat de gestion
+
+### CHAPITRE 5. Moyens de VISITWallonia
+
+### CHAPITRE 6. Contrôle de VISITWallonia
+
+### CHAPITRE 7. Dissolution et statuts
+
+### Titre 3. Conseil du tourisme
+
+Art. R.II.22-1. Les membres du Conseil du tourisme ont droit au remboursement de leurs frais de déplacement tel que prévu pour les agents des services du Gouvernement en vertu du Code de la fonction publique wallonne.
+Lorsqu'un membre participe à plusieurs réunions le même jour, il n'a droit au remboursement que d'un seul trajet.
+
+Art. R.II.22-2. § 1er. Le représentant de la formation professionnelle en matière de formation professionnelle visé à l'article D.II 22, § 1er, alinéa 1er, 2°, a), est désigné sur proposition d'un organisme chargé de la formation professionnelle en matière de tourisme désigné par le Ministre.
+Le représentant du domaine du numérique visé à l'article D.II 22, § 1er, alinéa 1er, 2°, b), est désigné sur proposition de l'Agence du Numérique.
+Le représentant d'une thématique particulière mise en avant par le Gouvernement visé à l'article D.II 22, § 1er, alinéa 1er, 2°, c), est désigné sur proposition d'un service du Gouvernement en charge de la thématique désigné par le Ministre.
+Le représentant des guides touristiques visé à l'article D.II 22, § 1er, alinéa 1er, 3°, est désigné sur proposition des associations professionnelles des guides touristiques par appel à candidature.
+§ 2. Le Conseil du Tourisme siège valablement tant que son renouvellement n'est pas opéré.
+
+### Titre 4. Comités techniques
+
+Art. R.II.25. Les membres des comités techniques sont nommés cent quatre-vingts jours préalablement au renouvellement du Conseil du Tourisme. Leur mandat a une durée de cinq ans à compter de l'arrêté de nomination. Les comités techniques siègent valablement tant que leur renouvellement n'est pas opéré. Chaque mandat est renouvelable.
+Le mandat prend fin de plein droit lorsque le mandataire n'exerce plus la fonction pour laquelle le mandat a été attribué.
+Après trois absences non justifiées, le membre suppléant devient le membre effectif et achève le mandat de celui qu'il remplace.
+Un ou plusieurs délégués de Tourisme Wallonie peuvent participer avec voix consultative aux réunions des comités techniques.
+Pour pouvoir délibérer valablement, la moitié au moins des membres est présente. Les décisions sont prises à la majorité des voix. En cas de partage des voix, la voix du président est prépondérante.
+Les comités techniques se réunissent selon les nécessités, et au minimum une fois par an, sur convocation de leur président. Lorsque les deux tiers au moins des membres en font la demande, leur président convoque le comité technique concerné dans les trente jours qui suivent.
+Le secrétariat des comités techniques est assuré par un membre du personnel de Tourisme Wallonie.
+Tourisme Wallonie assure la coordination des avis émanant des comités techniques tels que prévus à l'article D.II.26 du Code.
+Les présidents des comités techniques sont autorisés à convoquer des tiers en qualité d'experts aux réunions qu'ils président, ainsi qu'au sein de groupes de travail temporaires.
+Les membres des comités techniques ont droit au remboursement de leurs frais de déplacement tel que prévu pour les agents des services du Gouvernement en vertu du Code de la Fonction publique wallonne. Lorsqu'un membre participe à plusieurs réunions le même jour, il a uniquement droit au remboursement d'un seul trajet.
+
+Art. R.II.26. Le Ministre arrête le règlement d'ordre intérieur des comités techniques, en ce compris les modalités de remise d'avis.
+
+Art. AM.II.26. [¹ Le règlement d'ordre intérieur des comités techniques visé à l'article D.II.26, en ce compris les modalités de remise d'avis, est repris à l'annexe 1/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 1, 006; En vigueur : 01-07-2025>
+
+### Livre 3. Enregistrement, certification, autorisations, labellisation et classement
+
+### Titre 1er. Organismes touristiques
+
+### CHAPITRE 1er. Principe, contenu et effets de la certification
+
+Art. R.III.1. Tourisme Wallonie délivre aux organismes touristiques certifiés un écusson qui reste propriété de la Région wallonne.
+Le Ministre détermine le modèle de l'écusson et les règles relatives à son apposition, sa reproduction et sa restitution.
+Personne ne peut utiliser l'écusson visé à l'alinéa 1er, ni un sigle ou un autre écusson, susceptibles de créer une confusion.
+En cas de perte ou de dégradation, l'organisme touristique adresse à Tourisme Wallonie une demande de reproduction de l'écusson et, le cas échéant, restitue l'écusson dégradé.
+Dans les trente jours de la réception de la notification de la décision de Tourisme Wallonie relative au retrait de la certification ou de la décision définitive sur recours, l'organisme touristique restitue l'écusson à Tourisme Wallonie.
+En cas de renonciation volontaire à la certification, l'écusson est restitué à Tourisme Wallonie concomitamment à la notification de la renonciation.
+
+Art. AM.III.1. [¹ Le modèle d'écusson est repris à l'annexe 1/2.
+L'organisme touristique appose l'écusson sur la façade extérieure de son bâtiment à proximité de l'entrée principale et à hauteur de regard ou plus haut, et ce afin de garantir sa visibilité pour les touristes.
+Nul ne peut reproduire l'écusson, à l'exception de Tourisme Wallonie dans l'hypothèse visée à l'article R.III.1, alinéa 4.
+La restitution de l'écusson à Tourisme Wallonie s'opère soit en main propre, soit par envoi certifié.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 2, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 2. Conditions de certification et de son maintien
+
+### Section 1re. Fédérations provinciales du tourisme
+
+Art. R.III.3. § 1er. Les maisons du tourisme qui exercent conjointement à l'échelle d'une province les missions visées à l'article D.III.3, § 1er, du Code en l'absence de fédération touristique provinciale certifiée adressent le projet de convention de partenariat à Tourisme Wallonie.
+Ce projet de convention comprend les indications suivantes :
+1° l'identification des maisons de tourisme ainsi que des parties associées à la convention ;
+2° la liste des missions confiées aux maisons du tourisme ainsi que la répartition et la collaboration rendues nécessaires pour l'exercice de ces missions ;
+3° une description du phasage des missions concernées et des priorités accordées ;
+4° la durée de la convention et ses modalités de renouvellement ;
+5° une clé de répartition de la subvention couvrant les frais de fonctionnement et d'animation de la fédération touristique provinciale dûment justifiée en regard des missions effectivement confiées.
+§ 2. Tourisme Wallonie accuse réception du projet de convention de partenariat endéans les dix jours de la réception du projet.
+Dans les dix jours qui suivent l'accusé de réception, Tourisme Wallonie communique son avis ou ses propositions de modifications aux maisons du tourisme associées.
+§ 3. Tourisme Wallonie adresse aux maisons du tourisme concernées les conventions de partenariat et les invite à modifier au besoin leur contrat programme.
+Les maisons du tourisme associées complètent s'il y a lieu la convention et la valident.
+§ 4. La convention, pour autant qu'elle respecte les conditions et modalités visées au présent article est valablement conclue pour une durée de maximum trois ans.
+§ 5. La maison du tourisme qui exerce seule à l'échelle d'une province les missions visées à l'article D.III.3, § 1er, du Code en l'absence de fédération touristique provinciale certifiée intègre ces missions au travers d'une adaptation de son contrat-programme conformément à la procédure visée à l'article R.III.4-1.
+
+### Section 2. Maisons du tourisme
+
+Art. R.III.4-1. § 1er. Tout projet de contrat-programme, de son adaptation ou de son renouvellement est adressé à Tourisme Wallonie.
+Tourisme Wallonie accuse réception du projet endéans les dix jours de sa réception.
+§ 2. Tourisme Wallonie approuve, adapte ou renouvelle le contrat-programme dans un délai de soixante jours à dater de l'accusé de réception, visé au § 1er, et notifie sa décision à la maison du tourisme par envoi certifié.
+§ 3. Le Ministre fixe le modèle du contrat-programme, sur la proposition de Tourisme Wallonie.
+Il peut préciser les modalités visées au § 1er.
+
+Art. AM.III.4-1. [¹ Le modèle du contrat-programme visé à l'article R.III.4-1 est repris à l'annexe 1/4.]¹
+
+----------
+(1)<Inséré par AM 2026-01-12/05, art. 1, 005; En vigueur : 20-02-2026>
+
+Art. R.III.4-2. Le Ministre peut dispenser la maison du tourisme de produire certains documents en cas de restructuration.
+
+### Section 3. Offices du tourisme
+
+Art. R.III.7-1. § 1er. Toute demande d'adoption, d'adaptation ou de renouvellement d'une convention de partenariat avec une maison du tourisme est adressée à Tourisme Wallonie.
+Tourisme Wallonie accuse réception du projet endéans les dix jours de sa réception.
+§ 2. Tourisme Wallonie approuve, adapte ou renouvelle la convention de partenariat dans un délai de soixante jours à dater de l'accusé de réception, visé au § 1er, et notifie sa décision à l'office du tourisme et à la maison du tourisme par envoi certifié.
+§ 3. Le Ministre fixe le modèle de la convention de partenariat, sur proposition de Tourisme Wallonie.
+Le Ministre peut préciser les modalités, visées au § 1er.
+
+Art. AM.III.7-1. [¹ Le modèle de convention de partenariat visé à l'article D.III.7, § 1er, 4° est repris à l'annexe 1/3.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 3, 006; En vigueur : 01-07-2025>
+
+Art. R.III.7-2. Il ne peut pas être dérogé aux conditions visées à l'article D.III.7, § 1er, 2°, et § 2, 4°, en cas de score de touristicité très faible, faible ou moyen de la commune concernée par le ressort d'activité des offices du tourisme.
+Il ne peut pas y avoir plus de quatre offices du tourisme certifiés sur le territoire d'une même commune.
+
+Art. R.III.9. L'office du tourisme est ouvert au public au minimum cent jours par an, préférentiellement le week-end et en période de vacances scolaires.
+
+### CHAPITRE 3. Procédures de certification
+
+Art. R.III.10. § 1er. L'organisme touristique adresse la demande de certification à Tourisme Wallonie.
+La demande de certification comprend les éléments suivants :
+1° dans l'hypothèse où l'organisme touristique est constitué en A.S.B.L., une copie des statuts à jour ;
+2° la liste des associés ou des membres des différents organes sociaux ;
+3° un descriptif des moyens humains dont dispose l'organisme touristique ;
+4° s'agissant des maisons du tourisme, le contrat programme approuvé par Tourisme Wallonie ;
+5° s'agissant des offices du tourisme, la convention de partenariat conclue entre l'office du tourisme et la maison du tourisme ainsi qu'un calendrier d'ouverture de l'office du tourisme approuvé par Tourisme Wallonie.
+§ 2. Tourisme Wallonie notifie à l'organisme touristique, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande de certification
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1.
+L'organisme touristique transmet à Tourisme Wallonie les informations manquantes dans les trente jours de la notification prévue à l'alinéa 1er. A défaut, la demande de certification est réputée nulle.
+Tourisme Wallonie notifie à l'organisme touristique le caractère complet ou nul de la demande dans les vingt jours de la réception des informations manquantes.
+§ 3. Dans un délai de vingt jours à dater de la notification de complétude du dossier, Tourisme Wallonie notifie une demande d'avis motivé aux instances consultatives.
+Lorsqu'il s'agit d'une demande de certification pour une fédération touristique, l'avis est demandé :
+1° à VISITWallonia ;
+2° au conseil provincial concerné si celui-ci n'a pas été produit préalablement à la demande.
+Lorsqu'il s'agit d'une demande de certification pour une maison du tourisme, l'avis est demandé :
+1° à VISITWallonia ;
+2° au(x) conseil(s) provincial(aux) concerné(s).
+Lorsqu'il s'agit d'une demande de certification pour un office du tourisme, l'avis est demandé :
+1° à la maison du tourisme ;
+2° au conseil communal concerné.
+Dans le cas où la demande de certification de l'office du tourisme est adressée à l'initiative de la commune, l'avis du conseil communal n'est pas requis.
+Les instances communiquent leur avis dans les trente jours de la demande de Tourisme Wallonie, par envoi certifié. Ce délai peut être prorogé à soixante jours en fonction du calendrier des conseils provinciaux ou communaux. A défaut, l'avis est réputé favorable.
+§ 4. Le Ministre statue sur la certification de l'organisme touristique dans un délai de trente jours prenant cours à l'expiration du délai prévu au paragraphe 3, alinéa 6. A défaut, la proposition de décision de Tourisme Wallonie est réputée approuvée.
+Dans le même délai, Tourisme Wallonie notifie la décision à l'organisme touristique par envoi certifié et communique la décision :
+1° à VISITWallonia et au conseil provincial concerné en cas de certification visant une fédération touristique ;
+2° à VISITWallonia, à la fédération touristique concernée et aux conseils communaux concernés en cas de certification visant une maison du tourisme ;
+3° à la maison du tourisme concernée et au conseil communal concerné en cas de certification visant un office du tourisme.
+
+### CHAPITRE 4. Retrait de la certification
+
+Art. R.III.11. § 1er. L'organisme touristique notifie à Tourisme Wallonie, par envoi certifié, la cessation de son activité.
+Tourisme Wallonie accuse réception de l'information endéans les dix jours de la réception de l'information de cessation d'activité.
+Dans les soixante jours de l'accusé de réception visé à l'alinéa premier, le Ministre décide du retrait de la certification. A défaut, la certification est retirée d'office.
+Tourisme Wallonie notifie la décision à l'organisme touristique dans les dix jours par envoi certifié.
+Dans le même délai, Tourisme Wallonie communique la décision :
+1° à VISITWallonia et au conseil provincial concerné en cas de décision de retrait de certification visant une fédération touristique ;
+2° à VISITWallonia, à la fédération touristique concernée et aux conseils communaux concernés en cas de décision de retrait de certification visant une maison du tourisme ;
+3° à la maison du tourisme concernée et au conseil communal concerné en cas de décision de retrait de certification visant un office du tourisme.
+§ 2. Tourisme Wallonie notifie le constat de l'existence d'un motif de retrait de la certification par envoi certifié à l'organisme touristique et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la réception de la notification ou à se mettre en conformité dans le délai fixé par Tourisme Wallonie.
+Tourisme Wallonie précise à l'organisme touristique la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles l'organisme touristique est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, l'organisme touristique confirme à Tourisme Wallonie la date et l'heure choisies.
+L'organisme touristique est représenté par une personne dûment habilitée. Le représentant peut également déposer des pièces complémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties en présence. Tourisme Wallonie remet le procès-verbal en séance aux personnes auditionnées et, le cas échéant, aux personnes qui l'accompagnent.
+Si l'organisme touristique limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues endéans les dix jours et en dresse l'inventaire.
+Si l'organisme touristique ne manifeste pas sa volonté d'être entendu ou ne fait pas part de ses moyens de défense par écrit à l'expiration du délai, visé à l'alinéa 1er, Tourisme Wallonie confirme l'existence d'un motif de retrait.
+A l'issue de la procédure contradictoire, Tourisme Wallonie propose au Ministre le maintien ou le retrait de la certification dans les soixante jours de la notification initiale du constat de l'existence d'un motif de retrait de la certification.
+Le Ministre statue dans un délai de trente jours à dater de la proposition motivée formulée par Tourisme Wallonie. A défaut de décision dans ce délai, la proposition de Tourisme Wallonie est réputée approuvée.
+Tourisme Wallonie notifie la décision dans les dix jours à l'organisme touristique, par envoi certifié.
+§ 3. Dans le délai fixé par Tourisme Wallonie, l'organisme touristique adresse, par envoi certifié, les informations visant à prouver la mise en conformité.
+Tourisme Wallonie procède à une analyse sur pièces ou sur place.
+Après analyse, Tourisme Wallonie propose au Ministre le maintien ou le retrait de la certification dans les soixante jours de l'expiration du délai, visé à l'alinéa 1er.
+Le Ministre statue dans un délai de trente jours à dater de la proposition motivée formulée par Tourisme Wallonie. A défaut de décision dans ce délai, la procédure de retrait est réputée inaboutie et la certification est maintenue.
+Tourisme Wallonie notifie la décision dans les dix jours à l'organisme touristique, par envoi certifié.
+§ 4. En cas de retrait de la certification, Tourisme Wallonie communique la décision dans le même délai :
+1° à VISITWallonia et au conseil provincial concerné en cas de décision de retrait de certification visant une fédération touristique ;
+2° à VISITWallonia, à la fédération touristique concernée et aux conseils communaux concernés en cas de décision de retrait de certification visant une maison du tourisme ;
+3° à la maison du tourisme concernée et au conseil communal concerné en cas de décision de retrait de certification visant un office du tourisme.
+
+### Titre 2. Attractions touristiques
+
+### CHAPITRE 1er. Principe, contenu et effets de la certification
+
+Art. R.III.12-1. Tourisme Wallonie statue sur la demande de certification et notifie sa décision au demandeur dans un délai de cent quatre-vingts jours à dater de l'introduction de la demande.
+Ce délai peut être prorogé de soixante jours supplémentaires, d'initiative par Tourisme Wallonie ou à la demande de l'exploitant de l'attraction touristique pour des raisons dûment motivées.
+
+Art. R.III.12-2. Personne ne peut, sans disposer de la certification, faire usage de la dénomination " attraction touristique " ou d'un autre terme, traduction ou graphie susceptibles de créer une confusion, dans le cadre de l'exploitation d'une attraction touristique.
+
+### CHAPITRE 2. Conditions de certification et son maintien
+
+Art. R.III. 16-1. Les conditions d'octroi de la certification sont fixées dans la grille de certification reprise à l'annexe 2.
+
+Art. R.III.16-2.[¹ Tourisme Wallonie]¹ détermine les critères et modalités de communication des données visées à l'article D.III.16, § 1er, 4°.
+
+----------
+(1)<ARW 2025-05-22/09, art. 2, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 3. Procédure de certification
+
+Art. R.III.17-1. § 1er. L'exploitant de l'attraction touristique adresse la demande de certification à Tourisme Wallonie et y joint toutes les informations telles que définies par le Ministre.
+§ 2. Tourisme Wallonie notifie à l'exploitant, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours.
+L'exploitant transmet à Tourisme Wallonie les informations manquantes dans le délai fixé à l'alinéa 3. A défaut la demande est réputée nulle.
+Tourisme Wallonie notifie le caractère complet ou nul de la demande dans un délai qu'il fixe.
+§ 3. Tourisme Wallonie procède à l'analyse sur pièces de la demande et informe l'exploitant qu'il sera procédé à un contrôle sur place dans un délai qu'il fixe.
+Le contrôle sur place prévu à l'alinéa 1 n'est pas requis s'il est constaté à l'issue de l'analyse sur pièces que l`exploitant ne remplit pas les conditions de certification. Dans ce cas, Tourisme Wallonie lui notifie la décision de refus de certification dans le délai, visé à l'article R.III.12-1.
+§ 5. A l'issue du contrôle sur place, Tourisme Wallonie notifie sa décision d'octroi ou de refus de la certification à l'exploitant, par envoi certifié, dans le délai, visé à l'article R.III.12-1.
+
+Art. AM.III.17-1. [¹ Conformément à l'article R.III.17-1, § 1er, l'exploitant de l'attraction touristique joint les informations et documents suivants à sa demande de certification :
+1° les données relatives à l'exploitant et, le cas échéant, au gestionnaire journalier telles que visées au sein du point A de l'annexe 2/1 ;
+2° si l'exploitant est une personne morale, une version coordonnée de ses statuts dont l'objet social mentionne, au minimum, l'exploitation d'une attraction touristique ;
+3° un extrait de casier judiciaire destiné à une administration publique et délivré depuis moins de six mois au nom de l'exploitant et du gestionnaire de l'attraction ;
+4° les données relatives à l'attraction, telles que mentionnées au sein du point A de l'annexe 2/1, ainsi que le ou les codes NACE ou, à défaut, la preuve que les activités correspondent à un code NACE en lien avec l'attraction touristique.
+5° une preuve de la propriété des biens où se situe l'attraction touristique, ou la preuve d'un lien juridique avec celle-ci en tant que titulaire d'un droit réel démembré, d'une concession ou d'un droit de bail sur le bien ;
+6° au-delà de la première année d'activité de l'attraction, le formulaire de statistiques annuelles tel que défini par l'Observatoire wallon du Tourisme ;
+7° un descriptif des caractéristiques principales de l'attraction qui reprend au minimum les éléments suivants :
+a. les horaires et périodes d'ouverture ;
+b. les conditions de visite ;
+c. les modalités d'accès ;
+d. la référence du site internet.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 4, 006; En vigueur : 01-07-2025>
+
+Art. R.III.17-2. § 1er. En cas de cession de l'exploitation ou de changement de gestionnaire n'affectant pas les conditions de certification visées à l'article D.III.16, § 1er, 3°, le repreneur de l'attraction touristique adresse une demande de certification dans les nonante jours de l'acte de cession de l'exploitation ou du changement de gestionnaire.
+En cas de décès de l'exploitant ou du gestionnaire n'affectant pas les conditions de certification visées à l'article D.III.16, § 1er, 3°, le délai afin d'adresser une demande de certification est porté à cent quatre-vingts jours à compter de la date du décès.
+§ 2. Tourisme Wallonie notifie au repreneur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les dix jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours.
+Le repreneur transmet à Tourisme Wallonie les informations manquantes dans le délai fixé à l'alinéa 3. A défaut la demande de certification est réputée nulle.
+Tourisme Wallonie notifie le caractère complet ou nul de la demande dans un délai qu'il fixe.
+§ 3. Tourisme Wallonie notifie sa décision d'octroi ou de refus de la certification au repreneur dans les soixante jours à dater de la réception de la confirmation de la complétude du dossier.
+§ 4. En cas de changement de dénomination commerciale de l'attraction touristique, l'exploitant introduit une demande, conformément au paragraphe 1er. Cette demande est soumise à la procédure organisée aux §§ 2 et 3.
+
+### CHAPITRE 4. Retrait de la certification
+
+Art. R.III.20.§ 1er. [¹ Tourisme Wallonie notifie le constat de l'existence d'un motif de retrait de la certification par envoi certifié à l'exploitant et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la réception de la notification ou à se mettre en conformité dans le délai fixé par Tourisme Wallonie]¹.
+[¹ ...]¹.
+Tourisme Wallonie précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles l'exploitant est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, l'exploitant confirme à Tourisme Wallonie la date et l'heure choisies.
+L'exploitant peut être assisté par la personne de son choix lors de son audition. Il peut également déposer des pièces complémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties en présence. Tourisme Wallonie remet le procès-verbal en séance.
+Si l'exploitant limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues endéans les dix jours de la réception des pièces et en dresse l'inventaire.
+Si l'exploitant ne manifeste pas sa volonté d'être entendu ou ne fait pas part de ses moyens de défense par écrit à l'expiration du délai, visé à l'[¹ alinéa 1er]¹, Tourisme Wallonie confirme l'existence d'un motif de retrait de la certification.
+§ 2. Tourisme Wallonie notifie à l'exploitant la décision faisant suite à la procédure contradictoire dans les quinze jours de l'établissement du procès-verbal, visé au paragraphe 1er, [¹ alinéa 5]¹, ou de l'accusé de réception, visé au paragraphe 1er, [¹ alinéa 6]¹.
+§ 3. Dans le délai fixé par Tourisme Wallonie, l'exploitant adresse, par envoi certifié, les informations visant à prouver la mise en conformité.
+Tourisme Wallonie procède à une analyse sur pièces ou sur place.
+Tourisme Wallonie notifie, par envoi certifié, sa décision dans les soixante jours de l'expiration du délai, visé à l'alinéa 1er, en cas d'analyse sur pièces. Ce délai est porté à cent vingt jours en cas d'analyse sur place.
+A défaut, la procédure de retrait est réputée inaboutie et la certification est maintenue.
+
+----------
+(1)<ARW 2025-05-22/09, art. 3, 002; En vigueur : 01-07-2025>
+
+### Titre 3. Hébergements touristiques
+
+### CHAPITRE 1er. Enregistrement
+
+### Section 1re. Principe
+
+### Section 2. Conditions d'enregistrement
+
+Art. R.III.23.La condition visée [¹ à l'article D.III.23, § 1er, alinéa 1er, 1°]¹, n'est pas requise pour les hébergements touristiques suivants :
+1° les endroits de camp de type " terrain " ;
+2° les aires de motor-homes.
+
+----------
+(1)<ARW 2025-05-22/09, art. 4, 002; En vigueur : 01-07-2025>
+
+### Section 3. Procédure d'enregistrement
+
+Art. R.III.24-1.[¹ Tourisme Wallonie]¹ précise le contenu et les formes de l'enregistrement, visés à l'article D.III.24, alinéa 1er.
+
+----------
+(1)<ARW 2025-05-22/09, art. 5, 002; En vigueur : 01-07-2025>
+
+Art. R.III.24-2.§ 1er. Le candidat exploitant sollicite l'enregistrement de son hébergement auprès de Tourisme Wallonie et joint toutes les informations telles que définies par le Ministre.
+L'enregistrement indique les données signalétiques du candidat exploitant ainsi que les données signalétiques de l'hébergement touristique suivantes :
+1° pour chaque hébergement :
+a) l'adresse de l'hébergement ;
+b) le type d'hébergement ;
+c) si l'hébergement proposé à la location constitue une partie ou la totalité de la résidence primaire ou secondaire de l'hôte, ou s'il est utilisé à d'autres fins ;
+d) le nombre maximal de touristes que l'hébergement peut accueillir ;
+e) une déclaration sur l'honneur dans laquelle l'exploitant atteste disposer de toutes les autorisations requises en application des autres polices administratives, en particulier en matière urbanistique ;
+2° lorsque le candidat exploitant est une personne physique :
+a) son prénom et nom ;
+b) un numéro national d'identification ou, à défaut, d'autres informations permettant son identification ;
+c) son adresse ;
+d) son numéro de téléphone ;
+e) son adresse de courrier électronique ;
+3° lorsque le candidat exploitant est une personne morale :
+a) sa dénomination ;
+b) son numéro national d'immatriculation d'entreprise ;
+c) les prénom et nom de tous ses représentants légaux ;
+d) l'adresse de son siège social ;
+e) le numéro de téléphone de contact d'un représentant de cette personne morale ;
+f) une adresse de courrier électronique.
+§ 2. Si l'enregistrement est incomplet ou non-valide, Tourisme Wallonie adresse un relevé des informations ou documents manquants ou incorrects au candidat exploitant dans [¹ un délai de trente jours]¹.
+Dans les trente jours à dater de la réception de la notification, visée à l'alinéa 1er, le candidat exploitant fournit les éléments manquants ou corrige les informations erronées.
+[¹ Lorsque le candidat exploitant rectifie valablement son enregistrement dans le délai visé à l'alinéa 2, Tourisme Wallonie en accuse réception]¹.
+L'enregistrement est réputé classé sans suite lorsque le candidat exploitant ne rectifie pas valablement son enregistrement dans le délai, visé à l'alinéa 2.
+§ 3. Tourisme Wallonie atteste de l'enregistrement de l'hébergement touristique et communique à l'exploitant un numéro d'enregistrement, lequel constitue un numéro d'identification unique, dans le délai fixé par le Ministre.
+[¹ ...]¹.
+
+----------
+(1)<ARW 2025-05-22/09, art. 6, 002; En vigueur : 01-07-2025>
+
+Art. AM.III.24-2. [¹ § 1er. Conformément à l'article R.III.24-2, § 1er, le candidat exploitant joint les informations et documents suivants à sa sollicitation d'enregistrement :
+1° le formulaire d'enregistrement, lequel reprend les données relatives au candidat exploitant et à l'hébergement telles que visées à l'article R.III.24-2, § 1er, alinéa 2, ainsi que, le cas échéant, les données relatives au gestionnaire journalier telles que visées au sein du point A de l'annexe 2/1 ;
+2° un extrait de casier judiciaire destiné à une administration publique et délivré depuis moins de six mois au nom de l'exploitant, ou de son représentant légal le cas échéant, et du gestionnaire de l'hébergement ;
+3° une copie de l'attestation de sécurité-incendie ou de l'attestation de contrôle simplifié le cas échéant.
+4° § 2. Tourisme Wallonie atteste de l'enregistrement dès que celui-ci est considéré comme complet et valide et communique simultanément un numéro d'enregistrement à l'exploitant.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 5, 006; En vigueur : 01-07-2025>
+
+Art. R.III.24-3. Le Ministre détermine les modalités d'affichage de la preuve de l'enregistrement.
+
+Art. AM.III.24-3. [¹ L'exploitant affiche le numéro d'enregistrement visé à l'article R.III.24-2, § 3, de façon à assurer son accessibilité et sa visibilité par le touriste.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 5, 006; En vigueur : 01-07-2025>
+
+### Section 4. Suspension de l'enregistrement
+
+Art. R.III.25. § 1er. Tourisme Wallonie notifie par envoi certifié à l'exploitant de l'hébergement touristique le constat de l'existence d'un motif de suspension de l'enregistrement et l'invite à se mettre en conformité dans un délai qu'il fixe.
+A défaut pour l'exploitant de s'être mis en conformité ou d'avoir confirmé cette mise en conformité, Tourisme Wallonie invite l'exploitant à présenter ses moyens de défense dans les quarante-cinq jours de l'expiration du délai, visé à l'alinéa 1er.
+Tourisme Wallonie précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles l'exploitant est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, l'exploitant confirme à Tourisme Wallonie la date et l'heure choisies.
+L'exploitant peut être assisté par la personne de son choix lors de son audition. Il peut également déposer des pièces complémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties présentes. Tourisme Wallonie remet le procès-verbal en séance.
+Si l'exploitant limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues endéans les dix jours de la réception des pièces et en dresse l'inventaire.
+Si l'exploitant ne manifeste pas sa volonté d'être entendu ou ne fait pas part de ses moyens de défense par écrit à l'expiration du délai, visé à l'alinéa 2, Tourisme Wallonie confirme l'existence d'un motif de suspension.
+§ 2. Tourisme Wallonie notifie à l'exploitant la décision qui fait suite à la procédure contradictoire dans les quinze jours de l'établissement du procès-verbal, visé au paragraphe 1er, alinéa 6, ou de l'accusé de réception, visé au § 1er, alinéa 7.
+§ 3. Dans le délai fixé par Tourisme Wallonie, l'exploitant adresse, par envoi certifié, les informations visant à prouver la mise en conformité.
+Tourisme Wallonie procède à une analyse sur pièces.
+Tourisme Wallonie notifie, par envoi certifié, sa décision dans les trente jours de l'expiration du délai, visé à l'alinéa 1er.
+A défaut, la procédure de suspension est réputée inaboutie et l'enregistrement est maintenu.
+
+### Section 5. Publicité
+
+### CHAPITRE 2. Certification des hôtels de tourisme, des meublés de tourisme, des maisons d'hôtes, des campings touristiques, des villages de vacances, des auberges pour jeunes et des autres types d'hébergements touristiques
+
+### Section 1re. Principe, contenu et effets
+
+Art. R.III.27. Personne ne peut, sans disposer de la certification correspondante, faire usage des dénominations suivantes ou d'un autre terme, traduction ou graphie susceptible de créer une confusion, dans le cadre de l'exploitation d'un hébergement touristique :
+1° les hôtels de tourisme certifiés peuvent faire usage de la dénomination hôtel de tourisme ;
+2° les meublés de tourisme certifiés peuvent faire usage des dénominations suivantes :
+a) gîte rural ;
+b) gîte citadin ;
+3° les maisons d'hôtes certifiées peuvent faire usage de la dénomination chambre d'hôtes ;
+4° les campings touristiques certifiés peuvent faire usage de la dénomination camping touristique ;
+5° les villages de vacances certifiés peuvent faire usage de la dénomination village de vacances.
+Le Ministre fixe les critères des dénominations sur la base d'un avis des comités techniques concernés.
+
+### Section 2. Conditions de certification et son maintien
+
+Art. R.III.31-1. Tourisme Wallonie fixe le contenu et les modalités de communication des données économiques et statistiques par l'exploitant dans le cadre de la procédure de certification.
+
+Art. R.III.31-2. Les conditions d'octroi de la certification sont fixées dans la grille de certification reprise à l'annexe 3.
+Lors de l'introduction de la demande de certification, l'hébergement touristique doit avoir fait l'objet d'un enregistrement conformément à l'article D.III.23. L'enregistrement doit en outre être valide, au sens de l'article D.III.72., encore au moins un an.
+
+Art. R.III.31-3. Tout type d'abri mobile ou fixe est autorisé en zone d'aléa moyen, faible ou très faible de la partie inondable d'un camping touristique, moyennant autorisation urbanistique lorsqu'elle est requise en application du Code du Développement territorial.
+Les mobilhomes, abris de rangement, haies, clôtures ou autres aménagements similaires sont interdits durant toute l'année dans la zone d'aléa élevé de la partie inondable d'un camping touristique.
+Sont interdits durant la période du 15 novembre au 15 mars dans la zone d'aléa élevé de la partie inondable d'un camping touristique :
+1° les caravanes routières ;
+2° les meubles extérieurs ;
+3° les auvents ;
+4° les avancées en toile ;
+5° d'autres aménagements similaires.
+
+Art. R.III.31-4.§ 1er. L'exploitant d'un camping touristique peut solliciter une ou plusieurs dérogations aux interdictions, visées [¹ à l'article R.III. 31-3]¹.
+La demande de dérogation est introduite auprès de la Chambre de recours par envoi simple.
+Elle démontre que les effets dommageables en cas d'inondation sont sensiblement réduits par l'un des éléments suivants :
+1° la réalisation d'aménagements après l'établissement de la cartographie de l'aléa d'inondation et pour autant que ceux-ci réduisent la valeur de l'aléa et aient fait, le cas échéant, l'objet d'une autorisation urbanistique définitive ;
+2° une erreur manifeste de la cartographie de l'aléa d'inondation dûment démontrée.
+La demande de dérogation, visée à l'alinéa 2, est introduite simultanément à la demande de certification auprès de Tourisme Wallonie et en suspend la procédure de traitement.
+Cependant, une demande de dérogation peut être introduite à tout moment si elle démontre que l'aménagement ou projet d'aménagement n'accentue pas la dangerosité en cas d'inondation et a fait, le cas échéant, l'objet d'une autorisation urbanistique définitive.
+Dans l'hypothèse où le camping touristique certifié ne respecte plus les conditions énoncées à l'article R.III.31-2 en raison d'une révision de la cartographie des zones d'aléas d'inondation établie en vertu de l'article D.53-2 du Code de l'Eau, l'exploitant dispose d'un délai de deux ans pour obtenir une décision de dérogation ou afin de se mettre en conformité.
+A défaut de décision favorable endéans ce délai, la procédure de retrait de certification est engagée.
+§ 2. Dans les dix jours de la réception de la demande, la Chambre de recours adresse un accusé de réception à l'exploitant.
+Cet accusé de réception mentionne, au moins :
+1° la date de réception de la demande ;
+2° le délai [¹ maximal]¹ de décision ;
+3° l'indication qu'à défaut de décision dans ce délai la demande de dérogation est rejetée ;
+4° les voies de recours.
+L'accusé de réception mentionne également le droit pour l'exploitant de présenter ses moyens de défense oralement dans un délai de quinze jours à compter de la réception des avis visés au § 3. A cette fin, la Chambre de recours propose deux dates et heures d'audition.
+Si l'exploitant souhaite être entendu en application du paragraphe 2, alinéa 3, il confirme, dans un délai de trois jours [¹ à compter de la prise de connaissance de l'accusé de réception]¹, par envoi certifié, la date et l'heure choisies parmi celles proposées, auprès de la Chambre de recours. Le requérant comparaît en personne.
+Il peut être assisté d'une personne de son choix lors de l'audition. Il peut également déposer des pièces complémentaires.
+La Chambre de recours procède à l'audition du requérant et établit un procès-verbal d'audition, qui est cosigné par au moins un membre de la Chambre, le requérant, et l'éventuel accompagnant.
+En séance, la Chambre de recours remet le procès-verbal d'audition dûment signé au requérant, et, le cas échéant, à l'accompagnant.
+§ 3. Dans les dix jours de la réception de la demande de dérogation, la Chambre de recours adresse une demande d'avis motivé à la Direction du Service public de Wallonie compétente, en fonction du type de cours d'eau concerné, ainsi qu'au bourgmestre de la commune concernée.
+Les avis sont rendus dans un délai de quarante jours.
+[¹ A défaut d'avis rendus dans les délais requis, la Chambre de recours peut poursuivre la procédure.]¹
+Dès la réception des avis, la Chambre de recours en adresse une copie au demandeur et au directeur général de Tourisme Wallonie.
+La Chambre de recours est liée par les avis défavorables rendus.
+§ 4. La Chambre de recours notifie sa décision à l'exploitant, et le cas échéant, à son conseil, par envoi certifié :
+1° dans un délai de quarante jours suivant la réception des avis favorables, visés au paragraphe 3 ;
+2° dans les quinze jours suivant la réception d'un ou des avis défavorables, visés au paragraphe 3.
+Une copie de la décision est communiquée au directeur général, au bourgmestre de la commune concernée et au gouverneur de la province concernée.
+
+----------
+(1)<ARW 2025-05-22/09, art. 7, 002; En vigueur : 01-07-2025>
+
+### Section 3. Procédure de certification
+
+Art. R.III.32. § 1er. L'exploitant de l'hébergement touristique adresse la demande de certification de son hébergement touristique à Tourisme Wallonie et y joint toutes les informations telles que fixées par le Ministre.
+§ 2. Tourisme Wallonie notifie à l'exploitant, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1.
+L'exploitant transmet à Tourisme Wallonie les informations manquantes dans les quinze jours de de la notification prévue à l'alinéa 1er. A défaut la demande de certification est réputée nulle.
+Tourisme Wallonie notifie à l'exploitant de l'hébergement touristique le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+§ 3. Sur base d'un contrôle sur pièces ou sur place, Tourisme Wallonie notifie sa décision à l'exploitant, par envoi certifié, dans un délai de nonante jours à dater de la notification attestant de la complétude du dossier.
+A défaut de décision dans les nonante jours à dater de la notification attestant de la complétude du dossier, la demande de certification est réputée approuvée.
+
+Art. AM.III.32. [¹ Conformément à l'article R.III.32, § 1er, l'exploitant de l'hébergement touristique joint les informations et documents suivants à sa demande de certification :
+1° le numéro d'enregistrement visé à l'article R.III.24-2, § 3 ;
+2° le formulaire permettant à l'exploitant d'effectuer une analyse de l'adéquation de l'hébergement touristique aux critères de certification visés à l'annexe 3.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 6, 006; En vigueur : 01-07-2025>
+
+### Section 4. Retrait de la certification
+
+Art. R.III.35. § 1er. Tourisme Wallonie notifie par envoi certifié à l'exploitant de l'hébergement touristique le constat de l'existence d'un motif de retrait de la certification et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la notification ou à se mettre en conformité dans le délai fixé par Tourisme Wallonie.
+Tourisme Wallonie précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles l'exploitant est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, l'exploitant confirme à Tourisme Wallonie la date et l'heure choisies.
+L'exploitant peut se fait assister par la personne de son choix lors de son audition. Il peut également déposer des pièces complémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties présentes. Tourisme Wallonie remet le procès-verbal en séance.
+Si l'exploitant limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues endéans les dix jours et en dresse l'inventaire.
+Si l'exploitant ne manifeste pas sa volonté d'être entendu ou ne fait pas part de ses moyens de défense par écrit à l'expiration du délai visé à l'alinéa 1er, Tourisme Wallonie confirme l'existence d'un motif de retrait de la certification.
+§ 2. Tourisme Wallonie notifie à l'exploitant de l'hébergement la décision faisant suite à la procédure contradictoire dans les quinze jours de l'établissement du procès-verbal visé au § 1er, alinéa 5, ou de l'accusé de réception, visé au paragraphe 1er, alinéa 6.
+§ 3. Dans le délai fixé par Tourisme Wallonie, l'exploitant adresse, par envoi certifié, les informations visant à prouver la mise en conformité.
+A défaut, la proposition de retrait de certification devient définitive.
+Tourisme Wallonie procède à une analyse sur pièces ou sur place.
+Tourisme Wallonie notifie, par envoi certifié, sa décision dans les soixante jours de l'expiration du délai, visé au paragraphe 3, alinéa 1er, en cas d'analyse sur pièces. Ce délai est porté à cent-vingt jours en cas d'analyse sur place.
+A défaut, la procédure de retrait est réputée inaboutie et la certification est maintenue.
+
+### CHAPITRE 3. Classement des hôtels de tourisme
+
+### Section 1re. Principe, contenu et effets du classement
+
+Art. R.III.38.[¹ ...]¹.
+Le Ministre fixe le modèle d'écusson [¹ visé à l'article D.III.38]¹.
+L'exploitant appose de manière visible l'écusson délivré à proximité de l'entrée principale de l'hôtel de tourisme.
+L'exploitant assure la visibilité de l'écusson sur tout support matériel ou électronique utilisé dans le cadre de la promotion de l'hôtel de tourisme.
+[¹ Tourisme Wallonie peut préciser les règles relatives à la visibilité de l'écusson.
+Nul ne peut reproduire l'écusson, sauf Tourisme Wallonie s'il est perdu ou dégradé.
+Si l'écusson est perdu ou dégradé, l'exploitant adresse, par envoi simple, à Tourisme Wallonie une demande de reproduction de l'écusson et, le cas échéant, restitue l'écusson dégradé selon les règles visées à l'alinéa 9]¹.
+Dans les trente jours de la notification de la décision de Tourisme Wallonie lorsqu'elle ne fait pas l'objet d'un recours ou de la décision [¹ définitive]¹ sur recours relative à la suspension de l'enregistrement, au retrait de la certification, à la révision du classement, l'exploitant de l'hôtel de tourisme classé restitue l'écusson à Tourisme Wallonie.
+Dans les trente jours de la renonciation volontaire à l'utilisation du classement ou dans les trente jours de l'arrêt de l'exploitation de l'hôtel de tourisme classé, l'exploitant restitue l'écusson à Tourisme Wallonie.
+La restitution s'opère par envoi certifié à Tourisme Wallonie.
+
+----------
+(1)<ARW 2025-05-22/09, art. 8, 002; En vigueur : 01-07-2025>
+
+Art. AM.III.38. [¹ Le modèle de l'écusson visé à l'article R.III.38 est repris à l'annexe 3/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 7, 006; En vigueur : 01-07-2025>
+
+### Section 2. Critères de classement
+
+Art. R.III.39.Les critères visés à l'article D.III.39 sont définis par [¹ le Ministre]¹.
+Lors de l'introduction de la demande de classement, l'hébergement touristique doit avoir fait l'objet d'une certification, conformément à l'article D.III.31. La certification doit en outre être valide, au sens de l'article D.III.29., encore au moins un an.
+
+----------
+(1)<ARW 2025-05-22/09, art. 9, 002; En vigueur : 01-07-2025>
+
+Art. AM.III.39. [¹ Les critères de classement visés à l'article R.III.39 sont repris à l'annexe 3/2.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 8, 006; En vigueur : 01-07-2025>
+
+### Section 3. Procédure de classement
+
+Art. R.III.41. § 1er. L'exploitant de l'hébergement touristique adresse la demande de classement de son hébergement touristique à Tourisme Wallonie et y joint toutes les informations telles que définies par le Ministre.
+§ 2. Tourisme Wallonie notifie à l'exploitant, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1.
+L'exploitant transmet à Tourisme Wallonie les informations manquantes dans les quinze jours de la notification prévue à l'alinéa 1er. A défaut, la demande de classement est réputée nulle.
+Tourisme Wallonie notifie à l'exploitant le caractère complet de la demande dans les trente jours de la réception des informations manquantes.
+§ 3. Tourisme Wallonie notifie sa décision à l'exploitant dans un délai de soixante jours à dater de l'accusé de réception attestant de la complétude du dossier lorsqu'il procède à un contrôle sur pièces.
+Tourisme Wallonie notifie sa décision à l'exploitant dans un délai de cent-vingt jours à dater de l'accusé de réception attestant de la complétude du dossier lorsqu'il procède à un contrôle sur pièces et sur place.
+A défaut de décision dans les délais, visés aux alinéas 1er et 2, la demande de classement est réputée approuvée.
+
+Art. AM.III.41. [¹ Conformément à l'article R.III.41, § 1er, l'exploitant de l'hôtel de tourisme joint les informations et documents suivants à sa demande de classement :
+1° le numéro d'enregistrement visé à l'article R.III.24-2, § 3 ;
+le formulaire permettant à l'exploitant d'effectuer une analyse de l'adéquation de l'hébergement hôtelier aux critères de classement visés à l'annexe 3/2.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 9, 006; En vigueur : 01-07-2025>
+
+### Section 4. Révision du classement
+
+Art. R.III.43. § 1er. Tourisme Wallonie notifie par envoi certifié à l'exploitant l'entame d'une procédure de révision de classement dûment motivée et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la notification où à se mettre en conformité dans le délai fixé par Tourisme Wallonie.
+Tourisme Wallonie précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles l'exploitant est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, l'exploitant confirme à Tourisme Wallonie la date et l'heure choisies.
+L'exploitant peut se faire assister de la personne de son choix lors de son audition. Il peut également déposer des pièces supplémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties présentes. Tourisme Wallonie remet le procès-verbal en séance.
+Si l'exploitant limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues dans les dix jours et en dresse l'inventaire.
+Si l'exploitant ne manifeste pas sa volonté d'être entendu ou de faire part de ses moyens de défense à l'expiration du délai, visé à l'alinéa 1er, Tourisme Wallonie confirme la poursuite de la procédure de révision de classement.
+§ 2. Tourisme Wallonie notifie à l'exploitant de l'hébergement touristique sa décision faisant suite à la procédure contradictoire dans les quinze jours de l'établissement du procès-verbal de procédure contradictoire, visé au paragraphe 1er, alinéa 5, ou de l'accusé de réception, visé au paragraphe 1er, alinéa 6.
+A défaut, la procédure de révision est réputée inaboutie et le classement est maintenu.
+§ 3. Dans le délai fixé par Tourisme Wallonie, l'exploitant adresse, par envoi certifié, les informations visant à prouver la mise en conformité. A défaut, la proposition de révision de classement devient définitive.
+Tourisme Wallonie procède à une analyse sur pièces ou sur place.
+Tourisme Wallonie notifie, par envoi certifié, sa décision de révision de classement dans les soixante jours de l'expiration du délai, visé à l'alinéa 1er, en cas d'analyse sur pièces. Ce délai est porté à cent-vingt jours en cas d'analyse sur place.
+A défaut, la procédure de révision est réputée inaboutie et le classement est maintenu.
+
+### Section 5. Retrait du classement
+
+Art. R.III.46 § 1er. Tourisme Wallonie notifie par envoi certifié à l'exploitant le constat de l'existence d'un motif de retrait de classement et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la notification ou à se mettre en conformité dans le délai fixé par Tourisme Wallonie.
+Tourisme Wallonie précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles l'exploitant est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, l'exploitant confirme à Tourisme Wallonie la date et l'heure retenues.
+L'exploitant peut se faire assister de la personne de son choix lors de son audition. Il peut également déposer des pièces supplémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties présentes. Tourisme Wallonie remet le procès-verbal en séance.
+Si l'exploitant limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues dans les dix jours et en dresse l'inventaire.
+Si l'exploitant ne manifeste pas sa volonté d'être entendu ou de faire part de ses moyens de défense à l'expiration à l'expiration du délai, visé à l'alinéa 1er, Tourisme Wallonie confirme la poursuite de la procédure de retrait de classement.
+§ 2. Tourisme Wallonie notifie à l'exploitant de l'hébergement touristique sa décision faisant suite à la procédure contradictoire dans les quinze jours de l`établissement du procès-verbal de procédure contradictoire, visé au paragraphe 1er, alinéa 5, ou de l'accusé de réception, visé au paragraphe 1er, alinéa 6.
+A défaut, la procédure de retrait est réputée inaboutie et le classement est maintenu.
+§ 3. Dans le délai fixé par Tourisme Wallonie, l'exploitant adresse, par envoi certifié, les informations visant à prouver la mise en conformité.
+A défaut, la proposition de retrait de classement devient définitive.
+Tourisme Wallonie procède à une analyse sur pièces ou sur place.
+Tourisme Wallonie notifie, par envoi certifié, sa décision dans les soixante jours de l'expiration du délai, visé à l'alinéa 1er, en cas d'analyse sur pièces. Ce délai est porté à cent-vingt jours en cas d'analyse sur place.
+A défaut, la procédure de retrait est réputée inaboutie et le classement est maintenu.
+
+### CHAPITRE 4. Tourisme pour tous
+
+### Section 1re. Conditions de certification et son maintien
+
+### Sous-section 1re. Associations de tourisme pour tous
+
+Art. R.III.47. Tourisme Wallonie fixe le contenu et les modalités de communication des données économiques et statistiques transmises par l'association de tourisme pour tous dans le cadre de la procédure de certification.
+
+### Sous-section 2. Centres de tourisme pour tous
+
+Art. R.III.48-1. Les conditions d'octroi de la certification sont fixées dans la grille de certification reprise à l'annexe 5.
+
+Art. R.III.48-2. Le règlement d'ordre intérieur pris en exécution de l'article D.II.26 établit les modalités de remise de l'avis du comité technique de tourisme pour tous dans le cadre de la demande de certification.
+
+Art. R.III.48-3.
+<Abrogé par ARW 2025-05-22/09, art. 10, 002; En vigueur : 01-07-2025>
+
+Art. R.III.48-4.
+<Abrogé par ARW 2025-05-22/09, art. 11, 002; En vigueur : 01-07-2025>
+
+### Sous-section 3. Charte " Tourisme pour tous "
+
+Art. R.III.49. L'annexe 6 constitue la charte " Tourisme pour tous ".
+
+### Sous-section 4. Plan d'actions quadriennal
+
+Art. R.III.50.[¹ § 1.]¹ L'annexe 7 fixe le modèle du plan d'actions quadriennal.
+[¹ § 2. Tout projet de renouvellement du plan d'action quadriennal est adressé à Tourisme Wallonie au plus tard cent quatre-vingts jours avant l'échéance du précédent plan d'action quadriennal.
+Tourisme Wallonie accuse réception du projet et informe l'association ou le centre non affilié des éventuelles modifications ou compléments à y apporter.
+Tourisme Wallonie renouvelle le plan d'actions quadriennal de l'association au plus tard trente jours avant l'échéance du précédent plan d'action quadriennal.
+§ 3. Tout projet d'adaptation du plan d'actions quadriennal est adressé à Tourisme Wallonie.
+Tourisme Wallonie accuse réception du projet endéans les 10 jours de sa réception.
+Tourisme Wallonie adapte le plan d'actions quadriennal dans un délai de soixante jours à dater de l'accusé de réception, visé à l'alinéa 2, et notifie sa décision à l'ASBL concernée par envoi certifié.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 12, 002; En vigueur : 01-07-2025>
+
+### Section 2. Procédure de certification
+
+Art. R.III.51-1. § 1er. L'association adresse la demande de certification à Tourisme Wallonie et y joint toutes les informations telles que définies par le Ministre.
+§ 2. Tourisme Wallonie notifie à l'association, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+L'association transmet à Tourisme Wallonie les informations manquantes dans les quinze jours de la notification prévue à l'alinéa 1er. A défaut, la demande de certification est réputée nulle.
+Tourisme Wallonie notifie à l'association le caractère complet de la demande dans les trente jours de la réception des informations manquantes.
+§ 3. Tourisme Wallonie informe l'association des éventuelles modifications ou compléments à apporter au plan d'actions quadriennal.
+Tourisme Wallonie approuve le plan d'actions quadriennal de l'association.
+§ 4. Tourisme Wallonie notifie sa décision, par envoi certifié, dans un délai qu'il fixe à dater de l'accusé de réception attestant de la complétude du dossier.
+A défaut de décision de la part de Tourisme Wallonie dans le délai fixé, la certification est réputée approuvée.
+
+Art. AM.III.51-1. [¹ Conformément à l'article R.III.51-1, § 1er, l'association joint les informations et documents suivants à sa demande de certification :
+1° les données relatives à l'association telles que mentionnées au sein du point A de l'annexe 2/1 ;
+2° une copie de ses statuts ;
+3° la liste des centres affiliés ;
+4° la charte, visée à l'annexe 6, signée ;
+5° le plan quadriennal visé à l'annexe 7, ainsi que l'engagement individuel de chaque centre affilié à y adhérer]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 10, 006; En vigueur : 01-07-2025>
+
+Art. R.III.51-2.§ 1er. Le centre adresse la demande de certification à Tourisme Wallonie et y joint toutes les informations telles que définies par le Ministre.
+§ 2. Tourisme Wallonie notifie au centre par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Le centre transmet à Tourisme Wallonie les informations manquantes [¹ dans]¹ les quinze jours de la notification prévue à l'alinéa 1er. A défaut la demande de certification est réputée nulle.
+Tourisme Wallonie notifie au centre le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+§ 3. Tourisme Wallonie informe le centre non affilié à une association de tourisme pour tous des éventuelles modifications ou compléments à apporter au plan d'actions quadriennal.
+Tourisme Wallonie approuve le plan d'actions quadriennal du centre non affilié.
+§ 4. Si la demande de certification est introduite par un centre non affilié à une association, Tourisme Wallonie adresse une demande d'avis motivé au comité technique de tourisme pour tous dans un délai de vingt jours à dater de la notification de complétude du dossier.
+Le comité technique communique son avis [¹ le délai fixé par le Ministre]¹, par envoi certifié. A défaut, l'avis est réputé favorable.
+§ 5. [¹ Tourisme Wallonie notifie sa décision, par envoi certifié, dans un délai fixé par le Ministre]¹.
+A défaut de décision de la part de Tourisme Wallonie dans le délai fixé, la certification est réputée approuvée.
+
+----------
+(1)<ARW 2025-05-22/09, art. 13, 002; En vigueur : 01-07-2025>
+
+Art. AM.III.51-2. [¹ § 1er. Conformément à l'article R.III.51-2, § 1er, le centre joint les informations et documents suivants à sa demande de certification :
+1° le numéro d'enregistrement visé à l'article R.III.24-2, § 3 ;
+2° les données relatives au centre telles que mentionnées au sein du point A de l'annexe 2/1 ;
+3° une copie de ses statuts ;
+4° la charte, visée à l'annexe 6, signée ;
+5° soit :
+a. pour les centres affiliés à une association de Tourisme pour tous, l'engagement à adhérer et mettre en oeuvre le plan quadriennal de l'association de Tourisme pour tous concernée ;
+b. pour les centres non affiliés à une association de Tourisme pour tous, son propre plan quadriennal visé à l'annexe 7.
+§ 2. Le comité technique de tourisme pour tous communique l'avis visé à l'article R.III.51-2, § 4, dans un délai de trente jours à partir de la réception de la demande d'avis.
+§ 3. Tourisme Wallonie notifie sa décision visée à l'article R.III.51-2, § 5, alinéa 1er, dans un délai d'un an à partir de l'introduction de la demande, ce délai est prorogé de trente jours supplémentaires pour les centres non affiliés.
+Le délai visé à l'alinéa 1er peut être prorogé d'initiative par Tourisme Wallonie pour une durée maximum de cent quatre-vingts jours pour des raisons dûment motivées.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 10, 006; En vigueur : 01-07-2025>
+
+### Section 3. Retrait de la certification
+
+Art. R.III.53. § 1er. Tourisme Wallonie notifie par envoi certifié à l'association ou au centre le constat de l'existence d'un motif de retrait de la certification et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la notification, ou à se mettre en conformité dans le délai fixé par Tourisme Wallonie.
+Tourisme Wallonie précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles l'association ou le centre est invité à lui présenter ses moyens de défense.
+S'il ou elle souhaite être entendu, l'association ou le centre confirme à Tourisme Wallonie la date et l'heure choisies.
+L'association ou le centre se fait représenter par une personne dûment habilitée. Il ou elle peut également déposer des pièces complémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties en présence. Tourisme Wallonie remet le procès-verbal en séance.
+Si l'association ou le centre limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues endéans les dix jours et en dresse l'inventaire.
+Si l'association ou le centre ne manifeste pas sa volonté d'être entendu ou ne fait pas part de ses moyens de défense par écrit à l'expiration du délai, visé à l'alinéa 1er, Tourisme Wallonie confirme l'existence d'un motif de retrait de la certification.
+§ 2. Tourisme Wallonie notifie à l'association ou au centre la décision faisant suite à la procédure contradictoire dans les quinze jours de l'établissement du procès-verbal, visé au paragraphe 1er, alinéa 5, ou de l'accusé de réception, visé au paragraphe 1er, alinéa 6.
+§ 3. Dans le délai fixé par Tourisme Wallonie, l'association ou le centre adresse, par envoi certifié, les informations visant à prouver la mise en conformité.
+A défaut, la proposition de retrait de certification devient définitive.
+Tourisme Wallonie procède à une analyse sur pièces ou sur place.
+Tourisme Wallonie notifie, par envoi certifié, sa décision à l'association ou au centre dans les soixante jours de l'expiration du délai, visé à l'alinéa 1er, en cas d'analyse sur pièces. Ce délai est porté à cent-vingt jours en cas d'analyse sur place.
+A défaut, la procédure de retrait est réputée inaboutie et la certification est maintenue.
+
+### CHAPITRE 5. Endroits de camp
+
+### Section 1re. Label
+
+### Section 2. Conditions d'octroi du label, de son maintien et de l'écusson
+
+Art. R.III.57.§ 1er. L'octroi du label d'un endroit de camp de type " bâtiment " est subordonné au respect des conditions suivantes :
+1° il est conforme aux normes minimales d'équipement et de services fixées par l'annexe 8a ;
+2° il est effectivement disponible à une occupation en tant qu'endroit de camp pendant une durée minimum de trente jours en été ;
+3° l'extérieur et l'intérieur de l'endroit de camp sont de bon aspect, en parfait état de propreté et d'hygiène ; avant toute location, il est entièrement nettoyé et aéré ;
+4° il satisfait à l'un des deux critères suivants :
+a) soit il est situé en dehors d'un noyau habité, à une distance garantissant la quiétude des riverains ;
+b) soit le titulaire du label ou la personne chargée de la gestion journalière de l'endroit de camp, ou à défaut un responsable dûment mandaté, réside sur place en permanence ou à proximité immédiate. Il veille à la bonne application du contrat de location et au strict respect de la quiétude des riverains.
+§ 2. L'octroi du label d'un endroit de camp de type " terrain " est subordonné au respect des conditions suivantes :
+1° il est conforme aux normes minimales fixées par l'annexe 8b ;
+2° il est effectivement disponible à une occupation en tant qu'endroit de camp pendant une durée minimum de trente jours en été ;
+3° le terrain est de bon aspect, parfaitement entretenu avant toute location, le terrain est fauché ou pâturé ;
+4° il satisfait à l'un des deux critères suivants :
+a) soit il est situé en dehors d'un noyau habité, à une distance garantissant la quiétude des riverains ;
+b) soit le titulaire du label ou la personne chargée de la gestion journalière de l'endroit de camp, ou à défaut un responsable dûment mandaté, réside sur place en permanence ou à proximité immédiate, et, dans ce cas, il veille à la bonne application du contrat de location et au strict respect de la quiétude des riverains.
+Le Ministre peut compléter les critères repris ci-dessus.
+§ 3. Pour toute occupation en tant qu'endroit de camp, le titulaire du label établit avec l'occupant un contrat qui respecte les conditions suivantes :
+1° il reprend au minimum les éléments arrêtés par le Ministre ;
+2° le prix de location par personne et par nuitée est [¹ de maximum]¹ 4,60 euros, charges non comprises, pour les bâtiments et de 2,00 euros, charges non comprises, pour les terrains ;
+3° la contribution aux dépenses liées aux charges est fixée à maximum cinquante pour cent du prix de location par personne et par nuitée.
+Le Ministre peut adapter, le 1er avril de chaque année, les montants repris à l'alinéa 1er [¹ , 2°]¹;
+[¹ § 4. Par la notion de proximité immédiate telle que visée aux paragraphes 1er, 4°, b., et 2, 4°, b, il y a lieu d'entendre `la capacité pour la personne concernée de pouvoir se rendre sur le lieu de l'endroit de camp en moins de 20min en voiture'.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 14, 002; En vigueur : 01-07-2025>
+
+Art. AM.III.57. [¹ Les éléments minimums devant figurer au sein du contrat visé à l'article R.III.57, § 3, alinéa 1er sont repris à l'annexe 8/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 11, 006; En vigueur : 01-07-2025>
+
+Art. R.III.59.[¹ L'apposition de l'écusson visé à l'article D.III.59 est obligatoire.
+Le Ministre fixe le modèle d'écusson.
+L'écusson mentionne le label autorisé " Endroit de camp ". Il est apposé visiblement sur le bâtiment labellisé et à proximité de l'entrée principale.
+Sans préjudice de l'alinéa 4, lorsqu'un bâtiment abrite plusieurs endroits de camp bénéficiant du label, un seul et unique écusson est apposé à proximité de l'entrée principale.
+Tourisme Wallonie peut préciser les règles relatives à la visibilité de l'écusson.
+Dans les trente jours de la notification de la décision de Tourisme Wallonie lorsqu'elle ne fait pas l'objet d'un recours ou, de la décision définitive sur recours relative au retrait du label, l'exploitant restitue l'écusson à Tourisme Wallonie.
+Dans les trente jours de la renonciation volontaire à l'utilisation du label, l'exploitant restitue l'écusson à Tourisme Wallonie.
+La restitution s'opère par envoi certifié à Tourisme Wallonie, à l'adresse de l'organisme agréé.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 15, 002; En vigueur : 01-07-2025>
+
+Art. AM.III.59. [¹ Le modèle de l'écusson visé à l'article R.III.59 est repris à l'annexe 8/2.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 11, 006; En vigueur : 01-07-2025>
+
+### Section 3. Procédure
+
+Art. R.III.63-1.§ 1. Le propriétaire ou le gestionnaire d'un endroit de camp adresse la demande de label à [¹ ...]¹ l'organisme agréé [¹ visé à l'article D.III.66]¹.
+La demande de label comprend les éléments suivants :
+1° la preuve et le numéro d'enregistrement octroyés par Tourisme Wallonie ;
+2° le cas échéant, une copie des permis administratifs requis, lesquels doivent avoir acquis un caractère définitif ;
+3° la preuve de l'autorisation par l'autorité communale compétente d'accueillir des mouvements de jeunesse au sein de l'hébergement mis à disposition ;
+4° un descriptif des principales caractéristiques de l'endroit de camp.
+§ 2. Le montant de la redevance forfaitaire s'élève à :
+1° concernant les bâtiments :
+a) 225 euros pour un endroit accueillant moins de quarante jeunes ;
+b) 270 euros pour un endroit accueillant de quarante à moins de soixante jeunes ;
+c) 325 euros pour un endroit accueillant plus de soixante jeunes ;
+2° concernant les terrains :
+a) 115 euros pour un endroit accueillant moins de cinquante jeunes ;
+b) 135 euros pour un endroit accueillant de cinquante à moins de quatre-vingts jeunes ;
+c) 165 euros pour un endroit accueillant plus de quatre-vingts jeunes.
+Le Ministre peut adapter, le 1er avril de chaque année, les montants repris à l'alinéa 1er.
+Le paiement de la redevance forfaitaire est préalablement effectué auprès de [¹ ...]¹ l'organisme agréé.
+§ 3. [¹ ...]¹ L'organisme agréé notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, [¹ ...]¹ l'organisme agréé joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Le demandeur transmet à [¹ ...]¹ l'organisme agréé les informations manquantes dans les quinze jours de la notification prévue à l'alinéa 1er. A défaut, la demande de label est réputée nulle.
+[¹ ...]¹ L'organisme agréé notifie au demandeur le caractère complet de la demande dans les trente jours de la réception des informations manquantes.
+§ 4. [¹ ...]¹ L'organisme agréé statue sur la demande de label et notifie la décision au demandeur dans un délai de cent-vingt jours à dater de l'envoi de l'accusé de réception attestant du caractère complet de la demande.
+La décision est simultanément communiquée au bourgmestre de la commune où est situé l'endroit de camp et à Tourisme Wallonie.
+En absence de notification au demandeur dans le délai prévu, la décision est réputée favorable.
+§ 5. Le titulaire du label signale à [¹ ...]¹ l'organisme agréé toute modification susceptible d'affecter les conditions d'octroi du label, par envoi certifié, dans les trente jours à dater de la modification.
+§ 6. [¹ ...]¹ L'organisme agréé peut, à tout moment, demander la communication d'un nouvel extrait de casier judiciaire destiné à une administration publique et délivré depuis moins de -nonante jours au titulaire du label ou à la personne chargée de la gestion journalière de l'endroit de camp. Cet extrait ne pourra être conservé que pour une durée maximale de deux ans. Cette demande a lieu au minimum tous les cinq ans.
+
+----------
+(1)<ARW 2025-05-22/09, art. 16, 002; En vigueur : 01-07-2025>
+
+Art. R.III.63-2.§ 1er. En cas de cession d'un endroit de camp, le repreneur introduit une demande de label dans les nonante jours à dater de la cession. Cette demande est soumise à la procédure organisée à l'article R.III.63-1 et le payement d'une redevance forfaitaire est à nouveau requis.
+En cas de décès du titulaire [¹ du label]¹, le repreneur introduit une demande de label dans les cent quatre-vingts jours à dater du décès. Cette demande est soumise à la procédure organisée à l'article R.III.63-1.
+§ 2. Par dérogation au paragraphe 1er, si l'endroit de camp est repris par le cohabitant, un ascendant ou un descendant au premier degré, la demande est constituée d'un extrait de casier judiciaire destiné à une administration publique et délivré depuis moins de nonante jours au nom du demandeur. Cet extrait ne pourra être conservé que pour une durée maximale de deux ans. Elle est adressée endéans les cent quatre-vingts jours du décès [¹ ...]¹ à l'organisme agréé, par envoi certifié. Dans les trente jours de sa réception, [¹ ...]¹ l'organisme agréé statue sur la demande de label et notifie sa décision au demandeur. L'absence de notification au demandeur dans ce délai équivaut à une décision de refus.
+§ 3. Par dérogation à l'article D.III.55, dans les cas déterminés aux paragraphes 1er et 2, l'usage du label peut être poursuivi jusqu'à la notification de la décision à intervenir ou l'expiration du délai de trente jours, déterminé au paragraphe 2, pour autant que la demande soit introduite dans le délai fixé.
+Dans les nonante jours du remplacement de la personne chargée de la gestion journalière de l'endroit de camp, le titulaire du label fait parvenir [¹ ...]¹ à l'organisme agréé, par envoi certifié, un extrait de casier judiciaire destiné à une administration publique et délivré au nom du remplaçant depuis moins de nonante jours s. Cet extrait ne pourra être conservé que pour une durée maximale d de deux ans.
+
+----------
+(1)<ARW 2025-05-22/09, art. 17, 002; En vigueur : 01-07-2025>
+
+Art. R.III.64.[¹ Le label est apposé]¹ à l'intérieur de l'endroit de camp concerné de façon visible et [¹ placé]¹ dans un cadre hermétique. Il identifie obligatoirement l'endroit de camp et sa capacité maximale d'hébergement.
+
+----------
+(1)<ARW 2025-05-22/09, art. 18, 002; En vigueur : 01-07-2025>
+
+### Section 4. Retrait du label
+
+Art. R.III.65.-1. § 1er. Tourisme Wallonie ou l'organisme agréé notifie par envoi certifié au titulaire du label le constat de l'existence d'un motif de retrait du label et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la notification, ou à se mettre en conformité dans le délai fixé par Tourisme Wallonie ou par l'organisme agréé.
+Tourisme Wallonie ou l'organisme agréé précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et, à cette fin, propose deux dates et heures auxquelles le titulaire du label est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, le titulaire du label confirme à Tourisme Wallonie ou l'organisme agréé la date et l'heure retenues.
+Le titulaire du label peut être assisté ou être représenté par la personne de son choix lors de son audition. Il peut également déposer des pièces complémentaires.
+Tourisme Wallonie ou l'organisme agréé dresse le procès-verbal, signé en séance par les parties en présence.
+Tourisme Wallonie ou l'organisme agréé remet le procès-verbal en séance.
+Si le titulaire du label limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie ou l'organisme agréé accuse réception des pièces reçues endéans les dix jours et en dresse l'inventaire.
+Si le titulaire du label ne manifeste pas sa volonté d'être entendu ou ne fait pas part de ses moyens de défense par écrit à l'expiration du délai, visé à l'alinéa 1er, Tourisme Wallonie ou l'organisme agréé confirme l'existence d'un motif de retrait du label.
+§ 2. Tourisme Wallonie ou l'organisme agréé notifie au titulaire du label la décision faisant suite à la procédure contradictoire dans les quinze jours de l'établissement du procès-verbal, visé au paragraphe 1er, alinéa 5, ou de l'accusé de réception, visé au paragraphe 1er, [¹ alinéa 7]¹.
+§ 3. Dans le délai fixé par Tourisme Wallonie ou par l'organisme agréé, le titulaire du label adresse, par envoi certifié, les informations visant à prouver la mise en conformité.
+A défaut, le retrait du label devient définitif.
+Tourisme Wallonie ou l'organisme agréé procède à une analyse sur pièces ou sur place.
+Tourisme Wallonie ou l'organisme agréé notifie, par envoi certifié, sa décision au titulaire du label dans les soixante jours de l'expiration du délai, visé à l'alinéa 1er, en cas d'analyse sur pièces. Ce délai est porté à cent-vingt jours en cas d'analyse sur place.
+A défaut, la procédure de retrait est réputée inaboutie et le label est maintenu.
+§ 4. En cas de retrait du label, Tourisme Wallonie ou l'organisme agréé communique la décision au bourgmestre de la commune dans laquelle est situé l'hébergement touristique.
+En cas de retrait du label par l'organisme agréé, l'organisme agréé communique la décision à Tourisme Wallonie.
+
+----------
+(1)<ARW 2025-05-22/09, art. 19, 002; En vigueur : 01-07-2025>
+
+### Section 5. Organisme agréé
+
+Art. R.III.66.[¹ L'organisme agréé assure le contrôle des hébergements labellisées sur une base trisannuelle.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 20, 002; En vigueur : 01-07-2025>
+
+Art. R.III.67. L'appel à candidatures est publié sur le site internet de Tourisme Wallonie.
+
+Art. R.III.68. § 1er. Pour être recevable, toute candidature respecte les conditions suivantes :
+1° elle émane d'une association sans but lucratif dont l'objet social est compatible avec la mission de l'organisme agréé ;
+2° l'association sans but lucratif a pour membre au moins deux mouvements de jeunesse reconnus par la Communauté française ;
+3° les statuts de l'association sans but lucratif garantissent son pluralisme et permettent à toute organisation de jeunesse organisant des camps en région de langue française et reconnue par la Communauté française, la Communauté flamande ou la Communauté germanophone ou encore par l'autorité compétente de tout Etat membre de l'Union européenne, d'en devenir membre effectif ;
+4° l'association sans but lucratif emploie ou s'engage à employer au moins une personne ayant une qualification au moins équivalente à celle de bachelier ;
+5° les administrateurs et les membres du personnel de l'association sans but lucratif ont un casier judiciaire vierge.
+6° l'association sans but lucratif présente et s'engage sur un programme d'organisation, assurant au moins un contrôle tous les trois ans des hébergements labellisés.
+§ 2. Le Ministre organise l'appel à candidatures prévu à l'article D.III.67.
+Les candidatures sont introduites endéans les trente jours de la date [¹ fixée dans l'appel à candidature]¹. Elles sont accompagnées des documents démontrant le respect des conditions de recevabilité prévues au paragraphe précédent, ainsi que le respect des conditions décrites aux articles D.III.68 et D.III.70.
+[¹ ...]¹ Le Ministre désigne l'organisme agréé sur base des critères prévus à l'article D.III.69.
+[¹ § 3. Dans les limites fixées par l'article D.III.67 et au plus tard 4 mois avant l'expiration de son agrément, l'organisme agréé peut adresser, par envoi certifié, une demande de prorogation de son agrément au Ministre et y joint toutes les informations et documents utiles tels que définis par le Ministre.
+Le Ministre statue sur la prorogation et notifie sa décision à l'organisme agréé dans les trois mois de la complétude de la demande.
+La demande de prorogation est rejetée s'il apparait que l'organisme agréé ne remplit plus les conditions visées à l'article R.III.68, § 1er, ou ne s'est pas conformé aux obligations visées aux articles D.III.66 et D.III.70.
+Afin d'assurer une continuité de gestion, l'organisme dont l'agrément est venu à expiration peut poursuivre sa mission aussi longtemps que la décision relative à la demande de prorogation de l'agrément n'a pas été notifiée par le Ministre.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 21, 002; En vigueur : 01-07-2025>
+
+Art. R.III.70. Le rapport annuel de mission, visé à l'article D.III.70, alinéa 2, comprend au minimum les informations suivantes :
+1° le nombre de demandes de labellisation introduites, de labels accordés, ainsi que les capacités d'accueil ;
+2° le nombre de jours de visites et de conseils réalisés, de kilomètres parcourus ;
+3° les démarches, réunions, séminaires et actions divers utiles au développement du réseau d'endroits de camp ;
+4° les actions de promotion, d'une part, et d'incitations à l'ouverture de nouveaux endroits de camp, d'autre part ;
+5° toute action et démarche utiles à la mission de l'organisme agréé.
+L'organisme agréé transmet le rapport et les comptes annuels à Tourisme Wallonie par envoi simple.
+
+Art. R.III.71. Si l'organisme agréé ne respecte plus les conditions visées aux articles D.III.68 et D.III.70, le Gouvernement lui adresse, par envoi certifié, une mise en demeure indiquant les griefs reprochés.
+Si, dans les soixante jours qui suivent, l'organisme agréé ne s'est pas conformé intégralement aux conditions fixées par les articles D.III.68 et D.III.70, le Gouvernement retire l'agrément et entame une nouvelle procédure d'appel public à candidatures.
+
+### CHAPITRE 6. Protection contre l'incendie
+
+### Section 1re. Attestation de sécurité-incendie
+
+### Sous-section 1re. Principes
+
+Art. R.III.72.§ 1er. La demande d'attestation de sécurité-incendie est adressée, par envoi certifié, au bourgmestre de la commune sur le territoire de laquelle est situé le bâtiment ou la partie de bâtiment concernés.
+Une même demande d'attestation de sécurité-incendie peut porter sur plusieurs bâtiments.
+Si le demandeur fait le choix d'introduire plusieurs demandes d'attestation de sécurité-incendie pour un même hébergement touristique, le bourgmestre peut joindre ces demandes pour les instruire ensemble.
+§ 2. Le demandeur tient en tout temps à disposition du bourgmestre et des [¹ zones de secours]¹, ainsi qu'à Tourisme Wallonie, l'ensemble des documents repris au point 1.2. de l'annexe 9 du présent Code.
+En cas de demande initiale d'attestation de sécurité-incendie, les documents, visés au point 1.2., 2° et 4°, de l'annexe 9 du présent Code datent de moins de deux ans avant la date d'introduction de la demande d'attestation de sécurité-incendie.
+Les travaux tels que définis à l'article D.III.74, § 2, ne peuvent pas avoir été effectués après la délivrance des documents repris au point 1.2., 2° et 4°, de l'annexe 9 du présent Code.
+En cas de renouvellement de l'attestation de sécurité-incendie, les documents, visés à l'alinéa 1er, sont valides au moment de l'introduction de la demande.
+Dans les quinze jours à dater de la réception de la demande complète, le bourgmestre peut solliciter la transmission des documents repris au point 1.2. de l'annexe 9 du présent Code pour poursuivre l'instruction du dossier. Dans ce cas, les délais procéduraux pour l'octroi de l'attestation de sécurité-incendie sont suspendus jusqu'à la réception des documents sollicités.
+§ 3. La demande est adressée sous le format défini par Tourisme Wallonie. Elle est accompagnée d'un certificat de conformité délivré [¹ selon les règles décrites à l'annexe 9]¹ concernant :
+1° l'installation électrique ;
+2° l'installation de chauffage ;
+3° l'installation au gaz, en ce compris les appareils raccordés à cette dernière.
+§ 4. Dans les quinze jours à dater de la réception de la demande complète, le bourgmestre en accuse réception et en transmet une copie au service Prévention de la Zone de secours territorialement compétent.
+Le service Prévention de la Zone de secours adresse son rapport au bourgmestre et au demandeur dans les soixante jours de la réception du dossier.
+§ 5. Le bourgmestre statue sur la demande d'attestation de sécurité-incendie au vu du rapport du service Prévention de la Zone de secours et, le cas échéant, sur la base de la décision accordant les dérogations en application de l'article D.III.75.
+Lorsque le bourgmestre s'écarte du rapport du service Prévention de la Zone de secours, il en indique les motifs.
+§ 6. La décision, accompagnée du rapport du service Prévention de la Zone de secours, est notifiée au demandeur, par envoi certifié, dans les nonante jours à dater de la réception de la demande par le bourgmestre. Sauf en cas de refus, cette notification contient la reproduction des articles D.III.73, [¹ alinéa 6]¹, et D.III.74. Simultanément, le bourgmestre envoie une copie complète de cette notification à Tourisme Wallonie.
+
+----------
+(1)<ARW 2025-05-22/09, art. 22, 002; En vigueur : 01-07-2025>
+
+Art. R.III.73.Les normes de sécurité spécifiques contenues aux annexes 9 à 13 sont applicables aux bâtiments ou parties de bâtiment conformément au tableau repris ci-après :
+
+Capacité maximale de l'hébergement touristique Moins de dix personnes Moins de dix personnes et usage nocturne des niveaux ≥ N+2 Entre dix et quinze personnes Plus de quinze personnes Annexes 9 et 10 Annexes 9 et 11 Annexes 9 et 11 Bâtiment nouveau Autre bâtiment Annexes 9 et 12 Annexes 9 et 13
+
+Sous réserve de l'application de l'alinéa 1er, lorsque plusieurs hébergements touristiques d'une capacité maximale de moins de dix personnes, formant une partie de bâtiment [¹ ...]¹, sont établis au sein d'un même bâtiment dont la capacité maximale additionnée est de plus de quinze personnes, les normes contenues à l'annexe 14 sont [¹ également]¹ d'application.
+Sous réserve de l'application de l'alinéa 1er, les normes de sécurité spécifiques contenues à l'annexe 15 sont applicables aux campings touristiques.
+Par dérogation à l'alinéa 1er, l'attestation de sécurité-incendie est délivrée sur base des normes de sécurité spécifiques, définies à l'annexe 16, pour [¹ les endroits de camps]¹.
+
+----------
+(1)<ARW 2025-05-22/09, art. 23, 002; En vigueur : 01-07-2025>
+
+### Sous-section 2. Dérogations
+
+Art. R.III.75.§ 1er. La notification par le demandeur au bourgmestre d'une demande de dérogation [¹ aux normes de sécurité spécifiques]¹ suspend les délais déterminés à l'article R.III.72 jusqu'à la réception de la décision intervenue en application [¹ du présent article]¹.
+Le bourgmestre communique immédiatement la demande de dérogation [¹ à la zone de secours]¹.
+§ 2. La demande de dérogation est adressée à Tourisme Wallonie accompagnée, [¹ si elle existe]¹, d'une copie de l'attestation de sécurité-incendie ou de contrôle simplifié et du rapport du service d'incendie.
+Elle est motivée et précise les points sur lesquels porte la demande.
+Dans les dix jours à dater de la réception de la demande de dérogation, la commission sécurité-incendie adresse un accusé de réception au demandeur et au bourgmestre concerné.
+Le demandeur peut demander à être entendu par la commission sécurité-incendie, soit dans sa demande de dérogation, soit par un envoi simple adressée au président de cette commission dans les quinze jours à dater de la réception par le demandeur de l'accusé de réception de sa demande.
+L'audition peut avoir lieu soit devant la commission, soit devant un ou plusieurs de ses délégués, éventuellement lors de la visite des lieux opérée par eux. Un procès-verbal est établi.
+Le demandeur est averti de cette audition par envoi simple au moins huit jours avant la date fixée. Il peut se faire représenter ou assister par les personnes de son choix.
+Dans un délai de cent vingt jours à dater de la réception de la demande de dérogation, la commission rend un avis motivé, et le notifie au Ministre en même temps qu'une copie du procès-verbal d'audition et de tout document communiqué par le demandeur.
+Si la commission ne se prononce pas dans le délai, visé à l'[¹ alinéa 7]¹, dans les cinq jours qui suivent, son président notifie au Ministre une copie du procès-verbal d'audition et de tout document communiqué par le demandeur.
+En cas d'absence de notification dans le délai fixé, il est passé outre par le Ministre.
+Le Ministre statue sur la demande de dérogation.
+
+----------
+(1)<ARW 2025-05-22/09, art. 24, 002; En vigueur : 01-07-2025>
+
+### Section 2. Attestation de contrôle simplifié
+
+Art. R.III.77.§ 1er. [¹ Les hébergements touristiques situés dans un même bâtiment et dont la capacité maximale additionnée est inférieure à dix personnes avec une occupation nocturne limitée au niveau 0 et +1 peuvent être exploités s'ils possèdent chacun l'attestation de contrôle simplifié visée à l'article D.III.77. Cette section ne s'applique pas si l'hébergement bénéficie d'une attestation de sécurité-incendie au sens de l'article R.III.72]¹.
+§ 2. L'attestation de contrôle simplifié est délivrée par le bourgmestre ou l'organisme désigné par le Gouvernement sur production des documents suivants :
+1° un certificat de conformité [¹ ...]¹ concernant l'installation :
+a) électrique ;
+b) de chauffage ;
+c) au gaz, en ce compris les appareils raccordés à cette dernière ;
+2° une déclaration sur l'honneur de l'exploitant relative :
+a) à la détention d'installations de détecteurs incendie et d'extincteurs ;
+b) au bon entretien et au ramonage annuel des cheminées et conduits de fumée ;
+c) à sa prise de connaissance et au respect des mesures relatives aux prescriptions d'occupation de l'exploitation telles que visées à l'annexe 9.
+Ces documents sont élaborés conformément à l'annexe 9.
+Les certificats, visés à l'alinéa 1er, sont délivrés depuis moins de deux ans avant la date d'introduction de la demande d'attestation de contrôle simplifié et aucuns travaux tels que définis à l'article D.III.74, § 2, ne peuvent pas avoir été effectués après la délivrance de ces certificats.
+§ 3. Il y a déchéance de l'attestation de contrôle simplifié et une nouvelle doit être obtenue lorsque le bâtiment ou son équipement a fait l'objet de transformations susceptibles de remettre en cause sa sécurité en matière d'incendie, et en tout cas lors de :
+1° la création de nouveaux locaux destinés aux hôtes tels que chambre, salle de réunions, cuisine, salon ou l'augmentation de la capacité maximale de touristes ;
+2° l'installation, la modification ou l'extension d'un réseau de gaz ou d'électricité ;
+3° toute transformation qui nécessite un permis d'urbanisme.
+L'attestation de contrôle simplifié est toutefois prorogée jusqu'au terme de l'examen de la demande pour autant que celle-ci soit introduite au plus tard trente jours après la fin des travaux. Si les travaux sont interrompus, pour bénéficier de cette prorogation, la demande est introduite dans les trente jours à dater de cette interruption.
+La demande d'attestation de contrôle simplifié est adressée au bourgmestre ou au service désigné par le Gouvernement, sur le formulaire y afférent. Si la demande est faite auprès du service désigné, ce dernier en informe le bourgmestre compétent.
+Le bourgmestre ou le service désigné accuse réception de la demande d'attestation de contrôle simplifié endéans les dix jours.
+Le bourgmestre ou le service désigné statue sur la demande d'attestation de contrôle simplifié sur base du modèle d'attestation établi par Tourisme Wallonie et notifie sa décision au demandeur, par envoi certifié, dans les nonante jours à dater de l'envoi de l'accusé de réception visé au premier alinéa.
+Cette notification contient la reproduction de l'article D.III.77, alinéa 3, et de l'article R.III.77, § 2, alinéa 2.
+Le bourgmestre ou le service désigné transmet une copie de la décision à Tourisme Wallonie.
+
+----------
+(1)<ARW 2025-05-22/09, art. 25, 002; En vigueur : 01-07-2025>
+
+### Section 3. Mesures de contrainte
+
+### Section 4. Recours
+
+### Section 5. Commission sécurité-incendie
+
+Art. R.III.85. Tourisme Wallonie lance un appel à candidatures auprès des services de prévention des Zones de secours et auprès des préventionnistes dont l'activité, la compétence et l'expertise sont en rapport avec la sécurité-incendie des hébergements touristiques.
+L'appel à candidatures précise les délais et modalités de dépôt des candidatures.
+Tourisme Wallonie formule une proposition de composition de la commission sécurité-incendie au Ministre.
+Le Ministre désigne le président, les membres effectifs et les membres suppléants de la commission.
+Tourisme Wallonie désigne le membre qui assure sa représentation au sein de la commission et en informe le Ministre.
+La composition de la Commission sécurité-incendie est publiée au Moniteur belge.
+
+Art. R.III.88-1. Le membre suppléant siège lorsque le membre effectif dont il assume la suppléance est empêché ou lorsque la charge de travail supportée par la Commission l'impose.
+En cas d'empêchement du président, le membre effectif le plus âgé le remplace.
+Le mandat d'un membre de la commission prend fin par la perte de la qualité en raison de laquelle le membre a été nommé.
+Le Ministre peut révoquer le président ou un membre en cas d'inconduite notoire, de manquement grave aux devoirs de sa charge ou s'il est absent à plus de trois séances consécutives, sauf pour cas de force majeure.
+Avant toute révocation, la personne concernée est entendue par le Ministre ou son représentant.
+Il est pourvu au remplacement du suppléant dans les soixante jours qui suivent sa nomination suivant la procédure, visée à l'article R.III.85.
+Il est interdit à tout membre, en ce compris le président, de siéger lorsqu'il est un opérateur concurrent sur le marché ou lorsqu'il a un intérêt direct ou indirect, soit personnellement soit par personne interposée, soit comme chargé d'affaires, à l'objet de la délibération.
+La commission établit son règlement d'ordre intérieur lors de sa première réunion et l'adresse au Ministre dans les trente jours.
+Le Ministre approuve le règlement d'ordre intérieur de la commission dans les trente jours de sa réception. A défaut, le règlement est réputé approuvé.
+
+Art. R.III.88-2.[¹ Les membres de la Commission, en ce compris le président, ont droit :
+1° à un jeton de présence de 115 euros par demi-journée de réunion à laquelle ils assistent, en ce compris par visioconférence, et par dossier analysé sur place ou sur pièces ;
+2° au remboursement de leurs frais de déplacement tels que prévus pour les agents des services du Gouvernement en vertu des articles 519 à 538 du Code de la Fonction publique wallonne.
+Une demi-journée est comptabilisée dès lors qu'elle comprend un ordre du jour formel relevant des missions de la Commission et qu'elle se tient durant une plage horaire correspondant soit à la matinée, soit à l'après midi, indépendamment de sa durée effective.
+L'indemnité forfaitaire visée à l'alinéa 1er, 1°, est adaptée chaque année pour tenir compte de la valeur de l'indice des prix à la consommation selon la formule :
+115 euros x indice noveau/indice de départ
+L'indice de départ étant celui du 1er janvier 2026 et l'indice nouveau celui du mois de janvier de l'année en cours.
+En toute hypothèse, les montants adaptés sur la base de l'alinéa 4 sont arrondis à l'unité inférieure dans l'hypothèse où la décimale serait inférieure à cinquante et à l'unité supérieure dans le cas où la décimale serait égale ou supérieure à cinquante.]¹
+
+----------
+(1)<ARW 2026-05-13/08, art. 1, 008; En vigueur : 07-06-2026>
+
+### Titre 4. Itinéraires touristiques et produits d'itinérance permanents
+
+### CHAPITRE 1er. Principe, contenu et effets de l'autorisation
+
+Art. R.III.92-1.L'annexe 17, laquelle constitue le cahier des normes, définit les formes géométriques, les caractéristiques et les conditions d'utilisation des signes normalisés et des balises. Le balisage d'un itinéraire permanent ou d'un produit d'itinérance permanent comprend obligatoirement un panneau de départ, des balises directionnelles et des jalons.
+A chaque catégorie d'usager correspond au minimum une forme géométrique ou un signe normalisé, dont les modèles sont repris au cahier des normes.
+Le concepteur d'un itinéraire permanent ou d'un produit d'itinérance permanent place le pictogramme représentant l'usager ou les usagers sur les balises et les panneaux. Si l'itinéraire est destiné à plusieurs catégories d'usagers, le concepteur place sur les panneaux de départ une combinaison des symboles adéquats.
+Le concepteur d'un itinéraire permanent ou d'un produit d'itinérance permanent fait usage de la forme géométrique ou du signe normalisé d'un bout à l'autre de l'itinéraire permanent ou du produit d'itinérance permanent.
+Le concepteur d'un itinéraire permanent ou d'un produit d'itinérance permanent respecte l'ensemble des signes normalisés complémentaires visés dans le cahier des normes. Il prévoit, le cas échéant, une zone réglementaire conforme au cahier des normes.
+Lorsque des itinéraires permanents ou des produits d'itinérance permanents différents se rejoignent sur des tronçons communs, chaque itinéraire permanent ou produit d'itinérance permanent conserve tous ses signes normalisés qui sont apposés distinctement sur tous les jalons et les balises directionnelles.
+Le concepteur balise au moyen de balises de liaison, tout itinéraire de liaison entre deux itinéraires ou tout raccourci sur le parcours d'un itinéraire permanent ou d'un produit d'itinérance permanent.
+Le concepteur d'un itinéraire permanent ou d'un produit d'itinérance permanent utilise la balise point d'intérêt pour indiquer la direction à suivre afin de rejoindre un point d'intérêt.
+Le concepteur qui réalise un réseau composé d'itinéraires permanents ou un réseau de produits d'itinérance permanent assure la cohérence générale de son balisage.
+Lorsqu'un itinéraire permanent ou un produit d'itinérance permanent est temporairement fermé, le concepteur de ce dernier suggère un itinéraire de déviation via la balise directionnelle.
+A défaut d'itinéraire de déviation, le concepteur prend toutes les mesures pour fermer totalement l'itinéraire et pour signaler cette fermeture.
+Le concepteur place l'indication de fermeture sur le panneau de départ dans les meilleurs délais et en avertit immédiatement Tourisme Wallonie et les maisons du tourisme des territoires concernés par le tracé.
+Tourisme Wallonie met à disposition des concepteurs d'itinéraires trail et d'itinéraires vélo tout terrain un guide technique pour les accompagner dans l'élaboration et la conception des tracés des itinéraires.
+[¹ Tourisme Wallonie informe les concepteurs d'itinéraires permanents et de produits d'itinérance permanent des obligations relatives aux techniques d'implantation des balises.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 26, 002; En vigueur : 01-07-2025>
+
+Art. R.III.92-2.Le Ministre peut agréer des signes normalisés spécifiques, autres que ceux définis dans le cahier des normes, pour des itinéraires permanents [¹ ou des produits d'itinérance permanents]¹ à vocation régionale, nationale ou internationale.
+
+----------
+(1)<ARW 2025-05-22/09, art. 27, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 2. Conditions d'autorisation et son maintien
+
+### Section 1re. Itinéraire permanent
+
+### Sous-section 1re. Conditions d'autorisation
+
+Art. R.III.93.[¹ A l'exception des parties relevant de la voie publique,]¹ le concepteur d'un itinéraire permanent ou d'un produit d'itinérance permanent communique à Tourisme Wallonie la preuve de l'existence d'une autorisation de passage des propriétaires concernés par l'itinéraire permanent et le produit d'itinérance permanent au moyen du formulaire y afférent.
+Le propriétaire qui ne souhaite plus maintenir le passage de l'itinéraire permanent et du produit d'itinérance permanent sur sa propriété le notifie par envoi certifié auprès du concepteur et de Tourisme Wallonie.
+L'autorisation de passage prend fin dans les quarante-cinq jours de la notification, visée à l'alinéa 2.
+
+----------
+(1)<ARW 2025-05-22/09, art. 28, 002; En vigueur : 01-07-2025>
+
+### Sous-section 2. Demandes d'autorisation
+
+Art. R.III.94.§ 1er. Le concepteur introduit une demande d'autorisation auprès de Tourisme Wallonie et y joint l'avis d'opportunité des maisons du tourisme concernées et toutes les informations telles que définies par le Ministre.
+§ 2. Tourisme Wallonie notifie au concepteur par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours.
+Le concepteur transmet à Tourisme Wallonie les informations manquantes dans le délai fixé à l'alinéa 3. A défaut la demande [¹ d'autorisation]¹ est réputée nulle.
+Tourisme Wallonie notifie le caractère complet ou nul de la demande dans un délai qu'il fixe.
+En parallèle de la notification, visée à l'alinéa 5, Tourisme Wallonie sollicite l'avis du département en charge de la gestion des forêts du Service public de Wallonie visé à l'article D.III.93. § 1er, 2°.
+Les instances consultées transmettent leur avis, dans les soixante jours. A défaut, l'avis est réputé favorable.
+Tourisme Wallonie communique les avis rendus au concepteur dans les dix jours qui suivent leur réception
+Le concepteur formule ses observations en réponse aux avis ou adapte sa demande par envoi certifié dans le délai fixé par Tourisme Wallonie. A défaut, la demande est réputée nulle.
+§ 3. Tourisme Wallonie notifie sa décision au concepteur, par envoi certifié, dans un délai de soixante jours à dater de l'accusé de réception attestant de la complétude du dossier dès lors qu'il n'y a pas d'avis sollicité en exécution des articles D.III.93. Ce délai est porté à cent quatre-vingts jours dès lors qu'un avis est sollicité en exécution de ces derniers.
+Tourisme Wallonie communique en même temps à sa décision d'autorisation le numéro unique qu'il attribue en exécution de l'article D.III.96.
+Tourisme Wallonie communique sa décision aux instances consultées.
+
+----------
+(1)<ARW 2025-05-22/09, art. 29, 002; En vigueur : 01-07-2025>
+
+Art. AM.III.94. [¹ Conformément à l'article R.III.94, § 1er, le concepteur d'un itinéraire permanent joint les informations et documents suivants à sa demande d'autorisation :
+1° les données relatives au concepteur telles que visées au sein du point A de l'annexe 2/1 ;
+2° les données relatives à l'itinéraire reprenant les informations suivantes :
+a. une carte qui indique pour chaque itinéraire le tracé projeté et le positionnement de l'ensemble des balises de différents types ;
+b. le nombre de chaque type de balises ;
+c. la dénomination de l'itinéraire ;
+d. pour chaque itinéraire, le signe normalisé souhaité ;
+3° le planning de réalisation des itinéraires ;
+4° les autorisations de passage, selon le modèle établi par Tourisme Wallonie, par lesquelles les propriétaires concernés autorisent le passage des usagers sur leur propriété et la pose de balises le cas échéant, sauf si celle-ci est grevée d'une servitude publique de passage ;
+5° un document motivant l'opportunité touristique de création des itinéraires et le public attendu par rapport à ces itinéraires ;
+6° l'engagement du concepteur de baliser endéans les cinq ans maximum à dater de l'octroi de l'autorisation et d'entretenir et de maintenir en l'état les itinéraires concernés pendant la durée de l'autorisation, selon le modèle établi par Tourisme Wallonie. Le concepteur est aussi tenu de décrire les moyens envisagés et les éventuels partenariats nécessaires à l'entretien et au maintien de l'itinéraire ;
+7° l'engagement du concepteur de respecter le cahier des normes repris à l'annexe 17 et les prescrits obligatoires des techniques d'implantation des balises définies par Tourisme Wallonie.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 12, 006; En vigueur : 01-07-2025>
+
+### Sous-section 3. Maintien de l'autorisation
+
+### Section 2. Produits d'itinérance permanents
+
+Art. R.III.100. Le Ministre peut préciser les prescriptions relatives aux équipements des produits d'itinérance permanent.
+
+Art. R.III.100bis. [¹ En complément des éléments visés à l'article AM.III.94, le concepteur d'un produit d'itinérance permanent joint également les informations explicatives relatives aux différents types d'équipement sollicités :
+1° le positionnement des équipements sollicités au regard du tracé de l'itinéraire, ainsi que leur planning de réalisation ;
+2° la motivation d'intérêt touristique quant au choix de la localisation des équipements sollicités ;
+3° la preuve du caractère public de la parcelle de terrain où se situe les équipements sollicités ;
+4° l'approbation de la part des instances décisionnelles quant aux équipements projetés sur la parcelle de terrain concernée.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 13, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 3. Retrait de l'autorisation
+
+Art. R.III.103-1. § 1er. Tourisme Wallonie notifie par envoi certifié au titulaire de l'autorisation le constat de l'existence d'un motif de retrait et l'invite à présenter ses moyens de défense dans les quarante-cinq jours de la notification ou à se mettre en conformité dans le délai arrêté par Tourisme Wallonie.
+Tourisme Wallonie précise la faculté de faire valoir ses moyens de défense par écrit ou dans le cadre d'une audition, et à cette fin, propose deux dates et heures auxquelles le titulaire de l'autorisation est invité à lui présenter ses moyens de défense.
+S'il souhaite être entendu, le titulaire de l'autorisation confirme à Tourisme Wallonie la date et l'heure choisies.
+Il peut être assisté de la personne de son choix lors de son audition et déposer des pièces supplémentaires.
+Tourisme Wallonie dresse le procès-verbal, signé en séance par les parties présentes. Tourisme Wallonie remet le procès-verbal en séance.
+Si le titulaire de l'autorisation limite la procédure contradictoire à un envoi écrit, Tourisme Wallonie accuse réception des pièces reçues dans les dix jours et en dresse l'inventaire.
+Si le titulaire ne manifeste pas sa volonté d'être entendu ou ne fait pas part de ses moyens de défense à l'expiration du délai, visé à l'alinéa 1er, Tourisme Wallonie confirme la procédure de retrait de l'autorisation.
+§ 2. Tourisme Wallonie notifie au titulaire de l'autorisation sa décision faisant suite à la procédure contradictoire dans les quinze jours de l'établissement du procès-verbal de la procédure contradictoire visée au paragraphe 1er, alinéa 5, ou de l'accusé de réception, visé au paragraphe 1er, alinéa 6. A défaut, la procédure de retrait est réputée inaboutie et le classement est maintenu.
+§ 3. Dans le délai fixé par Tourisme Wallonie, le concepteur adresse, par envoi certifié, les informations visant à prouver la mise en conformité. A défaut, la proposition de retrait d'autorisation devient définitive.
+Tourisme Wallonie procède à l'analyse des pièces ou sur place.
+Tourisme Wallonie notifie, par envoi certifié, sa décision dans les soixante jours de l'expiration du délai, visé à l'alinéa 1er, en cas d'analyse sur pièces. Ce délai est porté à cent-vingt jours en cas d'analyse sur place. A défaut la procédure est réputée inaboutie et l'autorisation est maintenue.
+§ 4. Tourisme Wallonie communique toute décision de retrait aux instances consultées dans le cadre de la procédure d'autorisation.
+
+### Titre 5. Recours
+
+Art. R.III.105-1.§ 1er. Toute personne intéressée peut introduire un recours, par envoi certifié auprès de la Chambre de recours, dans les soixante jours à compter de la notification de la décision attaquée, ou, dans l'hypothèse d'absence de décision, à compter du dernier jour du délai imparti à Tourisme Wallonie pour notifier sa décision, sous peine d'irrecevabilité.
+Le recours contient, à peine de nullité les éléments suivants :
+1° l'indication des jour, mois et année ;
+2° les nom, prénom et domicile ou adresse du siège social du requérant, sa qualité, et, le cas échéant, son numéro de registre national ou son numéro national d'immatriculation d'entreprise ;
+3° la détermination de la décision contestée ;
+4° l'énonciation des griefs en droit et en fait ;
+5° la signature du requérant.
+Le cas échéant, l'acte de recours contient également l'indication des coordonnées du conseil du requérant.
+Le requérant produit à l'appui du recours une copie de la décision contestée, sauf s'il n'en existe pas, ainsi que les éventuelles pièces justificatives inventoriées dont il entend se prévaloir.
+§ 2. La Chambre de recours accuse réception du recours endéans les dix jours de sa réception. Cet accusé de réception mentionne, au moins, la date de réception du recours, le délai de décision, l'indication qu'à défaut de décision dans ce délai, le recours est réputé rejeté.
+L'accusé de réception mentionne également le droit pour le requérant de présenter ses moyens de défense oralement dans un délai de trente jours à compter de sa notification. A cette fin, la Chambre de recours propose deux dates et heures d'audition.
+§ 3. Si le requérant souhaite être entendu, il confirme, par envoi certifié, la date et l'heure choisies parmi celles proposées, auprès de la Chambre de recours. A défaut, la procédure contradictoire est considérée comme clôturée. Le requérant comparaît en personne.
+Il peut être assisté d'une personne de son choix lors de l'audition. Il peut également déposer des pièces complémentaires.
+La Chambre de recours procède à l'audition du requérant et dresse le procès-verbal d'audition, signé en séance par au moins un membre de la Chambre, le requérant ainsi que [¹ l'éventuelle]¹ personne assistant le requérant.
+La Chambre de recours remet une copie du procès-verbal d'audition en séance, tant au requérant qu'à la personne qui l'assiste.
+§ 4. La Chambre de recours notifie sa décision au requérant, et, le cas échéant, à son conseil, par envoi certifié, dans un délai de soixante jours suivant la date de l'introduction du recours. A défaut, le recours est réputé rejeté.
+Une copie de la décision est transmise au directeur général.
+
+----------
+(1)<ARW 2025-05-22/09, art. 30, 002; En vigueur : 01-07-2025>
+
+Art. R.III.105-2. Il est institué, au sein de Tourisme Wallonie, une Chambre de recours, ci-après dénommée la " Chambre ".
+Elle est composée de trois membres effectifs, en ce compris son président. Chaque membre effectif a un suppléant. Les membres de la Chambre sont désignés par le directeur général parmi les membres du personnel de niveau A et B de Tourisme Wallonie sur la base d'un appel à candidatures.
+La Chambre comprend en son sein au moins un membre titulaire d'un master en droit.
+Les membres de la Chambre statuent en toute indépendance.
+Il est interdit à tout membre, en ce compris le président, de siéger s'il a précédemment pris part à la décision faisant l'objet d'un recours ou lorsqu'il a un intérêt direct ou indirect, soit personnellement, soit par personne interposée, à l'objet de la délibération.
+La Chambre de recours peut inviter un ou des experts en fonction des exigences techniques à traiter.
+La Chambre ne délibère valablement que si elle est constituée de trois membres présents.
+En cas d'empêchement du président, le membre effectif le plus âgé le remplace.
+Les débats se déroulent en huis clos.
+La Chambre statue à la majorité des voix.
+Le secrétariat de la Chambre est assuré par un autre membre du personnel de Tourisme Wallonie.
+Les membres sont désignés pour une période de cinq ans, renouvelable une fois.
+Deux tiers au maximum des membres sont du même sexe.
+La composition de la Chambre est publiée au Moniteur belge par Tourisme Wallonie.
+Après trois absences injustifiées, le siège du membre suppléant est considéré comme définitivement vacant. Lorsqu'un siège de membre suppléant est définitivement vacant, il est procédé à son remplacement, après un appel complémentaire à candidature au sein de Tourisme Wallonie.
+Le directeur général peut révoquer le président ou un membre en cas d'inconduite notoire, de manquement grave aux devoirs de sa charge ou s'il est absent à plus de trois séances consécutives, sauf pour cas de force majeure.
+Avant toute révocation, la personne concernée est entendue par le directeur général.
+La Chambre établit son règlement d'ordre intérieur que le Ministre approuve.
+
+### Titre 6. Transmission des informations touristiques
+
+Art. R.III.106.[¹ Le Ministre détermine les renseignements visés à l'article D.III.106, alinéa 1er.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 31, 002; En vigueur : 01-07-2025>
+
+### AM.III.106. [¹ Les renseignements visés à l'article R.III.106 sont toutes les informations jugées utiles et pertinentes pour garantir une promotion actualisée des offres touristiques telle qu'assurée par VISITWallonia.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 14, 006; En vigueur : 01-07-2025>
+
+### Livre 4. Subventions et appels à projets
+
+### Titre 1er. Dispositions transversales
+
+Art. R.IV.1. Le Ministre peut adapter les montants de tout ou partie des subventions pour tenir compte de la valeur de l'indice des prix à la consommation du mois de janvier de l'année N selon la formule suivante :
+Montant de départ x indice du mois de janvier de l'année N indice du mois de janvier de l'année X
+L'année X correspond à l'année de la dernière indexation.
+Les montants adaptés sur la base de l'alinéa 1er sont arrondis à l'unité inférieure dans l'hypothèse où la décimale est inférieure à cinquante, et à l'unité supérieure, dans le cas où la décimale est égale ou supérieure à cinquante.
+
+Art. R.IV.3. § 1er. Le Gouvernement approuve le règlement de l'appel à projets fixant les mentions minimales visées à l'article D.IV.2, 1° à 6°.
+§ 2. Le règlement de l'appel à projets précise :
+1° les conditions de recevabilité de l'appel à projets ;
+2° les conditions d'éligibilité à l'appel à projets ;
+3° les modalités et date ultime d'introduction de la candidature ;
+4° les critères et modes de sélection des projets ;
+5° la composition du jury d'évaluation et son mode de délibération ;
+6° la date ultime de notification de la décision ;
+7° les modalités de liquidation de la subvention.
+Deux tiers au maximum des membres du jury d'évaluation sont du même sexe.
+§ 3. Tourisme Wallonie lance l'appel à projets par une communication publique, ouverte et transparente. Les porteurs de projet sont invités à communiquer leur candidature dans le délai fixé par le règlement d'appel à projets.
+§ 4. Tourisme Wallonie vérifie la recevabilité et la complétude du dossier. La décision sur la recevabilité est notifiée à chaque porteur de projet, par envoi certifié.
+§ 5. Tourisme Wallonie notifie par envoi certifié la décision du Gouvernement aux porteurs de projet retenus et non retenus.
+
+### Titre 2. Organismes touristiques
+
+### CHAPITRE 1er. Subvention de fonctionnement des Fédérations provinciales du tourisme
+
+### Section 1re. Objet de la subvention
+
+Art. R.IV.9. § 1er. Les catégories de dépenses subventionnables sont :
+1° les frais de personnel, aides à l'emploi déduites ;
+2° les charges des locaux principaux qui abritent la fédération provinciale du tourisme ;
+3° les frais administratifs ;
+4° les frais de location de logiciel comptable ou autres ;
+5° les frais de télécommunication ;
+6° les frais de documentation et de bibliographie ;
+7° les frais honoraires des comptables et des réviseurs d'entreprise.
+Le Ministre peut préciser les dépenses subventionnables, visées à l'alinéa 1er.
+§ 2. Le Ministre peut décider de plafonner les catégories de dépenses.
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.10-1.§ 1er. L'octroi d'une subvention est subordonné aux conditions suivantes :
+1° le formulaire de subvention est introduit, par la fédération provinciale du tourisme dans le délai précisé par le Ministre ;
+2° les dépenses qui font l'objet d'une demande de subvention débutent au plus tôt au 1er janvier de l'année de l'introduction de la demande de subvention.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par une personne mandatée à cet effet est adressée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à l'objet des dépenses envisagées [¹ , lesquelles prennent la forme d'un estimatif détaillé de ces dépenses]¹. Le Ministre peut préciser le contenu minimal de ces informations [¹ explicatives]¹;
+3° [¹ ...]¹ ;
+4° un planning de réalisation des dépenses souhaitées.
+Le Ministre peut préciser ou compléter la liste des informations à fournir.
+§ 3. Tourisme Wallonie notifie à la fédération provinciale, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+La fédération provinciale transmet à Tourisme Wallonie les informations manquantes dans les quinze jours de la notification prévue à l'alinéa 1er. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie à la fédération provinciale le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+§ 4. [¹ Le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie à la fédération provinciale du tourisme, par envoi certifié, dans un délai que fixe le Ministre.
+En l'absence de décision dans le délai prescrit, la demande de subvention est réputée non approuvée]¹.
+§ 5. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 32, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.10-1. [¹ § 1er. La fédération provinciale du tourisme introduit le formulaire de subvention visé à l'article R.IV.10-1, § 1er, 1°, au plus tard le 31 janvier de l'année pour laquelle la subvention est demandée.
+Le formulaire de subvention reprend les données telles que visées au sein du point B de l'annexe 2/1.
+§ 2. Les informations explicatives visées à l'article R.IV.10-1, § 2, alinéa 2, 2°, reprennent les éléments suivants en fonction des catégories de dépenses subventionnables. Pour ce qui relève :
+1° des frais de personnel : l'estimation du montant annuel cumulé des salaires du personnel exerçant des missions et activités en lien avec les missions touristiques de la fédération provinciale du tourisme ;
+2° des charges des locaux principaux : l'estimation des loyers, charges locatives et remboursements d'emprunts hypothécaires, annuellement et proportionnellement à la partie du bâtiment occupée par la fédération provinciale du tourisme en lien avec l'exercice de ses missions ;
+3° des frais administratifs : l'estimation des consommations annuelles et des coûts y associés ;
+4° des frais de location de logiciels comptables et autres : l'estimation du coût annuel des licences des logiciels utilisés ;
+5° des frais de télécommunication : l'estimation des consommations internet et téléphone annuelles et des coûts y associés ;
+6° des frais de documentation et bibliographie : l'identification des ressources nécessaires et l'estimation des coûts y associés ;
+7° des frais honoraires des comptables et réviseurs d'entreprises : l'identification des besoins en nombre de jours et des coûts y associés.
+§ 3. Tourisme Wallonie notifie la décision visée à l'article R.IV.10-1, § 4, dans un délai de nonante jours à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 15, 006; En vigueur : 01-07-2025>
+
+Art. R.IV.10-2. La subvention est octroyée à la maison du tourisme ou aux maisons du tourisme qui exercent conjointement à l'échelle d'une province les missions visées à l'article D.III.3 dans le respect des conditions visées à l'article R.IV.10-1.
+
+### Section 3. Taux et montant de la subvention
+
+Art. R.IV.11. Le taux de subvention s'élève à cent pour cent des dépenses éligibles.
+Le montant de la subvention est de maximum 75.000 euros.
+
+### Section 4. Procédures de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.12-1.§ 1er. La fédération provinciale du tourisme adresse la demande de liquidation de la subvention accompagnée des pièces requises à Tourisme Wallonie.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie, au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ;
+3° des pièces justificatives des dépenses, dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° [¹ ...]¹.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+Toutefois, pour autant que l'objet pour lequel la subvention est accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+§ 6. Tourisme Wallonie arrête le montant exact à payer à la fédération provinciale du tourisme dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse à la fédération provinciale du tourisme, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Tourisme Wallonie peut établir des modalités particulières relatives au traitement de la demande.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses est stipulée dans l'arrêté d'octroi de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 33, 002; En vigueur : 01-07-2025>
+
+Art. R.IV.12-2. La subvention est liquidée à la maison du tourisme ou aux maisons du tourisme qui exercent conjointement à l'échelle d'une province les missions visées à l'article D.III.3 dans le respect des procédures, visées à l'article R.IV.12-1.
+
+### CHAPITRE 2. Subventions et appels à projets pour le fonctionnement et l'animation des maisons du tourisme
+
+### Section 1re. Objet de la subvention
+
+Art. R.IV.14. § 1er. Les catégories de dépenses subventionnables sont :
+1° les frais de personnel, aides à l'emploi déduites ;
+2° les charges des locaux principaux et des antennes qui abritent la maison du tourisme ;
+3° les frais administratifs ;
+4° les frais de location de logiciel ;
+5° les frais de télécommunication ;
+6° les frais de documentation et de bibliographie ;
+7° les frais honoraires des comptables et des réviseurs d'entreprise.
+Le Ministre peut préciser les dépenses subventionnables, visées à l'alinéa 1er.
+§ 2. Le Ministre peut décider de plafonner les catégories de dépenses.
+§ 3. Les dépenses ou investissements consécutifs à des dégâts ayant fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.15-1.§ 1er. L'octroi d'une subvention est subordonné aux conditions suivantes :
+1° le formulaire de subvention est introduit par la maison du tourisme dans le délai précisé par le Ministre ;
+2° les dépenses faisant l'objet d'une demande de subvention doivent débuter au plus tôt au 1er janvier de l'année de l'introduction de la demande de subvention.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par une personne mandatée à cet effet est adressée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à l'objet des dépenses envisagées [¹ , lesquelles prennent la forme d'un estimatif détaillé de ces dépenses]¹. Le Ministre peut préciser le contenu minimal de ces informations [¹ explicatives]¹;
+3° [¹ ...]¹;
+4° un planning de réalisation des dépenses souhaitées.
+Le Ministre peut préciser ou compléter la liste des informations à fournir.
+§ 3. Tourisme Wallonie notifie à la maison du tourisme, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+La maison du tourisme transmet à Tourisme Wallonie les informations manquantes dans les quinze jours de la notification prévue à l'alinéa 1er. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie à la maison du tourisme le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+R.IV.15-2. § 1er. Le Ministre décide de l'octroi du subventionnement dans un délai qu'il fixe.
+En l'absence de décision dans le délai prescrit, la demande de subvention est réputée approuvée.
+Tourisme Wallonie notifie la décision relative au subventionnement à la maison du tourisme par envoi certifié dans un délai fixé par le Ministre.
+§ 2. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 34, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.15-1. [¹ § 1er. La maison du tourisme introduit le formulaire de subvention visé à l'article R.IV.15-1. § 1er, 1°, au plus tard le 31 janvier de l'année pour laquelle la subvention est demandée.
+Le formulaire de subvention reprend les données telles que visées au sein du point B de l'annexe 2/1.
+§ 2. Les informations explicatives visées à l'article R.IV.15-1, § 2, alinéa 2, 2°, reprennent les éléments suivants en fonction des catégories de dépenses subventionnables. Pour ce qui relève :
+1° des frais de personnel : l'estimation du montant annuel cumulé des salaires du personnel exerçant des missions et activités en lien avec les missions touristiques de la maison du tourisme ;
+2° des charges des locaux principaux et des antennes qui abritent la maison du tourisme : l'estimation des loyers et charges locatives en lien avec l'exercice de ses missions et ce sur base annuelle et en proportion de la partie du bâtiment occupée par la maison du tourisme ;
+3° des frais administratifs : l'estimation des consommations annuelles et des coûts y associés ;
+4° des frais de location de logiciels comptables et autres : l'estimation du coût annuel des licences des logiciels utilisés ;
+5° des frais de télécommunication : l'estimation des consommations internet et téléphone annuelles et des coûts y associés ;
+6° des frais de documentation et bibliographie : l'identification des ressources nécessaires et l'estimation des coûts y associés ;
+7° des frais honoraires des comptables et réviseurs d'entreprises : l'identification des besoins en nombre de jours et des coûts y associés.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 16, 006; En vigueur : 01-07-2025>
+
+Art. AM.IV.15-2. [¹ Tourisme Wallonie notifie la décision visée à l'article R.IV.15-2, § 1er, dans un délai de nonante jours à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 16, 006; En vigueur : 01-07-2025>
+
+### Section 3. Taux et montant de la subvention
+
+Art. R.IV.16.Le montant de la subvention correspond à la somme des montants attribués aux communes composant le ressort territorial de la maison du tourisme au 1er novembre de l'année N-1.
+Le montant attribué à une commune au 1er novembre de l'année N-1 est calculé sur base du montant arrêté à l'[¹ annexe 18]¹ du présent Code.
+Le taux d'intervention pour la subvention s'élève à cent pour cent.
+
+----------
+(1)<ARW 2025-05-22/09, art. 36, 002; En vigueur : 01-07-2025>
+
+### Section 4. Modalités particulières pour le subventionnement par appel à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.18.§ 1er. La maison du tourisme adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie, au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ;
+3° des pièces justificatives des dépenses, dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° [¹ ...]¹.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+Toutefois, pour autant que l'objet pour lequel la subvention accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+§ 6. Tourisme Wallonie arrête le montant exact à payer à la maison du tourisme dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse à la maison du tourisme, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Tourisme Wallonie peut établir des modalités particulières relatives au traitement de la demande.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses est mentionnée dans l'arrêté d'octroi de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 37, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 3. Subventions et appels à projets pour les infrastructures des maisons du tourisme
+
+### Section 1re. Objet de la subvention
+
+### Sous-section 1 ère . - Subvention relative aux biens immobiliers
+
+Art. R.IV.20-1.§ 1er. Les catégories de dépenses ou investissements subventionnables se rapportent :
+1° à l'acquisition d'un terrain ou d'un bâtiment en vue d'y établir ou d'y accueillir les locaux d'une maison du tourisme.
+Le coût d'acquisition d'un terrain et ou d'un bâtiment est établi sur base du coût réel d'acquisition augmenté des frais notariés, des frais d'acte et des droits d'enregistrement.
+Le coût de l'acquisition fait l'objet d'une expertise réalisée par un expert indépendant mandaté par l'acquéreur et n'intervenant pas dans la transaction en qualité de commissionnaire vendeur ou acheteur.
+Le cas échéant, le coût de l'acquisition est plafonné au montant de l'expertise.
+Le coût de l'expertise est à charge du demandeur et n'entre pas dans le calcul du montant de la subvention ;
+2° aux travaux de construction, d'aménagement, de rénovation, de modernisation ou d'agrandissement des biens immobiliers destinés à accueillir les locaux d'une maison du tourisme.
+Sont pris en considération les espaces réservés au personnel de la maison du tourisme en vue de lui permettre d'assurer ses missions décrétales, dont :
+a) les [¹ locaux administratifs]¹ dont le nombre est limité à :
+I. un local bureau par poste de direction ;
+II. un local bureau au maximum par fraction de deux membres du personnel sous contrat d'emploi sous régime d'un demi équivalent temps plein minimum ;
+III. une salle de réunion pouvant être dotée d'outils de projection [¹ ...]¹ utilisant des composants technologiques, interactifs ou non ;
+b) les espaces de circulation intérieure ;
+c) les sanitaires accessibles réservés au personnel de la maison du tourisme ; ceux-ci comprendront au minimum un espace accessible aux PMR ;
+d) les techniques spéciales (travaux d'électricité générale, de plomberie, de sanitaire, connectivité ...) dédiées aux espaces visés aux point a et b ;
+e) aux travaux d'impétrants limités aux travaux de raccordement entre la voirie et le bâtiment considéré ;
+f) l'aménagement d'un parking réservé à l'usage des activités de la maison du tourisme et répondant aux normes d'aménagement de l'espace public wallon ;
+g) [¹ une enseigne d'identification ;]¹
+[¹ h) un dispositif de sécurisation intérieur des locaux ou extérieur du bâtiment.]¹
+Tous les actes et travaux visés aux 1° et 2° doivent avoir un caractère immobilier, y compris les biens immeubles par incorporation [¹ ...]¹ ;
+3° les frais d'expertises d'organismes agréés reconnus par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques, engagés et payés au plus tôt deux ans avant l'introduction de la demande de subvention et à hauteur de cinquante pour cent maximum de leur montant ;
+4° en complément des dépenses visées aux 1° et 2°, les dépenses en investissement, les dépenses relatives aux honoraires d'architecte et les dépenses d'assistance à maîtrise d'ouvrage concernant la conception du projet, sont prises en compte aux conditions suivantes :
+a) elles ont été engagées au plus tôt deux ans avant l'introduction de la demande de subvention ;
+b) elles ont été engagées dans le respect de la réglementation relative aux marchés publics ;
+c) les dépenses relatives aux honoraires d'architecte ont été fixées selon le barème de l'ordre des architectes ;
+d) les dépenses sont liées à un projet qui lui-même a été engagé budgétairement.
+Ces dépenses sont prises en considération à hauteur de quinze pour cent maximum du coût des travaux subventionnés.
+Le Ministre peut préciser ou compléter les dépenses subventionnables, visées à l'alinéa 1er.
+Le Ministre peut décider de plafonner les catégories de dépenses.
+§ 2. Aucune subvention d'investissement n'est octroyée pour les dépenses :
+1° relatives aux espaces affectés à d'autres fonctions que celles de la maison du tourisme ;
+2° relatives aux études et aux expertises, à l'exception de celles, visées au paragraphe 1er, 4° ;
+3° relatives aux frais d'entretien et de maintenance des investissements réalisés ;
+4° relatives aux biens ou parties des biens à usage privé, notamment le local de restauration mis à disposition des employés ;
+5° relatives aux biens ou parties de biens à usage commercial.
+En cas d'acquisition ou de travaux qui incluent à la fois des espaces destinés à l'usage des locaux administratifs d'une maison du tourisme, tels que, visés à l'article R.IV.20, § 1er, 2°, alinéa 2, et des locaux inéligibles en vertu du paragraphe 2, les dépenses éligibles sont prises en compte au prorata de la superficie au sol de la partie destinée à l'usage des locaux administratifs d'une maison du tourisme, tel que visé à l'article R.IV.20, § 1er, 2°, alinéa 2.
+§ 3. Les dépenses ou investissements consécutifs à des dégâts, qui ont fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+----------
+(1)<ARW 2025-05-22/09, art. 38, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.20-2. [¹ Les catégories de dépenses subventionnables visées à l'article R.IV.20-2, § 1er, alinéa 1er, et qui se rapportent :
+1° au matériel de gestion, sont :
+a. les ordinateurs de bureaux ;
+b. les accessoires des ordinateurs visés au a. ;
+c. le matériel serveur ;
+d. les photocopieuses multifonctions ;
+e. les smartphones et tablettes ;
+f. l'écran tactile ;
+g. le support digital permettant la diffusion en continu d'informations touristiques ;
+h. le matériel de diffusion ;
+i. le matériel permettant la réalisation de montages vidéos ou autres ;
+j. le matériel de prévention des risques et sinistres, dans la mesure où il ne peut pas faire l'objet d'une subvention visée à l'article R.IV.27-1 ;
+k. la caisse enregistreuse ;
+l. la centrale téléphonique ;
+2° au mobilier destiné à l'aménagement du bureau d'accueil, sont :
+a. les chaises, fauteuils et tables pour la création d'un coin salon destiné à l'accueil des touristes ;
+b. le mobilier destiné à l'aménagement d'un espace de jeux pour enfants ;
+c. les présentoirs fixes ou mobiles ;
+d. les stations de gonflage mobile de pneus de vélo ;
+e. les tonnelles ;
+f. les stand à destination des foires ou salons ;
+g. le mobilier destiné au personnel du bureau d'accueil.
+Toute autre dépense non visée à l'alinéa 1er qui présente un lien avec le matériel de gestion ou le mobilier destiné à l'aménagement du bureau d'accueil est laissée à l'appréciation de Tourisme Wallonie.
+Les dépenses visées à l'alinéa 1er, 1°, sont plafonnées à hauteur de 1.200 euros hors T.V.A. par appareil.
+Les dépenses visées à l'alinéa 1er, 5°, sont plafonnées à hauteur de 800 euros hors T.V.A. par appareil.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 17, 006; En vigueur : 01-07-2025>
+
+### Sous-section 2. - Subvention relative aux biens mobiliers R. IV. 20-2. § 1er. Les catégories de dépenses subventionnables se rapportent au mobilier d'accueil et au matériel de gestion destinés aux infrastructures des maisons du tourisme.
+
+Le Ministre précise les dépenses subventionnables, visées à l'alinéa 1er.
+Le Ministre peut décider de plafonner les catégories de dépenses.
+§ 2. Aucune subvention d'investissement n'est octroyée pour les dépenses qui n'auraient pas été précisées par le Ministre, ainsi que pour une utilisation privée de ces biens.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.21.§ 1er. L'octroi de subventions est subordonné aux conditions suivantes :
+1° la demande de subvention a pour finalité d'améliorer la qualité des infrastructures de la maison du tourisme ;
+2° [¹ ...]¹ ;
+3° les dépenses ou investissements qui font l'objet d'une demande de subvention doivent débuter au plus tôt à la date d'introduction de la demande, à l'exception des services d'architecte et d'assistance à maîtrise d'ouvrage, liés à la conception et au suivi du projet ;
+4° à l'exception des acquisitions à caractère immobilier ou mobilier, le demandeur dispose d'un droit de propriété ou d'un droit réel démembré sur l'ensemble des parcelles ou biens immobiliers qui font l'objet des investissements. A défaut, le demandeur dispose d'une concession de service public sur les biens concernés par les investissements, passée entre autorités publiques et obtient l'accord du propriétaire sur les investissements réalisés. Le titre de propriété, le droit réel démembré la concession doit avoir une durée suffisante pour garantir les conditions d'octroi et d'emploi de la subvention visées à l'article D.IV.7, § 2.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet est adressée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention visée à l'article R.IV.20-1 est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'opportunité touristique et la nécessité des dépenses ou investissements envisagés ;
+3° un estimatif détaillé des dépenses ou des investissements envisagés et le cas échéant, les cahiers spéciaux des charges.
+4° à l'exception des acquisitions mobilières, un plan coté des investissements envisagés, sauf dans le cadre de dossiers ayant recours à un montage juridique particulier tel que le mécanisme de conception-réalisation ;
+5° un planning de réalisation des dépenses ou des investissements souhaités ;
+6° à l'exception des acquisitions mobilières, une copie du titre d'un droit de propriété ou d'un droit réel démembré sur les biens immeubles où se réalisent les investissements envisagés ou, à défaut, de la concession de service public ;
+7° le cas échant, l'expertise réalisée par un expert indépendant pour l'acquisition d'immeuble, telle que visée à l'article R.IV.20-1, § 1er, 1° ;
+8° l'approbation de la part des instances décisionnelles quant aux investissements envisagés et leur engagement quant à leur réalisation ;
+9° le cas échéant, une déclaration sur l'honneur d'obtenir la certification en tant que maison du tourisme avant l'engagement juridique de la subvention ;
+10° les bilans et comptes de résultats des deux dernières années de la maison du tourisme ayant plus de deux années d'existence ;
+11° le contrat-programme conclu entre la maison du tourisme et Tourisme Wallonie.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+La maison du tourisme produit à la demande de Tourisme Wallonie les documents de marchés publics, permis et autorisations requis, au plus tard à la première liquidation de la subvention.
+§ 3. La demande de subvention visée à l'article R.IV.20-2 est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à l'objet des dépenses ou investissements envisagés ;
+3° un estimatif détaillé des dépenses ;
+4° un planning de réalisation des dépenses ou des investissements souhaités ;
+5° l'approbation de la part des instances décisionnelles quant aux investissements envisagés et leur engagement quant à leur réalisation.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+La maison du tourisme produit à la demande de Tourisme Wallonie les documents de marchés publics, permis et autorisations requis, au plus tard à la première liquidation de la subvention.
+§ 4. Tourisme Wallonie notifie à la maison du tourisme, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+[¹ Si]¹ la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+La maison du tourisme transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie à la maison du tourisme le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+§ 5. [¹ ...]¹.
+
+----------
+(1)<ARW 2025-05-22/09, art. 40, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.21. [¹ Le formulaire de subvention visé à l'article R.IV.21, § 2, alinéa 2, 1° et § 3, alinéa 1er, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 18, 006; En vigueur : 01-07-2025>
+
+### Section 3. Modalités d'octroi de la subvention
+
+Art. R.IV.22.§ 1er. Pour les demandes de subvention, visées à l'article R.IV.20-1, dont le montant est inférieur ou égal à 25.000 euros, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision à la maison du tourisme, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 2. [¹ Pour les demandes de subvention visées à l'article R.IV.20-1 dont le montant est supérieur à 25.000 euros, le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie à la maison du tourisme, par envoi certifié, dans un délai que le Ministre fixe]¹.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 3. Pour les demandes de subvention, visées à l'article R.IV 20-2, Tourisme Wallonie décide de l'octroi [¹ ...]¹ du subventionnement [¹ et notifie sa décision à la maison du tourisme, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 4. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 41, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.22. [¹ § 1er. Tourisme Wallonie notifie sa décision visée à l'article R.IV.22, § 1er, dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.
+§ 2. Tourisme Wallonie notifie la décision visée à l'article R.IV.22, § 2, dans un délai d'un an, prorogeable à deux ans, à partir de la notification du caractère complet de la demande.
+§ 3. Tourisme Wallonie notifie sa décision visée à l'article R.IV.22, § 3, dans un délai de nonante jours à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 19, 006; En vigueur : 01-07-2025>
+
+### Section 4. Taux et montant de la subvention
+
+Art. R.IV.23.§ 1er. Le taux d'intervention pour la subvention visée à l'article D.IV.19 s'élève à soixante pour cent du montant des dépenses, visées à l'article R.IV.20-1, relatives aux acquisitions, travaux de construction, d'aménagement, d'agrandissement et d'équipement.
+Le taux d'intervention est majoré de dix pour cent lorsque les travaux, fournitures ou services :
+1° permettent l'amélioration de la performance énergétique, conformément à l'annexe 19. L'évaluation de l'amélioration de la performance énergétique est réalisée selon la méthodologie arrêtée par le Ministre ;
+2° permettent l'amélioration de l'accessibilité, évaluée par un organisme agréé ou certifié reconnu par les autorités publiques relatifs aux investissements pour les personnes à besoins spécifiques, après réalisation de travaux.
+Pour un même investissement, les majorations des taux d'intervention visées à l'alinéa 2 ne peuvent pas être cumulées.
+§ 2. Le taux d'intervention pour la subvention visée à l'article R.IV.20-2 s'élève à cinquante pour cent du montant des dépenses mobilières.
+§ 2. Pour être prise en compte, la demande de subvention porte :
+1° sur un montant minimum de 600 euros de subvention estimée au taux de référence de 50 % en matière d'investissements mobiliers visés à l'article R.IV.20-2 ;
+2° sur un montant minimum de 5.000 euros de subvention estimée au taux de référence de 60 % en matière d'investissements immobiliers visés à l'article R.IV.20-1.
+Dans le cas où une demande de subvention présente des investissements mobiliers et immobiliers, le montant minimum est de 5.000 euros de subvention estimée au taux de référence de 60 %
+Le montant des dépenses éligibles atteint le seuil minimum de subvention précité.
+
+### Section 5. Modalités particulières pour le subventionnement par appel à projets
+
+Art. R.IV.24. La subvention visée à l'article D.IV.19 peut être octroyée complémentairement à la suite d'un appel à projets dont le règlement est approuvé par le Gouvernement conformément à l'article R.IV.3.
+
+### Section 6. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.25.§ 1er. La maison du tourisme adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. A l'exception de l'hypothèse où une avance est prévue dans la décision d'octroi, toute liquidation intermédiaire ou finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses ou investissements dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses ou investissements est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses ou investissements envisagés ;
+3° au planning de réalisation.
+Toutefois, pour autant que l'objet pour lequel la subvention est accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+Les pièces justificatives des dépenses ou investissements sont prises en compte au plus tôt à la date d'introduction de la demande et pour autant que les marchés publics y afférents n'aient pas été attribués à cette date, à l'exception des frais, visés à l'article R.IV.20-1, § 1er, 4°.
+§ 5. En fonction des pièces justificatives reçues et pour autant que le projet subventionné soit finalisé dans sa globalité, aucune subvention ne pourra être liquidée lorsque le montant de la subvention est inférieur aux montants minimums de subvention, visés à l'article [¹ R.IV.23, § 2]¹.
+§ 6. Tourisme Wallonie arrête le montant exact à payer à la maison du tourisme dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+[¹ La subvention peut être liquidée, soit, à la maison du tourisme certifiée, soit, à un pouvoir subordonné qui dispose d'un droit de propriété ou de tout autre droit réel démembré ou d'une concession sur les locaux qui abritent la maison du tourisme, à l'exception des dépenses visées à l'article R.IV.20-2.]¹
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses ou investissements prévus par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses ou investissements est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+A dater de la décision d'octroi de la subvention, visée à l'article R.IV.20-1, la maison du tourisme transmet à Tourisme Wallonie un rapport de suivi de la subvention, à minima semestriellement.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse à la maison du tourisme, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. Les travaux, livraisons de fournitures ou prestations de services se terminent au plus tard à la date reprise dans l'arrêté d'octroi de subvention.
+§ 10. La période d'éligibilité des dépenses est mentionnée dans l'arrêté d'octroi de la subvention.
+§ 11. Aucune dérogation dans le programme d'exécution de la subvention n'est accordée, sauf cas de force majeure, de cas fortuit, ou d'éléments indépendants de la volonté du demandeur. Il revient dans ce cas au demandeur de requérir un report du délai d'exécution auprès de Tourisme Wallonie. La requête est accompagnée d'éléments probants qui atteste de la force majeure, du cas fortuit ou des éléments indépendants de la volonté du demandeur ainsi que d'un nouveau planning de réalisation des actes et travaux. Tourisme Wallonie décide de l'octroi ou du refus d'un délai complémentaire.
+
+----------
+(1)<ARW 2025-05-22/09, art. 43, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 4. Subventions et appels à projet pour les infrastructures et le matériel des offices du tourisme
+
+### Section 1re. Objet de la subvention
+
+### Sous-section 1 ère . - Subvention relative aux biens immobiliers
+
+Art. R.IV.27-1.§ 1er. Les catégories de dépenses subventionnables se rapportent :
+1° à l'acquisition d'un terrain ou d'un bâtiment en vue d'y établir ou d'y accueillir les locaux principaux d'accueil et d'information d'un office du tourisme.
+Le coût d'acquisition d'un terrain et ou d'un bâtiment est établi sur base du coût réel d'acquisition augmenté des frais notariés, des frais d'acte et des droits d'enregistrement.
+Le coût de l'acquisition fait l'objet d'une expertise réalisée par un expert indépendant mandaté par l'acquéreur et n'intervenant pas dans la transaction en qualité de commissionnaire vendeur ou acheteur.
+Le cas échéant, le coût de l'acquisition est plafonné au montant de l'expertise.
+Le coût de l'expertise est à charge du demandeur et n'entre pas dans le calcul du montant de la subvention ;
+2° aux travaux de construction, d'aménagement, de rénovation, de modernisation ou d'agrandissement des biens immobiliers destinés à contenir les locaux d'accueil et d'information d'un office du tourisme.
+Sont pris en considération les espaces accessibles au public en vue de permettre à l'office du tourisme d'assurer ses missions décrétales et limités :
+a) aux accès et locaux d'accueil et d'information ;
+b) aux sanitaires accessibles au public, ceux-ci comprendront au minimum un espace accessible aux PMR ;
+c) aux techniques spéciales (travaux d'électricité générale, de plomberie, de sanitaire, ...) dédiées aux superficies éligibles précitées ;
+d) aux travaux d'impétrants limités aux travaux de raccordement entre la voirie et le bâtiment considéré ;
+e) à l'aménagement d'un parking réservé à l'usage des activités de l'office du tourisme et répondant aux normes d'aménagement de l'espace public wallon ;
+f) à l'installation de modules d'informations touristiques extérieurs situés dans les limites de la parcelle cadastrale sur laquelle s'inscrit le bâtiment de l'office du tourisme ou des parcelles cadastrales adjacentes, interactifs ou non, destinés à la diffusion des supports virtuels de promotion touristique ;
+[¹ g) l'installation d'un comptoir d'accueil ;
+h) une enseigne d'identification ;
+i) un dispositif de sécurisation intérieur des locaux ou extérieur des bâtiments.]¹
+3° aux frais d'expertise d'organismes agréés ou certifiés reconnus par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques, au plus tôt deux ans avant l'introduction de la demande de subvention et à hauteur de cinquante pour cent maximum de leur montant ;
+4° en complément des travaux, visés aux 1° et 2°, pour ce qui concerne les dépenses en investissement, les dépenses relatives aux honoraires d'architecte et les dépenses d'assistance à maîtrise d'ouvrage concernant la conception du projet, sont prises en compte aux conditions suivantes :
+a) elles ont été engagées au plus tôt deux ans avant l'introduction de la demande de subvention ;
+b) elles ont été engagées dans le respect de la réglementation relative aux marchés publics ;
+c) les dépenses relatives aux honoraires d'architecte ont été fixées selon le barème de l'ordre des architectes ;
+d) elles sont liées à un projet qui lui-même a été engagé budgétairement ;
+e) elles sont prises en considération à hauteur de quinze pour cent maximum du coût de travaux subventionnés.
+[¹ Les actes et les travaux visés aux 1° et 2° ont un caractère immobilier y compris les biens immeubles par incorporation.]¹
+§ 2. Le Ministre peut préciser ou compléter les dépenses subventionnables, visées au paragraphe 1er.
+[¹ ...]¹.
+§ 3. Aucune subvention d'investissement n'est octroyée pour les dépenses :
+1° pour les espaces affectés à d'autres fonctions que celles de l'office du tourisme ;
+2° pour des études et expertises, à l'exception de celles visées au § 1er, 4° ;
+3° pour les frais d'entretien et de maintenance des investissements réalisés ;
+4° pour les biens ou parties de biens à usage privé ;
+5° pour les locaux administratifs de l'office du tourisme, sauf ceux intégrés dans les espaces d'accueil ;
+6° pour les biens ou parties de biens à usage commercial.
+En cas d'acquisition ou de travaux incluant à la fois des espaces destinés aux touristes et des locaux inéligibles en vertu du paragraphe 2, les dépenses éligibles sont prises en compte au prorata de la superficie au sol de la partie destinée aux touristes.
+§ 4. Les dépenses ou investissements consécutifs à des dégâts, ayant fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres dépenses.
+
+----------
+(1)<ARW 2025-05-22/09, art. 44, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.27-2. [¹ Les catégories de dépenses subventionnables visées à l'article R.IV.27-2, § 1er, et qui se rapportent :
+1° au matériel de gestion, sont :
+a. les ordinateurs de bureau ;
+b. les accessoires des ordinateurs visés au a. ;
+c. le matériel serveur ;
+d. les photocopieuses multifonctions ;
+e. les smartphones et tablettes ;
+f. l'écran tactile ;
+g. le support digital permettant la diffusion en continu d'information touristiques ;
+h. le matériel de diffusion ;
+i. le matériel permettant la réalisation de montages vidéo ou autres ;
+j. le matériel de prévention des risques et sinistres qui ne peut pas faire l'objet d'une subvention visée à l'article R.IV.27-1 ;
+k. la caisse enregistreuse ;
+l. la centrale téléphonique ;
+2° au mobilier destiné à l'aménagement du bureau d'accueil, sont :
+a. les chaises, fauteuils et tables pour la création d'un coin salon destiné à l'accueil des touristes ;
+b. le mobilier destiné à l'aménagement d'un espace de jeux pour enfants ;
+c. les présentoirs fixes ou mobiles ;
+d. les stations de gonflage mobile de pneus de vélo ;
+e. les tonnelles ;
+f. les stand à destination des foires ou salons ;
+g. le mobilier destiné au personnel du bureau d'accueil.
+Toute autre dépense non visée à l'alinéa 1er qui présente un lien avec le matériel de gestion ou le mobilier destiné à l'aménagement du bureau d'accueil est laissée à l'appréciation de Tourisme Wallonie.
+Les dépenses visées à l'alinéa 1er, 1°, a, sont plafonnées à hauteur de 1.200 euros hors T.V.A. par appareil.
+Les dépenses visées à l'alinéa 1er, 1°, e, sont plafonnées à hauteur de 800 euros hors T.V.A. par appareil.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 20, 006; En vigueur : 01-07-2025>
+
+### Sous-section 2. - Subvention relative aux biens mobiliers R.IV.27-2. § 1er. Les catégories de dépenses subventionnables se rapportent au mobilier d'accueil et au matériel de gestion destinés aux infrastructures des offices du tourisme.
+
+Le Ministre précise les dépenses subventionnables, visées à l'alinéa 1er.
+Le Ministre peut décider de plafonner les catégories de dépenses.
+§ 2. Aucune subvention d'investissement n'est octroyée pour les dépenses qui n'auraient pas été précisées par le Ministre, ainsi que pour une utilisation privée de ces biens.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.28-1. La liste visée à l'article D.IV.28, § 1er, 3°, correspond à la liste des dépenses subventionnables établie à l'article R.IV.27-1, § 1er.
+
+Art. R.IV.28-2.§ 1er. L'octroi de subventions est subordonné aux conditions suivantes :
+1° la demande de subvention a pour finalité d'améliorer les locaux d'accueil et d'information d'un office du tourisme ;
+2° [¹ ...]¹ ;
+3° les dépenses ou investissements faisant l'objet d'une demande de subvention doivent débuter au plus tôt à la date d'introduction de la demande, à l'exception des services d'architecte et d'assistance à maîtrise d'ouvrage liées à la conception et au suivi du projet ;
+4° sauf en cas d'acquisition immobilière ou mobilière, l'office du tourisme doit disposer d'un droit de propriété ou d'un droit réel démembré sur l'ensemble des biens immobiliers qui font l'objet des investissements. A défaut, il dispose d'une concession de service public sur les biens concernés par les investissements, passée entre autorités publiques et obtient l'accord du propriétaire sur les investissements réalisés. Le droit de propriété, le droit réel démembré ou la concession doit avoir une durée suffisante pour garantir le maintien des conditions d'octroi et d'emploi de la subvention visées à l'article D.IV.7, § 2.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet est adressée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention, visée à l'article R.IV.27-1, est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° des informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'opportunité touristique et la nécessité des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+3° un estimatif détaillé des dépenses ou des investissements envisagés et le cas échéant, le(s) cahier(s) des charges ;
+4° à l'exception des acquisitions à caractère mobilier, un plan coté des investissements envisagés, sauf dans le cadre de dossiers ayant recours à un montage juridique particulier tel que le mécanisme de conception-réalisation ;
+5° un planning de réalisation des dépenses ou investissements souhaités ;
+6° à l'exception des acquisitions à caractère mobilier, une copie du titre d'un droit de propriété ou d'un droit réel démembré sur les biens immeubles où se réalisent les investissements envisagés, ou à défaut de la concession de service public ;
+7° le cas échant, l'expertise réalisée par un expert indépendant pour l'acquisition d'immeuble, telle que visée à l'article R.IV.27-1, § 1er ;
+8° l'approbation de la part des instances décisionnelles quant aux investissements envisagés et leur engagement quant à leur réalisation ;
+9° la convention de partenariat conclue entre l'office du tourisme et la maison du tourisme et le cas échéant, une déclaration sur l'honneur d'obtenir la certification en tant qu'office du tourisme accompagné du projet de convention précitée avant l'engagement juridique de la subvention ;
+10° pour les associations sans but lucratif ayant plus de deux années d'existence, les bilans et comptes de résultat des deux dernières années.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+L'office du tourisme produit à la demande de Tourisme Wallonie les documents de marchés publics, permis et autorisations requis, au plus tard à la première liquidation de la subvention.
+La demande de subvention visée à l'article R.IV.27-2 est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à l'objet des dépenses ou investissements envisagés ;
+3° un estimatif détaillé des dépenses ;
+4° un planning de réalisation des dépenses ou des investissements souhaités ;
+5° l'approbation de la part des instances décisionnelles quant aux investissements envisagés et leur engagement quant à leur réalisation.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+L'office du tourisme produit, à la demande de Tourisme Wallonie, les documents de marchés publics, permis et autorisations requis, au plus tard à la première liquidation de la subvention.
+§ 3. Tourisme Wallonie notifie à l'office du tourisme, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+L'office du tourisme transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie à l'office du tourisme le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+----------
+(1)<ARW 2025-05-22/09, art. 46, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.28-2. [¹ Le formulaire de subvention visé à l'article R.IV.28-2, § 2, alinéa 2, 1° et alinéa 5, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 21, 006; En vigueur : 01-07-2025>
+
+### Section 3. Modalités d'octroi de la subvention
+
+Art. R.IV.29.§ 1er. Pour les demandes de subvention visés à l'article R.IV.27-1 dont le montant est inférieur ou égal à 25.000 euros, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision à l'office du tourisme, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+Passé ce délai, en l'absence de décision, la demande de subvention est réputée rejetée.
+[¹ ...]¹.
+§ 2. [¹ Pour les demandes de subvention visées à l'article R.IV.27-1 dont le montant est supérieur à 25.000 euros, le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie à l'office du tourisme, par envoi certifié, dans un délai que le Ministre fixe]¹.
+Passé ce délai, en l'absence de décision, la demande de subvention est réputée rejetée.
+[¹ ...]¹.
+§ 3. Pour les demandes de subventions, visées à l'article R.IV.27-2, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision à l'office du tourisme, par envoi certifié]¹ dans un délai fixé par le Ministre.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 4. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 47, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.29. [¹ § 1er. Tourisme Wallonie notifie sa décision visée à l'article R.IV.29, § 1er, dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.
+§ 2. Tourisme Wallonie notifie la décision visée à l'article R.IV.29, § 2, dans un délai d'un an, prorogeable à deux ans, à partir de la notification du caractère complet de la demande.
+§ 3. Tourisme Wallonie notifie sa décision visée à l'article R.IV.29, § 3, dans un délai de nonante jours à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 22, 006; En vigueur : 01-07-2025>
+
+### Section 4. Taux et montant de la subvention
+
+Art. R.IV.30.§ 1er. Le taux d'intervention pour la subvention, visée à l'article [¹ R.IV.27-1]¹, s'élève à soixante pour cent maximum du montant des dépenses relatives aux acquisitions, travaux de construction, d'aménagement, d'agrandissement et d'équipement.
+Le taux d'intervention est majoré de dix pour cent lorsque les travaux, fournitures ou services :
+1° permettent l'amélioration de la performance énergétique conformément à l'annexe 19. L'évaluation de l'amélioration de la performance énergétique est réalisée selon la méthodologie arrêtée par le Ministre ;
+2° permettent l'amélioration de l'accessibilité, évaluée par un organisme agréé ou certifié reconnu par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques après réalisation de travaux.
+Pour un même investissement, les majorations de taux ne peuvent être cumulées.
+§ 2. Le taux d'intervention pour la subvention, visée à l'article [¹ R.IV.27-2]¹, s'élève à cinquante pour cent du montant des dépenses mobilières.
+§ 3. Pour être prise en compte, la demande de subvention porte :
+1° sur un montant minimum de 600 euros de subvention estimée au taux de référence de 50% en matière d'investissements mobiliers ;
+2° sur un montant minimum de 5.000 euros de subvention estimée au taux de référence de 60% en matière d'investissements immobiliers.
+[¹ ...]¹.
+Le montant des dépenses éligibles atteint le seuil minimum de subvention précité.
+
+----------
+(1)<ARW 2025-05-22/09, art. 48, 002; En vigueur : 01-07-2025>
+
+### Section 5. Modalités particulières pour le subventionnement par appel à projets
+
+Art. R.IV.31. La subvention visée à l'article D.IV.26 peut être octroyée complémentairement à la suite d'un appel à projets dont le règlement est approuvé par le Gouvernement conformément à l'article R.IV.3.
+
+### Section 6. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.32.§ 1er. L'office du tourisme adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Sauf avance prévue dans la décision d'octroi, toute liquidation intermédiaire ou finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses ou investissements dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses ou investissements est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses ou investissements envisagés ;
+3° au planning de réalisation.
+Toutefois, pour autant que l'objet pour lequel la subvention est accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+Les pièces justificatives des dépenses ou investissements sont prises en compte au plus tôt à la date d'introduction de la demande et pour autant que les marchés publics y afférents n'aient pas été attribués à cette date, à l'exception des frais, visés à l'article [¹ R.IV.28-2, § 1er, 2°]¹.
+§ 5. En fonction des pièces justificatives reçues et pour autant que le projet subventionné soit finalisé dans sa globalité, aucune subvention ne sera liquidée si le montant de la subvention est inférieur aux montants minimums de subvention, visés à l'article R.IV.30, § 2.
+§ 6. Tourisme Wallonie arrête le montant exact à payer à l'office du tourisme dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+[¹ La subvention peut être liquidée, soit, à l'office du tourisme certifié, soit, à un pouvoir subordonné qui dispose d'un droit de propriété ou de tout autre droit réel démembré ou d'une concession sur les locaux qui abritent l'office du tourisme, à l'exception des dépenses visées à l'article R.IV.27-2.]¹
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses ou investissements prévus par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses ou investissements est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+A dater de la décision d'octroi de la subvention, visée à l'article R.IV.27-1, l'office du tourisme transmet à Tourisme Wallonie un rapport de suivi de la subvention, a minima semestriellement.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse à l'office du tourisme, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. Les travaux, livraisons de fournitures ou prestations de services se terminent au plus tard à la date reprise dans l'arrêté d'octroi de subvention.
+§ 10. La période d'éligibilité des dépenses est stipulée dans l'arrêté d'octroi de la subvention.
+§ 11. Aucune dérogation dans le programme d'exécution de la subvention n'est accordée, sauf cas de force majeure, de cas fortuit, ou d'éléments indépendants de la volonté du demandeur. Il revient dans ce cas au demandeur de requérir un report du délai d'exécution auprès de Tourisme Wallonie. La requête est accompagnée d'éléments probants qui attestent de la force majeure, du cas fortuit ou des éléments indépendants de la volonté du demandeur ainsi que d'un nouveau planning de réalisation des actes et travaux. Tourisme Wallonie décide de l'octroi ou du refus d'un délai complémentaire.
+
+----------
+(1)<ARW 2025-05-22/09, art. 49, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 5. Subventions et appels à projets pour la promotion touristique aux maisons du tourisme et offices du tourisme
+
+### Section 1re. Objet de la subvention
+
+Art. R.IV.34.§ 1er. Les catégories de dépenses subventionnables pour la réalisation d'actions ou de campagnes de promotion par les maisons du tourisme portent sur :
+1° la conception, la réalisation et la diffusion de supports promotionnels ;
+2° la réalisation de campagnes de promotion dont la réalisation de spots publicitaires, d'actions e-marketing ou de campagnes sur les réseaux sociaux ;
+3° les relations avec la presse dont les conférences de presse ou l'accueil de journalistes ;
+4° les frais de traduction en ce compris le langage des signes inclus ;
+5° les droits d'auteur afférents en ce compris les droits dus à la Société Belge des Auteurs, Compositeurs et Editeurs ;
+6° les frais de mission et de participation à des foires, salons, actions presse, formations ;
+7° les objets promotionnels ;
+8° les bracelets d'entrée à un évènement organisé par la maison du tourisme ;
+9° les animations et prestations artistiques destinées directement à la promotion d'un évènement organisé par la maison du tourisme.
+§ 2. [¹ ...]¹.
+§ 3. Les catégories de dépenses subventionnables pour la réalisation d'actions ou de campagnes de promotion par les offices du tourisme portent sur :
+1° la conception, réalisation et diffusion de supports promotionnels ;
+2° les campagnes de promotion dont la réalisation de spots publicitaires, d'actions e-marketing, ou de campagnes sur les réseaux sociaux ;
+3° les relations avec la presse dont les conférences de presse ou l'accueil de journalistes ;
+4° les droits d'auteur afférents en ce compris les droits dus à la Société Belge des Auteurs, Compositeurs et Editeurs ;
+5° les objets promotionnels ;
+6° les bracelets d'entrée à un évènement organisé par l'office du tourisme ;
+7° [¹ ...]¹;
+8° les animations et prestations artistiques destinées directement à la promotion d'un évènement organisé par l'office du tourisme.
+§ 4. Le Ministre peut préciser les dépenses subventionnables, visées aux paragraphes 1er et 3.
+Le Ministre peut décider de plafonds de subventionnement par catégorie de dépenses.
+§ 5. Les dépenses consécutives à des dégâts, ayant fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclues des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres dépenses.
+
+----------
+(1)<ARW 2025-05-22/09, art. 50, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.34. [¹ Les dépenses éligibles visées à l'article R.IV.34, § 1er, 6° sont conditionnées à une participation active de la maison du tourisme concernée aux évènements listés.
+Sont notamment considérées comme une participation active :
+1° la promotion de ses actions ou de son territoire ;
+2° le fait de dispenser tout ou partie de la formation ;
+3° la tenue d'un stand d'accueil ou d'information lors d'événements à vocation touristique ;
+4° l'organisation de conférences ou ateliers en lien avec le domaine touristique ;
+5° la distribution de matériel promotionnel spécifique au territoire de la maison du tourisme ;
+6° la participation à des tables rondes ou discussions sur des thématiques touristiques ;
+7° la coordination d'activités ou d'animations visant à attirer et informer les visiteurs.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 23, 006; En vigueur : 01-07-2025>
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.35. § 1er. L'octroi de subventions est subordonné aux conditions suivantes :
+1° le formulaire de subvention doit être introduit par la maison du tourisme ou l'office du tourisme dans le délai précisé par le Ministre ;
+2° les dépenses faisant l'objet d'une demande de subvention doivent débuter au plus tôt au 1er janvier de l'année de la date de l'introduction de la demande.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet doit être communiquée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à l'objet des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+3° un estimatif détaillé des dépenses envisagées.
+Le Ministre peut préciser le contenu minimal de cet estimatif ;
+4° un planning de réalisation des dépenses souhaitées.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+§ 3. Tourisme Wallonie notifie à la maison du tourisme ou à l'office du tourisme, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+La maison du tourisme ou l'office du tourisme transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie à la maison du tourisme ou à l'office du tourisme le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+Art. AM.IV.35. [¹ § 1er. La maison du tourisme introduit le formulaire de subvention visé à l'article R.IV.35. § 1er, 1°, au plus tard le 31 mars de l'année pour laquelle la subvention est demandée.
+L'office du tourisme introduit le formulaire de subvention visé à l'article R.IV.35. § 1er, 1°, au plus tard le 30 septembre de l'année pour laquelle la subvention est demandée.
+§ 2. L'estimatif détaillé visé à l'article R.IV.35, § 2, 3°, reprend les éléments suivants en fonction des catégories de dépenses subventionnables. Pour ce qui relève :
+1° de la conception, la réalisation et la diffusion de supports promotionnels : les types de supports envisagés, les usages et volumes envisagés ainsi que l'estimation des coûts associés à chaque support ;
+2° de la réalisation de campagnes de promotion, dont la réalisation de spots publicitaires, d'actions e-marketing ou de campagnes sur les réseaux sociaux : les médias envisagés, une brève description des actions, spots ou campagnes envisagés ainsi que l'estimation des coûts y associés ;
+3° des relations avec la presse, dont les conférences de presse et l'accueil de journalistes : les actions envisagées, le nombre de personnes concernées ainsi que l'estimation des coûts y associés ;
+4° des frais de traduction des maisons du tourisme, en ce compris le langage des signes : l'estimation des volumes à traduire, du nombre de langues, et des coûts y associés ;
+5° des droits d'auteurs afférents, en ce compris les droits dus à la Société Belge des Compositeurs et Editeurs : l'estimation des éléments à payer et des coûts y associés ;
+6° des frais de mission et de participation des maisons du tourisme à des foires, salons, actions presse et formations : l'estimation des missions envisagées, du nombre de jours et de personnes concernées ainsi que l'estimation des coûts y associés ;
+7° des objets promotionnels : les différents types d'objets envisagés, les volumes envisagés ainsi que l'estimations des coûts associés à chaque type d'objet ;
+8° des bracelets d'entrée à un évènement organisé par la maison du tourisme : les volumes envisagés et les coûts y associés ;
+9° des animations et prestations artistiques destinées directement à la promotion d'un évènement organisé par la maison du tourisme : les artistes envisagés, les durées et dates des prestations dans la mesure du possible, ainsi que l'estimation des coûts y associés.
+§ 3. Le formulaire de subvention reprend les données telles que visées au sein de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 24, 006; En vigueur : 01-07-2025>
+
+### Section 3. Modalités d'octroi de la subvention
+
+Art. R.IV.36.§ 1er. [¹ Le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie à la maison du tourisme ou à l'office du tourisme, par envoi certifié, dans un délai que le Ministre fixe]¹.
+Passé ce délai, en l'absence de décision, la demande de subvention est réputée rejetée.
+[¹ ...]¹.
+§ 2. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 51, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.36. [¹ Tourisme Wallonie notifie la décision visée à l'article R.IV.36 dans un délai de nonante jours à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 25, 006; En vigueur : 01-07-2025>
+
+### Section 4. Taux et montant de la subvention
+
+Art. R.IV.37. § 1er. Le calcul du montant maximum annuel de la subvention aux maisons du tourisme est établi par Tourisme Wallonie comme suit :
+Un forfait de 20.000 euros par maison du tourisme, augmenté de :
+1° 500 euros par commune membre de la maison du tourisme au 1er novembre de l'année N-1 ;
+2° 750 euros par attraction touristique certifiée située dans le ressort de la maison du tourisme au 1er novembre de l'année N-1 ;
+3° 750 euros par tranche de deux cents lits disponibles et certifiés dans le ressort de la maison du tourisme au 1er novembre de l'année N-1.
+Le montant total des subventions pour la promotion touristique octroyées annuellement à une maison du tourisme ne peut toutefois excéder 75.000 euros.
+Le taux d'intervention pour la subvention est fixé à cent pour cent.
+§ 2. Le montant maximum annuel de la subvention aux offices du tourisme est fixé à 10.000 euros.
+Le taux d'intervention pour la subvention est fixé à septante pour cent.
+
+### Section 5. Contenu des appels à projets
+
+### Section 6. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.39. § 1er. La maison du tourisme ou l'office du tourisme adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations finales sur l'exécution de l'objet de la subvention dont les mentions sont arrêtées par le Ministre.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+Toutefois, pour autant que l'objet pour lequel la subvention est accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+§ 6. Tourisme Wallonie arrête le montant exact à payer à la maison du tourisme ou à l'office du tourisme dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse à la maison du tourisme ou à l'office du tourisme, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Tourisme Wallonie peut établir des modalités particulières relatives au traitement de la demande.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses et des investissements est mentionnée dans l'arrêté d'octroi de la subvention.
+
+Art. AM.IV.39. [¹ Les informations visées à l'article R.IV.39, § 3, 5° , sont précisées au sein de l'arrêté de subventionnement.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 26, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 6. Subvention aux maisons du tourisme et aux offices du tourisme pour la promotion des itinéraires permanents et des produits d'itinérance permanents
+
+Art. R.IV.40. La maison du tourisme ou l'office du tourisme ne peut pas vendre la carte ou le descriptif de promenade à un prix qui dépasse 10 euros par exemplaire.
+Le Ministre est habilité à adapter le montant prévu à l'alinéa 1er.
+
+Art. R.IV.41-1. § 1er. L'octroi de subventions est subordonné aux conditions suivantes :
+1° le formulaire de subvention est introduit par la maison du tourisme ou l'office du tourisme dans le délai précisé par le Ministre ;
+2° la demande de subvention porte sur une carte ou un descriptif de promenade qui reprend un ou plusieurs itinéraires permanents ou produits d'itinérance permanents autorisés préalablement par Tourisme Wallonie.
+La carte est établie à l'échelle, laquelle est clairement indiquée sur la couverture. Elle reporte les tracés des itinéraires permanents autorisés, en précise les longueurs et les niveaux de difficulté et identifie les types d'usagers concernés. Elle mentionne également les équipements destinés à l'accueil et à l'information du touriste, ainsi que les équipements du produit d'itinérance.
+Le descriptif de promenade reprend l'intitulé de l'itinéraire permanent autorisé ou du produit d'itinérance, le lieu de départ, la longueur ou le temps de parcours moyen, les types d'usagers concernés, l'accessibilité et le niveau de difficulté. Il mentionne également les équipements destinés à l'accueil et à l'information du touriste, ainsi que les équipements du produit d'itinérance.
+Le Ministre peut fixer d'autres prescriptions littérales ou graphiques, caractéristiques, indications ou mentions obligatoires que doivent contenir la carte ou le descriptif de promenade.
+La carte ou le descriptif de promenade est au moins bilingue, et une des deux langues est le français.
+Les dépenses ou investissements qui font l'objet d'une demande de subvention débutent au plus tôt à la date d'introduction de la demande, à l'exception des services de conception des cartes ou des descriptifs de promenade relatifs aux itinéraires permanents ou aux produits d'itinérance.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet est communiquée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'intérêt ou l'opportunité touristique des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+3° l'estimatif détaillé des dépenses ou des investissements envisagés.
+Le Ministre peut préciser le contenu minimal de cet estimatif ;
+4° les numéros d'autorisation des itinéraires permanents ou des produits d'itinérances ;
+5° le modèle de la carte de promenade ou du descriptif de promenade envisagé, selon les modalités visées au § 1er ;
+6° le planning de réalisation des dépenses ou investissements souhaités ;
+7° l'engagement de la maison de tourisme ou de l'office du tourisme de ne pas vendre la carte ou le descriptif de promenade à un prix qui dépasse celui fixé à l'article R.IV.40 ;
+8° l'engagement de la maison de tourisme ou de l'office du tourisme de ne pas vendre les cartes ou les descriptifs de promenades dans un réseau de distribution plus large que celui couvert par les organismes touristiques locaux.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande de subvention.
+§ 3. Tourisme Wallonie notifie à la maison du tourisme ou à l'office du tourisme, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+La maison du tourisme ou l'office du tourisme transmet à Tourisme Wallonie les informations manquantes dans les quinze jours de la notification prévue à l'alinéa 1er. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie à la maison du tourisme ou à l'office du tourisme le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+Art. AM.IV.41-1. [¹ § 1er. La maison du tourisme ou l'office du tourisme introduit le formulaire de subvention visé à l'article R.IV.41-1, § 1er, 1°, au plus tard le 30 septembre de l'année pour laquelle la subvention est demandée.
+§ 2. L'estimatif détaillé visé à l'article R.IV.41-1. § 2, 3°, tient compte des éléments suivants :
+1° les dimensions de la carte ou du descriptif de promenade envisagé ;
+2° le contenu précis de la carte ou du descriptif de promenade envisagé ;
+3° le nombre d'exemplaires envisagés.
+§ 3. Le formulaire de subvention reprend les données telles que visées au sein de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 27, 006; En vigueur : 01-07-2025>
+
+Art. R.IV.41-2.§ 1er. Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision à la maison du tourisme ou à l'office du tourisme, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+Passé ce délai, en l'absence de décision, la demande de subvention est réputée rejetée.
+[¹ ...]¹.
+§ 2. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 52, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.41-2. [¹ Tourisme Wallonie notifie la décision visée à l'article R.IV.41-2, § 1er, dans un délai de nonante jours à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 27, 006; En vigueur : 01-07-2025>
+
+Art. R.IV.41-3. § 1er. La maison du tourisme ou l'office du tourisme adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+§ 2. Toute liquidation est conditionnée à la communication à Tourisme Wallonie, par envoi certifié, au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses ou investissements dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+Lorsque le dossier est complet, Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses ou investissements est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses ou investissements envisagés ;
+3° au planning de réalisation.
+Toutefois, pour autant que l'objet pour lequel la subvention est accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses ou investissements prévus par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses ou investissements est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 4. Tourisme Wallonie arrête la liquidation du montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+La subvention ne peut être liquidée qu'à la suite de l'édition de la carte ou du descriptif de promenade et sur production d'un exemplaire de la carte ou du descriptif à Tourisme Wallonie.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 5. Tourisme Wallonie peut établir des modalités particulières relatives au traitement de la demande.
+§ 6. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+
+Art. R.IV.42. Pour la carte de promenade, la subvention est forfaitairement fixée à 60 euros par décimètre carré de fond de carte et est plafonnée à 4.000 euros.
+Pour le descriptif de promenade, le taux d'intervention est fixé à quarante pour cent maximum du montant des dépenses éligibles et la subvention est plafonnée à 4.000 euros.
+
+### CHAPITRE 7. Subventions aux organismes touristiques par appel à projets pour la professionnalisation du secteur
+
+### Section 1re. Objet de la subvention
+
+### Section 2. Conditions d'octroi de la subvention
+
+### Section 3. Modalités d'octroi de la subvention
+
+### Section 4. Contenu des appels à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.48. § 1er. L'organisme touristique adresse à Tourisme Wallonie la demande de liquidation de la subvention par appel à projets accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° de tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations finales sur l'exécution de l'objet de la subvention.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme au règlement de l'appel à projets et à la demande de subvention.
+§ 6. Tourisme Wallonie arrête le montant exact à payer à l'organisme touristique dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse à l'organisme touristique, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le règlement de l'appel à projets peut préciser ou établir des modalités particulières relatives au traitement de la demande de liquidation.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+
+### CHAPITRE 8. Subventions par appel à projets aux organismes touristiques pour l'animation et la dynamisation territoriale
+
+### Section 1re. Objet de la subvention
+
+### Section 2. Conditions d'octroi de la subvention
+
+### Section 3. Modalités d'octroi de la subvention
+
+### Section 4. Contenu des appels à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.54. § 1er. L'organisme touristique adresse à Tourisme Wallonie la demande de liquidation de la subvention par appel à projets accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+Toute demande de liquidation de la subvention doit être communiquée, par envoi certifié, à Tourisme Wallonie, accompagnée des pièces requises.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° de tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations finales sur l'exécution de l'objet de la subvention.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme au règlement de l'appel à projets et à la demande de subvention.
+§ 6. Tourisme Wallonie arrête le montant exact à payer à l'organisme touristique dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse à l'organisme touristique, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le règlement de l'appel à projets peut préciser ou établir des modalités particulières relatives au traitement de la demande de liquidation.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+
+### Titre 3. Attractions touristiques
+
+### CHAPITRE 1er. Subventions pour le développement d'une attraction touristique
+
+### Section 1re. Objet de la subvention
+
+Art. R.IV.56.§ 1er. Les catégories de dépenses subventionnables se rapportent :
+1° aux travaux d'équipement, d'aménagement, d'amélioration de l'attraction certifiée, pour les parties de l'attraction touristique accessibles au public et favorisant l'accueil du public, [¹ ...]¹ à l'exclusion des parties de l'attraction exclusivement réservées à un usage privé ou des parties réservées à des groupes de touristes et inaccessibles aux touristes individuels.
+Sont pris en considération les travaux d'équipement, d'aménagement et d'amélioration du gros oeuvre fermé, les travaux de parachèvement, les travaux d'électricité, de chauffage, d'adduction d'eau, de conditionnement et d'épuration d'air, les sanitaires, les vestiaires et accessoires desdites parties de l'attraction, à l'exclusion des parties réservées exclusivement à l'usage privé.
+Tous les actes et travaux visés au 1° doivent avoir un caractère immobilier, y compris les biens immeubles par incorporation et tout bien meuble qui en raison de sa fonction, peut être considéré comme un immeuble par destination ;
+2° pour ce qui concerne les dépenses en investissement, les dépenses relatives aux honoraires d'architectes et les dépenses d'assistance à maîtrise d'ouvrage sont prises en compte aux conditions suivantes :
+a) elles ont été engagées, le cas échéant, au plus tôt deux ans avant l'introduction de la demande de subvention ;
+b) elles ont été engagées dans le respect de la réglementation relative aux marchés publics ;
+c) les dépenses relatives aux honoraires d'architecte ont été fixées selon le barème de l'ordre des architectes ;
+d) les dépenses sont relatives au projet qui est lui-même engagé budgétairement.
+Ces dépenses sont prises en considération à hauteur de quinze pour cent maximum du coût de travaux subventionnés ;
+3° aux travaux relatifs à l'aménagement de parkings destinés à l'accueil du touriste à l'exclusion des parties réservées exclusivement à des fins privées ;
+4° aux fournitures ou travaux relatifs à l'aménagement de sentiers et de chemins et à l'installation des éclairages extérieurs, dans le périmètre de l'attraction certifiée ;
+5° aux fournitures ou travaux relatifs à la signalétique touristique dans le périmètre de l'attraction certifiée ;
+6° aux équipements ou travaux relatifs à la signalisation touristique de l'attraction touristique. L'exploitant devra disposer de l'autorisation de placement pour tout équipement installé en dehors de sa propriété, pour une durée au minimum équivalente à celle de la durée d'octroi et d'emploi de la subvention, visée à l'article D.IV.7, § 2 ;
+7° aux équipements en mobiliers destinés aux touristes, à l'exclusion du mobilier réservé exclusivement à des fins privées, ou les travaux dans les locaux d'accueil de l'attraction touristique destinés aux touristes, à l'exclusion des locaux réservés exclusivement à des fins privées et collectives ;
+8° aux équipements ou services relatifs à la création ou la modification du site internet de l'attraction touristique ainsi que les travaux, fournitures ou services relatifs au support au contenu de la visite ;
+9° aux fournitures ou travaux relatifs à l'installation de borne de recharge électrique de véhicule à deux roues et plus ;
+10° aux fournitures, travaux ou services relatifs à la billetterie et à la récolte de données statistiques ;
+11° aux frais d'expertise d'organismes agréés ou certifiés reconnus par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques, au plus tôt deux ans avant l'introduction de la demande de subvention et à hauteur de cinquante pour cent maximum de leur montant.
+Le Ministre peut préciser ou compléter les dépenses subventionnables, visés au paragraphe 1er.
+Le Ministre peut décider de plafonds de subventionnement par catégorie de dépenses.
+En cas de subvention relative à un équipement touristique à destination de public à besoin spécifique, un contrôle doit être effectué, après la réalisation de celui-ci, par un organisme agréé ou certifié, reconnu par les autorités publiques.
+§ 2. Aucune subvention d'investissement n'est octroyée pour :
+1° les dépenses de personnel ;
+2° les dépenses liées aux frais d'entretien et de maintenance des investissements réalisés dans l'attraction certifiée ;
+3° les dépenses liées à la passation d'un éventuel marché de services pour la maintenance et l'entretien de l'attraction certifiée ;
+4° les dépenses pour les études et expertises, à l'exception de celles, visées au paragraphe 1er, 11° ;
+5° les dépenses pour les parties de l'attraction touristique certifiée réservées à des groupes de touristes et inaccessibles aux touristes individuels ;
+6° les dépenses pour les biens ou parties de biens à usage privé ou à usage administratif de l'attraction certifiée ;
+7° les dépenses pour les biens ou parties de biens à usage commercial de l'attraction certifiée ;
+8° les dépenses pour les services, fournitures et travaux relatifs aux aires de motor-homes.
+En cas de travaux, fournitures ou services incluant à la fois des espaces accessibles aux touristes et les locaux précités aux points 5° à 7°, les dépenses éligibles sont prises en compte au prorata de la superficie au sol de la partie destinée aux touristes individuels.
+§ 3. Les dépenses ou investissements consécutifs à des dégâts ayant fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+----------
+(1)<ARW 2025-05-22/09, art. 53, 002; En vigueur : 01-07-2025>
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.57.§ 1er. L'octroi de subvention est subordonné aux conditions suivantes :
+1° la demande de subvention porte sur une attraction qui rencontre les critères de la grille de certification, visée à l'article R.III.16, au plus tard au moment de la liquidation finale ;
+2° [¹ ...]¹ ;
+3° les dépenses ou investissements d'assistance à maîtrise d'ouvrage faisant l'objet d'une demande de subvention doivent débuter au plus tôt à la date d'introduction de la demande, à l'exception des services d'architecte et des dépenses d'assistance à maîtrise d'ouvrage liés à la conception et au suivi du projet ;
+4° l'exploitant doit disposer d'un droit de propriété ou d'un droit réel démembré sur l'ensemble des biens immobiliers où se situent les investissements envisagés. A défaut, il dispose d'une concession de service public sur les biens concernés par les investissements, passée entre autorités publiques, ou d'un bail et obtient l'accord du propriétaire sur les investissements réalisés. Le droit de propriété, le droit réel démembré, la concession ou le bail doit être d'une durée suffisante pour garantir le maintien des conditions d'octroi et d'emploi de la subvention, visées à l'article D.IV.7, § 2.
+Tourisme Wallonie se réserve le droit de demander l'actualisation de certains documents repris dans la grille de certification.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet est communiquée à Tourisme Wallonie accompagnée des informations requises.
+La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° des informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'opportunité touristique et la nécessité des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations :
+1° un estimatif détaillé des dépenses ou des investissements envisagés et le cas échéant, le(s) cahier(s) des charges.
+2° le cas échéant, un plan coté des investissements envisagés, sauf dans le cadre de dossiers ayant recours à un montage juridique particulier tel que le mécanisme de conception-réalisation ;
+3° un planning de réalisation des dépenses ou investissements souhaités ;
+4° une copie du titre d'un droit de propriété ou d'un droit réel démembré sur les biens immobiliers où se situent les investissements envisagés, ou à défaut une copie de la concession de service public ou d'un contrat de bail d'une durée suffisante pour garantir le maintien des conditions d'octroi et d'emploi de la subvention visées à l'art.D.IV.7, § 2.
+5° l'approbation de la part des instances décisionnelles quant aux investissements envisagés et leur engagement quant à leur réalisation ;
+6° le cas échéant, une déclaration sur l'honneur d'obtenir la certification attraction touristique avant la liquidation finale de la subvention ;
+7° le cas échéant, une déclaration sur l'honneur du respect par le demandeur de la subvention des obligations en matière d'aides de minimis dans le cas visé à l'article R.IV.59 ;
+8° les bilans et comptes de résultat des deux dernières années.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+Le demandeur produit les permis et autorisations requis, et le cas échéant, des documents de marchés publics, au plus tard à la première liquidation de la subvention.
+§ 3. Tourisme Wallonie notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Le demandeur transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie au demandeur le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+----------
+(1)<ARW 2025-05-22/09, art. 54, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.57. [¹ Le formulaire de subvention visé à l'article R.IV.57, § 2, alinéa 2, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 28, 006; En vigueur : 01-07-2025>
+
+### Section 3. Modalités d'octroi de la subvention
+
+Art. R.IV.58.§ 1er. Pour les demandes de subvention d'un montant inférieur ou égal à 25.000 euros, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision à l'attraction touristique, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 2. [¹ Pour les demandes de subvention dont le montant est supérieur à 25.000 euros, le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie à l'attraction touristique, par envoi certifié, dans un délai que le Ministre fixe]¹.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 3. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution du subventionnement.
+
+----------
+(1)<ARW 2025-05-22/09, art. 55, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.58. [¹ § 1er. Tourisme Wallonie notifie sa décision visée à l'article R.IV.58, § 1er, dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.
+§ 2. Tourisme Wallonie notifie la décision visée à l'article R.IV.58, § 2, dans un délai d'un an, prorogeable à deux ans, à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 30, 006; En vigueur : 01-07-2025>
+
+### Section 4. Taux et montant de la subvention
+
+Art. R.IV.59.§ 1er. Le taux d'intervention pour la subvention d'investissement est fixé à quarante pour cent maximum du montant des dépenses visées à l'article R.IV.56.
+Le taux d'intervention pour la subvention est majoré de dix pour cent lorsque les travaux, fournitures ou services permettent :
+1° l'amélioration de l'accueil des personnes à besoins spécifiques, sur la base d'une étude préalable réalisée par un organisme certifié, quant à l'opportunité des investissements projetés ;
+2° l'amélioration de l'accueil au minimum bilingue des touristes si l'attraction n'est pas bilingue ou trilingue et que l'attraction certifiée compte moins de quatre-vingts pour cent de visiteurs francophones dans les statistiques de fréquentation ;
+3° l'amélioration de la performance énergétique conformément à l'annexe 19, évaluée sur la base d'une méthodologie arrêtée par le Ministre.
+Tourisme Wallonie informe le bénéficiaire de la subvention du caractère de minimis de cette aide conformément à Règlement (UE) n° 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
+Le montant total des subventions accordées pour un bénéficiaire ne peut pas dépasser le montant maximal prévu par le Règlement (UE) n° 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
+Tourisme Wallonie, lorsqu'il reçoit une demande de subvention, détermine le montant des subventions de minimis [¹ octroyées]¹ au bénéficiaire au cours des trois [¹ années précédentes]¹.
+Le montant de la subvention [¹ octroyée]¹ ne peut pas dépasser le montant égal à la différence entre le plafond prévu à l'alinéa 4, et le montant déterminé conformément à l'alinéa 5.
+Lorsque le montant d'une subvention atteint le plafond prévu à l'alinéa 4, une nouvelle subvention peut uniquement être octroyée sur la base d'un nouveau projet, et ce au plus tôt [¹ trois ans après l'octroi]¹ de la subvention précédente.
+Toute demande de subvention est accompagnée des informations complètes sur les autres aides de minimis reçues de tout pouvoir ou organisme public au cours des trois années précédant la demande.
+Est exclu tout versement d'aides individuelles en faveur d'une entreprise qui fait l'objet d'une injonction de récupération non-exécutée émise dans une décision antérieure de la Commission déclarant une aide octroyée par le même Etat membre illégale et incompatible avec le marché intérieur.
+§ 2. Par dérogation au paragraphe 1er, le taux d'intervention pour la subvention d'investissement est fixé à soixante pour cent dès lors que :
+1° le demandeur est un pouvoir subordonné ou une association sans but lucratif répondant aux conditions visées à l'article D.IV.77 ;
+2° le choix des prestataires et des fournisseurs auxquels le bénéficiaire recourt pour la réalisation des investissements subventionnés est arrêté à la suite d'une procédure de mise en concurrence transparente, non-discriminatoire et inconditionnelle, telle que garantie par la loi du 17 juin 2016 relative aux marchés publics et de ses arrêtés d'exécution.
+Ce taux d'intervention pour la subvention est majoré de dix pour cent lorsque les travaux, fournitures ou services permettent :
+1° l'amélioration de l'accueil des personnes à besoins spécifiques, sur la base d'une étude préalable réalisée par un organisme certifié, quant à l'opportunité des investissements projetés ;
+2° l'amélioration de l'accueil au minimum bilingue des touristes si l'attraction n'est pas bilingue ou trilingue et que l'attraction certifiée compte moins de quatre-vingts pour cent de visiteurs francophones dans les statistiques de fréquentation ;
+3° l'amélioration de la performance énergétique, conformément à l'annexe 19, évaluée sur la base d'une méthodologie arrêtée par le Ministre.
+Pour un même investissement, les majorations des taux d'intervention ne peuvent être cumulées.
+Le montant de la subvention est plafonné à 1.500.000 euros sur trois ans.
+Si à l'instruction du dossier de subventionnement, Tourisme Wallonie conclut que la subvention relève du régime d'aides d'état au sens de l'article 107 du Traité de fonctionnement de l'Union européenne, il informe le bénéficiaire de la subvention du régime d'exemption dont fait l'objet cette aide conformément à l'article 53, § 8, à l'article 55, § 12, et à l'article 56, § 6, du Règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
+Le montant total de la subvention accordée ne peut pas dépasser le montant maximal de l'aide pour lequel est prévue une exemption de notification conformément à l'article 53, § 8, à l'article 55, § 12, et à l'article 56, § 6, du Règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
+Tourisme Wallonie, lorsqu'il reçoit une demande de subvention, détermine le montant de la subvention accordée au cours de l'exercice budgétaire au cours duquel la subvention demandée serait engagée si elle est accordée.
+Le montant de la subvention ne peut pas dépasser le montant égal à la différence entre le plafond prévu par l'alinéa 4 et le montant déterminé, conformément à l'alinéa 7.
+Lorsque le montant d'une subvention atteint le plafond prévu à l'alinéa 4, une nouvelle subvention peut uniquement être octroyée sur la base d'un nouveau projet et, ce, au plus tôt [¹ trois ans]¹ après l'engagement de la subvention précédente.
+Est exclu tout versement d'aides individuelles en faveur d'une entreprise qui fait l'objet d'une injonction de récupération non-exécutée émise dans une décision antérieure de la Commission déclarant une aide octroyée par le même Etat membre illégale et incompatible avec le marché intérieur.
+§ 3. Pour être prise en compte, la demande de subvention porte :
+1° sur un montant minimum de 1.500 euros de subvention estimée au taux de référence de 40% ou de 60% en matière d'investissements mobiliers, selon l'application du § 1er ou du § 2 ;
+2° sur un montant minimum de 2.500 euros de subvention estimée au taux de référence de 40% et de 60% en matière d'investissements immobiliers, selon l'application du § 1er ou du § 2.
+Dans le cas où une demande de subvention présenterait des investissements mobiliers et immobiliers, le montant minimum est de 2.500 euros de subvention estimée au taux de référence de 40% et de 60%, selon l'application du paragraphe 1er ou du paragraphe 2.
+Le montant des dépenses éligibles atteint le seuil minimum de subvention précité.
+§ 4. Le Gouvernement peut déroger aux taux de subventionnement et plafonds, visés au paragraphe 2, dans le cadre d'une subvention d'investissement exceptionnelle rencontrant les critères cumulatifs suivants :
+1° les investissements participent au rayonnement et à l'image de la Région en tant que destination touristique nationale ou internationale ;
+2° les investissements sont générateurs d'une création significative d'emplois ;
+3° les investissements sont générateurs de retombées directes et indirectes sur l'économie régionale.
+§ 5. Le cumul des subventions visées aux paragraphes 1er, 2 et 4 pour une même opération d'investissement est interdit.
+
+----------
+(1)<ARW 2025-05-22/09, art. 56, 002; En vigueur : 01-07-2025>
+
+### Section 5. Modalités particulières pour le subventionnement par appel à projets
+
+Art. R.IV.60. La subvention visée à l'article D.IV.55 peut être octroyée complémentairement à la suite d'un appel à projets dont le règlement est approuvé par le Gouvernement conformément à l'article R.IV.3.
+
+### Section 6. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.61. § 1er. Le bénéficiaire de la subvention adresse la demande de liquidation accompagnée des pièces requises à Tourisme Wallonie.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Sauf avance prévue dans la décision d'octroi de subventionnement, toute liquidation intermédiaire ou finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses ou investissements dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations finales sur l'état d'avancement de l'exécution de l'objet de la subvention dont les mentions sont précisées par le Ministre.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+Toutefois, pour autant que l'objet pour lequel la subvention est accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+Les pièces justificatives des dépenses ou investissements sont prises en compte au plus tôt à la date d'introduction de la demande et, le cas échéant, pour autant que les marchés publics y afférents n'aient pas encore été attribués.
+§ 5. En fonction des pièces justificatives reçues et pour autant que le projet subventionné soit finalisé dans sa globalité, aucune subvention ne sera liquidée si le montant de la subvention est inférieur au montant minimum de subvention, visés à l'article R.IV.59, § 3.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses ou investissements prévus par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses ou investissements est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+A partir de la date d'octroi de la subvention, le bénéficiaire transmet à Tourisme Wallonie un rapport de suivi de la subvention, a minima semestriellement.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. Les travaux, livraisons de fournitures ou prestations de services se terminent au plus tard à la date reprise dans l'arrêté d'octroi de subvention.
+§ 10. La période d'éligibilité des dépenses est stipulée dans l'arrêté d'octroi de la subvention.
+§ 11. Aucune dérogation dans le programme d'exécution de la subvention n'est accordée, sauf cas de force majeure, de cas fortuit, ou d'éléments indépendants de la volonté du demandeur. Il revient dans ce cas au demandeur de requérir auprès de Tourisme Wallonie un report du délai d'exécution. La requête est accompagnée d'éléments probants attestant de la force majeure, du cas fortuit ou des éléments indépendants de la volonté du demandeur ainsi que d'un nouveau planning de réalisation des actes et travaux. Tourisme Wallonie décide de l'octroi ou du refus d'un délai complémentaire.
+
+Art. AM.IV.61. [¹ Les informations visées à l'article R.IV.61, § 2, 5° , sont précisées au sein de l'arrêté de subventionnement.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 31, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 2. Subventions par appel à projets pour la professionnalisation du secteur
+
+### Section 1re. Objet de la subvention
+
+### Section 2. Conditions d'octroi de la subvention
+
+### Section 3. Modalités d'octroi de la subvention
+
+### Section 4. Contenu des appels à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.67. § 1er. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention par appel à projets accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+Toute demande de liquidation de la subvention doit être communiquée à Tourisme Wallonie, accompagnée des pièces requises.
+§ 2. Sauf avance prévue dans la décision d'octroi de subventionnement, toute liquidation est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° de tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme au règlement de l'appel à projets et à la demande de subvention.
+§ 5. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 6. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 7. Le règlement de l'appel à projets peut préciser ou établir des modalités particulières relatives au traitement de la demande de liquidation.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. La période d'éligibilité des dépenses et des investissements est mentionnée dans l'arrêté d'octroi de la subvention.
+
+### CHAPITRE 3. Subventions par appel à projets pour la promotion touristique
+
+### Section 1re. Objet de la subvention
+
+### Section 2. Conditions d'octroi de la subvention
+
+### Section 3. Modalités d'octroi de la subvention
+
+### Section 4. Contenu des appels à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.73. § 1er. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention par appel à projets accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+Toute demande de liquidation de la subvention doit être communiquée à Tourisme Wallonie, accompagnée des pièces requises.
+§ 2. Toute liquidation est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° de tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme au règlement de l'appel à projets et à la demande de subvention.
+§ 5. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 6. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 7. Le règlement de l'appel à projets peut préciser ou établir des modalités particulières relatives au traitement de la demande de liquidation.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. La période d'éligibilité des dépenses et des investissements est mentionnée dans l'arrêté d'octroi de la subvention.
+
+### Titre 4. Equipements touristiques
+
+### CHAPITRE 1er. Objet de la subvention
+
+Art. R.IV.75-1. § 1er. Les catégories de dépenses subventionnables se rapportent :
+1° à des travaux de construction, d'aménagement, de rénovation, de modernisation, d'agrandissement ou d'équipement destinés à rencontrer l'objet touristique visée à l'article D.IV.74 et relatifs à :
+a) l'aménagement et la valorisation touristique des sites naturels, des sites patrimoniaux, des sites de mémoire ou des sites historiques ;
+b) l'aménagement d'aires d'accueil de motor-homes équipées pour y passer la nuit, la modernisation ou l'agrandissement d'une aire d'accueil de motor-homes préexistante, équipée pour y passer la nuit, inscrite au schéma d'implantation des aires d'accueil de motor-homes, ci-après dénommé le SIAM, tel qu'arrêté par le Ministre ;
+2° à des fournitures ou travaux relatifs à la signalétique touristique pour autant que la demande émane d'une ville ou d'une commune ;
+3° à des équipements en lien fonctionnel avec un itinéraire permanent autorisé ou relatifs aux équipements complémentaires en lien fonctionnel avec un produit d'itinérance déjà autorisé et qui n'ont pas été repris dans l'autorisation de ce produit d'itinérance ;
+4° aux frais d'expertise d'organismes agréés ou certifiés reconnus par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques, au plus tôt deux ans avant l'introduction de la demande de subvention et à hauteur de cinquante pour cent maximum de leur montant ;
+5° complémentairement aux dépenses, visées au paragraphe 1er, 1° à 3°, les dépenses relatives aux honoraires d'architecte et les dépenses d'assistance à maîtrise d'ouvrage concernant la conception du projet, sont prises en compte aux conditions suivantes :
+a) elles ont été engagées au plus tôt deux ans avant l'introduction de la demande de subvention ;
+b) elles ont été engagées dans le respect de la réglementation relative aux marchés publics ;
+c) les dépenses relatives aux honoraires d'architecte ont été fixées selon le barème de l'ordre des architectes ;
+d) les dépenses sont relatives à un projet lui-même engagé budgétairement ;
+e) les dépenses sont prises en considération à hauteur de quinze pour cent maximum du coût des travaux subventionnés.
+Tous les équipements doivent avoir un caractère immobilier, y compris les biens immeubles par incorporation et tout bien meuble qui en raison de sa fonction, peut être considéré comme un immeuble par destination.
+En cas d'acquisition ou de travaux qui incluent à la fois des espaces à usage multiple, les dépenses éligibles sont prises en compte au prorata de la superficie au sol de la partie destinée aux touristes. En cas d'utilisation partagée des accès et des parkings, seule l'affectation touristique est prise en considération.
+En cas de subvention relative à un équipement touristique à destination d'un public à besoins spécifiques, un contrôle doit être effectué, après la réalisation de celui-ci, par un organisme agréé ou certifié, reconnu par les autorités publiques.
+Le Ministre peut préciser ou compléter les dépenses subventionnables visées au § 1er.
+Le Ministre peut décider de plafonds de subventionnement par catégorie de dépenses.
+§ 2. Aucune subvention d'investissement n'est octroyée pour les dépenses :
+1° en personnel ;
+2° en mobilier ;
+3° pour les locaux d'accueil et d'information touristique pour des bénéficiaires non certifiés par Tourisme Wallonie ;
+4° pour les frais d'étude et d'expertise, à l'exception du paragraphe 1er, 4° ;
+5° pour les frais d'entretien et de maintenance des investissements réalisés et les dépenses liées à la passation d'un éventuel marché de services pour la maintenance et l'entretien des investissements ;
+6° pour les biens ou parties de bien à usage privé ;
+7° pour les biens ou parties de bien à usage commercial.
+§ 3. Les dépenses ou investissements consécutifs à des dégâts, qui ont fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+R.IV.75-2. En ce qui concerne les dépenses relatives aux aires de motor-homes visées à l'article R.IV.75-1, § 1er, alinéa 1er, 1°, b), celles relatives aux impétrants sont limitées aux travaux de raccordement entre la voirie et l'aire de motor-homes.
+Le Ministre peut préciser les dépenses subventionnables visées à l'alinéa 1er.
+Le Ministre peut décider de plafonds de subventionnement par catégorie de dépenses.
+
+### CHAPITRE 2. Conditions d'octroi de la subvention
+
+Art. R.IV.76.§ 1er. L'octroi de subvention est subordonné aux conditions suivantes :
+1° [¹ ...]¹;
+2° les dépenses ou investissements qui font l'objet d'une demande de subvention débutent au plus tôt à la date d'introduction de la demande, à l'exception des services d'architecte et d'assistance à maîtrise d'ouvrage liés à la conception et au suivi du projet ;
+3° les équipements subsidiés ne peuvent rencontrer tous les critères de certification d'une attraction touristique ;
+4° sauf en cas d'installation d'une signalétique, tout demandeur devra disposer d'un droit de propriété ou d'un droit réel démembré sur l'ensemble des biens immobiliers où se situent les équipements. A défaut, il dispose de la concession de service public sur les biens immobiliers concernés par les équipements, passée entre autorités publiques et obtient l'accord du propriétaire sur les investissements réalisés. Le droit de propriété, le droit réel démembré ou la concession doit avoir une durée suffisante pour garantir le maintien des conditions d'octroi et d'emploi de la subvention visées à l'article D.IV.7, § 2.
+En cas d'installation d'une signalétique, le demandeur devra disposer de l'autorisation de placement du propriétaire pour tout équipement installé en dehors de sa propriété, et ce pour une durée suffisante permettant de garantir le maintien des conditions d'octroi et d'emploi de la subvention visées à l'article D.IV.7, § 2 ;
+5° en cas de demande de subvention pour des équipements en lien fonctionnel avec un itinéraire permanent autorisé par Tourisme Wallonie ou relative aux équipements complémentaires en lien fonctionnel avec un produit d'itinérance autorisé et non prévu dans la demande initiale, les équipements se situent sur des parcelles des autorités publiques ;
+6° en cas de demande de subvention visée à l'article 75-1, § 1er, 1°, b), la demande de subvention est analysée, quant à son opportunité, au regard des aires de motor-homes existantes reprises dans le schéma d'implantation des aires de motor-homes, en abrégé SIAM, adopté par le Ministre.
+Le Ministre précise :
+1° une distance entre aires de motor-homes reprise au SIAM ;
+2° des conditions spécifiques d'implantation de l'aire ;
+3° la localisation de l'aire au regard d'atouts touristiques particuliers ;
+4° les aménagements et les équipements obligatoires au minimum requis ;
+5° les modalités de fonctionnement et d'entretien ;
+6° les modalités relatives à la signalétique et aux informations minimum requises à destination des touristes.
+Le Ministre peut préciser les conditions visées à l'article D.IV.76, alinéa 2.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet est communiquée à Tourisme Wallonie, accompagnée des informations requises.
+§ 3. La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'opportunité touristique ou la nécessité des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+3° l'estimatif détaillé des dépenses ou des investissements envisagés et le(s) cahier(s) des charges des marchés publics s'il échet au regard de la législation relative aux marchés publics ;
+4° le plan coté des investissements envisagés, sauf dans le cadre de dossiers ayant recours à un montage juridique particulier tel que le mécanisme de conception-réalisation ;
+5° le planning de réalisation des dépenses ou investissements souhaités ;
+6° la copie du titre d'un droit de propriété ou d'un droit réel démembré sur le bien immeuble où se situent les investissements envisagés, ou à défaut, une copie de la concession de service public, d'une durée suffisante pour garantir le maintien des conditions d'octroi et d'emploi de la subvention, visée à l'article D.IV.7, § 2 ;
+7° l'approbation de la part des instances décisionnelles quant aux investissements envisagés et leur engagement quant à leur réalisation ;
+8° le cas échéant, une déclaration sur l'honneur du respect par le demandeur de la subvention des obligations européennes en matière d'aides d'état ;
+9° pour les associations sans but lucratif, les bilans et comptes de résultat des deux dernières années ;
+10° en ce qui concerne les demandes de subventions relatives aux motor-homes visés à l'article R.IV.75, § 1er, 1°, b), la justification du respect des conditions, visées au [¹ paragraphe 1er, 5°]¹ ;
+11° en ce qui concerne les demandes de subventions relatives aux équipements en lien fonctionnel avec un itinéraire permanent autorisé par Tourisme Wallonie ou relatives aux équipements complémentaires en lien fonctionnel avec un produit d'itinérance déjà autorisé :
+a) le numéro d'autorisation d'itinéraire permanent ou du produit d'itinérance permanent ;
+b) la carte reprenant l'emplacement des balises et des équipements envisagés ;
+c) la preuve du caractère public de la parcelle de terrain qui accueille les équipements ainsi que l'autorisation de son propriétaire pour le placement des équipements sur le tracé.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+§ 4. Le demandeur produit les permis et autorisations requis, et les documents de marchés publics le cas échéant, au plus tard à la première liquidation de la subvention.
+§ 5. Complémentairement aux documents visés au § 2, la demande de subvention, visée à [¹ R.IV.75-2]¹, comporte également :
+1° la localisation précise de l'aire de motor-home et la rencontre des conditions spécifiques reprises au SIAM ;
+2° la copie du titre d'un droit de propriété, d'un droit réel démembré ou de la concession de service public sur les biens immeubles où se situent les investissements envisagés ;
+3° l'information quant aux modalités de fonctionnement et d'entretien.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+Le demandeur produit à la demande de Tourisme Wallonie les documents de marchés publics, permis et autorisations requis, au plus tard à la première liquidation de la subvention.
+§ 6. Tourisme Wallonie notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Le demandeur transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie au demandeur le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+[¹ § 7. Les notions de gratuité et d'absence d'une exploitation commerciale visées à l'article D. IV. 76, alinéa 3, sont à interpréter au sens de l'absence d'une interdiction de condition d'exploitation qui permette à l'exploitant de générer une situation bénéficiaire substantielle, et ce pour autant qu'elle ne cause pas de distorsion de concurrence sur le plan intra-communautaire de l'Union européenne.
+En cas de perception d'un droit d'accès, d'une mise sous concession ou d'un marché de services dans le respect de la loi sur les marchés publics, les recettes engendrées visent à couvrir les frais inhérents à la gestion, à la maintenance et à l'entretien des investissements.
+Le bénéfice engendré par ces perceptions ne peut pas dépasser un maximum de dix pour cent du chiffre d'affaires de la structure d'exploitation après répartition et clôture des comptes annuels. L'opérateur s'assure que la tenue de sa comptabilité isole de manière distinctive la perception de ces recettes.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 57, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.76. [¹ Le formulaire de subvention visé à l'article R.IV.76, § 3, alinéa 1er, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1. ]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 29, 006; En vigueur : 01-07-2025>
+
+Art. R.IV.77.Le Ministre peut préciser les conditions, visées à l'article D.IV.77, alinéa 2.
+[¹ Tourisme Wallonie analyse la notion " d'activités touristiques majoritairement déployées dans un ressort géographique qui dépasse la commune où est établi le demandeur " tout en tenant compte de la spécificité des actions menées et de la dimension touristique du territoire concerné.
+Pour une association sans but lucratif qui réalise des activités touristiques sur un territoire d'activités d'une dimension supérieur à celle de la commune où elle est établie, les investissements touristiques qui font l'objet d'une demande de subvention peuvent s'inscrire exclusivement ou majoritairement sur le territoire communal où est établi le demandeur.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 58, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 3. Modalités d'octroi de la subvention
+
+Art. R.IV.78.§ 1er. Pour les demandes de subvention dont le montant est inférieur ou égal à 25.000 euros, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision au demandeur, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+En l'absence de décision de Tourisme Wallonie, la demande de subvention est réputée rejetée.
+[¹ ...]¹.
+§ 2. [¹ Pour les demandes de subvention dont le montant est supérieur à 25.000 euros, le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie au demandeur, par envoi certifié, dans un délai que le Ministre fixe]¹.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 3. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution du subventionnement.
+§ 4. En ce qui concerne les demandes de subventions relatives à une aire de motor-homes, équipée pour l'accueil de nuit, l'aire de motor-homes intègre le SIAM dès que Tourisme Wallonie notifie à l'opérateur la décision d'octroi du subventionnement.
+
+----------
+(1)<ARW 2025-05-22/09, art. 59, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.78. [¹ § 1er. Tourisme Wallonie notifie sa décision visée à l'article R.IV.78, § 1er, dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.
+§ 2. Tourisme Wallonie notifie la décision visée à l'article R.IV.78, § 2, dans un délai d'un an, prorogeable à deux ans, à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 32, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 4. Taux et montant de la subvention
+
+Art. R.IV.79.§ 1er. Le taux d'intervention pour la subvention visée à l'article [¹ D.IV.74]¹ s'élève à soixante pour cent maximum des dépenses relatives aux coûts des acquisitions et des travaux.
+Le taux d'intervention s'élève à soixante pour cent maximum des dépenses relatives aux coûts des fournitures, des travaux et des services relatifs aux équipements en lien fonctionnel avec un itinéraire permanent autorisé ou relatifs aux équipements complémentaires en lien fonctionnel avec un produit d'itinérance autorisé et qui n'ont pas été repris dans l'autorisation de ce produit d'itinérance.
+Le taux d'intervention pour la subvention est majoré de dix pour cent lorsque les travaux, fournitures ou services permettent l'amélioration de la performance énergétique conformément à l'annexe 19, évaluée sur la base d'une méthodologie arrêtée par le Ministre.
+Le taux d'intervention pour la subvention est majoré de dix pour cent lorsque les travaux, fournitures ou services permettent l'amélioration de l'accessibilité, évaluée par un organisme agréé ou certifié, reconnu par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques après réalisation des travaux.
+Pour un même investissement, les majorations des taux d'intervention ne peuvent pas être cumulées.
+§ 2. Pour être prise en compte, la demande de subvention doit porter sur un montant minimum de 5.000 euros de subvention en matière d'investissements immobiliers estimée au taux de base de référence de soixante pour cent.
+Le montant des dépenses éligibles présentées atteint le seuil minimum de subvention précité.
+
+----------
+(1)<ARW 2025-05-22/09, art. 60, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 5. Modalités particulières pour le subventionnement par appel à projets
+
+Art. R.IV.80. La subvention visée à l'article D.IV.74 peut être octroyée complémentairement à la suite d'un appel à projets dont le règlement est approuvé par le Gouvernement, conformément à l'article R.IV.3.
+
+### CHAPITRE 6. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.81. § 1er. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Sauf avance prévue dans la décision d'octroi, toute liquidation est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses ou investissements, dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention dont les mentions sont arrêtées par le Ministre.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+Pour autant que la finalité et l'objet pour lesquels la subvention est accordée soient réalisés, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+Les pièces justificatives des dépenses ou investissements sont prises en compte au plus tôt à la date d'introduction de la demande et pour autant que les marchés publics y afférents n'aient pas encore été attribués à cette date, à l'exception des frais, visés à l'article R.IV.75-1, § 1er, 5°.
+§ 5. En fonction des pièces justificatives reçues et pour autant que le projet subventionné soit finalisé dans sa globalité, aucune subvention ne sera liquidée si le montant de la subvention est inférieur au montant minimum de subvention, visés à l'article R.IV.79, § 2.
+§ 6. Quand le dossier de liquidation est complet et démontre le respect des conditions d'octroi et d'emploi de la subvention, Tourisme Wallonie établit le montant exact à payer au bénéficiaire.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses ou investissements prévus par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses ou investissements est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+A partir de la date d'octroi de la subvention, le bénéficiaire transmet à Tourisme Wallonie un rapport de suivi de la subvention, a minima semestriellement.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. Les travaux, livraisons de fournitures ou prestations de services se terminent au plus tard à la date reprise dans l'arrêté d'octroi de subvention.
+§ 10. La période d'éligibilité des dépenses est mentionnée dans l'arrêté d'octroi de la subvention.
+§ 11. Aucune dérogation dans le programme d'exécution de la subvention n'est accordée, sauf cas de force majeure, de cas fortuit, ou d'éléments indépendants de la volonté du demandeur. Il revient dans ce cas au demandeur de requérir auprès de Tourisme Wallonie un report du délai d'exécution. La requête est accompagnée d'éléments probants attestant de la force majeure, du cas fortuit ou des éléments indépendants de la volonté du demandeur ainsi que d'un nouveau planning de réalisation des actes et travaux. Tourisme Wallonie décide de l'octroi ou du refus d'un délai complémentaire.
+
+Art. AM.IV.81. [¹ Les informations visées à l'article R.IV.81, § 2, 5° , sont précisées au sein de l'arrêté de subventionnement.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 33, 006; En vigueur : 01-07-2025>
+
+### Titre 5. Hébergements touristiques
+
+### CHAPITRE 1er. Subventions générales
+
+### Section 1re. Objet de la subvention
+
+Art. R.IV.83. § 1er. Seuls sont éligibles à la subvention, les investissements réalisés dans l'objectif unique, exclusif et strict d'améliorer l'offre que propose le produit d'hébergement touristique. Les dépenses qui se rapportent à des investissements immobiliers sont éligibles au subventionnement des hébergements touristiques certifiés hôtel de tourisme, meublé de tourisme, maison d'hôtes, camping touristique et village de vacances.
+Les dépenses qui se rapportent à des investissements mobiliers sont éligibles au subventionnement des hébergements touristiques certifiés hôtel de tourisme, camping touristique et village de vacances.
+En ce qui concerne les biens immobiliers, seuls les investissements portant sur la réalisation, la rénovation, la transformation, l'installation d'infrastructures, ou l'acquisition d'équipements ou de biens durables, destinés à demeurer au moins un an sous la même forme au sein d'un hébergement touristique et répondant aux conditions suivantes sont éligibles au subventionnement :
+1° actés ou devant être actés au bilan, et amortissables fiscalement en huit ans minimum dans le cas où le bénéficiaire de la subvention tient une comptabilité en partie double ;
+2° les travaux de réalisation, de rénovation, de transformation et d'installation sont réalisés in situ par une entreprise agréée ;
+3° le client logeant à accès à l'infrastructure ou à l'équipement qui a fait l'objet de l'investissement ou bénéficie directement du confort que cette infrastructure ou cet équipement procure, sans qu'il n'ait besoin de faire appel à un service intermédiaire ;
+4° le client logeant a, au minimum, l'usage partagé de l'infrastructure ou de l'équipement ayant fait l'objet de l'investissement. Dans le cas où l'investissement porte sur une infrastructure ou un équipement dont l'usage n'est pas exclusivement réservé au client logeant, Tourisme Wallonie établit un prorata calculé ou forfaitaire afin de fixer le montant éligible des dépenses.
+En ce qui concerne les biens mobiliers, seule l'acquisition d'équipements ou de biens durables, destinés à demeurer au moins un an sous la même forme au sein d'un hébergement touristique et répondant aux conditions suivantes sont éligibles au subventionnement :
+1° actés ou devant être actés au bilan, et amortissables fiscalement en 4 ans minimum dans le cas où le bénéficiaire de la subvention tient une comptabilité en partie double ;
+2° l'acquisition de ces biens corporel mobiliers se fait auprès d'une entreprise agréée ;
+3° le client logeant a l'usage exclusif et direct du bien acquis.
+En cas de dépenses ou de projets d'investissements qui ne rencontrent que partiellement les critères d'accès et d'usage par le touriste logeant, Tourisme Wallonie établit un prorata, calculé ou forfaitaire, afin de déterminer le montant éligible à la subvention.
+Le Ministre peut préciser les dépenses subventionnables.
+§ 2. Le Ministre peut décider de plafonner les catégories de dépenses.
+§ 3. Les dépenses ou investissements consécutifs à des dégâts, qui ont fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.84.§ 1er. La demande de subvention doit être introduite par le titulaire de la certification pour autant qu'il soit titulaire de la certification à la date de l'introduction de la demande.
+La certification doit en outre encore être valide pour une durée d'un an postérieurement à l'introduction de la demande de subvention.
+Le titulaire de la certification dispose d'un numéro d'entreprise actif auprès de la Banque Carrefour des Entreprises à la date de l'introduction de la demande de subvention.
+Les dépenses ou investissements qui font l'objet d'une demande de subvention débutent au plus tôt à la date d'introduction de la demande.
+§ 2. La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° l'attestation de propriété ou l'accord du propriétaire si les dépenses et les investissements portent sur des immobilisations corporelles ;
+3° [¹ les informations explicatives quant à l'objet des dépenses ou des investissements envisagés]¹ :
+[¹ ...]¹.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+4° l'estimatif détaillé des dépenses et des investissements envisagés.
+Le Ministre peut préciser le contenu minimal de cet estimatif ;
+5° [¹ ...]¹ ;
+6° [¹ ...]¹.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de l'introduction de la demande.
+§ 3. Le demandeur produit les permis et autorisations requis au plus tard à la première liquidation de la subvention.
+§ 4. Tourisme Wallonie notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Le demandeur transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie au demandeur le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+----------
+(1)<ARW 2025-05-22/09, art. 61, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.84. [¹ Le formulaire de subvention visé à l'article R.IV.84, § 2, alinéa 1er, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 34, 006; En vigueur : 01-07-2025>
+
+### Section 3. Modalités d'octroi de la subvention
+
+Art. R.IV.85.§ 1er. Pour les demandes de subvention dont le montant est inférieur ou égal à 25.000 euros, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision au demandeur, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+En l'absence de décision de Tourisme Wallonie [¹ dans le délai prescrit]¹, la demande de subvention est réputée rejetée.
+[¹ ...]¹.
+§ 2. [¹ Pour les demandes de subvention dont le montant est supérieur à 25.000 euros, le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie au demandeur, par envoi certifié, dans un délai que le Ministre fixe]¹.
+Passé ce délai, en l'absence de décision ministérielle, la demande de subvention est réputée rejetée.
+[¹ ...]¹.
+§ 3. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution du subventionnement.
+
+----------
+(1)<ARW 2025-05-22/09, art. 62, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.85. [¹ § 1er. Tourisme Wallonie notifie sa décision visée à l'article R.IV.85, § 1er, dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.
+§ 2. Tourisme Wallonie notifie la décision visée à l'article R.IV.85, § 2, dans un délai d'un an, prorogeable à deux ans, à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 35, 006; En vigueur : 01-07-2025>
+
+### Section 4. Taux, montant et périodicité de la subvention
+
+Art. R.IV.86-1.La demande de subvention portant sur les dépenses et investissements, visée à [¹ l'article D.IV.83]¹, est introduite dans les délais suivants :
+1° au plus tôt au cours de la troisième année qui suit l'année de l'octroi de la dernière subvention à l'hébergement pour les hébergements touristiques certifiés :
+a) hôtel de tourisme ;
+b) camping touristique ;
+c) village de vacances ;
+2° au plus tôt au cours de la cinquième année qui suit l'année de l'octroi de la dernière subvention à l'hébergement pour les hébergements touristiques certifiés meublé de tourisme et maison d'hôtes [¹ ...]¹.
+[¹ ...]¹.
+Les délais de trois et cinq ans sont calculés d'année civile à année civile et non pas de date à date.
+Un même exploitant ne peut pas solliciter plus d'une subvention par année civile pour le même hébergement touristique certifié.
+[¹ La demande de subvention est introduite pour autant que Tourisme Wallonie a procédé à la liquidation finale des subventions précédemment destinées à l'hébergement touristique.
+Les délais de trois et cinq ans visés à l'alinéa 1er, 1° et 2°, ne tiennent pas compte des subventions à l'hébergement octroyées en vertu du précédent Code.]¹
+
+----------
+(1)<ARW 2025-05-22/09, art. 63, 002; En vigueur : 01-07-2025>
+
+Art. R.IV.86-2.Le montant minimum sur lequel porte les projets d'investissement visés à l'article R.IV.83 s'élève, au moment de l'introduction de la demande de subvention, à 5.000 euros.
+Le montant minimum sur lequel porte les [¹ devis et estimatifs inhérents]¹ aux projets d'investissement, visés à l'article R.IV.83, du présent arrêté s'élève, au moment de l'introduction de la demande subvention, à 2.000 euros pour les investissements en biens immobiliers [¹ ...]¹ et à 1.000 euros pour les investissements en biens mobiliers.
+Le montant total des subventions est limité aux plafonds suivants :
+1° 80.000 euros, lorsque la demande de subvention porte sur les dépenses et investissements d'un hôtel de tourisme, d'un camping touristique ou d'un village de vacances ;
+2° 15.000 euros, lorsque la demande de subvention porte sur les dépenses et investissements d'un meublé de tourisme ;
+3° 7.500 euros, lorsque la demande subvention porte sur les dépenses et investissements d'une maison d'hôte.
+
+----------
+(1)<ARW 2025-05-22/09, art. 64, 002; En vigueur : 01-07-2025>
+
+Art. R.IV.86-3. § 1er. Le taux d'intervention de la demande de subvention portant sur les dépenses et investissements, visée aux articles D.IV.82 et R.IV.83, s'élève à quarante pour cent.
+§ 2. Le taux d'intervention, tel que prévu au paragraphe 1er, peut être majoré de dix pour cent maximum dans les cas de figure suivants :
+1° lorsque les travaux, fournitures ou services permettent l'amélioration de la performance énergétique, conformément à l'annexe 19, évaluée sur la base d'une méthodologie arrêtée par le Ministre ;
+2° lorsque les travaux, fournitures ou services permettent l'amélioration de l'accessibilité, évaluée par un organisme agréé ou certifié reconnu par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques après réalisation de travaux ;
+3° lorsque les travaux, fournitures ou services permettent la mise en conformité avec les normes de base ou les normes spécifiques de sécurité incendie.
+Pour un même investissement, les majorations des taux d'intervention ne peuvent pas être cumulées.
+
+Art. R.IV.86-4.Tourisme Wallonie informe le bénéficiaire de la subvention du caractère de minimis de cette aide conformément au Règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
+Le montant total des subventions accordées pour un bénéficiaire ne peut dépasser le montant maximal prévu par le Règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
+Tourisme Wallonie, lorsqu'il reçoit une demande de subvention, détermine le montant des subventions de minimis [¹ octroyées]¹ au bénéficiaire au cours des [¹ trois années précédentes]¹.
+Le montant de la subvention [¹ octroyée]¹ ne peut pas dépasser le montant égal à la différence entre le plafond prévu à l'alinéa 2, et le montant déterminé, conformément à l'alinéa 3.
+Lorsque le montant d'une subvention atteint le plafond prévu à l'alinéa 2, une nouvelle subvention ne peut uniquement être octroyée sur la base d'un nouveau projet qu`au plus tôt [¹ trois ans après l'octroi]¹ de la subvention précédente.
+Toute demande de subvention est accompagnée des informations complètes sur les autres aides de minimis reçues de tout pouvoir ou organisme public au cours des trois années précédant la demande.
+Est exclu tout versement d'aides individuelles en faveur d'une entreprise faisant l'objet d'une injonction de récupération non-exécutée émise dans une décision antérieure de la Commission déclarant une aide octroyée par le même Etat membre illégale et incompatible avec le marché intérieur.
+
+----------
+(1)<ARW 2025-05-22/09, art. 65, 002; En vigueur : 01-07-2025>
+
+### Section 5. Modalités particulières pour le subventionnement par appel à projets
+
+Art. R.IV.87. La subvention visée à l'article D.IV.82 peut être octroyée complémentairement à la suite d'un appel à projets dont le règlement est approuvé par le Gouvernement conformément à l'article R.IV.3.
+
+### Section 6. Procédures de liquidation
+
+Art. R.IV.88.§ 1. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises dans un délai de deux ans à dater de la décision d'octroi de la demande.
+§ 2. Toute liquidation est conditionnée à la communication à Tourisme Wallonie, au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements (relevé des factures inventoriées) ;
+3° des pièces justificatives des dépenses ou investissements, sous forme de factures, lesquelles :
+a) sont numérotées et détaillent les prix unitaires et les quantités ;
+b) sont libellées au nom d'une seule personne ;
+4° des preuves de paiement ;
+5° des informations finales sur l'exécution de l'objet de la subvention dont les mentions sont arrêtées par le Ministre.
+Les factures qui sont établies par l'exploitant, le gestionnaire ou le propriétaire de l'hébergement touristique, ou son conjoint, directement ou par personne liée, ne sont pas prises en compte.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° [¹ ...]¹.
+Les dépenses ou investissements faisant l'objet d'une demande de subvention débutent au plus tôt à la date d'introduction de la demande.
+§ 5. En fonction des pièces justificatives reçues et pour autant que le projet subventionné soit finalisé dans sa globalité, aucune subvention ne sera liquidée si le montant de la subvention est inférieur au montant minimum, visé à l'article R.IV.86-2.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. La période d'éligibilité des dépenses et des investissements est mentionnée dans l'arrêté d'octroi de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 66, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.88. [¹ Les informations visées à l'article R.IV.88, § 2, 5° , sont précisées au sein de l'arrêté de subventionnement.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 36, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 2. Endroits de camp
+
+### Section 1re. Objet de la subvention
+
+Art. R.IV.90. [¹ Sont éligibles à la subvention :
+1° les travaux ou les acquisitions exigés par le service prévention de la zone de secours territorialement compétente pour mettre l'endroit de camp en conformité aux normes de sécurité-incendie ;
+2° les travaux et les acquisitions immobiliers destinés à la cuisine et aux sanitaires ;
+3° l'acquisition de gros électroménager et de mobilier pour un usage de première nécessité de la cuisine ;
+4° l'acquisition de matériel sanitaire.
+Le Ministre peut préciser les dépenses visées à l'alinéa 1er.]¹
+
+----------
+(1)<Inséré par ARW 2025-05-22/09, art. 67, 002; En vigueur : 01-07-2025>
+
+### Section 2. Conditions d'octroi de la subvention
+
+Art. R.IV.91.§ 1er. L'octroi de la subvention visé à [¹ l'article D.IV.89, § 1er,]¹ est subordonné aux conditions suivantes :
+1° le demandeur est titulaire du label " endroit de camp " ou s'engage par écrit à le solliciter au plus tard à l'achèvement des travaux ;
+2° le demandeur produit, à l'appui de sa demande, [¹ les éléments visés au paragraphe 3]¹.
+Le bénéficiaire maintient l'affectation du bien et le bénéfice du label pendant dix ans prenant cours à partir du 1er janvier suivant la dernière année pendant laquelle la subvention a été liquidée.
+Aucune subvention n'est accordée si un autre pouvoir public a déjà octroyé une subvention pour ces travaux, honoraires ou acquisitions.
+§ 2. Toute demande de subvention est introduite par la personne mandatée à cet effet à Tourisme Wallonie, accompagnée des informations requises.
+Les dépenses ou investissements faisant l'objet d'une demande de subvention doivent débuter au plus tôt à la date d'introduction de la demande.
+§ 3. La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° l'attestation de propriété ou l'accord du propriétaire si les dépenses et les investissements portent sur des immobilisations corporelles ;
+3° [¹ des informations explicatives quant à l'objet des dépenses ou investissements envisagés]¹ ;
+4° un estimatif détaillé des dépenses et des investissements envisagés. Le Ministre peut préciser le contenu minimal de cet estimatif ;
+5° [¹ ...]¹.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de l'introduction de la demande.
+§ 4. Le demandeur produit les permis et autorisations requis au plus tard à la première liquidation de la subvention.
+§ 5. Tourisme Wallonie notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Le demandeur transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie au demandeur le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+----------
+(1)<ARW 2025-05-22/09, art. 68, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.91. [¹ Le formulaire de subvention visé à l'article R.IV.91, § 3, alinéa 1er, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 37, 006; En vigueur : 01-07-2025>
+
+### Section 3. Modalités d'octroi de la subvention
+
+Art. R.IV.92.§ 1er. [¹ Tourisme Wallonie décide de l'octroi du subventionnement et notifie sa décision au demandeur, par envoi certifié, dans un délai fixé par le Ministre]¹.
+En l'absence de décision de Tourisme Wallonie [¹ dans le délai prescrit]¹, la demande de subvention est réputée rejetée.
+§ 2. [¹ ...]¹.
+§ 3. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution du subventionnement.
+
+----------
+(1)<ARW 2025-05-22/09, art. 69, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.92. [¹ Tourisme Wallonie notifie sa décision visée à l'article R.IV.92, § 1er, dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 38, 006; En vigueur : 01-07-2025>
+
+### Section 4. Taux, montant et périodicité de la subvention
+
+Art. R.IV.93.Le montant total des subventions accordées pour un endroit de camp ne peut pas dépasser 12.500 euros par période de dix ans, même s'il y a changement de propriétaire ou de titulaire du label.
+Le taux de la subvention s'élève à cinquante pour cent du coût des travaux, honoraires et acquisitions, visés à l'article [¹ R.IV.90]¹.
+
+----------
+(1)<ARW 2025-05-22/09, art. 70, 002; En vigueur : 01-07-2025>
+
+### Section 5. Modalités particulières pour le subventionnement par appel à projets
+
+Art. R.IV.94. La subvention, visée à l'article D.IV.89, peut être octroyée complémentairement à la suite d'un appel à projets dont le règlement est approuvé par le Gouvernement, conformément à l'article R.IV.3.
+
+### Section 6. Procédure de liquidation.
+
+Art. R.IV.95. § 1er. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° de tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations finales sur l'exécution de l'objet de la subvention.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+La liquidation de la subvention est subordonnée au respect des conditions suivantes :
+1° les acquisitions sont réalisées au plus tard le 31 décembre de l'année qui suit celle de la décision d'octroi de la subvention ;
+2° les acquisitions et les travaux pour lesquels elle a été octroyée sont achevés et l'hébergement touristique est fonctionnel ;
+3° l'établissement d'hébergement touristique a obtenu le label " endroit de camp ".
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+
+### CHAPITRE 3. Subventions par appel à projets pour la professionnalisation du secteur
+
+### Section 1re. Objet de la subvention
+
+### Section 2. Conditions d'octroi de la subvention
+
+### Section 3. Modalités d'octroi de la subvention
+
+### Section 4. Contenu des appels à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.101. § 1er. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention par appel à projets accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations finales sur l'exécution de l'objet de la subvention.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place. La réalisation des dépenses est conforme au règlement de l'appel à projets et à la demande de subvention.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le règlement de l'appel à projets peut préciser ou établir des modalités particulières relatives au traitement de la demande de liquidation.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+
+### Titre 6. Subventions en matière de tourisme pour tous
+
+### CHAPITRE 1er. Subventions générales
+
+### Section 1re. Objet de la subvention
+
+Art. R.IV.103.§ 1er. Les catégories de dépenses subventionnables relatives aux investissements se rapportent :
+1° à l'acquisition d'un terrain ou d'un bâtiment en vue d'y accueillir le centre de tourisme pour tous ;
+Le coût d'acquisition d'un terrain ou d'un bâtiment est établi sur base du coût réel d'acquisition augmenté des frais notariés, des frais d'acte et des droits d'enregistrement.
+Le coût de l'acquisition fait l'objet d'une expertise réalisée par un expert indépendant mandaté par l'acquéreur et n'intervenant pas dans la transaction en qualité de commissionnaire vendeur ou acheteur.
+Le cas échéant, le coût de l'acquisition est plafonné au montant de l'expertise.
+Le coût de l'expertise est à charge du demandeur et n'entre pas dans le calcul du montant de la subvention ;
+2° aux travaux de construction, d'aménagement, de rénovation, de modernisation ou d'agrandissement du centre de tourisme pour tous.
+Tous les actes et travaux, visés au 1° et 2°, doivent avoir un caractère immobilier, y compris les biens immeubles par incorporation et tout bien meuble qui en raison de sa fonction, peut être considéré comme un immeuble par destination ;
+3° aux fournitures ou travaux relatifs aux travaux d'aménagement extérieur du centre ;
+4° aux fournitures ou travaux relatifs à la signalisation et la signalétique touristique, dans un rayon de cinq kilomètres à partir du centre. Le demandeur devra disposer de l'autorisation de placement pour tout équipement installé en dehors de sa propriété, pour une durée à minimum équivalente à celle de la durée du maintien des conditions d'octroi et d'emploi de la subvention visée à l'article [¹ D.IV.102]¹ ;
+5° au mobilier du centre destiné aux touristes, à l'exception des exclusions prévues ;
+6° aux frais d'expertise d'organismes agréés ou certifiés par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques ;
+7° pour ce qui concerne les dépenses en investissement, visées aux 1° à 4°, les dépenses relatives aux honoraires d'architecte et les dépenses d'assistance à maîtrise d'ouvrage concernant la conception du projet, sont prises en compte aux conditions suivantes :
+a) elles ont été engagées au plus tôt deux ans avant l'introduction de la demande de subvention ;
+b) elles ont été engagées dans le respect de la réglementation relative aux marchés publics ;
+c) les dépenses relatives aux honoraires d'architecte ont été fixées selon le barème de l'ordre des architectes ;
+d) elles sont relatives à un projet lui-même engagé budgétairement ;
+e) elles sont prises en considération à hauteur de quinze pour cent maximum du coût des travaux subventionnés.
+Le Ministre peut préciser les dépenses subventionnables, visés à l'alinéa 1er.
+En cas de subvention relative à un équipement touristique à destination d'un public à besoins spécifiques, un contrôle est effectué, après la réalisation de celui-ci, par un organisme agréé ou certifié reconnu par les autorités publiques.
+Le Ministre peut décider de plafonds de subventionnement par catégorie de dépenses.
+§ 2. Aucune subvention d'investissement n'est octroyée pour :
+1° les dépenses de personnel ;
+2° les dépenses liées aux frais d'entretien et de maintenance des investissements réalisés ;
+3° les dépenses liées à la passation d'un éventuel marché de services pour la maintenance et l'entretien des investissements ;
+4° les dépenses relatives aux études et expertises, à l'exception de celles, visées au paragraphe 1er, 6° et 7° ;
+5° les dépenses liées aux parties du centre non accessibles aux touristes ou affectées à d'autres fonctions que celles du centre de tourisme pour tous ;
+6° les dépenses pour les biens ou parties de biens à usage privé ou administratif du centre ;
+7° les dépenses pour les biens ou parties de bien à usage commercial du centre, à l'exception des espaces destinés aux touristes qui séjournent dans le centre ;
+8° les dépenses pour les biens mobiliers suivants :
+a) les accessoires de cuisine ;
+b) le linge de lit ;
+c) les tentures et rideaux ;
+d) le petit matériel de gestion administrative ;
+e) le mobilier de décoration.
+En cas d'acquisition ou de travaux incluant à la fois des espaces destinés aux touristes et des locaux inéligibles en vertu de l'alinéa 1, les dépenses éligibles sont prises en compte au prorata de la superficie au sol de la partie destinée aux touristes qui séjournent dans le centre en tant qu'hébergement de tourisme pour tous.
+§ 3. Les dépenses ou investissements consécutifs à des dégâts, ayant fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+----------
+(1)<ARW 2025-05-22/09, art. 71, 002; En vigueur : 01-07-2025>
+
+### Section 2. Conditions d'octroi des subventions
+
+Art. R.IV.104.§ 1er. L'octroi de subventions visée à l'article D.IV.102 est subordonné au respect des conditions suivantes :
+1° la demande de subvention est introduite par une association ou un centre qui rencontre les critères de la grille de certification, [¹ reprises à l'annexe 5]¹, au plus tard au moment de la demande du subventionnement.
+Par dérogation au 1°, lorsque la demande de subvention concerne l'acquisition d'immeuble destiné et affecté au développement d'hébergements touristiques relevant du tourisme pour tous ainsi que la mise aux normes de sécurité incendie, le numéro d'enregistrement et la copie de l'attestation de sécurité incendie sont fournies au plus tard au moment de la liquidation finale ;
+2° [¹ ...]¹ ;
+3° les dépenses ou investissements faisant l'objet d'une demande de subvention doivent débuter au plus tôt à la date d'introduction de la demande, à l'exception des services d'architecte et d'assistance à maîtrise d'ouvrage liés à la conception et au suivi du projet ;
+4° sauf en cas d'acquisition, tout demandeur devra disposer d'un droit de propriété ou d'un droit réel démembré sur l'ensemble des biens immeubles où se situent les équipements. A défaut, il dispose d'une concession de service public sur les biens immeubles concernés par les équipements passée entre autorités publiques et obtient l'accord du propriétaire sur les investissements réalisés. Le droit de propriété, le droit réel démembré ou la concession de service public doit avoir une durée suffisante pour garantir le maintien des conditions d'octroi et d'emploi, visés à l'article D.IV.7, § 2.
+Tourisme Wallonie se réserve le droit de demander l'actualisation de certaines informations reprises dans la grille de certification.
+§ 2. Toute demande de subvention est introduite par la personne mandatée à cet effet auprès de Tourisme Wallonie, accompagnée des informations requises.
+§ 3. La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° des informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés, en lien avec le plan d'actions quadriennal ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'opportunité touristique et la nécessité des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+3° un estimatif détaillé des dépenses ou des investissements envisagés et le cas échéant, les cahiers des charges des marchés publics ;
+4° sauf en cas d'acquisition, un plan coté des investissements envisagés, sauf dans le cadre de dossiers ayant recours à un montage juridique particulier tel que le mécanisme de conception-réalisation ;
+5° un planning de réalisation des dépenses ou investissements souhaités ;
+6° un numéro d'enregistrement du centre de tourisme pour tous en tant qu'hébergement touristique et le cas échéant, une copie de l'attestation de sécurité-incendie qui permet de de démontrer sa validité pour une période d'au moins six mois à dater de la date d'introduction de la demande ;
+7° sauf en cas d'acquisition mobilière, une copie du titre d'un droit de propriété ou d'un droit réel démembré sur les biens immeubles où se situent les investissements envisagés, ou à défaut, une copie de la concession de service public, d'une durée suffisante pour garantir le maintien des conditions d'octroi et d'emploi, visés à l'article D.IV.7, § 2 ;
+8° le cas échant, l'expertise réalisée par un expert indépendant pour l'acquisition d'immeuble, telle que visée à l'article R.IV.103, § 1er, 1° ;
+9° l'approbation de la part des instances décisionnelles quant aux investissements envisagés et leur engagement quant à leur réalisation ;
+10° pour les personnes soumises au Code des sociétés et des associations, les bilans et comptes de résultat des deux dernières années. Pour les personnes qui ne sont pas soumises au Code des sociétés et des associations, toute preuve de la situation financière et comptable des deux dernières années prouvant la saine gestion de l'exploitation.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+§ 4. A la demande de Tourisme Wallonie, le demandeur produit les documents de marchés publics, lorsqu'il y est soumis, ainsi que les permis et autorisations requis, et ce au plus tard à la première liquidation de la subvention.
+§ 5. Tourisme Wallonie se réserve le droit de demander l'actualisation des documents repris dans le dossier de certification à tout moment.
+§ 6. Tourisme Wallonie notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Le demandeur transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie au demandeur le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+----------
+(1)<ARW 2025-05-22/09, art. 72, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.104. [¹ Le formulaire de subvention visé à l'article R.IV.104, § 3, alinéa 1er, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 39, 006; En vigueur : 01-07-2025>
+
+### Section 3. Taux et montant de la subvention
+
+Art. R.IV.106.§ 1er. Les taux d'intervention pour la subvention, visée à l'article D.IV.102, s'élèvent à :
+1° septante-cinq pour cent maximum du montant des dépenses, visées à l'article R.IV.103, pour autant que les dépenses ou investissements permettent la création de lits ;
+2° soixante pour cent maximum du montant des dépenses, visées à l'article R.IV.103, si les dépenses ou investissements ne permettent pas la création de lits.
+§ 2. Le montant maximal subventionnable est fixé à 25.000 euros par lit.
+[¹ Le calcul par lit tient compte de l'ensemble des dépenses et des honoraires d'architecte visés à l'article R.IV.103, paragraphe 1er, alinéa 1er, 1° à 4° et 7°, à l'exclusion des autres honoraires visés à l'article R.IV.103, paragraphe 1er, alinéa 1er, 6°]¹.
+L'association de tourisme pour tous ou le centre de tourisme pour tous non-affilié informe Tourisme Wallonie de tout changement de capacité en nombre de lits dans un délai de trente jours à dater du changement opéré.
+§ 3. Pour être prise en compte, la demande de subvention porte :
+1° sur un montant minimum de 1.500 euros de subvention au taux de référence de base visé au § 1er en matière d'investissements mobiliers ;
+2° sur un montant minimum de 5.000 euros de subvention au taux de référence de base visé au § 1er en matière d'investissements immobiliers.
+Dans le cas où une demande de subvention présenterait des investissements mobiliers et immobiliers, le montant minimum est de 5.000 euros de subvention visé au taux de référence prévu au paragraphe 1er.
+Le montant des dépenses éligibles atteint le seuil minimum de subvention précité.
+
+----------
+(1)<ARW 2025-05-22/09, art. 73, 002; En vigueur : 01-07-2025>
+
+### Section 4. Procédure d'octroi et de liquidation des subventions
+
+Art. R.IV.107-1.§ 1er. Pour les demandes de subvention dont le montant est inférieur ou égal à 25.000 euros, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision au demandeur, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+En l'absence de décision de Tourisme Wallonie [¹ dans le délai prescrit]¹, la demande de subvention est réputée rejetée.
+Tourisme Wallonie notifie la décision de subventionnement par envoi certifié dans un délai fixé par le Ministre.
+§ 2. [¹ Pour les demandes de subvention dont le montant est supérieur à 25.000 euros, le ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie au demandeur, par envoi certifié, dans un délai que le ministre fixe]¹.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+A partir de la date d'octroi de la subvention, le bénéficiaire transmet à Tourisme Wallonie un rapport de suivi de la subvention, a minima semestriellement.
+§ 3. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution du subventionnement.
+
+----------
+(1)<ARW 2025-05-22/09, art. 74, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.107-1. [¹ § 1er. Tourisme Wallonie notifie sa décision visée à l'article R.IV.107-1, § 1er dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.
+§ 2. Tourisme Wallonie notifie la décision visée à l'article R.IV.107-1, § 2, dans un délai d'un an, prorogeable à deux ans, à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 40, 006; En vigueur : 01-07-2025>
+
+Art. R.IV.107-2. § 1. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention accompagnée des pièces requises.
+Le rythme de la liquidation est fixé par l'arrêté de subvention.
+§ 2. Sauf dans le cas de l'avance prévue au sein de la décision d'octroi de subventionnement, toute liquidation est conditionnée à la communication à Tourisme Wallonie, par envoi certifié, au minimum :
+1° des éléments permettant d'ouvrir le droit constaté sous la forme d'une déclaration de créance ;
+2° du tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses ou investissements dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention dont les mentions sont arrêtées par le Ministre.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+Toutefois, pour autant que la finalité et l'objet pour lesquels la subvention est accordée soient réalisés, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+Les dépenses ou investissements sont pris en compte au plus tôt à la date d'introduction de la demande et pour autant que les marchés publics y afférents n'aient pas encore été attribués avant cette date, à l'exception des frais, visés à l'article R.IV.103. § 1er, 7°.
+§ 5. En fonction des pièces justificatives reçues et pour autant que le projet subventionné soit finalisé dans sa globalité, aucune subvention ne sera liquidée si le montant de la subvention est inférieur au montant minimum de subvention, visé à l'article R.IV.106, § 3.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses ou investissements est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+A partir de la date d'octroi de la subvention, le bénéficiaire transmet à Tourisme Wallonie un rapport de suivi de la subvention, selon les modalités fixées par Tourisme Wallonie et a minima semestriellement.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+§ 10. Aucune dérogation dans le programme d'exécution de la subvention n'est accordée, sauf cas de force majeure, de cas fortuit, ou d'éléments indépendants de la volonté du demandeur. Il revient dans ce cas au demandeur de requérir auprès de Tourisme Wallonie un report du délai d'exécution. La requête est accompagnée d'éléments probants attestant de la force majeure, du cas fortuit ou des éléments indépendants de la volonté du demandeur ainsi que d'un nouveau planning de réalisation des actes et travaux. Tourisme Wallonie décide de l'octroi ou du refus d'un délai complémentaire.
+
+Art. AM.IV.107-2. [¹ Les informations visées à l'article R.IV.107-2, § 2, 5° , sont précisées au sein de l'arrêté de subventionnement.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 40, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 2. Subventions par appel à projets pour la professionnalisation du secteur
+
+### Section 1re. Objet de la subvention
+
+### Section 2. Conditions d'octroi de la subvention
+
+### Section 3. Modalités d'octroi de la subvention
+
+### Section 4. Contenu des appels à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art.R.IV.114 . § 1er. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention par appel à projets accompagnée des pièces requises.
+Le rythme de liquidation est fixé par l'arrêté de subvention.
+Toute demande de liquidation de la subvention doit être communiquée, par envoi certifié, à Tourisme Wallonie accompagnée des pièces requises.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° de tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme au règlement de l'appel à projets et à la demande de subvention.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le règlement de l'appel à projets peut préciser ou établir des modalités particulières relatives au traitement de la demande de liquidation.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+
+### CHAPITRE 3. Subventions par appel à projets pour la promotion touristique
+
+### Section 1re. Objet de la subvention
+
+### Section 2. Conditions d'octroi de la subvention
+
+### Section 3. Modalités d'octroi de la subvention
+
+### Section 4. Contenu des appels à projets
+
+### Section 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.120. § 1er. Le bénéficiaire adresse à Tourisme Wallonie la demande de liquidation de la subvention par appel à projets accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+Toute demande de liquidation de la subvention doit être communiquée, par envoi certifié, à Tourisme Wallonie accompagnée des pièces requises.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° de tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme au règlement de l'appel à projets et à la demande de subvention.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le règlement de l'appel à projets peut préciser ou établir des modalités particulières relatives au traitement de la demande de liquidation.
+§ 9. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 10. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+
+### Titre 7. Développement des itinéraires permanents et des produits d'itinérance permanents
+
+### CHAPITRE 1er. Objet de la subvention
+
+Art. R.IV.121. Les normes visées à l'article D.IV.121 alinéa 1er, 1° sont reprises dans l'annexe 17, laquelle constitue le cahier des normes.
+
+Art. R.IV.122.§ 1er. Les catégories de dépenses subventionnables relatives aux investissements suivants se rapportent :
+1° aux balises définies dans le cahier des normes placées sur les itinéraires permanents et produits d'itinérance [¹ permanents]¹ autorisés, y compris les dépenses liées au piquetage ;
+2° aux balises de réserve correspondant au maximum à quarante pour cent des balises à placer ;
+3° aux équipements touristiques faisant partie d'un produit d'itinérance permanent, en lien avec l'article D.IV.121 ;
+4° pour ce qui concerne les dépenses en investissement, les dépenses relatives dépenses d'assistance à maîtrise d'ouvrage concernant la conception du projet du produit d'itinéraire permanent, sont prises en compte aux conditions suivantes :
+a) elles ont été engagées au plus tôt deux ans avant l'introduction de la demande de subvention ;
+b) elles ont été engagées à la suite d'une procédure de marché public ;
+c) les dépenses relatives aux honoraires d'architecte ont été fixées selon le barème de l'ordre des architectes ;
+d) les dépenses sont relatives à un projet lui-même engagé budgétairement et l'itinéraire ou le produit d'itinérance a été autorisé.
+e) ces dépenses sont prises en considération à hauteur de quinze pour cent maximum du coût de travaux subventionnés ;
+5° aux dépenses relatives aux acquisitions et au placement des équipements des produits d'itinérance permanents ;
+6° aux frais d'expertises d'organismes agréés ou certifiés, reconnus par les autorités publiques, relatifs aux investissements pour les personnes à besoins spécifiques, au plus tôt deux ans avant l'introduction de la demande de subvention et à hauteur de cinquante pour cent maximum de leur montant.
+Le Ministre peut préciser ou compléter les dépenses subventionnables visés à l'alinéa 1er
+Le Ministre peut décider de plafonds de subventionnement par catégorie de dépenses.
+§ 2. Aucune subvention d'investissement n'est octroyée pour les dépenses :
+1° de personnel ;
+2° engagées pour des études et frais d'expertise, à l'exception de celles relatives aux investissements relatifs aux personnes à besoins spécifiques ;
+3° engagées pour des frais d'entretien et de maintenance des investissements réalisés et les dépenses liés à la passation d'un éventuel marché de services pour la maintenance et l'entretien des investissements.
+§ 3. Les dépenses ou investissements consécutifs à des dégâts, qui ont fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres catégories de dépenses.
+
+----------
+(1)<ARW 2025-05-22/09, art. 75, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 2. Conditions d'octroi de la subvention
+
+Art. R.IV.123.
+<Abrogé par ARW 2025-05-22/09, art. 76, 002; En vigueur : 01-07-2025>
+
+### CHAPITRE 3. Modalités d'octroi de la subvention
+
+Art. R.IV.124.§ 1er. Pour les demandes de subvention dont le montant est inférieur ou égal à 25.000 euros, Tourisme Wallonie décide de l'octroi du subventionnement [¹ et notifie sa décision au demandeur, par envoi certifié,]¹ dans un délai fixé par le Ministre.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 2. [¹ Pour les demandes de subvention dont le montant est supérieur à 25.000 euros, le ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie demandeur, par envoi certifié, dans un délai que le ministre fixe]¹.
+Passé ce délai, en l'absence de décision, la demande de subvention est présumée rejetée.
+[¹ ...]¹.
+§ 3. L'arrêté de subventionnement peut préciser des modalités particulières d'exécution de la subvention.
+
+----------
+(1)<ARW 2025-05-22/09, art. 77, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.124-1. [¹ § 1er. Tourisme Wallonie notifie sa décision visée à l'article R.IV.124-1, § 1er, dans un délai de cent quatre-vingts jours, prorogeable à un an, à partir de la notification du caractère complet de la demande.
+§ 2. Tourisme Wallonie notifie la décision visée à l'article R.IV.124-1, § 2, dans un délai d'un an, prorogeable à deux ans, à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 41, 006; En vigueur : 01-07-2025>
+
+Art. R.IV.124-2. [¹ § 1er. L'octroi de subventions est subordonné aux conditions suivantes :
+1° les dépenses ou investissements faisant l'objet d'une demande de subvention doivent débuter au plus tôt à la date d'introduction de la demande, à l'exception des services d'architecte et d'assistance à maîtrise d'ouvrage liées à la conception et au suivi du projet ;
+2° les itinéraires permanents et produits d'itinérance doivent être autorisés ;
+3° la demande doit être introduite au plus tard dans l'année qui suit l'octroi de l'autorisation ;
+4° en cas de demande de subvention pour un produit d'itinérance permanent, les équipements se situent sur des parcelles des autorités publiques.
+Les conditions d'autorisation doivent être remplies au moment de l'octroi de la subvention.
+Tourisme Wallonie se réserve le droit de demander l'actualisation de certaines informations reprises dans l'autorisation.
+§ 2. Toute demande de subvention est introduite par la personne mandatée à cet effet auprès de Tourisme Wallonie, accompagnée des informations requises.
+§ 3. La demande de subvention pour les itinéraires permanents est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'intérêt ou l'opportunité touristique des dépenses ou investissements envisagés ;
+d) les informations relatives à l'autorisation de l'itinéraire permanent, en ce compris une carte reprenant l'emplacement des balises et le numéro d'autorisation de l'itinéraire ;
+3° l'estimatif détaillé des dépenses ou des investissements envisagés et le cas échéant, les cahiers des charges des marchés publics ;
+4° le planning de réalisation des dépenses ou investissements.
+§ 4. La demande de subvention pour les produits d'itinérance permanents est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à :
+a) l'objet des dépenses ou investissements envisagés ;
+b) la finalité des dépenses ou investissements envisagés ;
+c) l'intérêt ou l'opportunité touristique des dépenses ou investissements envisagés ;
+d) les informations relatives à l'autorisation du produit d'itinérance permanent, en ce compris une carte reprenant l'emplacement des balises ;
+3° l'estimatif détaillé des dépenses ou des investissements envisagés et le cas échéant, le(s) cahier(s) des charges du(des) marché(s) public(s) ;
+4° le planning de réalisation des dépenses ou investissements ;
+5° la preuve du caractère public de la parcelle de terrain qui accueille les équipements ;
+6° l'approbation de la part des instances décisionnelles quant aux investissements projetés et leur engagement quant à leur réalisation.
+§ 5. Le Ministre peut préciser le contenu minimal des informations visées au paragraphe 3, 2°, et au paragraphe 4, 2°, ainsi que le contenu minimal de l'estimatif visé au paragraphe 3, 3°, et au paragraphe 4, 4°.
+Le Ministre peut préciser ou compléter la liste des documents à fournir au moment de la demande visés au paragraphe 3, 1° à 4°, et au paragraphe 4, 1° à 6°.
+§ 6. Le demandeur produit à la demande de Tourisme Wallonie les documents de marchés publics, permis et autorisations requis, au plus tard à la première liquidation de la subvention.
+§ 7. Tourisme Wallonie se réserve le droit de demander l'actualisation des informations reprises dans le dossier d'autorisation à tout moment.
+§ 8. Tourisme Wallonie notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Le demandeur transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie au demandeur le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.]¹
+
+----------
+(1)<Inséré par ARW 2025-05-22/09, art. 78, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.124-2. [¹ Le formulaire de subvention visé à l'article R.IV.124-2, § 3, alinéa 1er, 1°, reprend les données telles que visées au sein du point B de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 42, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 4. Taux et montant de la subvention
+
+Art. R.IV.125. § 1er. Le taux d'intervention pour la subvention, visée à l'article D.IV.121, est fixé à quatre-vingts pour cent maximum du montant des dépenses pour :
+1° la conception, la fourniture, la pose des balises ;
+2° la fourniture des balises de réserve ;
+3° la fourniture, les travaux et les services relatifs aux équipements des produits d'itinérance permanents.
+§ 2. Pour être prise en compte, la demande de subvention doit porter sur un minimum de 1.500 euros de subvention estimée au taux de référence de 80% en matière d'investissement. Le montant des dépenses éligibles atteint le seuil minimum de subvention précité.
+
+### CHAPITRE 5. Procédure de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.126. § 1er. Le bénéficiaire de la subvention adresse à Tourisme Wallonie la demande de liquidation accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Sauf avance prévue dans la décision d'octroi, toute liquidation intermédiaire ou finale est conditionnée à la communication à Tourisme Wallonie au minimum :
+1° d'une déclaration de créance ;
+2° d'un tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses ou investissements dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations sur l'état d'avancement de l'exécution de l'objet de la subvention dont les mentions sont précisées par le Ministre.
+§ 3. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à cent vingt jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Sauf cas de force majeure, de cas fortuit ou d'éléments indépendants de la volonté du demandeur, passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 4. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+La réalisation des dépenses est conforme à la demande de subvention, à savoir :
+1° aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées ;
+3° au planning de réalisation.
+Toutefois, pour autant que la finalité et l'objet pour lesquels la subvention est accordée soient réalisés, Tourisme Wallonie peut accepter des variations marginales sur ces trois points.
+Les pièces justificatives des dépenses ou investissements sont prises en compte au plus tôt à la date d'introduction de la demande et pour autant que les marchés publics y afférents n'aient pas encore été attribués à cette date, à l'exception des frais, visés à l'article R.IV.122. § 1er, 4°.
+§ 5. En fonction des pièces justificatives reçues et pour autant que le projet subventionné soit finalisé dans sa globalité, aucune subvention ne sera liquidée si le montant de la subvention est inférieur au montant minimum de subvention, visés à l'article R.IV.125, § 2.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses ou investissements prévus par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses ou investissements est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+A partir de la date d'octroi de la subvention, le bénéficiaire transmet à Tourisme Wallonie un rapport de suivi de la subvention, a minima semestriellement.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. Les travaux, livraisons de fournitures ou prestations de services se terminent au plus tard à la date reprise dans l'arrêté d'octroi de subvention.
+§ 10. La période d'éligibilité des dépenses est stipulée dans l'arrêté d'octroi de la subvention.
+§ 11. Aucune dérogation dans le programme d'exécution de la subvention n'est accordée, sauf cas de force majeure, de cas fortuit, ou d'éléments indépendants de la volonté du demandeur. Il revient dans ce cas au demandeur de requérir auprès de Tourisme Wallonie un report du délai d'exécution. La requête est accompagnée d'éléments probants attestant de la force majeure, du cas fortuit ou des éléments indépendants de la volonté du demandeur ainsi que d'un nouveau planning de réalisation des actes et travaux. Tourisme Wallonie décide de l'octroi ou du refus d'un délai complémentaire.
+§ 12. Le balisage et les équipements doivent être installés et opérationnels au plus tard dans les deux ans qui suivent la notification de l'arrêté d'octroi de la subvention.
+
+Art. AM.IV.126. [¹ Les informations visées à l'article R.IV.126, § 2, 5° sont précisées au sein de l'arrêté de subventionnement.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 43, 006; En vigueur : 01-07-2025>
+
+### Titre 8. Subventions et appels à projets aux associations sans but lucratif pour les évènements touristiques
+
+### CHAPITRE 1er. Finalité des subventions de promotion des évènements touristiques et des subventions par appel à projets pour l'organisation d'évènements touristiques
+
+### Section 1re. Objet de la subvention de la promotion des évènements touristiques
+
+Art. R.IV.127. Pour être éligibles à la subvention, les dépenses engagées pour la réalisation d'actions ou de campagnes de promotion se rapportent à un évènement touristique qui remplit les conditions suivantes :
+1° avoir lieu sur le territoire de la Région wallonne ;
+2° se rapporter à une de ces catégories : exposition, évènement culturel dans un site touristique, festival littéraire, festival musical, festival artistique, évènement folklorique (carnavals, ducasses, marches, fêtes médiévales, ...), évènement sportif avec une portée touristique internationale, rassemblements internationaux, salons grand public, autres évènements comme marchés de Noël, événement en lien avec le devoir de mémoire, avec le savoir-faire et à l'artisanat régional ;
+3° démontrer une portée touristique régionale, nationale ou internationale en visant, via une campagne de promotion adéquate, à attirer des visiteurs résidant dans un rayon de plus de vingt kilomètres du lieu de l'évènement ;
+4° démontrer de retombées économiques directes ou indirectes sur le secteur du tourisme en regard des éléments suivants :
+a) la campagne de promotion de l'évènement touristique fait l'objet d'un partenariat avec la Maison du Tourisme du territoire où il se déroule ;
+b) la campagne de promotion de l'évènement touristique utilise la marque VISITWallonia.be ;
+c) la promotion et la commercialisation de l'événement se font en concertation avec VISITWallonia ;
+5° être originel dans sa forme, son objet et son contenu.
+Au-delà de 3 années d'organisation, l'événement n'est plus considéré comme originel.
+Un évènement qui a déjà eu lieu pourra être considéré comme originel si au minimum trois des critères ci-dessous sont remplis :
+a) un changement de ses organisateurs ;
+b) un changement du lieu où il est organisé ;
+c) un changement de sa dénomination ;
+d) un changement de la saison durant laquelle il est organisé ;
+e) un changement de son public-cible ;
+f) un changement de son concept et de ses modalités d'organisation.
+Ne sont pas éligibles à la subvention les dépenses engagées pour la réalisation d'actions ou de campagnes de promotion se rapportant à un évènement touristique relevant d'une des catégories suivantes : événement culturel dans un site non-touristique, évènement sportif avec une portée touristique non internationale, festivité locale.
+Si l'évènement perdure plusieurs week-ends successifs sur un même lieu, il sera considéré comme un évènement unique se tenant sur plusieurs jours.
+
+Art. R.IV.128.§ 1er. Les catégories de dépenses subventionnables se rapportent :
+1° à la conception, réalisation et diffusion de supports promotionnels ;
+2° à la campagne de promotion dont la réalisation de spots publicitaires, d'actions e-marketing, ou de campagnes sur les réseaux sociaux ;
+3° à la relation avec la presse dont les conférences de presse ou l'accueil de journalistes ;
+4° aux frais de traduction en ce compris le langage des signes ;
+5° aux droits d'auteur afférents en ce compris les droits dus à la Société Belge des Auteurs, Compositeurs et Editeurs ;
+6° aux objets promotionnels;
+[¹ 7° aux coûts relatifs au site internet directement liés à la promotion de l'évènement.]¹
+Le Ministre peut préciser les dépenses subventionnables.
+§ 2. [¹ Les frais de transport, d'hébergement, ou de restaurant sont exclus des dépenses visées au paragraphe 1er, 3°.]¹
+Les dépenses ou investissements consécutifs à des dégâts, ayant fait l'objet d'un remboursement par une assurance privée ou par le fonds des calamités, sont exclus des dépenses éligibles.
+Le Ministre peut décider d'exclure d'autres dépenses.
+
+----------
+(1)<ARW 2025-05-22/09, art. 79, 002; En vigueur : 01-07-2025>
+
+### Section 2. Objet de la subvention par appel à projets pour l'organisation d'évènements
+
+### CHAPITRE 2. Conditions d'octroi de la subvention
+
+### Section 1re. Subventions pour la promotion touristique
+
+Art. R.IV.130.§ 1er. L'octroi de subventions est subordonné aux conditions suivantes :
+1° le formulaire de subvention doit être introduit par le [¹ demandeur]¹ dans le délai fixé précisé par le Ministre ;
+2° les dépenses ou investissements faisant l'objet d'une demande de subvention doivent débuter au plus tôt à la date d'introduction de la demande.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet doit être communiquée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° des informations explicatives quant à l'objet des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+3° un estimatif détaillé des dépenses envisagées.
+Le Ministre peut préciser le contenu minimal de cet estimatif.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+§ 3. Tourisme Wallonie notifie au demandeur, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Le demandeur transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie au demandeur le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+----------
+(1)<ARW 2025-05-22/09, art. 80, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.130. [¹ § 1er. Le demandeur introduit le formulaire de subvention visé à l'article R.IV.130, § 1er, 1°, au plus tard nonante jours avant la tenue de l'évènement.
+§ 2. L'estimatif détaillé visé à l'article R.IV.130, § 2, 3°, reprend les éléments suivants en fonction des catégories de dépenses subventionnables. Pour ce qui relève :
+1° de la conception, la réalisation et la diffusion de supports promotionnels : les types de supports envisagés, les usages et volumes envisagés, ainsi que l'estimation des coûts associés à chaque support ;
+2° de la réalisation de campagnes de promotion, dont la réalisation de spots publicitaires, d'actions e-marketing ou de campagnes sur les réseaux sociaux : les médias envisagés, une brève description des actions, spots ou campagnes envisagés ainsi que l'estimations des coûts y associés ;
+3° des relations avec la presse, dont les conférences de presse et l'accueil de journalistes : les actions envisagées, le nombre de personnes concernées ainsi que l'estimation des coûts y associés ;
+4° des frais de traduction, en ce compris le langage des signes : l'estimation des volumes à traduire, du nombre de langues, et des coûts y associés ;
+5° des droits d'auteurs afférents, en ce compris les droits dus à la Société Belge des Compositeurs et Editeurs : l'estimation des éléments à payer et des coûts y associés ;
+6° des objets promotionnels : les différents types d'objets envisagés, les volumes envisagés ainsi que l'estimations des coûts associés à chaque type d'objet. ".
+§ 3. Le formulaire de subvention reprend les données telles que visées au sein de l'annexe 2/1.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 44, 006; En vigueur : 01-07-2025>
+
+### Section 2. Subventions par appel à projets pour l'organisation d'évènement
+
+### CHAPITRE 3. Modalités d'octroi de la subvention
+
+Art. R.IV.132.§ 1er. [¹ Le Ministre prend la décision relative au subventionnement et Tourisme Wallonie la notifie au demandeur, par envoi certifié, dans un délai que le Ministre fixe]¹.
+En l'absence de décision dans le délai prescrit, la demande de subvention est rejetée.
+[¹ ...]¹.
+Tourisme Wallonie informe le bénéficiaire de la subvention du caractère de minimis de cette aide conformément au Règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
+Le montant total des subventions accordées pour un bénéficiaire ne peut dépasser le montant maximal prévu par le Règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
+Tourisme Wallonie, lorsqu'il reçoit une demande de subvention, détermine le montant des subventions de minimis [¹ octroyées au bénéficiaire]¹ au cours des [¹ trois années précédentes]¹.
+Le montant de la subvention [¹ octroyée]¹ ne peut dépasser le montant égal à la différence entre le plafond prévu à l'[¹ alinéa 3, et le montant déterminé, conformément à l'alinéa 4]¹.
+Lorsque le montant d'une subvention atteint le plafond prévu à l'[¹ alinéa 3]¹, une nouvelle subvention ne peut être octroyée que sur la base d'un nouveau projet, au plus tôt [¹ trois ans après l'octroi]¹ de la subvention précédente.
+Toute demande de subvention est accompagnée des informations complètes sur les autres aides de minimis reçues de tout pouvoir ou organisme public au cours des trois années précédant la demande.
+Est exclu tout versement d'aides individuelles en faveur d'une entreprise faisant l'objet d'une injonction de récupération non-exécutée émise dans une décision antérieure de la Commission déclarant une aide octroyée par le même Etat membre illégale et incompatible avec le marché intérieur.
+§ 2. L'arrêté de subvention peut préciser des modalités particulières d'exécution du subventionnement.
+
+----------
+(1)<ARW 2025-05-22/09, art. 81, 002; En vigueur : 01-07-2025>
+
+Art. AM.IV.132. [¹ Tourisme Wallonie notifie sa décision visée à l'article R.IV.132, § 1er, dans un délai de nonante jours à partir de la notification du caractère complet de la demande.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 45, 006; En vigueur : 01-07-2025>
+
+### CHAPITRE 4. Taux et montant de la subvention
+
+Art. R.IV.133. § 1er. Le taux de subventionnement est de 30 %.
+§ 2. Les montants de la subvention sont dégressifs sur une période de 3 ans :
+1° Première année de son organisation : trente pour cent des dépenses éligibles avec un maximum de 30.000 euros et un minimum de 1.000 euros ;
+2° Deuxième année de son organisation : vingt pour cent des dépenses éligibles avec un maximum de 20.000 euros et un minimum de 1.000 euros ;
+3° Troisième année de son organisation : dix pour cent des dépenses éligibles avec un maximum de 10.000 euros et un minimum de 1.000 euros.
+Un évènement gratuit pourra conserver son éligibilité à une subvention fixée à maximum dix pour cent des dépenses éligibles au-delà de la troisième année de son organisation, avec un minimum de 1.000 euros et un maximum de 10.000 euros.
+Une association sans but lucratif qui organise plusieurs évènements touristiques par an sera limitée à maximum trois subventions durant la même année civile.
+
+### CHAPITRE 5. Procédures de liquidation et de contrôle de l'emploi des subventions
+
+Art. R.IV.134. § 1er. Le bénéficiaire de la subvention adresse à Tourisme Wallonie la demande de liquidation accompagnée des pièces requises.
+L'arrêté de subvention fixe le rythme de liquidation.
+§ 2. Toute liquidation intermédiaire est conditionnée à la communication à Tourisme Wallonie d'une déclaration de créance.
+§ 3. Toute liquidation finale est conditionnée à la communication à Tourisme Wallonie, par envoi certifié, au minimum :
+1° d'une déclaration de créance ;
+2° du tableau exhaustif et récapitulatif des dépenses ou investissements ;
+3° des pièces justificatives des dépenses dont des factures ou des déclarations de créance ;
+4° des preuves de paiement ;
+5° des informations finales sur l'exécution de l'objet de la subvention dont les mentions sont arrêtées par le Ministre.
+§ 4. Tourisme Wallonie notifie au bénéficiaire le caractère recevable et le caractère complet du dossier de liquidation dans un délai de trente jours à dater de la réception de la demande.
+Si le dossier de liquidation est incomplet, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes.
+Passé ce délai et à défaut de réception des pièces manquantes, Tourisme Wallonie adresse un rappel au bénéficiaire et précise le dernier délai pour la réception des pièces manquantes.
+Passé ce dernier délai et à défaut de réception des pièces manquantes, le bénéficiaire perd le bénéfice de la part non justifiée de la subvention.
+§ 5. Tourisme Wallonie vérifie le respect des conditions d'octroi et d'emploi de la subvention sur pièces ou sur place.
+1° la réalisation des dépenses est conforme à la demande de subvention, à savoir : aux informations explicatives ;
+2° à l'estimatif détaillé des dépenses envisagées.
+Toutefois, pour autant que l'objet pour lequel la subvention est accordée soit réalisé, Tourisme Wallonie peut accepter des variations marginales sur ces deux points.
+§ 6. Tourisme Wallonie arrête le montant exact à payer au bénéficiaire dès lors que les conditions d'octroi et d'emploi de la subvention sont remplies.
+Toute subvention octroyée est liquidée au prorata des montants réellement engagés et payés justifiant les dépenses prévues par l'arrêté d'octroi de subvention et sur la base des pièces justificatives.
+Lorsque le coût des dépenses est inférieur au montant de l'estimation, la subvention est calculée et liquidée sur base des montants justifiés.
+§ 7. Tourisme Wallonie effectue la liquidation du montant exact à payer.
+En cas de trop-perçu, Tourisme Wallonie adresse au bénéficiaire, par envoi certifié, une invitation à rembourser les sommes indûment perçues.
+§ 8. Le délai de paiement partiel ou total d'une subvention par Tourisme Wallonie est dépendant des moyens de paiement inscrits à son budget annuel. Aucun intérêt de retard ne peut être réclamé relativement à l'exécution des paiements effectués dans le cadre de l'exécution de la liquidation de la subvention.
+§ 9. Tourisme Wallonie peut établir des modalités particulières relatives au traitement de la demande.
+§ 10. La période d'éligibilité des dépenses et des investissements est stipulée dans l'arrêté d'octroi de la subvention.
+
+Art. AM.IV.134. [¹ Les informations visées à l'article R.IV.134, § 3, 5° , sont précisées au sein de l'arrêté de subventionnement.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 46, 006; En vigueur : 01-07-2025>
+
+### Titre 9. Garanties
+
+Art. R.IV.135-1.§ 1er. Lorsque le montant de la subvention atteint la somme de 300.000 €, avant tout paiement fractionné ou total de la subvention envisagée, une garantie est constituée selon les modalités suivantes :
+1° Tourisme Wallonie adresse, par envoi certifié, une demande au bénéficiaire de la subvention afin qu'il constitue, auprès d'un établissement financier, une garantie bancaire à première demande au profit de la Région wallonne ;
+2° le Ministre, au nom du Gouvernement, constitue une hypothèque sur les biens saisissables du bénéficiaire en Belgique en premier rang et d'un montant équivalent au montant de la subvention.
+[¹ En ce qui concerne l'alinéa 1er, 2°, si la subvention visée aux articles D.IV.19, et D.IV.26 est octroyée à une maison du tourisme ou un office du tourisme constitué sous la forme d'une association sans but lucratif, un pouvoir subordonné peut constituer la garantie solidairement et indivisiblement.]¹
+§ 2. Tourisme Wallonie accuse réception, dans les dix jours, de la garantie constituée par [¹ le bénéficiaire]¹.
+§ 3. Tourisme Wallonie vérifie la réalité de la garantie au sein des éléments suivants :
+1° son montant ;
+2° son rang hypothécaire si hypothèque est prise ;
+3° la qualité de son émetteur ;
+4° la saisissabilité des biens objets de l'hypothèque et leur localisation en Belgique ;
+5° son bénéficiaire
+6° le délai de la garantie constituée ;
+7° le caractère probant des documents.
+Si la garantie est correctement constituée, Tourisme Wallonie procède au paiement de la subvention.
+Si la garantie n'est pas correctement constituée, Tourisme Wallonie reporte la liquidation de la première tranche.
+§ 4. Tourisme Wallonie notifie au bénéficiaire de la subvention, par envoi certifié, qu'il ne peut pas procéder à la liquidation tant que la garantie n'est pas valablement constituée et l'invite à la constituer sans délai.
+
+----------
+(1)<ARW 2025-05-22/09, art. 82, 002; En vigueur : 01-07-2025>
+
+Art. R.IV.135-2. § 1er. Le bénéficiaire d'une subvention introduit auprès de Tourisme Wallonie le formulaire de demande de levée de sa garantie complété et signé.
+§ 2. Tourisme Wallonie accuse réception de la demande dans les dix jours.
+§ 3. Tourisme Wallonie analyse la demande motivée.
+Si la demande est approuvée, Tourisme Wallonie adresse :
+1° un courrier de libération de la garantie à la banque émettrice dans un délai de trente jours à dater de la réception de la demande du bénéficiaire de la subvention avec copie à ce dernier
+2° un courrier de levée de l'hypothèque au bureau de sécurité juridique dans un délai de trente jours à dater de la réception de la demande du bénéficiaire de la subvention avec copie à ce dernier.
+Si la demande est refusée, Tourisme Wallonie notifie au bénéficiaire de la subvention, par envoi certifié, dans un délai de trente jours à dater de la réception de la demande, son refus de libérer la garantie en le motivant précisément.
+
+### Livre 5. Infractions et sanctions
+
+### Titre 1er. Acteurs dans le cadre de la répression touristique
+
+### CHAPITRE 1er. Agents constatateurs
+
+Art. R.V.2-1. § 1er La désignation, visée à l'article R.II.5-1, § 1er, alinéa 2, précise la qualité judiciaire des agents constatateurs et les matières pour lesquelles ils sont compétents.
+Le Ministre peut établir un modèle de commissionnement.
+§ 2. Les agents constatateurs, de même que tout expert technique qui les assistent en application de l'article D.V.4., font usage des moyens et des prérogatives mis à leur disposition dans le cadre strict de leurs missions. Ils n'octroient aucun avantage illégitime, ni pour eux-mêmes, ni pour une tierce personne.
+Leur conduite n'est pas guidée par des intérêts personnels, familiaux, des convictions philosophiques ou religieuses ou par des pressions politiques.
+Les agents constatateurs, de même que tout expert technique les assistant, s'abstiennent de toute action arbitraire, ainsi que de tout traitement préférentiel. Ils font preuve d'objectivité et évitent de porter atteinte, dans leur manière d'intervenir ou en raison de l'objet de leur intervention, à l'obligation d'impartialité. Ils évitent tout acte ou attitude de nature à ébranler cette impartialité.
+§ 3. Sans préjudice des dispositions du Code de la fonction publique wallonne relatives aux incompatibilités, les agents constatateurs peuvent cumuler des activités professionnelles uniquement si celles-ci ne mettent pas en péril leur indépendance et leur impartialité. Les agents constatateurs bénéficiant d'une autorisation de cumul d'activités professionnelles ne prennent pas part, de quelle que manière que ce soit, à la gestion d'un dossier qui peut être mis en lien avec celles-ci. Ils ne peuvent pas prendre part aux décisions dans un dossier dans lequel ils sont déjà intervenus dans une autre qualité ou dans lequel ils ont des intérêts directs ou indirects.
+Ils ne peuvent pas exercer leurs fonctions à l'égard de personnes avec lesquelles ils ont un lien jusqu'au deuxième degré de parenté ou d'alliance.
+
+Art. R.V.2-2. § 1er. Tourisme Wallonie organise et dispense les formations reprises au présent CHAPITRE en recourant à des prestations externes ou menées en partenariat.
+§ 2. Conformément aux dispositions du présent CHAPITRE, les agents constatateurs suivent :
+1° dans la première année de leur désignation, une formation de base commune d'au minimum septante-deux heures. Cette session porte notamment sur :
+a) l'organisation judiciaire ;
+b) les principes généraux du droit pénal ;
+c) l'introduction à la procédure pénale ;
+d) la réalisation de constat d'infractions et la rédaction de procès-verbaux ;
+e) le droit pénal en matière de tourisme ;
+2° dans l'année qui suit celle de l'achèvement de la première session visée au 1°, une deuxième session de la formation de base d'au minimum trente heures. Cette session porte notamment sur :
+a) la gestion de conflits ;
+b) les méthodes et techniques d'audition ;
+c) la sensibilisation aux acteurs économiques ;
+3° avant le terme des formations visées sous le 2°, une formation relative au Règlement général de la protection des données à caractère personnel ;
+4° au cours des années d'exercice de leurs missions, des formations qui permettent l'approfondissement et l'actualisation des connaissances utiles à l'exercice de leurs missions, sous forme de sessions de recyclage.
+§ 3. La participation à chaque session de formation, suivie intégralement, donne lieu à la délivrance par l'organisme qui a donné la formation, d'une attestation de suivi, laquelle mentionne le contenu précis de la formation ainsi que le nombre d'heures suivies.
+Le Ministre peut modifier ou compléter le contenu des sessions.
+Les sessions susvisées ne peuvent pas se dérouler entre le 1er juillet et le 31 août.
+Le directeur général annonce la date à laquelle une formation est organisée au moins trente jours avant sa tenue effective. L'annonce précise, en outre, les coordonnées de la personne de contact qui est habilitée à réceptionner les demandes de participation à ladite formation.
+
+### CHAPITRE 2. Fonctionnaires sanctionnateurs
+
+Art. R.V.3-1. Les fonctionnaires sanctionnateurs sont désignés par le Ministre sur proposition motivée du directeur général.
+
+Art. R.V.3-2. § 1er. En exécution de l'article D.V.3, le fonctionnaire sanctionnateur fait usage des moyens et des prérogatives mis à sa disposition dans le cadre strict de ses missions. Ils n'octroient aucun avantage illégitime, ni pour lui-même, ni pour une tierce personne.
+Sa conduite n'est jamais guidée par des intérêts personnels, familiaux, des convictions philosophiques ou religieuses ou par des pressions politiques.
+Le fonctionnaire sanctionnateur s'abstient de toute action arbitraire, ainsi que de tout traitement préférentiel. Il fait preuve d'objectivité et évite de porter atteinte, dans sa manière d'intervenir ou en raison de l'objet de son intervention, à l'obligation d'impartialité. Il évite tout acte ou attitude de nature à ébranler cette impartialité.
+§ 2. Sans préjudice des dispositions du Code de la fonction publique wallonne relatives aux incompatibilités, le fonctionnaire sanctionnateur peut cumuler des activités professionnelles uniquement si celles-ci ne mettent pas en péril son indépendance et son impartialité. Le fonctionnaire sanctionnateur qui bénéficie d'une autorisation de cumul d'activités professionnelles ne prend pas part, de quelle que manière que ce soit, à la gestion d'un dossier qui peut être mis en lien avec celles-ci. Il ne peut pas prendre part aux décisions dans un dossier dans lequel il est déjà intervenu dans une autre qualité ou dans lequel il a des intérêts directs ou indirects.
+Le fonctionnaire sanctionnateur ne peut pas exercer ses fonctions à l'égard de personnes avec lesquelles il a un lien jusqu'au deuxième degré de parenté ou d'alliance.
+
+Art. R.V.3-2.§ 1er. Tourisme Wallonie organise et dispense les formations reprises au présent CHAPITRE en recourant à des prestations externes ou menées en partenariat.
+Conformément aux dispositions du présent CHAPITRE, les [¹ fonctionnaires]¹ sanctionnateurs sont tenus de suivre :
+1° dans la première année de leur désignation, une formation de base commune d'au minimum septante-deux heures. Cette session porte notamment sur :
+a) l'organisation judiciaire ;
+b) les principes généraux du droit pénal ;
+c) l'introduction à la procédure pénale ;
+d) la réalisation de constat d'infractions et la rédaction de procès-verbaux ;
+e) le droit pénal en matière de tourisme ;
+2° dans l'année qui suit celle de l'achèvement de la première session visée au 1°, une deuxième session de la formation de base d'au minimum trente heures. Cette session porte notamment sur :
+a) la gestion de conflits ;
+b) les méthodes et techniques d'audition ;
+c) la sensibilisation aux acteurs économiques ;
+3° avant le terme des formations, visées sous le 2°, une formation relative au Règlement général de la protection des données à caractère personnel ;
+4° au cours des années d'exercice de leurs missions, des formations permettant l'approfondissement et l'actualisation des connaissances utiles à l'exercice de leurs missions, sous forme de sessions de recyclage.
+§ 2. La participation à chaque session de formation, suivie intégralement, donne lieu à la délivrance par l'organisme qui a donné la formation, d'une attestation de suivi, laquelle mentionne le contenu précis de la formation ainsi que le nombre d'heures suivies.
+Le Ministre peut modifier ou compléter le contenu des sessions.
+Les sessions susvisées ne peuvent se dérouler entre le 1er juillet et le 31 août.
+Le directeur général annonce la date à laquelle une formation est organisée au moins trente jours avant sa tenue effective. L'annonce précise, en outre, les coordonnées de la personne de contact qui est habilitée à réceptionner les demandes de participation à ladite formation.
+
+----------
+(1)<ARW 2025-05-22/09, art. 83, 002; En vigueur : 01-07-2025>
+
+### Titre 2. Recherche et constatation d'infractions
+
+### CHAPITRE 1er. Moyens d'investigation
+
+Art. R.V.4-1. L'agent constatateur retranscrit le consentement exprès et préalable de l'exploitant ou du gestionnaire des lieux ou de la personne qui a la jouissance effective des lieux au titre de domicile au sens de l'article 15 de la Constitution, au sein d'un document dont le modèle est fixé à l'annexe 20, laquelle constitue le formulaire de consentement à une visite domiciliaire. Les personnes identifiées y apposent leur signature avant l'entrée dans le domicile.
+Lorsqu'un procès-verbal est dressé, le document signé, visé à l'alinéa 1er, y est annexé.
+Le Ministre peut compléter, modifier, ou remplacer l'annexe 20.
+
+Art. R.V.4-2. Lorsqu'il justifie de l'intérêt de mettre sous scellés des biens de manière conservatoire, l'agent constatateur se rend sur place pour apposer les scellés. En apposant les scellés, l'agent dresse un procès-verbal circonstancié dans lequel il mentionne la date et l'heure de la mise sous scellés, son matricule et un inventaire précis des biens mis sous scellés. L'agent constatateur adresse ce procès-verbal au contrevenant soit par copie immédiate soit, au plus tard, dans les trois jours à compter du jour où a été exécuté la mise sous scellés, par envoi certifié.
+Les scellés sont apposés pour un délai qui ne dépasse pas les septante-deux heures. Si cette période prend cours ou s'achève un samedi, un dimanche ou un jour férié légal, le délai peut être prolongé à concurrence du délai ayant couru le samedi, le dimanche ou le jour férié.
+Lorsque la mise sous scellés ne se justifie plus ou après le délai, visé à l'alinéa 2, l'agent constatateur se rend à nouveau sur place pour constater que les scellés sont intacts, et les rompt pour permettre à nouveau l'accès aux biens placés sous scellés. L'inventaire des biens concernés est vérifié en présence du contrevenant.
+
+Art. R.V.4-3. § 1er. L'agent constatateur qui découvre, lors de la constatation d'une infraction, un objet qui peut être source de ladite infraction peut, afin d'éviter la persistance de l'infraction ou la commission de tout nouveau fait infractionnel, procéder, moyennant l'accord du fonctionnaire sanctionnateur, à la saisie administrative de l'objet, visé afin de le soustraire à la libre disposition du propriétaire, du possesseur ou du détenteur.
+Au cours de la saisie administrative opérée, conformément à l'alinéa 1er, l'agent constatateur informe le saisi des motifs pour lesquels l'objet est saisi administrativement.
+§ 2. Lorsque l'agent constatateur procède à une saisie conformément au paragraphe 1er, il acte la saisie et les motifs pour lesquels les objets ont été saisis, en ce compris la référence à la législation transgressée, dans un procès-verbal. Une annexe de ce procès-verbal dresse une description des objets saisis et en fixe l'inventaire exhaustif. Cette annexe mentionne, le cas échéant, si le saisi fait abandon de son bien. Cette annexe est signée par le saisi s'il est présent. L'agent constatateur adresse ce procès-verbal au contrevenant par copie immédiate soit, au plus tard, dans les dix jours à compter du jour où a été exécutée la saisie administrative par envoi certifié. La saisie est levée de plein droit si aucun procès-verbal n'est établi.
+L'annexe, visée à l'alinéa 2, mentionne également :
+1° l'identification des personnes autorisées à restituer l'objet saisi ;
+2° le contenu des articles de la présente section.
+§ 3. Dans la mesure du possible, l'agent constateur étiquète, enveloppe et conserve l'objet saisi dans un sac scellé de manière à éviter toute substitution, soustraction ou addition de manière quelconque.
+Lorsque ces manipulations ne sont matériellement pas possibles compte tenu de la nature de l'objet, l'agent constatateur accomplit celles qui peuvent être réalisées et conserve l'objet dans un endroit sécurisé en assurant la traçabilité de l'objet par rapport aux constatations dressées.
+§ 4. Si le procureur du Roi en formule la demande, l'agent constatateur lui transmet l'objet saisi dans un délai de trente jours à partir de la réception de la demande. Le procureur du Roi en accuse réception endéans les quarante-huit heures. Dès cet instant, la saisie administrative est levée de plein droit.
+Dans le cas où le procureur du Roi ne sollicite pas la transmission de l'objet saisi mais qu'une information ou instruction est ouverte, conformément à l'article D.V.6, le fonctionnaire sanctionnateur restitue le bien saisi. A défaut pour le saisi de reprendre dans un délai de six mois le bien qui lui est restitué, le fonctionnaire sanctionnateur peut décider de la destination du bien saisi.
+Lorsque le fonctionnaire sanctionnateur est saisi des poursuites administratives ou dans l'hypothèse visée à l'alinéa précédent, il peut décider de restituer le bien saisi sous conditions.
+§ 5. Les frais inhérents à la saisie administrative en ce compris les frais de conservation de l'objet saisi sont portés à charge du contrevenant :
+1° lorsque celui-ci est finalement reconnu coupable de l'infraction constatée, à l'issue des poursuites pénales ou à l'issue des poursuites administratives ;
+2° jusqu'à la date à laquelle il a fait abandon volontaire des objets.
+Dans les autres cas, les frais sont pris en charge par Tourisme Wallonie.
+
+Art. R.V.4-4. § 1er. Afin de justifier de leur qualité, les agents constatateurs sont porteurs d'une carte de légitimation dont les informations minimales sont reprises à l'annexe 21, laquelle constitue le titre de légitimation.
+Le titre de légitimation est délivré par le directeur général.
+§ 2. Le titulaire d'un titre de légitimation l'utilise uniquement dans l'exercice de ses fonctions. Il le présente spontanément à toute personne à laquelle il s'adresse dans l'exercice de ses fonctions.
+L'absence de présentation du titre de légitimation par son titulaire ne remet pas en question la validité des mesures entreprises par son titulaire.
+§ 3. Le titulaire restitue le titre de légitimation au directeur général dans les meilleurs délais :
+1° lorsque le titre est détérioré ;
+2° lorsqu'une ou plusieurs données sont modifiées ou lorsque la photographie n'est plus suffisamment ressemblante ;
+3° lorsque le titulaire quitte définitivement ses fonctions.
+Le motif de restitution du titre est mentionné dans un courrier l'accompagnant. Le titre est ensuite détruit.
+§ 4. Le directeur général retire temporairement le titre de légitimation lorsque le titulaire est suspendu ou écarté de ses fonctions. Le directeur général restitue le titre au titulaire dès la reprise de ses fonctions.
+§ 5. Le titulaire signale immédiatement la perte, le vol ou la destruction de son titre de légitimation au directeur général.
+La perte ou le vol du titre font l'objet respectivement d'une déclaration ou d'une plainte auprès d'un service de police par leur titulaire.
+Si le titre est retrouvé après son renouvellement, son titulaire l'adresse immédiatement au directeur général avec mention du motif du renvoi. Le titre est ensuite détruit.
+§ 6. Dans l'exercice de leur fonction, les agents constatateurs peuvent être porteurs de signes distinctifs. Le Ministre établit la liste des signes distinctifs.
+
+### CHAPITRE 2. Constatation d'infractions
+
+Art. R.V.5-1. § 1er. En cas d'infraction, l'agent constatateur peut, préalablement à l'établissement d'un procès-verbal, adresser un avertissement à l'auteur présumé de l'infraction, au propriétaire ou au gestionnaire du lieu sur lequel elle a été commise.
+Lorsqu'une mise en conformité est possible, l'avertissement fixe le délai de régularisation.
+L'avertissement n'emporte pas la constatation de l'infraction au sens de l'article D.V.5. § 1er.
+§ 2. Lorsque l'agent constatateur adresse un avertissement verbalement, il le confirme par envoi certifié à l'auteur présumé de l'infraction ou au propriétaire ou au gestionnaire du lieu, par envoi certifié, dans les quinze jours à compter du jour de l'observation des faits constitutifs de l'avertissement et précise le délai de régularisation lorsque la mise en conformité est possible.
+§ 3. L'avertissement mentionne au moins les éléments suivants :
+1° un rappel de la législation à laquelle se rapporte le fait constaté et indique qu'il constitue une infraction ;
+2° un délai de régularisation lorsqu'une mise en conformité est possible.
+Aucun avertissement ne peut être adressé à un contrevenant pour des faits ayant déjà fait l'objet d'un précédent avertissement.
+§ 4. Les agents constatateurs se tiennent mutuellement informés sans délai des avertissements dont ils sont auteurs. A l'issue du délai de régularisation, ils établissent un rapport dans un délai fixé par le Ministre.
+§ 5. A l'expiration du délai de régularisation fixé dans l'avertissement, s'il apparait que la situation infractionnelle n'a pas été régularisée, l'agent constatateur constate les infractions par procès-verbal, conformément à l'article D.V.5.
+
+Art.R.V.5- . 2. § 1er. Lorsque l'agent constate une infraction, conformément à l'article D.V.5, et s'il apparait que la situation infractionnelle n'a pas été régularisée, conformément à l'article R.V.5-1 du présent arrêté, il dresse un procès-verbal établi sous le format arrêté à l'annexe 22, laquelle constitue le modèle type de procès-verbal de constatation d'infraction.
+§ 2. Le contenu du procès-verbal mentionne au moins les éléments suivants :
+1° le matricule de l'agent constatateur ainsi que sa qualité en tant qu'agent constatateur et la dénomination du service d'affectation ;
+2° la disposition en vertu de laquelle l'agent constatateur est compétent ;
+3° le lieu, la date et l'heure de la constatation de l'infraction ;
+4° si elle est connue, la date à laquelle l'infraction a été commise ;
+5° l'identité de l'auteur présumé et des personnes intéressées ;
+6° la ou les dispositions légales ou réglementaires qui ont été violées ;
+7° le constat du fait infractionnel, à savoir, un exposé détaillé et précis des faits en rapport avec les infractions commises ;
+8° les date et lieu de rédaction et de signature du procès-verbal.
+A sa clôture, le procès-verbal est revêtu de la signature de l'agent qui a agi personnellement et de la date de la clôture du procès-verbal.
+Lorsque le procès-verbal comporte plusieurs feuillets, ceux-ci font l'objet d'une pagination.
+Le Ministre peut compléter, modifier ou remplacer l'annexe 22.
+§ 3. Le procès-verbal peut être valablement dressé en format électronique et conservé sous cette forme lorsqu'il a été dressé conformément à l'article précédent et qu'il est signé par son auteur ou ses auteurs de manière électronique au moyen d'une signature électronique qualifiée au sens de l'article 3.12. du Règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l'identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la Directive 1999/93/CE.
+Le Ministre peut prévoir que le procès-verbal peut être signé par son auteur de manière électronique au moyen d'un autre système, si ce système permet de déterminer l'identité du signataire et l'intégrité du procès-verbal signé avec des garanties suffisantes.
+Le procès-verbal qui a été signé de manière électronique par son auteur est assimilé à un procès-verbal signé au moyen d'une signature manuscrite.
+
+### Titre 3. Poursuite des infractions
+
+### CHAPITRE 1er. Infractions
+
+### CHAPITRE 2. Répression pénale des infractions
+
+### Section 1re. Infractions et sanctions pénales
+
+### Section 2. Mesures accessoires prononcées par le juge
+
+### CHAPITRE 3. Répression administrative des infractions
+
+### Section 1re. Pouvoirs du fonctionnaire sanctionnateur
+
+Art. R.V.12-1. Le fonctionnaire sanctionnateur peut solliciter auprès de tiers, la communication de données à caractère personnel nécessaires à la poursuite des missions qui lui sont confiées. Il justifie de manière motivée de la nécessité de se procurer ces données. Le tiers sollicité transfère les données demandées au fonctionnaire sanctionnateur qui est responsable des traitements de ces données à caractère personnel, dès leur réception.
+
+Art. R.V.12-2. La requalification des faits consiste à apprécier les faits constitutifs de l'infraction constatée par l'agent constatateur, le cas échéant après audition du contrevenant, et à déterminer l'existence d'une ou plusieurs autres infractions visées à l'article D.V.7.
+
+Art. R.V.13. Lorsqu'une présentation orale des moyens de défense est sollicitée, le fonctionnaire sanctionnateur détermine le jour et l'heure où le contrevenant ou son représentant est invité à exposer oralement sa défense, ainsi que les modalités applicables.
+Le fonctionnaire sanctionnateur procède à l'audition du contrevenant et établit un procès-verbal d'audition. Le procès-verbal est cosigné en séance par le fonctionnaire sanctionnateur, le contrevenant, et l'éventuel accompagnant du contrevenant. En séance, le fonctionnaire sanctionnateur remet copie gratuitement du procès-verbal d'audition dûment signé au contrevenant, et, le cas échéant, à l'accompagnant ou à son représentant.
+Le fonctionnaire sanctionnateur peut proposer que la présentation orale soit effectuée par vidéoconférence. Le contrevenant peut refuser la vidéoconférence. Le fonctionnaire sanctionnateur procède à l'audition du contrevenant et établit un procès-verbal d'audition. Le procès-verbal signé le fonctionnaire sanctionnateur est adressé au contrevenant qui lui retourne, dûment revêtu de sa signature et ce celle de l'éventuel accompagnant du contrevenant endéans les dix jours de sa réception. A défaut, le procès-verbal est considéré comme approuvé.
+Tout frais de copie autre que la délivrance du procès-verbal d'audition peut être fixé par le Ministre.
+
+### Section 2. Sanctions administratives et mesures accessoires
+
+Art. R.V.16. Sans préjudice d'une demande qui est formulée dans le cadre du décret du 30 mars 1995 relatif à la publicité de l'administration sur l'accès aux documents administratifs, toutes les décisions de sanctions administratives prises par le fonctionnaire sanctionnateur peuvent être publiées de manière anonymisée, et dans le respect de la protection des données à caractère personnel sur le site de Tourisme Wallonie.
+
+### Section 3. Décision du fonctionnaire sanctionnateur
+
+### Section 4. Recours
+
+### Section 5. Exécution de la décision
+
+### Titre 4. Recouvrement
+
+### Livre 6. Recouvrement
+
+### Titre 1er. Recouvrement amiable
+
+Art. R.VI.2-1. § 1er. Le receveur peut, dans le cadre de négociations avec le tiers débiteur, lui octroyer des facilités et délais de paiement matérialisés dans un plan de paiement mensuel, à condition que le tiers débiteur :
+1° ne conteste pas les droits qui sont constatés en faveur de Tourisme Wallonie ;
+2° justifie, par tout moyen, de l'impossibilité d'honorer le paiement de la dette en une échéance.
+Le manquement d'une seule échéance mensuelle de paiement entraine la caducité du plan de paiement accordé.
+§ 2. Le montant des mensualités proposées ne peut pas être inférieur à 75 euros.
+Le receveur ne peut accepter de facilités de paiement sur une durée qui dépasse une période deux ans.
+Le receveur peut déroger à l'alinéa 2 si le tiers débiteur justifie, pièces à l'appui, de motifs exceptionnels qui nécessite un échelonnement des paiements sur une période plus longue.
+
+Art. R.VI.2-2. Le receveur adresse un rappel au tiers débiteur à l'expiration d'un délai de trente jours à compter de l'envoi de l'invitation à payer.
+En cas d'absence de paiement à l'expiration du délai de trente jours à compter de l'envoi du rappel, visé à l'alinéa 1er, le receveur adresse au tiers débiteur, par envoi certifié, une mise en demeure avec sommation de payer. ".
+
+### ANNEXES.
+
+Art. N. Annexe.
+
+(Image non reprise pour des raisons techniques, voir M.B. du 18-12-2024, p. 134546)
+
+Modifiée par:
+
+<ARW 2025-09-25/22, art. 1, 003; En vigueur : 03-11-2025>
+
+Art. N. [¹ Annexe1/1. Règlement d'ordre intérieur des comités techniques
+Règlement d'ordre intérieurdes comités techniques
+
+Titre 1. : Généralités
+
+Article 1 : Définitions
+Pour l'application du présent règlement d'ordre intérieur, l'on entend par :
+1° CWT : le Code wallon du Tourisme, dans ses parties décrétales et réglementaires ;
+2° Conseil : le Conseil du tourisme tel que visé aux articles D.II.22 et D.II.23 du CWT ;
+3° CESE: le Conseil économique, social et environnemental de Wallonie ;
+4° Comité : le comité technique visé aux articles D.II.24 et suivants du CWT ;
+5° Ministre : le ministre du Gouvernement wallon qui a le tourisme dans ses attributions ;
+6° TW : Tourisme Wallonie ;
+7° Gouvernement : le Gouvernement wallon.
+
+Article 2 : Différents comités
+Conformément à l'article D.II.24 du CWT, les comités sont au nombre de six et assurent la représentation des membres d'un secteur particulier du tourisme wallon :
+1° organismes touristiques ;
+2° attractions touristiques ;
+3° hôtels de tourisme ;
+4° campings touristiques et villages de vacances ;
+5° meublés de tourisme et maisons d'hôtes ;
+6° tourisme pour tous.
+
+Article 3 : Missions
+Les missions des comités sont fixées à l'article D.II.26 du CWT.
+
+Titre 2. : Composition, désignation et rôles
+
+Article 4 : Composition des comités techniques et désignation des membres
+Conformément à l'article D.II.25 du CWT, chaque comité est composé au minimum de six et au maximum de douze membres, président et vice-président inclus.
+Les membres effectifs et suppléants des comités sont désignés par le Gouvernement.
+Un appel à candidatures est publié au Moniteur belge.
+Toute candidature doit comprendre :
+1° une copie recto-verso de la carte d'identité de la personne physique proposant sa candidature, avec mention de son adresse postale ;
+2° un curriculum vitae ;
+3° une lettre de motivation énonçant les raisons pour lesquelles le candidat souhaite faire partie d'un comité et reprenant les compétences acquises dans l'exercice d'activités régulières ou passées dans le secteur du tourisme concerné (sur minimum cinq ans) ;
+4° pour le représentant d'une association professionnelle, le nombre d'adhérents de l'association professionnelle représentée ;
+5° pour les candidats, titulaires des certifications, souhaitant devenir membres du comité des hôtels de tourisme, du comité des campings touristiques et des villages de vacances, du comité des meublés de tourisme et maisons d'hôtes et du comité des attractions touristiques, la certification émanant de Tourisme Wallonie permettant d'utiliser une des dénominations visées à l'article D.III.27 du CWT.
+Les candidats disposent d'un délai de trente jours à dater de la publication de l'appel à candidature au Moniteur belge pour transmettre leur candidature à Tourisme Wallonie par e-mail à l'adresse comitestechniques@tourismewallonie.be.
+Par la transmission de leur candidature à Tourisme Wallonie, chaque candidat accepte que les données à caractère personnel transmises soient analysées et conservées par Tourisme Wallonie pendant la durée du renouvellement des comités. En cas de désignation, les données à caractère personnel des membres candidats sont conservées par Tourisme Wallonie pendant la durée du mandat et peuvent être communiquées, moyennant accord du membre concerné.
+La désignation des membres respecte le décret du 15 mai 2003 promouvant la présence équilibrée d'hommes et de femmes dans les organes consultatifs. A défaut de pouvoir remplir cette obligation, l'arrêté de désignation motive le non-respect de ce décret dans le cadre des candidatures proposées.
+En cas de partage de candidatures, priorité est donnée à :
+1° Pour le comité technique du tourisme pour tous visé à l'article D.II.24, 6° du CWT, à celui qui obtient un meilleur résultat à la comparaison des compétences acquises dans l'exercice d'activités régulières ou passées dans le secteur du tourisme concerné ;
+2° Pour les comités des attractions touristiques, des hôtels touristiques, des campings touristiques des villages de vacances et des meublés de tourisme et maisons d'hôtes visés à l'article D.II.24, 2°, 3°, 4° et 5° du CWT :
+- Entre plusieurs candidatures d'associations professionnelles, celui qui représente l'association qui a un nombre d'adhérents le plus élevé ;
+- Entre titulaires d'une certification permettant d'utiliser une des dénominations visées aux articles D.III.12, § 4 et D.III.27, § 1er, alinéa 3 du CWT et représentants d'associations professionnelles, celui qui obtient un meilleur résultat à la comparaison des compétences acquises dans l'exercice d'activités régulières ou passées dans le secteur du tourisme concerné ;
+3° Pour le comité des organismes touristiques visé à l'article D.II.24., 1° du CWT : celui qui est choisi sur la base d'une répartition géographique équilibrée et si ce critère ne les départage pas, celui qui obtient un meilleur résultat à la comparaison des compétences acquises dans l'exercice d'activités régulières ou passées dans le secteur du tourisme concerné ;
+Chaque membre effectif et suppléant est informé de sa désignation effectuée par le Gouvernement.
+Le Gouvernement désigne aussi son délégué qui assiste, avec voix consultative, aux travaux et délibérations des comités. Tourisme Wallonie désigne également un ou plusieurs délégués avec voix consultative.
+Le secrétariat du comité est assuré par un membre du personnel de Tourisme Wallonie, conformément à l'article R.II.25, alinéa 7 du CWT.
+Les comités siègent valablement tant que leur renouvellement n'a pas été opéré.
+
+Article 5 : Mandat donné aux membres
+Conformément à l'article R.II.25, alinéa 1er du CWT, la durée du mandat est de cinq ans à compter de la désignation des membres effectifs et suppléants par le Gouvernement.
+Le mandat est renouvelable. Néanmoins, il prend fin de plein droit lorsque le mandataire n'exerce plus la fonction en raison de laquelle le mandat a été attribué en raison de :
+1° sa démission ;
+2° sa disparition ou son décès ;
+3° la perte de la qualité du membre qui justifiait son mandat ;
+4° trois absences non justifiées à des réunions consécutives auxquelles le membre a été régulièrement convoqué.
+Le membre est remplacé d'office par son suppléant. Le nouveau membre ainsi désigné achève la durée du mandat qui restait à courir, et ce, conformément à l'article R.II.25, alinéa 3 du CWT.
+Un membre est considéré comme excusé d'office si ce dernier est en mesure d'invoquer un cas de force majeure, c'est-à-dire une situation extérieure, imprévisible et insurmontable qui l'empêche d'assister à une réunion.
+
+Article 6 : Désignation du président et du vice-président du Comité
+Conformément à l'article D.II.25, alinéa 2 du CWT, chaque comité propose, lors de sa première réunion, deux candidats effectifs et deux candidats suppléants pour chaque fonction. Le comité propose au Gouvernement un membre effectif et un membre suppléant chargés de participer aux réunions du Conseil du tourisme.
+
+Article 7 : Rôle du président et du vice-président
+Le président fixe l'ordre du jour des réunions du comité et signe l'ensemble de la correspondance du comité. Il peut déléguer son pouvoir de signature au vice-président ou au secrétariat du comité.
+Sur délégation expresse ou en cas d'incapacité du président, le vice-président exerce la présidence.
+Le président assure la convocation de chaque séance du comité, soit d'initiative, soit à la demande de deux tiers au moins des membres qui en font la demande. Dans ce dernier cas, le comité est convoqué dans les trente jours qui suivent cette demande.
+Le président ouvre, suspend et clôt les séances.
+Conformément à l'article R.II.25 alinéa 9 du CWT, le président peut convoquer des tiers aux réunions des comités ou aux groupes de travail temporaires. Ces tiers sont convoqués en qualité d'experts afin de faire part de leurs avis sur les points spécifiques abordés.
+En cas d'absence du président et du vice-président lors d'une réunion, la présidence du comité est assurée par le membre le plus âgé.
+
+Titre 3. : Réunions, rôle de Tourisme Wallonie et convocations
+
+Article 8 : Convocation aux réunions
+Les convocations mentionnent la date, l'heure et le lieu des réunions ainsi que les points inscrits à l'ordre du jour et comportent, en annexes, les documents y afférents.
+S'il s'avère qu'il ne pourra être présent à la réunion, le membre effectif est tenu de prévenir son suppléant afin que ce dernier puisse siéger en son absence, en informant le secrétariat.
+
+Article 9 : Le rôle de Tourisme Wallonie
+Tourisme Wallonie assure le secrétariat des comités par l'entremise du ou des membres du personnel le représentant lors des réunions des comités.
+Le secrétariat est chargé de :
+1° préparer les réunions et l'ordre du jour de celles-ci ;
+2° convoquer, par écrit, au nom du président, les membres du comité aux réunions, au minimum dix jours avant la tenue de la réunion ;
+3° inviter, le cas échéant, les experts techniques externes que le président choisit de convoquer ;
+4° excuser d'office un membre du comité si ce dernier est en mesure d'invoquer un cas de force majeure ;
+5° tenir le registre des absences ;
+6° gérer la correspondance du comité en assurant la rédaction de tout courrier émanant du comité ;
+7° rédiger un procès-verbal de chaque réunion et le transmettre aux membres.
+Conformément à l'article R.II.25, alinéa 8 du CWT, Tourisme Wallonie a pour tâche de coordonner les avis rendus par les comités tels que prévus à l'article D.II.26 du CWT.
+
+Article 10 : Lieu et calendrier des réunions
+Les réunions des comités se tiennent au siège de Tourisme Wallonie (74, Avenue Gouverneur Bovesse à 5100 Jambes) ou par visioconférence, pendant les jours ouvrables et aux heures de bureau.
+Toute correspondance est envoyée à cette adresse.
+Conformément l'article R.II.25, alinéa 6 du CWT, la réunion du comité a lieu au minimum une fois par an et également selon les nécessités.
+
+Article 11 : Ordre du jour des réunions
+L'ordre du jour est fixé par le président, sur proposition du secrétariat ou, moyennant délégation, par le secrétariat.
+Au plus tard avant la réunion du comité, chaque membre peut demander au président à ce que des points particuliers soient inscrits à l'ordre du jour.
+Si, pour une raison organisationnelle, le président n'inscrit pas le point demandé à l'ordre du jour, il veillera à l'inscrire à l'ordre du jour d'une prochaine réunion.
+L'ordre du jour comporte au minimum :
+1° l'approbation de l'ordre du jour ;
+2° l'approbation du procès-verbal de la réunion précédente (si l'urgence ou des circonstances spécialement motivées le justifient, l'approbation du procès-verbal peut se faire par procédure électronique) ;
+3° un point " Divers " destiné à de brèves communications, non sujet à débat.
+Aucun sujet étranger à l'ordre du jour ne peut être débattu, à moins qu'un motif urgent ne l'impose et moyennant l'accord du président du comité.
+Lorsqu'il n'y a pas suffisamment de points prévus à l'ordre du jour, le président peut décider d'annuler la réunion.
+
+Titre 4. : Délibérations du comité et conflits d'intérêt
+
+Article 12 : Quorum de présence et délibérations
+Le quorum de présence est vérifié en début de réunion. Il est fixé à la moitié au moins des membres.
+Si le quorum n'est pas atteint, le président en fait la constatation et peut soit :
+1° décider de lever la séance ; une nouvelle réunion est convoquée dans un délai de quinze jours suivant la réunion qui a été annulée. Lors de cette seconde réunion, les sujets fixés à l'ordre du jour de la première séance peuvent être débattus même si le quorum de présence n'est pas atteint ;
+2° poursuivre les débats en constatant les absences, prendre tout ou partie des décisions prévues à l'ordre du jour et transmettre, dès la fin de la réunion, les décisions, pour avis, aux membres afin d'obtenir leur adhésion. La position des membres doit être transmise dans un délai de sept jours après interpellation du président afin de procéder à la rédaction du procès-verbal de la réunion. En cas d'absence de réaction de ces membres endéans le délai imparti, la proposition soumise par le secrétariat est acceptée sans réserve.
+Les décisions votées relèvent de ce qui a été déclaré comme étant " à l'ordre du jour " des réunions.
+La majorité des voix est requise pour le vote des décisions prises au sein des comités. En cas de partage des voix, la voix du président est prépondérante.
+Le vote se réalise à mains levées. Aucun secret n'est attaché au vote.
+
+Article 13 : Conflits d'intérêt
+Un membre effectif ou suppléant ne peut délibérer sur des points pour lesquels il a un intérêt direct ou indirect, patrimonial ou personnel.
+N'est pas considéré comme un intérêt personnel ou indirect le fait de représenter les intérêts de l'entité qui a proposé ou désigné le membre au sein du comité.
+
+Article 14 : Frais de déplacement
+Conformément à l'article R.II.25, alinéa 10 du CWT, les membres des comités ont droit au remboursement de leurs frais de déplacement tel que prévu pour les agents des services du Gouvernement en vertu du Code de la Fonction publique wallonne, sauf si la réunion se tient par visioconférence.
+Lorsqu'un membre participe à plusieurs réunions le même jour, il n'a droit au remboursement que d'un seul trajet.
+
+Article 15 : Confidentialité des réunions et des documents
+Les réunions des comités ne sont pas publiques.
+Les personnes qui assistent, à quelque titre que ce soit, à l'une de ces réunions sont tenues de respecter le secret des documents à caractère confidentiel ou personnel qui leur sont communiqués ou rendus accessibles, ainsi que le secret des votes et des délibérations.
+Les membres sont également tenus de ne pas divulguer les coordonnées des membres du comité, ni toute autre information à caractère personnel dont ils auraient connaissance dans le cadre de leur mandat.
+Tourisme Wallonie est responsable du traitement qui est réservé aux données à caractère personnel des membres des comités. Pour de plus amples informations, l'adresse e-mail du Délégué à la Protection des Données à caractère personnel est la suivante : dpo@tourismewallonie.be.
+
+Article 16 : Procès-verbal des réunions
+A l'issue de chaque réunion du comité, un procès-verbal est rédigé par le secrétariat.
+Le procès-verbal est de type synthétique, c'est-à-dire qu'il relate principalement les décisions prises en faisant mention de l'existence des votes et des différents avis.
+Chaque procès-verbal reprend une liste des personnes présentes et excusées. Il mentionne aussi les noms et qualités des personnes invitées lors de l'examen de certains points de l'ordre du jour.
+Ce procès-verbal fait l'objet d'une approbation par l'ensemble des membres du comité lors de la réunion suivante. En cas urgence ou si des circonstances spécialement motivées le justifient, l'approbation du procès-verbal peut se faire par procédure électronique.
+Le secrétariat du comité met à disposition des membres (effectifs et suppléants) les procès-verbaux des différentes réunions.
+Les tiers convoqués peuvent également consulter, sur base d'une demande formulée en ce sens au secrétariat, les extraits de procès-verbaux qui les concernent relatifs aux réunions auxquelles ils ont assisté.
+
+Titre 5. : Dispositions finales
+
+Article 17 : Adoption du règlement d'ordre intérieur
+Conformément à l'article R.II.26 du CWT, le présent règlement d'ordre intérieur est arrêté par le Ministre.
+
+Article 18 : Entrée en vigueur du règlement d'ordre intérieur
+Le règlement d'ordre intérieur entre en vigueur à la première convocation des comités techniques.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 47, 006; En vigueur : 01-07-2025>
+
+Art. N. [¹ ANNEXE 1/2 relative au modèle des écussons pour les organismes touristiques
+Modèle de l'écusson à délivrer au titulaire d'une certification :
+" Fédération provinciale du tourisme "
+" Maison du tourisme "
+" Office du tourisme "
+
+Art. R.III.1. du Code wallon du Tourisme
+
+(Image non reprise pour des raisons techniques, voir M.B. du 13-03-2026, p. 14557)
+
+(Image non reprise pour des raisons techniques, voir M.B. du 13-03-2026, p. 14558)
+Légende :
+Forme : rectangle sur la hauteur avec coins arrondis
+Dimensions : H 400mm - L 150 mm - angles arrondis 25 mm
+Couleurs : vert foncé : CMJN 85 0 40 80 - PANTONE 7476 C
+Vert clair : CMJN 90 35 75 0 - PANTONE 3288 C]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 47, 006; En vigueur : 01-07-2025>
+
+Art. N. [¹ Annexe 1/3. Modèle de Convention de partenariat [Année début] - [Année fin]
+entre [Nom de l'Office du Tourisme] et [Nom de la Maison du Tourisme]
+A. Fondements et cadre du partenariat
+1. Valeurs du partenariat
+Le partenariat entre [Nom de l'Office du Tourisme] et [Nom de la Maison du Tourisme] repose sur des valeurs fondamentales qui garantissent une collaboration efficace et harmonieuse, au service du développement touristique régional de manière générale, et au service du territoire concerné par les parties prenantes de manière plus spécifique.
+qq Confiance et engagement
+Le partenariat repose sur un engagement mutuel fort et une volonté commune de travailler ensemble dans une dynamique constructive et durable.
+qq Complémentarité et coopération
+Les rôles et missions des parties sont distincts mais interconnectés. La coopération permet d'exploiter au mieux les forces de chacun pour renforcer l'attractivité régionale et celle du territoire.
+qq Transparence et communication
+Une relation fondée sur la transparence est essentielle pour assurer une coordination efficace.
+qq Adaptabilité et innovation
+Le secteur du tourisme évolue en permanence. Le partenariat encourage une approche flexible et proactive pour répondre aux défis et saisir les opportunités.
+qq Mutualisation et solidarité
+Le partage des connaissances, des ressources et des bonnes pratiques permet d'optimiser les moyens et d'améliorer l'efficacité des actions menées conjointement.
+Ces valeurs constituent le socle du partenariat et guident l'ensemble des engagements pris dans cette convention.
+2. Engagement mutuel des parties
+En signant cette convention, l'Office du Tourisme et la Maison du Tourisme s'engagent à :
+qq Respecter les valeurs du partenariat.
+qq OEuvrer en synergie pour structurer une offre touristique harmonisée.
+qq Respecter leurs obligations respectives en matière de certification et de promotion touristique.
+qq Travailler en complémentarité en mettant en place une gouvernance partagée et un dialogue régulier.
+qq Assurer une coordination efficace pour renforcer la visibilité et l'attractivité du territoire.
+3. Cadre réglementaire
+Conformément aux articles D.III.4 à D.III.9 du Code wallon du Tourisme, les Maisons du Tourisme et Offices du Tourisme remplissent des missions complémentaires définies comme suit :
+qq Maisons du Tourisme (articles D.III.4 et D.III.6) :
+* Assurer la promotion et le développement touristique du territoire.
+* Coordonner les actions avec les Offices du Tourisme et autres acteurs locaux.
+* S'appuyer sur les politiques et labels régionaux (Tourisme pour tous, Bienvenue Vélo, Clef Verte, etc).
+qq Offices du Tourisme (articles D.III.7 et suivants) :
+* Assurer l'accueil et l'information des visiteurs.
+* Valoriser le patrimoine et les attractions locales.
+* Collaborer avec la Maison du Tourisme pour une promotion cohérente du territoire.
+Les dispositions légales détaillant ces missions sont reprises en Annexe 1.
+4. Objet de la convention
+Cette convention s'inscrit dans une démarche d'amélioration continue et d'adaptation aux réalités locales. Elle contribue à décliner la stratégie touristique régionale sur le terrain.
+Elle vise à structurer la collaboration entre l'Office du Tourisme et la Maisons du Tourisme tout en restant flexible afin de répondre aux besoins évolutifs du territoire et des acteurs touristiques.
+La présente convention formalise le partenariat afin de garantir une coordination efficace dans la structuration, le développement et la promotion de l'offre touristique sur le territoire concerné.
+Ce partenariat s'inscrit dans le cadre du Code wallon du Tourisme et repose sur les principes suivants :
+qq Complémentarité des missions entre la Maison du Tourisme et l'Office du Tourisme.
+qq Concertation régulière pour une coordination efficace.
+qq Mise en réseau des ressources et des acteurs locaux.
+qq Cohérence territoriale, régionale et stratégique dans la promotion touristique.
+Cette convention est évolutive et peut être adaptée aux spécificités de chaque territoire.
+B. Gouvernance et collaboration
+1. Principes généraux
+Le partenariat repose sur :
+qq Une concertation régulière pour une coordination efficace des actions touristiques sur le territoire.
+qq Une répartition claire des rôles et responsabilités pour éviter les chevauchements.
+qq Un suivi et une évaluation des actions menées ensemble pour ajuster les stratégies.
+2. Organe et coordination territoriale
+2.1. Comité de Coordination Territoriale - Mise en place et mission
+La Maison du Tourisme met en place un Comité de Coordination Territoriale réunissant les Offices du Tourisme de son ressort.
+Ce comité a pour mission de :
+qq Favoriser le dialogue et la concertation entre la Maison du Tourisme et les Offices du Tourisme.
+qq Partager les projets en cours et à venir ainsi que les informations utiles.
+qq Mettre en réseau les ressources, outils et bonnes pratiques.
+qq Identifier et résoudre les éventuelles difficultés liées à la mise en oeuvre des actions conjointes.
+La Maison du Tourisme en assure la gestion et l'animation.
+En complément des réunions du Comité, des réunions bilatérales sont organisées entre la Maison du Tourisme et chaque Office du Tourisme. Leur fonctionnement est précisé dans la section D - Plan d'actions.
+* Responsables de la coordination (pilotage stratégique) :
+Les responsables sont en charge du suivi global la convention, de sa bonne exécution et agissent comme points de contact principaux pour tout ajustement stratégique ou coordination globale.
+qq Maison du Tourisme : [Nom, Fonction]
+qq Office du Tourisme : [Nom, Fonction]
+* Représentants de la coordination (mise en oeuvre opérationnelle) :
+Les représentants participent aux réunions du Comité et aux réunions bilatérales. Ils relaient les informations, formulent les besoins, et assurent le suivi opérationnel des actions convenues.
+qq Maison du Tourisme : [Nom, Fonction]
+qq Office du Tourisme : [Nom, Fonction]
+2.2. Réunions du Comité de Coordination Territoriale
+qq Fréquence des réunions du Comité (biffer les mentions inutiles - au minimum une fois par an) : Mensuelle/Trimestrielle/Semestrielle/Annuelle/Autre : [Préciser].
+qq Format des réunions (biffer les mentions inutiles) : Présentiel (au minimum une fois par an)/Visioconférence/Alternance.
+qq Objectifs des réunions :
+* Favoriser une communication partagée, transparente et structurée entre les Offices du Tourisme et la Maison du Tourisme, à la fois multi-parties et bi-directionnelle.
+* Suivre l'avancement des projets collectifs ou territoriaux.
+* Coordonner les actions locales pour garantir leur complémentarité et cohérence.
+* Mettre en commun des ressources, outils, bonnes pratiques et solutions concrètes.
+* Permettre à la Maison du Tourisme de disposer d'un retour consolidé en vue d'un reporting structuré auprès de Tourisme Wallonie, le cas échéant.
+qq Engagement de participation
+* Chaque Office du Tourisme s'engage à assister aux réunions organisées par la Maison du Tourisme.
+* En cas d'absence, qui doit rester exceptionnelle, le représentant de l'Office du Tourisme :
+Mr Prévient à l'avance de son indisponibilité.
+Mr Délègue un remplaçant mandaté.
+Mr Prend connaissance du compte-rendu transmis à l'issu de la réunion.
+qq Un compte rendu est rédigé après chaque réunion et diffusé via [e-mail /plateforme collaborative] (biffer les mentions inutiles).
+3. Engagements des parties
+3.1. Engagements des Offices du Tourisme
+qq Partager les données utiles sur son activité (par exemple fréquentation, événements touristiques organisés, attentes des visiteurs, tendances locales).
+qq Contribuer à l'alimentation des plateformes numériques touristiques (VISITWallonia, Tourisme Wallonie).
+qq Participer aux événements et actions promotionnelles organisés par la Maison du Tourisme.
+3.2. Engagements de la Maison du Tourisme
+qq Informer régulièrement les Offices du Tourisme sur l'état d'avancement des projets touristiques du territoire.
+qq Transmettre les informations stratégiques issues de Tourisme Wallonie et VISITWallonia.
+qq Faciliter une harmonisation des pratiques d'accueil touristique sur le territoire.
+qq Mettre à disposition des outils de suivi et supports de communication mutualisés.
+qq Rédiger et transmettre un rapport d'activités annuel à Tourisme Wallonie et qui sera transmis par ce dernier à VISITWallonia pour information, intégrant les actions menées avec les Offices du Tourisme.
+C. Les autres partenariats
+1. Principes généraux
+Le partenariat entre l'Office du Tourisme et la Maison du Tourisme doit s'inscrire dans une dynamique de collaboration élargie à d'autres acteurs ayant un impact sur le secteur touristique.
+Les objectifs des partenariats sont :
+qq Encourager les synergies locales pour renforcer l'attractivité et la cohérence de l'offre touristique.
+qq Faciliter l'échange d'informations et de bonnes pratiques entre les différents acteurs.
+qq Mutualiser les ressources et compétences afin d'optimiser les actions et projets touristiques.
+qq Structurer les partenariats existants et explorer de nouvelles opportunités de collaboration.
+qq Créer des coopérations équilibrées et stratégiques, où chaque partie tire un bénéfice concret de l'échange.
+Les partenariats peuvent évoluer et être adaptés en fonction des spécificités du territoire.
+2. Engagements de l'Office du Tourisme
+qq Obligations minimales (applicables à tous les Offices du Tourisme) :
+* Informer la Maison du Tourisme des projets de partenariats avec d'autres acteurs du territoire et des objectifs associés.
+* Etablir une concertation spécifique avec les Offices du Tourisme voisins lorsqu'ils relèvent d'une autre Maison du Tourisme, afin de garantir une continuité d'accueil et d'information pour les visiteurs et d'éviter toute rupture artificielle dans l'expérience touristique. Cette coordination peut prendre la forme de rencontres entre Offices du Tourisme ou de contacts réguliers par e-mail ou téléphone.
+Engagements optionnels (selon les moyens et la capacité de l'Office du Tourisme) - cases à cocher
+B( Co-développer des projets touristiques en partenariat avec d'autres structures locales.
+B( Mutualiser certaines ressources (ex. personnel, matériel promotionnel, outils de communication) avec d'autres Offices du Tourisme et partenaires.
+B( Assurer une veille sur les opportunités de partenariat et proposer de nouvelles collaborations à la Maison du Tourisme.
+3. Engagements de la Maison du Tourisme
+qq Obligations minimales (applicables à toutes les Maisons du Tourisme) :
+* Recenser et structurer les partenariats existants, en identifiant les niveaux d'implication :
+Mr Partenariats d'échange d'informations.
+Mr Partenariats de projets communs.
+Mr Partenariats de mutualisation de ressources.
+* Communiquer auprès des Offices du Tourisme sur les partenariats établis et leurs opportunités
+* Faciliter les collaborations entre les Offices du Tourisme et les autres structures partenaires (ex. GAL, ADL, associations locales).
+* Organiser des rencontres entre les acteurs touristiques locaux pour encourager le dialogue et les synergies.
+Engagements optionnels (selon les moyens et la capacité de la Maison du Tourisme) - case à cocher
+B( Mettre en place un réseau d'échanges d'expériences et de bonnes pratiques entre Offices du Tourisme et autres partenaires.
+Les partenariats définis dans cette convention sont évolutifs et peuvent être ajustés chaque année dans le plan d'actions en fonction des opportunités et des besoins du territoire.
+D. Le plan d'actions
+1. Principes généraux
+Le plan d'actions permet d'organiser et de coordonner les initiatives communes entre l'Office du Tourisme et la Maison du Tourisme sur une période de trois ans. Il formalise les engagements pris conjointement par les deux parties, en cohérence avec :
+qq la stratégie touristique régionale (Stratégie Tourisme 2030 ou ultérieure, DPR, univers de marque de VISITWallonia.be).
+qq les politiques et priorités touristiques de Tourisme Wallonie et VISITWallonia.
+qq le contrat-programme de la Maison du Tourisme.
+qq les besoins du territoire.
+Le plan est évolutif et révisé chaque année lors d'une réunion de suivi bilatérale. Cette réunion peut être intégrée dans une réunion du Comité de Coordination Territoriale.
+Aucune structure thématique n'est imposée. Le plan d'actions reflète les spécificités du territoire et peut inclure :
+qq des engagements obligatoires.
+qq des engagements optionnels.
+qq ou des actions issues du contrat-programme.
+2. Fonctionnement et étapes de construction
+qq Année 1 :
+Mr Inclut des actions avec un degré élevé de certitude quant à leur mise en oeuvre.
+Mr Ces actions peuvent être liées à des engagements optionnels présents dans la présente convention, à des projets stratégiques identifiés comme prioritaires, ...
+Mr Niveau de détail : modéré à précis, selon la nature de l'action.
+qq Années 2 et 3 :
+Mr Présentent des intentions ou pistes d'actions à affiner lors des révisions annuelles.
+Mr Niveau de détail : plus souple, avec une orientation à moyen terme moins définie.
+3. Encodage et validation
+Dans un esprit de transparence et de collaboration, l'Office du Tourisme et la Maison du Tourisme conviennent que le plan d'actions peut être partagé avec les autres Offices et Maisons du Tourisme de Wallonie, afin de favoriser les synergies, l'inspiration mutuelle et une cohérence régionale. Ils s'engagent également, sauf situation exceptionnelle, à faire figurer dans ce plan toute action d'envergure qu'ils prévoient de mettre en oeuvre, afin de garantir une vision partagée et coordonnée du développement touristique sur le territoire.
+qq Encodage obligatoire du plan d'actions dans la plateforme TourismeWallonie.be au plus tard pour le 30 novembre de l'année N-1.
+qq Encodé par : l'Office du Tourisme.
+qq Validé par : la Maison du Tourisme pour le 31 décembre de l'année N-1 (via l'interface dédiée).
+qq Objectif de l'encodage :
+* Alimenter un tableau de bord régional avec filtres.
+* Faciliter le suivi collectif à l'échelle wallonne.
+4. Réunions de suivi bilatérales
+qq Au minimum, une réunion annuelle de suivi bilatérale entre la Maison du Tourisme et chaque Office du Tourisme est obligatoire pour :
+* faire le point sur la mise en oeuvre du plan d'actions.
+* ajuster les priorités en fonction des réalités du terrain.
+* convenir des mises à jour à encoder dans la plateforme digitale.
+qq Des réunions complémentaires peuvent être organisées si nécessaire.
+* Responsables de la mise en oeuvre si différents des responsables mentionnés en section B :
+* Maison du Tourisme : [Nom, Fonction].
+* Office du Tourisme : [Nom, Fonction].
+E. Communication et visibilité
+1. Principes généraux
+Le partenariat en matière de communication repose sur des engagements mutuels visant à renforcer la visibilité et la promotion du territoire touristique, en lien avec les orientations de VISITWallonia et les spécificités territoriales et locales. L'Office du Tourisme et la Maison du Tourisme s'engagent à :
+qq Assurer une communication régulière et actualisée entre les parties pour garantir une information cohérente auprès des visiteurs.
+qq Se concerter afin de coordonner les actions de communication pour éviter la dispersion des messages et maximiser l'impact des campagnes.
+qq S'inscrire dans l'univers de marque VISITWallonia dans le cadre des divers supports de communication.
+qq Encourager la complémentarité des actions selon les moyens et capacités de chaque structure.
+Les engagements sont organisés en trois volets :
+qq Engagements communs.
+qq Engagements de l'Office du Tourisme.
+qq Engagements de la Maison du Tourisme.
+Chaque volet comprend des obligations minimales (obligatoires) et des engagements optionnels (cases à cocher selon le territoire et les moyens).
+2. Engagements communs
+qq Obligations minimales :
+* Echanger régulièrement sur les stratégies de communication.
+* Harmoniser les supports et outils numériques afin de s'inscrire dans l'univers de marque VISITWallonia et Tourisme Wallonie.
+Engagements optionnels (à cocher)
+B( Elaborer un calendrier éditorial commun.
+B( Développer une stratégie de contenu conjointe (ex. storytelling, vidéos promotionnelles).
+B( Imprimer et diffuser des supports physiques communs (guides, cartes, affiches).
+B( Organiser des rencontres régulières entre communicants.
+B( Co-organiser des événements touristiques en collaboration.
+B( Elaborer un plan de communication local aligné avec la stratégie régionale.
+3. Engagements de l'Office du Tourisme
+qq Obligations minimales :
+* Maintenir une fiche Google Business Profile à jour, incluant :
+Mr Un lien vers le site de la Maison du Tourisme.
+Mr Une mention de VISITWallonia dans la description.
+* Relayer les campagnes de communication de la Maison du Tourisme et de VISITWallonia.
+* Intégrer le logo de la Maison du Tourisme sur ses supports imprimés et numériques.
+* Partager régulièrement l'information locale (évènements, horaires, jours de marché, etc.) avec la Maison du Tourisme.
+* Si l'office du Tourisme dispose d'un site web ou d'une page web spécifique sur un site communal par exemple, y intégrer un lien visible vers le site de la Maison du Tourisme.
+Engagements optionnels (cases à cocher)
+B( Contribuer à l'animation des plateformes VISITWallonia et Tourisme Wallonie.
+B( Participer activement aux campagnes conjointes
+B( Co-organiser des événements touristiques avec la Maison du Tourisme.
+B( Développer un plan de communication local aligné avec la stratégie régionale.
+4. Engagements de la Maison du Tourisme
+qq Obligations minimales :
+* Relayer auprès des Offices du Tourisme les informations fournies par Tourisme Wallonie et VISITWallonia.
+* Mettre à disposition des outils et supports de communication communs issus de VISITWallonia ou de la Maison du Tourisme (logos, charte graphique, gabarits).
+* Partager régulièrement les supports promotionnels (brochures, newsletters, agenda des événements).
+* Intégrer les informations des Offices du Tourisme sur les plateformes numériques de la Maison du Tourisme (site web, réseaux sociaux, newsletters).
+* Veiller à la cohérence des messages et visuels avec la stratégie régionale.
+Engagements optionnels (case à cocher)
+B( Organiser ou relayer des formations à destination des Offices du Tourisme.
+B( Mutualiser certains outils numériques (logiciels de graphisme, gestion des réseaux sociaux).
+B( Mettre en place des campagnes de promotion conjointes.
+B( Créer un espace numérique collaboratif pour le partage d'infos et de supports.
+B( Partager un calendrier éditorial pour harmoniser les publications.
+F. Ressources partagées - (Facultatif - à supprimer si non applicable)
+1. Mise à disposition de ressources : locaux, infrastructures, matériel
+1.1. Locaux occupés et responsabilités
+Les locaux situés à [adresse complète] sont la propriété de [propriétaire du bâtiment].
+Le contrat de bail est établi au nom de [structure signataire ou autre structure le cas échéant].
+Plusieurs structures partagent l'occupation de ce bâtiment, notamment :
+qq [Nom de la Maison du Tourisme].
+qq [Nom de l'Office du Tourisme].
+qq [Autres structures, le cas échéant].
+La répartition des espaces est définie comme suit :
+qq Maison du Tourisme : [description].
+qq Office du Tourisme : [description].
+qq Espaces mutualisés (salle réunion, accueil, sanitaires, etc.) : [description].
+1.2. Répartition des frais
+Les contrats relatifs aux services et équipements suivants peuvent être établis au nom d'une seule structure, tout en faisant l'objet d'une refacturation partielle aux autres structures occupantes :
+
+Poste concerné Titulaire du contrat Partage/refacturation prévue Connexion internet [Nom] [XX % à refacturer à ...] Abonnement téléphonique [Nom] [XX % à refacturer à ...] Centrale téléphonique [Nom] [XX % à refacturer à ...] Photocopieuse [Nom] [XX % à refacturer à ...] Alarme anti-intrusion [Nom] [XX % à refacturer à ...] Logiciels de comptabilité [Nom] [XX % à refacturer à ...] (ex. licence, maintenance, support) Autres charges (chauffage, eau, entretien, sécurité incendie) [Nom] Répartition convenue : [détail des pourcentages]
+
+D'autres postes peuvent être ajoutés au tableau selon les spécificités locales : logiciels métier, matériel informatique partagé, frais de maintenance, etc.
+2. Organisation de l'accueil et coordination RH
+Bien que l'accueil touristique soit prioritairement du ressort des Offices du Tourisme, les Maisons du tourisme peuvent également, si elles le souhaitent, développer des missions d'accueil dans leur bâtiment. Si tel est le cas et que l'accueil est mutualisé avec un Office du tourisme situé dans le même bâtiment, les modalités suivantes sont convenues entre les parties :
+qq La coordination du planning mensuel des équipes est assurée par : [Maison/Office/Autre : à préciser].
+qq La permanence physique au comptoir d'accueil est organisée de la manière suivante : [modalités à préciser].
+qq L'Office du Tourisme s'engage à assurer un accueil continu au sein du bâtiment selon l'horaire suivant : [horaires].
+Ce calendrier d'ouverture doit être renseigné dans le présent cadre et mis à jour annuellement, en conformité avec l'article D.III.7, § 2, 6° du Code wallon du Tourisme.
+G. Durée, adaptation et résiliation
+1. Durée de la convention
+qq La convention est conclue pour une durée correspondant à celle du contrat-programme en cours de la Maison du Tourisme, en conformité avec l'article D.III.7, § 1er, alinéa 1er, 4° du Code wallon du Tourisme.
+qq Si la certification de l'Office du Tourisme intervient en cours de contrat-programme, la convention sera donc conclue jusqu'au terme de celui-ci, puis renouvelée pour trois ans, dans le cadre du nouveau contrat-programme de la Maison du Tourisme.
+qq Elle peut faire l'objet d'ajustements annuels, en fonction des réalités du territoire, des projets en cours et de la collaboration entre les parties. Un avenant écrit est requis uniquement en cas de modification significative de la convention.
+2. Adaptation de la convention
+qq Une réunion de suivi annuelle bilatérale (voir section D) permet d'évaluer la mise en oeuvre de la convention et d'adapter si nécessaire les engagements des parties.
+qq Les modifications mineures (ajustement du plan d'actions, précisions d'actions, révisions de calendrier) sont intégrées sans avenant, à travers la mise à jour annuelle du plan d'actions.
+qq En revanche, toute modification significative nécessite un avenant signé par les deux parties. Sont considérées comme significatives :
+Mr Changement des périmètres de collaboration.
+Mr Modification des obligations principales.
+Mr Révision des modalités de gouvernance ou du rôle structurel d'une des parties.
+qq Toute modification significative est formalisée par écrit, validée par les deux parties, et partagée avec Tourisme Wallonie.
+3. Résiliation de la convention
+La présente convention peut prendre fin avant son terme dans les cas suivants :
+qq Perte de certification de l'un des signataires par Tourisme Wallonie, conformément à l'article D.III.11 du Code wallon du tourisme.
+Dans ce cas, la convention devient automatiquement caduque, sans nécessité de préavis ni de procédure formelle de résiliation.
+qq Dissolution, liquidation, faillite ou nullité juridique d'un des signataires, impliquant de facto la perte de certification de l'organisme concerné.
+La convention prend fin de plein droit à la date de la décision ou du jugement constatant cette situation, sauf en cas de transfert des droits et obligations à une nouvelle entité dans le cadre d'une liquidation volontaire.
+qq Non-respect grave et répété des engagements définis dans la présente convention, et resté sans réponse malgré une mise en demeure écrite envoyée par une des parties ou par Tourisme Wallonie.
+Dans ce cas, la résiliation prendra effet 2 mois après l'envoi de la mise en demeure, sauf accord contraire entre les parties.
+* Toute décision de résiliation (hors cas de caducité automatique) doit être formalisée par écrit et communiquée à Tourisme Wallonie pour information.
+[Date de la dernière mise à jour avant signature]
+Signature par les représentants attitrés de l'Office du Tourisme et de la Maison du Tourisme
+(Président.e, Directeur/Directrice, Coordinateur/Coordinatrice, ...) :
+Pour l'Office du Tourisme Pour la Maison du Tourisme
+Nom(s)/Prénom(s)/Fonction(s) Nom(s)/Prénom(s)/Fonction(s)
+
+Annexe 1re: Dispositions légales pertinentes
+
+Art. D.III.4. § 1er. Le Gouvernement certifie comme maison du tourisme toute association qui en fait la demande et lorsqu'elle remplit les conditions suivantes :
+1° elle est constituée sous la forme d'une association sans but lucratif, dont peuvent être membres, par dérogation au Code de la démocratie locale et de la décentralisation, les communes ainsi que, le cas échéant, les offices du tourisme du ressort territorial concerné ou d'autres personnes, physiques ou morales, actives dans le secteur touristique du ressort ;
+2° elle a pour objet le développement et la promotion du tourisme d'un territoire visé au 3°, en vue de répondre aux missions visées à l'article D.III.6 ;
+3° elle a pour ressort un territoire cohérent sur le plan touristique et qui correspond aux délimitations territoriales d'au moins quatre communes qui ne relèvent pas déjà du ressort territorial d'une autre maison du tourisme, sauf dérogation du Gouvernement wallon quant au nombre de communes ;
+4° elle conclut avec la Région un contrat-programme portant sur une période de trois ans, par lequel elle accomplit les missions visées à l'article D.III.6, et spécifiant :
+a. le ressort territorial de la maison du tourisme ;
+b. les actions menées en vue de l'accomplissement des missions visées à l'article D.III.6 en mentionnant les missions mises en oeuvre de manière prioritaire, ainsi que le phasage annuel de ces actions ;
+c. les collaborations et synergies mises en oeuvre, dans l'exercice de ses missions, avec les offices du tourisme et tout autre opérateur, public ou privé, agissant notamment sur le même ressort territorial que la maison du tourisme, de même que celles développées avec Tourisme Wallonie, VISITWallonia et d'autres maisons du tourisme ;
+5° respecter, le cas échéant, les articles 3, 8 et 9 de la loi du 16 juillet 1973.
+Concernant l'alinéa 1er, 1°, Tourisme Wallonie peut solliciter la production des statuts de l'association.
+Le Gouvernement fixe le contenu du contrat-programme, sur proposition de Tourisme Wallonie. Il détermine la procédure et les modalités d'adoption, d'adaptation et de renouvellement des contrats-programmes.
+§ 2. Le maintien de la certification comme maison du tourisme est subordonné au respect des conditions suivantes :
+1° inscrire son action dans le cadre de la politique générale du Gouvernement en matière de tourisme ;
+2° collaborer avec Tourisme Wallonie et VISITWallonia, en vue de la réalisation des missions qui leur sont dévolues conformément aux articles D.II.2 et D.II.9 ;
+3° poursuivre les missions visées à l'article D.III.6 et respecter le contrat-programme ;
+4° ne pas empiéter sur le territoire d'une autre maison du tourisme ;
+5° informer Tourisme Wallonie, dans les trois mois qui suivent, de toute modification en lien avec la certification ;
+6° respecter les obligations et les prescrits administratifs arrêtés par ou en vertu du présent Code.
+Concernant l'alinéa 1er, 3°, le titulaire de la certification fournit à Tourisme Wallonie, au plus tard le 31 janvier de chaque année, les informations relatives aux actions menées au cours de l'année civile écoulée, lesquelles attestent du respect de la condition visée au 3°.
+§ 3. Sont admises, aux fins de la certification prévue au présent chapitre, les restructurations suivantes :
+1° la fusion de deux ou plusieurs maisons du tourisme ;
+2° la scission d'une maison du tourisme, à la condition que le ressort territorial de celle-ci compte plus de vingt communes.
+En cas de restructuration visée à l'alina 1er, une nouvelle demande de certification est sollicitée, conformément à la procédure visée à l'article D.III.10. Le Gouvernement peut prévoir une procédure simplifiée pour l'octroi de la certification.
+
+Art. D.III.5. § 1er. Les maisons du tourisme ont entre vingt et quarante pour cent des membres de leurs organes de gestion qui sont représentatifs des opérateurs touristiques privés de leur ressort, en favorisant les représentants d'associations professionnelles ou les membres de celles-ci.
+Au sens de l'alinéa 1er, l'on entend par opérateur touristique privé, toute personne physique ou morale, du secteur privé, qui exerce une mission ou une activité professionnelle présentant un lien direct ou indirect avec le secteur du tourisme et dont :
+1° soit l'activité est financée à concurrence d'au moins cinquante et un pour cent par des opérateurs privés ;
+2° soit la majorité des membres des organes d'administration sont issus du secteur privé.
+§ 2. Un observateur peut être désigné par la ou les fédérations provinciales du tourisme du ressort de la maison du tourisme. Cet observateur siège de plein droit au sein de l'organe décisionnel de la maison du tourisme. Il peut assister aux réunions de l'organe décisionnel de la maison du tourisme avec voix consultative. Son absence n'a pas d'incidence sur le quorum de présence.
+
+Art. D.III.6. Sans préjudice de leur priorisation dans le contrat-programme, les maisons du tourisme réalisent les missions suivantes :
+1° en matière de coordination :
+a. elles participent à la gouvernance mise en place par Tourisme Wallonie et VISITWallonia ;
+b. elles mettent en place une coordination avec les offices du tourisme et tout autre opérateur qui agit sur le même ressort territorial ;
+c. elles proposent la création, la modification ou la suppression d'un office du tourisme sur son territoire ;
+d. en collaboration avec Tourisme Wallonie, VISITWallonia et la ou les fédérations provinciales du tourisme concernées, elles accompagnent la professionnalisation des opérateurs du ressort ;
+e. en matière d'itinéraires touristiques, elles valorisent, développent, vérifient et entretiennent, complémentairement aux actions menées par les fédérations provinciales du tourisme, le réseau points noeuds ;
+2° en matière d'information touristique :
+a. elles offrent une information touristique, préférentiellement dans une zone de forte affluence ;
+b. elles coordonnent l'accueil touristique offert par les offices du tourisme du ressort ;
+3° en matière de développement touristique :
+a. elles développent des produits touristiques, en partenariat avec VISITWallonia et les opérateurs touristiques du ressort ;
+b. elles développent des offres touristiques, en partenariat avec Tourisme Wallonie et les opérateurs concernés ;
+c. conformément à l'article D.III.93, § 1er, alinéa 1er, 5°, elles remettent un avis concernant les projets d'itinéraires permanents ;
+d. elles assurent la qualité et l'entretien des produits et offres touristiques qu'elles initient et mettent en oeuvre sur leur ressort et communiquent à Tourisme Wallonie et VISITWallonia, s'il échet, tout abandon de produits ou offres touristiques existants ;
+e. elles appuient et coordonnent les initiatives et activités touristiques de leur ressort ;
+4° en matière d'animation territoriale :
+a. elles organisent un dialogue entre les opérateurs du ressort ;
+b. elles animent le territoire, aux fins de développer les synergies et d'augmenter la pertinence et la cohérence de l'offre et des produits touristiques ;
+5° en matière de promotion :
+a. elles assurent la promotion du territoire sur tout support physique ou dématérialisé, en cohérence avec la marque touristique de destination ;
+b. elles mettent à disposition des offices du tourisme du ressort et des maisons du tourisme adjacentes les supports physiques et dématérialisés nécessaires à la promotion touristique, en ce compris les supports produits par d'autres organismes et opérateurs touristiques ;
+c. elles développent des actions promotionnelles, en lien avec la stratégie de VISITWallonia ;
+6° en matière digitale :
+a. elles alimentent et utilisent la plateforme transactionnelle et les solutions informatiques transversales communes mises en oeuvre par Tourisme Wallonie et VISITWallonia et contribuent à leur définition et leur évolution ;
+b. elles veillent à la qualité des données encodées sur ces plateformes par les opérateurs touristiques du ressort ou, à défaut, alimentent ces plateformes en données ;
+c. elles sont présentes au niveau digital, de manière coordonnée avec Tourisme Wallonie et les maisons du tourisme adjacentes.
+L'exécution des missions visées à l'alinéa 1er s'effectue sous la supervision de Tourisme Wallonie.
+
+Art. D.III.7. § 1er. Le Gouvernement certifie comme office du tourisme tout service d'une administration communale ou toute association sans but lucratif qui remplit les conditions suivantes :
+1° avoir pour objet le développement et la promotion du tourisme d'un territoire visé au 2°, en vue de répondre aux missions visées à l'article D.III.8 ;
+2° avoir pour ressort d'activités le territoire d'au moins une commune et qui s'inscrit dans les axes touristiques déployés par une maison du tourisme ;
+3° être doté d'un bureau d'accueil et d'information, indépendant d'une habitation privée ;
+4° conclure avec la maison du tourisme du ressort, une convention de partenariat, validée par Tourisme Wallonie et portant au minimum sur la période du contrat-programme visée à l'article D.III.4, § 1er, 4°, et spécifiant :
+a. le ressort territorial de l'office du tourisme ;
+b. les actions menées en vue de l'accomplissement des missions visées à l'article D.III.8 ainsi que leur phasage dans le temps sur une base annuelle ;
+c. les collaborations et synergies mises en oeuvre avec la maison du tourisme, les offices du tourisme et tout autre opérateur agissant sur le territoire de la maison du Tourisme, de même que celles développées avec Tourisme Wallonie et VISITWallonia ;
+5° respecter, le cas échéant, les articles 3, 8 et 9 de la loi du 16 juillet 1973.
+Concernant l'alinéa 1er, 4°, le Gouvernement fixe le contenu de la convention, sur proposition de Tourisme Wallonie. Il détermine la procédure et les modalités d'adoption, d'adaptation, de validation et de renouvellement des conventions.
+Tourisme Wallonie peut solliciter la production des statuts de l'association visée à l'alinéa 1er.
+§ 2. Le maintien de la certification comme office du tourisme est subordonné au respect des conditions suivantes :
+1° inscrire son action dans le cadre de la politique générale du Gouvernement en matière de tourisme ;
+2° collaborer avec Tourisme Wallonie, VISITWallonia et la maison du tourisme active sur le même territoire, en vue de la réalisation des missions qui leur sont dévolues conformément aux articles D.II.2, D.II.9 et D.III.6 ;
+3° poursuivre les missions visées à l'article D.III.8 et respecter la convention de partenariat ;
+4° ne pas empiéter sur le territoire d'un autre office du tourisme ;
+5° respecter les obligations et les prescrits administratifs arrêtés par ou en vertu du présent Code ;
+6° fournir, anticipativement à l'année civile concernée, à la maison du tourisme active sur le même territoire et à Tourisme Wallonie, un calendrier d'heures d'ouverture visant à répondre aux besoins des touristes, en particulier durant les week-ends, les vacances et tous les moments d'affluence ;
+7° mettre à disposition du public une documentation touristique locale en ce compris toute publication émise par les autres organismes touristiques, ainsi que par VISITWallonia ;
+8° respecter les heures d'ouverture du bureau d'accueil fixées au 6° ;
+9° informer Tourisme Wallonie, dans les trois mois qui suivent, de toute modification en lien avec la certification, dont tout changement dans l'organisation, la structure et le statut de l'association.
+§ 3. Le Gouvernement peut déroger aux conditions fixées au paragraphes 1er, 2°, et 2, 4°.
+
+Art. D.III.8. Les offices du tourisme sont chargés des missions suivantes :
+1° en matière de coordination :
+a. ils participent à la gouvernance mise en place par la maison du tourisme active sur le même territoire ;
+b. ils travaillent en collaboration avec les autres offices du tourisme ;
+c. ils se professionnalisent afin d'harmoniser l'accueil touristique, tout en valorisant les spécificités locales ;
+2° en matière d'information touristique :
+a. ils sont dotés d'un espace d'accueil ouvert en suffisance lors des moments d'affluence des touristes ;
+b. ils proposent une documentation sur les produits touristiques locaux ;
+c. ils renseignent les touristes, idéalement en plusieurs langues, sur les produits touristiques locaux ;
+d. ils adoptent une approche d'amélioration continue de la qualité des services fournis ;
+3° en matière de promotion, ils assurent la promotion des produits et évènements touristiques locaux, conjointement avec la maison du tourisme dont il relève, les opérateurs touristiques actifs sur le même ressort et VISITWallonia ;
+4° en matière digitale :
+a. ils alimentent et utilisent la plateforme transactionnelle et les solutions informatiques transversales communes mises en oeuvre par Tourisme Wallonie et VISITWallonia et peuvent aider les touristes à utiliser celles qui leur sont destinées ;
+b. ils contribuent à la qualité des données encodées par les opérateurs locaux dans ces plateformes.
+Ils peuvent également, en matière d'animation, en concertation avec la maison du tourisme dont ils relèvent et, le cas échéant, d'autres offices du tourisme, organiser des évènements touristiques sur le territoire de la maison du tourisme.
+L'exécution des missions visées à l'alinéa 1er s'effectue sous la supervision de Tourisme Wallonie.
+
+Art. D.III.9. Le Gouvernement peut préciser les modalités particulières de fonctionnement, à destination du public.
+Annexe 2 : Plan d'actions
+qq Cette annexe formalise le plan d'actions entre [Nom de l'Office du Tourisme] et [Nom de la Maison du Tourisme] pour la durée de la convention.
+qq Ce plan d'actions est évolutif et fait l'objet d'une révision annuelle lors de la réunion de suivi.
+qq La première convention de partenariat doit reprendre la mise en oeuvre des obligations de la présente convention qui ne seraient pas encore satisfaites.
+qq Les thématiques suivantes constituent la liste de référence pour le plan d'actions : accueil & information, communication & promotion, digitalisation & outils numériques, tourisme durable, accessibilité, développement de projets (ingénierie), mobilité & interconnexion, événementiel, innovation & expérimentation, tourisme nature (rando, fluvial, outdoor, etc.), tourisme thématique & filières (ex. terroir, culture, mémoire...), formation & professionnalisation, coordination & gouvernance territoriale.
+qq Les partenaires suivants sont possibles : Partenaires touristiques locaux, GAL, ADL, Massifs forestiers, Contrats rivières, autres Maisons du Tourisme, Parcs naturels, Réseau Interreg, ...
+
+Thématique Action Objectif Responsable Partenaires Echéance Suivi/
+Etat d'avancement Informations complémentaires facultatives (descriptif plus détaillé, ressources, budgets, outils, étapes, ...) Développement d'un circuit vélo thématique Développer un itinéraire attractif pour le tourisme à vélo MT Juin 2025 En cours Organisation d'une journée de formation en accueil touristique Améliorer l'expérience des visiteurs OT Décembre 2024 Finalisé Développement d'une campagne digitale conjointe Augmenter la visibilité du territoire MT Mars 2025 A venir
+
+Les parties prenantes doivent s'assurer du suivi de ces actions et actualiser leur état d'avancement lors des réunions annuelles.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 47, 006; En vigueur : 01-07-2025>
+
+Art. N. [¹ Annexe 1/4 relative au modèle du contrat-programme visé à l'article R.III.4-1 du Code wallon du Tourisme
+Contrat-programme de la maison du tourisme de [Nom]
+(Période : [année N] - [année N+2])
+
+Version Date Modifications apportées V1.0 [Date quand ça sera en ligne et diffusé] Création du modèle
+
+Ce document formalise, pour une période de trois ans, les engagements de la maison du tourisme dans le cadre des missions définies par le Code wallon du Tourisme. Il constitue à la fois un cadre de référence partagé, un outil de pilotage, et un support pour la coordination entre les acteurs touristiques.
+1. Cadre général
+Conformément à l'article D.III.4 du Code wallon du Tourisme (voir l'extrait du CwT en annexe 1), le présent contrat-programme :
+- lie la maison du tourisme à Tourisme Wallonie pour une période de trois ans,
+- formalise la mise en oeuvre des missions définies à l'article D.III.6,
+- s'inscrit dans une dynamique évolutive, avec des mises à jour annuelles en lien avec les étapes de financement public, les évolutions du contexte et l'état d'avancement des projets.
+Le contrat comprend un tronc commun (présent document) et des annexes mises à jour chaque année.
+2. Présentation de la maison du tourisme
+Nom officiel :
+- Président*e :
+- Directeur*trice pour le contrat-programme :
+Annexe 2 - Présentation synthétique du territoire
+Cette annexe (maximum 2 pages), rédigée par la maison du tourisme, présente les principales caractéristiques du territoire couvert par la maison du tourisme. Elle inclut notamment :
+- la liste des communes du ressort territorial,
+- les atouts touristiques majeurs (pôles, sites, thématiques fortes),
+- les enjeux spécifiques du territoire en lien avec les missions de la MdT,
+- les dynamiques existantes (acteurs, partenariats, saisonnalité...).
+Objectif : offrir une vue d'ensemble claire et synthétique du contexte territorial, pour éclairer les choix stratégiques du plan d'actions.
+3. Cadre légal et stratégique
+Le présent contrat-programme s'inscrit dans un cadre structurant commun à toutes les maisons du tourisme. Il est établi en cohérence :
+- avec le cadre légal régional défini par le Code wallon du Tourisme : https://www.tourismewallonie.be/reforme-du-code-wallon-du-tourisme-2025/ et en particulier l'article D.III .4 (voir annexe),
+- avec les priorités régionales en matière de tourisme, telles qu'elles résultent :
+-de la Déclaration de politique régionale : https://www.wallonie.be/sites/default/files/2024-07/DPR2024-2029.pdf
+- de la Stratégie 2030 pour le tourisme en Wallonie (élaborée en collaboration avec Roland Berger) : https://owt.tourismewallonie.be/telechargement/strategies-tourisme-2030/
+-de la Stratégie digitale pour le tourisme en Wallonie (élaborée en collaboration avec KPMG) : https://owt.tourismewallonie.be/telechargement/strategie-digitale-pour-le-tourisme-en-wallonie/
+- du document de référence " Exploration des futurs du tourisme wallon " : https://owt.tourismewallonie.be/telechargement/exploration-des-futurs-du-tourisme-wallon/
+- ainsi que de l'univers de marque VISITWallonia : https://wbtourisme.cache.ephoto.fr/publication/3c9igq/ baw1btzs3ux9pgg
+-" SURprises de vue " - 10 techniques de photo : https://wbtourisme.cache.ephoto.fr/publication/3c9igq/ krq1btzrxqx2hgg
+-Charte éditoriale de VISITWallonia.be : https://wbtourisme.cache.ephoto.fr/publication/3c9igq/ rdi1bu6bue4hfnk
+-des documents structurants émis par le Gouvernement wallon, Tourisme Wallonie, VISITWallonia sur le tourisme wallon.
+a) Cadre légal
+Elaboration du plan d'actions
+- Le plan d'actions est structuré autour des six missions dévolues aux maisons du tourisme par le Code wallon du Tourisme (voir art D.III.6 dont l'extrait se trouve en annexe 1).
+- Chaque action est hiérarchisée selon trois niveaux de priorité :
+* Prioritaire : actions essentielles et structurantes ;
+* Complémentaire : actions utiles en appui des priorités ;
+* A tester : actions innovantes ou expérimentales à évaluer.
+- Le plan d'actions est conçu comme un outil évolutif, actualisé annuellement pour refléter les réalités du terrain et les échéances budgétaires, voir art D.IV.35 dont l'extrait se trouve à l'annexe 1.
+- Le plan d'actions doit être mis à jour et transmis dans les délais prévus à l'art. AM.IV.35 (dont l'extrait se trouve à l'annexe 1) du Code wallon du Tourisme, le 31 mars.
+b) Cadre stratégique
+La maison du tourisme s'engage à :
+- Participer activement aux priorités stratégiques définies à l'échelle de la Wallonie, en lien avec les partenaires territoriaux et les offices du tourisme. Ces priorités s'inscrivent dans les grandes thématiques suivantes :
+* Tourisme pour Tous et accessibilité ;
+* Tourisme durable et qualité de l'offre touristique (ex. : Bienvenue Vélo, Clef Verte, Wallonie Destination Qualité) ;
+* Digitalisation et outils numériques ;
+* Communication, promotion et information touristique ;
+* Développement de projets, mobilité, événementiel, formation, gouvernance territoriale, etc.
+- Structurer et animer l'offre touristique sur son territoire, en cohérence avec les objectifs régionaux.
+- Assurer une veille active, un reporting régulier, et une participation continue aux dynamiques de réseau (régionales et interterritoriales).
+4. Plan d'actions
+Le plan d'actions triennal est présenté en annexe du présent contrat-programme. Il se décline en deux volets complémentaires :
+a) Le plan d'actions triennal
+Ce document fixe les orientations stratégiques et les actions prévues pour les trois années couvertes par le contrat-programme. Il constitue la base du présent contrat.
+- En règle générale, ce plan doit être transmis à Tourisme Wallonie au plus tard le 30 septembre de l'année précédant l'entrée en vigueur du contrat-programme.
+- Exceptionnellement, dans le cadre de la phase transitoire liée à l'entrée en vigueur du nouveau Code wallon du Tourisme, le plan d'actions du contrat-programme 2026-2028 devra être transmis au plus tard le 31 mars 2026.
+- Le plan d'actions doit être validé par l'Organe d'Administration avant transmission.
+b) La mise à jour annuelle obligatoire
+- A transmettre au plus tard le 31 mars de chaque année, y compris pour la première année.
+- Elle comprend :
+* Les actions prévues pour l'année en cours (objectifs, échéances, partenaires) ;
+* Les ajustements éventuels (retards, reports, modifications mineures) ou les précisions disponibles pour les années suivantes ;
+* Les ressources affectées, en particulier les données budgétaires, en lien avec la demande de subvention annuelle.
+Cette mise à jour annuelle vise à garantir la cohérence entre :
+- le contrat-programme,
+- les priorités définies au niveau territorial,
+- et les dispositifs de financement régionaux.
+c) Mise à jour en lien avec des projets financés par des fonds européens
+Dans le cadre de la mise à jour annuelle de son plan d'actions, la maison du tourisme informe Tourisme Wallonie de son intention de déposer, de porter ou de participer à un projet financé, en tout ou en partie, par des fonds européens.
+Cette information vise à permettre une vision globale des actions menées sur le territoire, à favoriser la cohérence des interventions publiques, à éviter les doubles financements et à encourager les synergies éventuelles entre acteurs et dispositifs existants.
+Cette information est communiquée à titre indicatif et ne constitue ni une demande d'autorisation préalable ni une condition à l'introduction du projet.
+Le cas échéant, ces éléments peuvent être discutés dans le cadre du comité d'accompagnement.
+5. Suivi et accompagnement
+a) Comité d'accompagnement (COMAC)
+i. Objectifs du Comité d'accompagnement
+Le COMAC a pour vocation de :
+1. Assurer un suivi régulier du plan d'actions triennal, en lien avec les engagements du contrat-programme.
+2. Favoriser la concertation entre Tourisme Wallonie, la maison du tourisme, les offices du tourisme et les partenaires locaux, afin de capter les réalités de terrain, croiser les visions locales et régionales, et faire émerger des thématiques communes susceptibles d'être discutées à l'échelle de plusieurs territoires, dans un cadre souple et collaboratif.
+3. Adapter l'accompagnement aux réalités du territoire, en tenant compte des spécificités locales et des besoins exprimés par les acteurs.
+4. Impliquer les parties prenantes en amont, en les consultant sur les sujets à aborder, afin de construire un ordre du jour pertinent et ciblé.
+ii. Acteurs à inviter
+
+Acteurs Présence Tourisme Wallonie Obligatoire Maison du tourisme Obligatoire Offices du tourisme Vivement recommandée VISITWallonia Facultative (selon l'ordre du jour) Fédération provinciale du tourisme Facultative (selon l'ordre du jour) Echevin*e*s du tourisme Facultative (selon territoire)
+
+iii. Modalités pratiques
+- Fixation de la date : La date du COMAC est déterminée d'un commun accord entre Tourisme Wallonie et la maison du tourisme, et planifiée suffisamment à l'avance pour éviter les conflits d'agenda.
+- Save the date : Un courrier de pré-information est envoyé par Tourisme Wallonie, cosigné par la maison du tourisme. Il contient :
+* La date retenue pour le COMAC.
+* Un formulaire préalable permettant aux participants :
+* De soumettre les sujets ou questions qu'ils souhaitent aborder.
+* Pour les offices du tourisme, de demander un créneau bilatéral avec Tourisme Wallonie pour des échanges personnalisés.
+- Construction de l'ordre du jour : L'ordre du jour est élaboré à partir des retours du formulaire, en tenant compte des priorités exprimées par les partenaires.
+- Invitation officielle : Une fois l'ordre du jour finalisé, une invitation formelle est envoyée aux participants, leur demandant de confirmer leur présence.
+- Format : Le comité peut se tenir en présentiel ou en format hybride, selon les spécificités du territoire et les sujets abordés.
+- Fréquence : Le comité est organisé annuellement, généralement entre septembre et novembre.
+- Compte rendu : Un compte rendu systématique est réalisé par Tourisme Wallonie à l'issue du comité.
+iv. Déroulement en trois temps
+- Temps individuel maison du tourisme : suivi du plan d'actions avec Tourisme Wallonie et la Fédération (si présente).
+- Temps collectif : réunion commune autour de l'ordre du jour, avec les acteurs concernés.
+- Temps bilatéral : créneau individuel pour les offices du tourisme avec Tourisme Wallonie (questions spécifiques).
+b) Comité de Coordination Territoriale
+Une réunion dédiée est organisée chaque année dans le cadre de la convention de partenariat, pour assurer le lien opérationnel entre les offices du tourisme et la maison du tourisme.
+6. Annexes
+- Annexe 1re: Extraits du CwT
+- Annexe 2 : Présentation synthétique du territoire rédigée par la maison du tourisme (2 pages max)
+- Annexe 3 : Plan d'actions triennal
+- Annexe 4 : Echéancier de suivi (calendrier annuel)
+7. Validation
+Ce contrat-programme, bien qu'administrativement validé selon les procédures internes, est co-signé à titre symbolique par les parties prenantes afin de marquer leur engagement commun.
+
+Fonction Nom Signature Date Président*e de la maison du tourisme Directeur*trice de la maison du tourisme Représentant*e de Tourisme Wallonie
+
+Annexe 1re: extraits du Code wallon du Tourisme
+
+Article D.III.6
+
+Art. D.III.6. Sans préjudice de leur priorisation dans le contrat-programme, les maisons du tourisme réalisent les missions suivantes :
+1° en matière de coordination :
+a) elles participent à la gouvernance mise en place par Tourisme Wallonie et VISITWallonia ;
+b) elles mettent en place une coordination avec les offices du tourisme et tout autre opérateur qui agit sur le même ressort territorial ;
+c) elles proposent la création, la modification ou la suppression d'un office du tourisme sur son territoire ;
+d) en collaboration avec Tourisme Wallonie, VISITWallonia et la ou les fédérations provinciales du tourisme concernées, elles accompagnent la professionnalisation des opérateurs du ressort ;
+e) en matière d'itinéraires touristiques, elles valorisent, développent, vérifient et entretiennent, complémentairement aux actions menées par les fédérations provinciales du tourisme, le réseau points noeuds ;
+2° en matière d'information touristique :
+a) elles offrent une information touristique, préférentiellement dans une zone de forte affluence ;
+b) elles coordonnent l'accueil touristique offert par les offices du tourisme du ressort ;
+3° en matière de développement touristique :
+a) elles développent des produits touristiques, en partenariat avec VISITWallonia et les opérateurs touristiques du ressort ;
+b) elles développent des offres touristiques, en partenariat avec Tourisme Wallonie et les opérateurs concernés ;
+c) conformément à l'article D.III.93, § 1er, alinéa 1er, 5°, elles remettent un avis concernant les projets d'itinéraires permanents ;
+d) elles assurent la qualité et l'entretien des produits et offres touristiques qu'elles initient et mettent en oeuvre sur leur ressort et communiquent à Tourisme Wallonie et VISITWallonia, s'il échet, tout abandon de produits ou offres touristiques existants ;
+e) elles appuient et coordonnent les initiatives et activités touristiques de leur ressort ;
+4° en matière d'animation territoriale :
+a) elles organisent un dialogue entre les opérateurs du ressort ;
+b) elles animent le territoire, aux fins de développer les synergies et d'augmenter la pertinence et la cohérence de l'offre et des produits touristiques ;
+5° en matière de promotion :
+a) elles assurent la promotion du territoire sur tout support physique ou dématérialisé, en cohérence avec la marque touristique de destination ;
+b) elles mettent à disposition des offices du tourisme du ressort et des maisons du tourisme adjacentes les supports physiques et dématérialisés nécessaires à la promotion touristique, en ce compris les supports produits par d'autres organismes et opérateurs touristiques ;
+c) elles développent des actions promotionnelles, en lien avec la stratégie de VISITWallonia ;
+6° en matière digitale :
+a) elles alimentent et utilisent la plateforme transactionnelle et les solutions informatiques transversales communes mises en oeuvre par Tourisme Wallonie et VISITWallonia et contribuent à leur définition et leur évolution ;
+b) elles veillent à la qualité des données encodées sur ces plateformes par les opérateurs touristiques du ressort ou, à défaut, alimentent ces plateformes en données ;
+c) elles sont présentes au niveau digital, de manière coordonnée avec Tourisme Wallonie et les maisons du tourisme adjacentes.
+L'exécution des missions visées à l'alinéa 1er s'effectue sous la supervision de Tourisme Wallonie.
+
+Article D.III .4
+
+Art. D.III.4. § 1er. Le Gouvernement certifie comme maison du tourisme toute association qui en fait la demande et lorsqu'elle remplit les conditions suivantes :
+1° elle est constituée sous la forme d'une association sans but lucratif, dont peuvent être membres, par dérogation au Code de la démocratie locale et de la décentralisation, les communes ainsi que, le cas échéant, les offices du tourisme du ressort territorial concerné ou d'autres personnes, physiques ou morales, actives dans le secteur touristique du ressort ;
+2° elle a pour objet le développement et la promotion du tourisme d'un territoire visé au 3°, en vue de répondre aux missions visées à l'article D.III.6 ;
+3° elle a pour ressort un territoire cohérent sur le plan touristique et qui correspond aux délimitations territoriales d'au moins quatre communes qui ne relèvent pas déjà du ressort territorial d'une autre maison du tourisme, sauf dérogation du Gouvernement wallon quant au nombre de communes ;
+4° elle conclut avec la Région un contrat-programme portant sur une période de trois ans, par lequel elle accomplit les missions visées à l'article D.III.6, et spécifiant :
+a) le ressort territorial de la maison du tourisme ;
+b) les actions menées en vue de l'accomplissement des missions visées à l'article D.III.6 en mentionnant les missions mises en oeuvre de manière prioritaire, ainsi que le phasage annuel de ces actions ;
+c) les collaborations et synergies mises en oeuvre, dans l'exercice de ses missions, avec les offices du tourisme et tout autre opérateur, public ou privé, agissant notamment sur le même ressort territorial que la maison du tourisme, de même que celles développées avec Tourisme Wallonie, VISITWallonia et d'autres maisons du tourisme ;
+5° respecter, le cas échéant, les articles 3, 8 et 9 de la loi du 16 juillet 1973.
+Concernant l'alinéa 1er, 1°, Tourisme Wallonie peut solliciter la production des statuts de l'association.
+Le Gouvernement fixe le contenu du contrat-programme, sur proposition de Tourisme Wallonie. Il détermine la procédure et les modalités d'adoption, d'adaptation et de renouvellement des contrats-programmes.
+§ 2. Le maintien de la certification comme maison du tourisme est subordonné au respect des conditions suivantes :
+1° inscrire son action dans le cadre de la politique générale du Gouvernement en matière de tourisme ;
+2° collaborer avec Tourisme Wallonie et VISITWallonia, en vue de la réalisation des missions qui leur sont dévolues conformément aux articles D.II.2 et D.II.9 ;
+3° poursuivre les missions visées à l'article D.III.6 et respecter le contrat-programme ;
+4° ne pas empiéter sur le territoire d'une autre maison du tourisme ;
+5° informer Tourisme Wallonie, dans les trois mois qui suivent, de toute modification en lien avec la certification ;
+6° respecter les obligations et les prescrits administratifs arrêtés par ou en vertu du présent Code.
+Concernant l'alinéa 1er, 3°, le titulaire de la certification fournit à Tourisme Wallonie, au plus tard le 31 janvier de chaque année, les informations relatives aux actions menées au cours de l'année civile écoulée, lesquelles attestent du respect de la condition visée au 3°.
+§ 3. Sont admises, aux fins de la certification prévue au présent chapitre, les restructurations suivantes :
+1° la fusion de deux ou plusieurs maisons du tourisme ;
+2° la scission d'une maison du tourisme, à la condition que le ressort territorial de celle-ci compte plus de vingt communes.
+En cas de restructuration visée à l'alina 1er, une nouvelle demande de certification est sollicitée, conformément à la procédure visée à l'article D.III.10. Le Gouvernement peut prévoir une procédure simplifiée pour l'octroi de la certification.
+
+Art. R.III.4 § 1er. Tout projet de contrat-programme, de son adaptation ou de son renouvellement est adressé à Tourisme Wallonie.
+Tourisme Wallonie accuse réception du projet endéans les dix jours de sa réception.
+§ 2. Tourisme Wallonie approuve, adapte ou renouvelle le contrat-programme dans un délai de soixante jours à dater de l'accusé de réception, visé au § 1er, et notifie sa décision à la maison du tourisme par envoi certifié.
+§ 3. Le Ministre fixe le modèle du contrat-programme, sur la proposition de Tourisme Wallonie.
+Il peut préciser les modalités visées au § 1er.
+
+Art. R.III.4-2. Le Ministre peut dispenser la maison du tourisme de produire certains documents en cas de restructuration.
+
+Article D.IV.35
+
+Art. D.IV.35. Le Gouvernement peut accorder une subvention visée à l'article D.IV.33 lorsque :
+1° le demandeur est une maison du tourisme ou un office du tourisme certifié ;
+2° les actions de promotion touristique s'inscrivent dans la politique générale menée par la Région en matière de tourisme ;
+3° les actions de promotion touristique sont cohérentes avec celles menées par Tourisme Wallonie et VISITWallonia ;
+4° les actions de promotion touristique sont majoritairement déployées dans un ressort géographique dépassant celui du demandeur.
+
+Art. R.IV.35. § 1er. L'octroi de subventions est subordonné aux conditions suivantes :
+1° le formulaire de subvention doit être introduit par la maison du tourisme ou l'office du tourisme dans le délai précisé par le Ministre ;
+2° les dépenses faisant l'objet d'une demande de subvention doivent débuter au plus tôt au 1er janvier de l'année de la date de l'introduction de la demande.
+§ 2. Toute demande de subvention datée, dûment complétée et introduite par la personne mandatée à cet effet doit être communiquée à Tourisme Wallonie, accompagnée des informations requises.
+La demande de subvention est considérée comme complète lorsqu'elle contient au minimum :
+1° le formulaire de subvention y afférent ;
+2° les informations explicatives quant à l'objet des dépenses ou investissements envisagés.
+Le Ministre peut préciser le contenu minimal de ces informations ;
+3° un estimatif détaillé des dépenses envisagées.
+Le Ministre peut préciser le contenu minimal de cet estimatif ;
+4° un planning de réalisation des dépenses souhaitées.
+Le Ministre peut préciser ou compléter la liste des informations à fournir au moment de la demande.
+§ 3. Tourisme Wallonie notifie à la maison du tourisme ou à l'office du tourisme, par envoi certifié, le caractère recevable et le caractère complet de la demande endéans les trente jours de la réception de la demande.
+Si la demande est incomplète, Tourisme Wallonie joint un relevé exhaustif des informations manquantes à la notification prévue à l'alinéa 1er.
+Tourisme Wallonie précise le délai pour la réception des pièces manquantes sans que ce délai ne puisse être supérieur à trente jours. Tourisme Wallonie peut décider de prolonger le délai en cas de circonstances indépendantes de la volonté du demandeur pour la production des pièces manquantes.
+La maison du tourisme ou l'office du tourisme transmet à Tourisme Wallonie les informations manquantes dans le délai prévu à l'alinéa 3. A défaut, la demande est réputée nulle.
+Tourisme Wallonie notifie à la maison du tourisme ou à l'office du tourisme le caractère complet ou nul de la demande dans les trente jours de la réception des informations manquantes.
+
+Art. AM.IV.35. § 1er. La maison du tourisme introduit le formulaire visé à l'article R.IV.35. § 1er, 1°, du CWT au plus tard le 31 mars de l'année pour laquelle la subvention est demandée.
+L'office du tourisme introduit le formulaire visé à l'article R.IV.35. § 1er, 1°, du CWT au plus tard le 30 septembre de l'année pour laquelle la subvention est demandée.
+§ 2. L'estimatif détaillé visé à l'article R.IV.35, § 2, 3°, du CWT reprend les éléments suivants en fonction des catégories de dépenses subventionnables. Pour ce qui relève :
+1° de la conception, la réalisation et la diffusion de supports promotionnels : les types de supports envisagés, les usages et volumes envisagés ainsi que l'estimation des coûts associés à chaque support ;
+2° de la réalisation de campagnes de promotion, dont la réalisation de spots publicitaires, d'actions e-marketing ou de campagnes sur les réseaux sociaux : les médias envisagés, une brève description des actions, spots ou campagnes envisagés ainsi que l'estimation des coûts y associés ;
+3° des relations avec la presse, dont les conférences de presse et l'accueil de journalistes : les actions envisagées, le nombre de personnes concernées ainsi que l'estimation des coûts y associés ;
+4° des frais de traduction des maisons du tourisme, en ce compris le langage des signes : l'estimation des volumes à traduire, du nombre de langues, et des coûts y associés ;
+5° des droits d'auteurs afférents, en ce compris les droits dus à la Société Belge des Compositeurs et Editeurs : l'estimation des éléments à payer et des coûts y associés ;
+6° des frais de mission et de participation des maisons du tourisme à des foires, salons, actions presse et formations : l'estimation des missions envisagées, du nombre de jours et de personnes concernées ainsi que l'estimation des coûts associés ;
+7° des objets promotionnels : les différents types d'objets envisagés, les volumes envisagés ainsi que l'estimations des coûts associés à chaque type d'objet ;
+8° des bracelets d'entrée à un évènement organisé par la maison du tourisme : les volumes envisagés et les coûts y associés ;
+9° des animations et prestations artistiques destinées directement à la promotion d'un évènement organisé par la maison du tourisme : les artistes envisagés, les durées et dates des prestations dans la mesure du possible, ainsi que l'estimation des coûts y associés.]¹
+
+----------
+(1)<Inséré par AM 2026-01-12/05, art. 1, 005; En vigueur : 20-02-2026>
+
+Art. N. [¹ ANNEXE 2/1. Récolte de données dans le cadre des procédures du CWT
+A. Données relatives aux procédures relevant du Livre 3 du CWT (enregistrement, certification, classement, labellisation et autorisation)
+Peuvent être récoltées, en fonction du type de procédure visée, les données signalétiques et de contact :
+1° du demandeur (1) :
+a. personne physique :
+i. les nom - prénom ;
+ii. l'adresse ;
+iii. un n° de téléphone de contact ;
+iv. un e-mail de contact ;
++
+Mr. le numéro d'entreprise s'il s'agit d'une entreprise constituée en personne physique ;
+Mri. le n° de registre national s'il s'agit d'une procédure d'enregistrement ;
+b. personne morale :
+i. la forme juridique (catégories d'association, sociétés et pouvoirs subordonnés) ;
+ii. la dénomination ;
+iii. le numéro d'entreprise ;
+iv. l'adresse du siège social ;
++
+Mr. les données signalétiques du ou des représentant*s légal*aux ;
+- les nom - prénom ;
+- la fonction au sein de la personne morale ;
+- un n° de téléphone de contact ;
+- un e-mail de contact ;
+2° le cas échéant, du gestionnaire journalier :
+a. les nom - prénom ;
+b. un n° de téléphone de contact ;
+c. un e-mail de contact ;
+3° le cas échéant, de toute autre personne en charge du dossier ;
+a. les nom - prénom ;
+b. un n° de téléphone de contact ;
+c. un e-mail de contact ;
+4° de la structure faisant l'objet de la procédure :
+a. la forme juridique (catégories d'association, sociétés et pouvoirs subordonnés) ;
+b. la dénomination ;
+c. le numéro d'entreprise ;
+d. l'adresse et localisation ;
+e. un n° de téléphone de contact ;
+f. un e-mail de contact ;
+g. le site internet ;
++
+h. le cas échéant, les données signalétiques du ou des représentant*s légal*aux ;
+i. les nom - prénom ;
+ii. la fonction au sein de la personne morale ;
+iii. un n° de téléphone de contact ;
+iv. un e-mail de contact.
+B. Données relatives aux procédures relevant du Livre 4 du CWT (subventionnement)
+Peuvent être récoltées, en fonction du type de procédure visée, les données suivantes :
+1° les données signalétiques et de contact du demandeur (2) et du bénéficiaire (3) de la subvention (s'il s'agit de deux personnes différentes) :
+a. en cas de personne physique :
+i. les nom - prénom ;
+ii. l'adresse ;
+iii. un n° de téléphone de contact ;
+iv. un e-mail de contact ;
++
+Mr. le numéro d'entreprise s'il s'agit d'une entreprise constituée en personne physique ;
+b. en cas de Personne morale :
+i. la forme juridique (catégories d'association, sociétés et pouvoirs subordonnés) ;
+ii. la dénomination ;
+iii. le numéro d'entreprise ;
+iv. l'adresse du siège social ;
++
+Mr. les données signalétiques du ou des représentant*s légal*aux ;
+- les nom - prénom ;
+- la fonction au sein de la personne morale ;
+- un n° de téléphone de contact ;
+- un e-mail de contact ;
+2° le cas échéant, le n° de certification ou d'autorisation ;
+3° les données financières suivantes :
+a. le Relevé d'Identité Bancaire (RIB) relatif au bénéficiaire de la subvention ;
+b. le n° T.V.A. du bénéficiaire de la subvention, ainsi que le taux de récupération en cas d'assujettissement partiel ;
+c. la forme juridique permettant de déterminer la codification SEC.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 47, 006; En vigueur : 01-07-2025>
+
+Art. N. [¹ ANNEXE 3/1. Modèle de l'écusson pur les hôtels de tourisme
+Modèle de l'écusson à délivrer au titulaire d'un classement :
+" Hôtel de tourisme "
+
+Art. D.III.38. du Code wallon du Tourisme
+
+(Image non reprise pour des raisons techniques, voir M.B. du 13-03-2026, p. 14568)
+Légende :
+Forme : rectangle
+Dimensions : H 275 mm - L 180mm
+Couleurs : Bleu foncé : CMJN 100 50 0 5 - Pantone 2935 U
+Bleu clair : CMJN 28 14 0 8 - Pantone 277 U
+Jaune : CMJN 0 25 100 0 - Pantone 7404 U
+Brun (étoile classement - " superior ") : CMJN 0 14 39 32
+- Pantone 871 U
+Noir : CMJN 0 0 0 100 - Pantone Black U
+Selon le classement de l'établissement d'hébergement touristique dans la catégorie 1 étoile, 1 étoile supérior, 2 étoiles, 2 étoiles supérior, 3 étoiles, 3 étoiles supérior, 4 étoiles, 4 étoiles supérior, 5 étoiles, 5 étoiles supérior, l'écusson est complété de 1, 2, 3, 4, 5 étoile.s et de la mention " supérior " disposées dans l'ordre suivant :
+
+(Image non reprise pour des raisons techniques, voir M.B. du 13-03-2026, p. 14569)
+Vu pour être annexé à l'arrêté ministériel du 1er octobre 2025 modifiant la partie réglementaire du Code wallon du Tourisme et abrogeant l'arrêté ministériel du 15 juillet 2025 modifiant la partie réglementaire du Code wallon du tourisme
+Namur, le 1er octobre 2025.
+V. LESCRENIER
+
+(Image non reprise pour des raisons techniques, voir M.B. du 13-03-2026, p. 14570)]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 47, 006; En vigueur : 01-07-2025>
+
+Art. N. [¹ ANNEXE 8/1. Eléments minimums devant figurer au sein d'un contrat de location d'un endroit de camp
+Eléments obligatoires à reprendre au sein de tout contrat de location d'un endroit de camp en exécution de l'article R.III.57 du CWT.
+Les différents points indiqués ci-après doivent obligatoirement apparaître au sein de tout contrat de location d'en droit de camp, à savoir :
+1° les coordonnées complètes du bailleur ;
+2° les coordonnées complètes du locataire et du groupe local dont il est responsable ;
+3° la période de location, en ce compris les heures d'arrivée et de départ ;
+4° une description sommaire de l'endroit de camp et son adresse ;
+5° la prix de la location (// loyer), lequel est établi sous l'une des formes suivantes :
+a. " le prix de la location est fixé forfaitairement pour toute la durée de location/période du camp à ... euros " ;
+OU
+b. " le prix de la location est de ... euros par nuit et par personne ; le nombre estimatif de personnes présentes au camp est de ... (ce nombre pourra être adapté au premier jour de la période de location, mais sans jamais être inférieur à ... personnes) " ;
+6° la définition des charges, lesquelles sont établies sous l'une des formes suivantes :
+a. " les frais de ..., ..., ... sont compris dans prix de la location " ;
+OU
+b. " les frais de ..., ..., ... ne sont pas compris dans le prix de la location et seront facturés au prix coûtant à l'issue de la location, l'état des compteurs ayant fait l'objet d'un constat contradictoire par le bailleur et le locataire en début et en fin de location " ;
+7° l'ensemble des autres frais inhérents au séjour mis à charge du locataire (taxe communale de séjour, coût des sacs poubelles, ...) ;
+8° les modalités de paiement, en ce compris :
+a. le montant de l'éventuel acompte ;
+b. le numéro du compte sur lequel le paiement sera effectué ;
+c. la date limite de désistement du groupe sans versement d'indemnité ;
+d. le jour du versement du solde ;
+9° la mention suivante au défaut des parties à remplir leurs obligations respectives :
+" Au cas où le bailleur manquerait à son obligation de délivrance, il sera redevable envers le locataire, outre le remboursement de l'acompte éventuellement perçu, d'une indemnité minimale irréductible équivalent à :
+- cinquante pour cent du prix de la location s'il en a informé le locataire au minimum quatre mois avant la prise de cours de la location ;
+- cent pour cent du prix de la location dans les autres cas ;
+Si le locataire justifie d'un préjudice supérieur, le bailleur sera tenu de l'indemniser intégralement.
+Il en va de même pour le locataire s'il ne respecte pas ses obligations " ;
+10° le renvoi à un état des lieux (en annexe du contrat) avec la mention suivante :
+" L'ensemble des biens loués sera rendu par les deux parties dans l'état où ils ont été trouvés, l'état des lieux signé par les deux parties établi en début et en fin de location faisant foi.
+Les dégâts éventuels seront constatés au plus tard le jour du départ du groupe " ;
+11° les signatures des parties (bailleur et locataire), ainsi que le lieu et la date de signature du contrat.]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 47, 006; En vigueur : 01-07-2025>
+
+Art. N.[¹ ANNEXE 8.2. Modèle de l'écusson pour les endroits de camp
+Modèle de l'écusson à délivrer au titulaire d'un label :
+" Endroit de camp "
+
+Art. D.III.59. du Code wallon du Tourisme
+
+(Image non reprise pour des raisons techniques, voir M.B. du 13-03-2026, p. 14591)
+Légende :
+Forme : Hexagonale sur pointe
+Dimensions : 280 mm + 320 mm
+Couleurs : vert foncé : CMJN 80 0 100 60/Pantone 357 C
+Vert clair : CMJN 45 0 100 24/Pantone 377 C
+Gris foncé : CMJN 30 25 45 0/Pantone 7536 C100%
+Gris clair : CMJN 12 10 15 0/Pantone 7536 C40%
+Noir : CMJN 0 0 0 100 - Pantone Black U]¹
+
+----------
+(1)<Inséré par AM 2025-10-01/11, art. 47, 006; En vigueur : 01-07-2025>
