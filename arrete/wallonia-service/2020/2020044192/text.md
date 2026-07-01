@@ -1,0 +1,209 @@
+### CHAPITRE Ier. - Dispositions générales
+
+Article 1er. Pour l'application du présent arrêté et pour chacune des dispositions prises en matière de subventionnement, le montant de la subvention ne peut pas être supérieur au coût effectivement supporté par le bénéficiaire, pour ce qui est subventionné.
+
+### CHAPITRE II. - Mesures relatives à l'économie sociale
+
+### Section 1. - Entreprises d'insertion
+
+Art. 2. Par dérogation à l'article 20 du décret du 20 octobre 2016 relatif à l'agrément des initiatives d'économie sociale et à l'agrément et au subventionnement des entreprises d'insertion et à l'article 18, §§ 1er et 2, de l'arrêté du Gouvernement wallon du 24 mai 2017 portant exécution du décret du 20 octobre 2016 relatif à l'agrément des initiatives d'économie sociale et à l'agrément et au subventionnement des entreprises d'insertion, la période maximale, à compter de l'embauche d'un travailleur défavorisé ou d'un travailleur gravement défavorisé, pour laquelle l'intensité de l'aide ne peut pas excéder cinquante pour cent des coûts salariaux, peut être prolongée, entre le 19 octobre et 31 mars 2021, des périodes de suspension du contrat de travail du travailleur défavorisé ou du travailleur gravement défavorisé.
+
+Art. 3.Par dérogation à l'article 15, § 1er, 3°, du décret du 20 octobre 2016 relatif à l'agrément des initiatives d'économie sociale et à l'agrément et au subventionnement des entreprises d'insertion, les subventions visées au chapitre 5 du même décret peuvent être octroyées, jusqu'au 30 juin 2021, aux entreprises en difficultés, au sens de l'article 2, 18), du Règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aide compatibles avec le marché intérieur en application des articles 107 et 108 du Traité, qui n'étaient pas en difficultés au 31 décembre 2019, mais qui sont devenues des entreprises en difficultés au cours de la période comprise entre le 1er janvier 2020 et le [¹ 31 décembre 2021]¹ ".
+
+----------
+(1)<DRW 2021-05-14/01, art. 4, 002; En vigueur : 06-06-2021>
+
+### Section 2. - Initiatives de développement de l'emploi dans le secteur des services de proximité à finalité sociale "
+
+Art. 4. Pour l'application de l'article 2 du décret 14 décembre 2006 relatif à l'agrément et au subventionnement des "Initiatives de développement de l'emploi dans le secteur des services de proximité à finalité sociale", en abrégé : " I.D.E.S.S.", le transport social comprend jusqu'au 31 mars 2021, le transport de biens au profit des bénéficiaires visés à l'article 1er, alinéa 1er, 4°, du même décret.
+Le transport de biens, visé à l'alinéa 1er, comprend le transport, au profit des bénéficiaires, de biens alimentaires et de première nécessité, ainsi que le transport du linge.
+
+Art. 5. Par dérogation à l'article 11, § 1er, alinéas 1er, 3 et 4, de l'arrêté du Gouvernement wallon du 21 juin 2007 portant exécution du décret du 14 décembre 2006 relatif à l'agrément et au subventionnement des initiatives de développement de l'emploi dans le secteur des services de proximité à finalité sociale, le montant de la subvention, visée à l'article 11, § 1er, alinéas 1er, 3 et 4, du même arrêté, de l'I.D.E.S.S., relative à l'année 2020, est égal au montant de sa subvention 2019, si le montant ainsi obtenu est supérieur au montant calculé pour l'année 2020.
+
+### Section 3. - Agences-conseil en économie sociale
+
+Art. 6. Par dérogation à l'article 13, § 2, de l'arrêté du Gouvernement wallon du 26 janvier 2006 portant exécution du décret du 27 mai 2004 relatif aux agences-conseil en économie sociale, le montant de la subvention, visée à l'article 23 du décret du 27 mai 2004 relatif aux agences-conseil en économie sociale, de l'agence-conseil, relative à l'année 2020, est égal au montant de sa subvention 2019, si le montant ainsi obtenu est supérieur au montant calculé pour l'année 2020.
+
+### CHAPITRE III. - Mesures relatives aux services de proximité
+
+### Section 1. - Agence locale pour l'emploi
+
+Art. 7. Par dérogation à l'article 8, § 2, alinéa 5, de l'arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs, aucune indemnité ne peut être réclamée par l'Agence locale pour l'Emploi, ci-après dénommée ALE, lors de l'inscription du candidat-utilisateur visé à l'article 8, alinéa 2, pour les activités visées à l'article 8, alinéa 1er.
+
+Art. 8. Peuvent être effectuées, pour l'application de l'article 79 de l'arrêté royal du 25 novembre 1991 portant réglementation du chômage, entre le 1er novembre 2020 et le 30 juin 2021, au profit des personnes visées à l'alinéa 2, les activités suivantes :
+1° l'aide aux équipes d'entretien dans l'administration des actes d'hygiène et de désinfection des lieux ;
+2° l'aide aux équipes (para)médicales dans la préparation du matériel ;
+3° l'aide logistique liée à l'aménagement des lieux et à la gestion des stocks ;
+4° l'aide à la surveillance ou à l'accompagnement des résidents, en ce compris dans un objectif de création de liens sociaux ;
+5° l'aide à la préparation et à la distribution des repas aux résidents ;
+6° l'aide et le soutien des équipes dans le cadre des services aux résidents.
+Les activités visées à l'alinéa 1er peuvent être effectuées au profit des structures suivantes agréées par l'Agence wallonne pour une Vie de Qualité, en abrégé l'AViQ :
+1° des établissements pour aînés suivants : maisons de repos, maisons de repos et de soins, résidences-services, centres d'accueil de soirée et/ou de nuit et courts séjours, visés par l'article 334, 2°, du Code wallon de l'Action sociale et de la Santé ;
+2° des services résidentiels pour jeunes (S.R.J.), visés à l'article 1314/98 du Code réglementaire wallon de l'Action sociale et de la Santé ;
+3° des services résidentiels de nuit pour adultes (S.R.N.A.), visés par l'article 1199 du Code réglementaire wallon de l'Action sociale et de la Santé ;
+4° des services résidentiels pour adultes (S.R.A.), visés par l'article 1198 du Code réglementaire wallon de l'Action sociale et de la Santé ;
+5° des services de logements supervisés (S.L.S.), visés par l'article 1200 du Code réglementaire wallon de l'Action sociale et de la Santé.
+Les activités visées à l'alinéa 1er répondent à des besoins non rencontrés par les circuits de travail réguliers compte tenu du caractère exceptionnel des besoins provoqués par les conséquences de la pandémie COVID-19. Ces activités peuvent être effectuées sans que l'ALE ait constaté qu'elles ne sont, dans la commune concernée, pas rencontrées par les circuits de travail réguliers.
+
+Art. 9. § 1er. Par dérogation à l'article 79, § 4, alinéa 1er, du même arrêté royal, entre le 1er novembre 2020 et le 30 juin 2021, est considérée comme chômeur de longue durée qui peut effectuer des activités dans le cadre d'une ALE, la personne inscrite auprès d'une ALE et répondant aux conditions cumulatives suivantes :
+1° être inscrite depuis au moins douze mois en tant que demandeur d'emploi inoccupé auprès de l'Office wallon de la Formation professionnelle et de l'Emploi, ci-après dénommé FOREm ;
+2° bénéficier d'allocations de chômage, d'insertion ou de sauvegarde ou bénéficier du revenu d'intégration sociale ou de l'aide sociale financière.
+§ 2. Par dérogation à l'article 79, § 9, alinéa 1er, 2°, de l'arrêté royal du 25 novembre 1991 portant réglementation du chômage, cinquante pour cent maximum du montant devant servir à financer les formations au profit des chômeurs inscrits à l'ALE peuvent être utilisés pour l'achat d'équipements et de produits visant à assurer la sécurité sanitaire du personnel de l'ALE, en ce compris des agents détachés du FOREm et des travailleurs effectuant des prestations de travail dans le cadre d'un contrat de travail ALE, ainsi que pour les frais supplémentaires de nettoyage des locaux de l'ALE et les achats de matériel permettant au personnel de travailler à distance pour assurer la continuité du service.
+L'alinéa 1er s'applique exclusivement aux recettes des années 2019 et 2020 pour lesquelles l'ALE doit avoir rempli son obligation, fixée à l'article 79, § 9, alinéa 1er, 2°, du même arrêté royal, au 31 décembre 2021 au plus tard, et à condition que les achats, visés à l'alinéa 1er, soient effectués durant la période qui s'étend du 1er janvier 2020 au 31 décembre 2021, pour les recettes ayant trait à l'année 2019, et durant la période qui s'étend au 1er janvier 2021 au 31 décembre 2021, pour les recettes ayant trait à l'année 2020.
+Par dérogation à l'article 79, § 9, alinéa 3, du même arrêté royal, l'obligation d'utiliser, au financement des dépenses de formation des chômeurs inscrits à l'ALE, au moins vingt-cinq pour cent du montant visé à l'article 79, § 9, alinéa 1er, 2°, du même arrêté royal, relatif aux recettes ayant trait à l'année 2019, est reportée, au plus tard, au 31 décembre 2021.
+Par dérogation à l'article 79, § 9, alinéa 3, du même arrêté royal, le solde non utilisé des vingt-cinq pour cent du montant visé à l'article 79, § 9, alinéa 1er, 2°, du même arrêté royal précité, qui a trait aux recettes de l'année 2019, visé à alinéa 3 et celui qui a trait aux recettes de l'année 2020 et pour lequel l'ALE doit avoir rempli son obligation, fixée à l'article 79, § 9, alinéa 1er, 2°, au plus tard le 31 décembre 2021, est versé au FOREm.
+Le FOREM consacre les montants constitués par la somme des soldes non utilisés visés à l'alinéa 4, au financement des dépenses de formation des chômeurs inscrits à l'ALE, supérieures à vingt-cinq pour cent du montant visé à l'article 79, § 9, alinéa 1er, 2°, du même arrêté royal qui a trait aux recettes de l'année 2019 et de celui qui a trait aux recettes de l'année 2020, sans préjudice de l'alinéa 1er.
+L'ALE qui souhaite bénéficier du financement, visé à l'alinéa 5, adresse une demande au FOREm avant le 1er juillet 2022, et y joint une copie des pièces justificatives des dépenses supplémentaires de formation exposées pendant les années 2020 et 2021, pour les recettes ayant trait à l'année 2019, et pendant l'année 2021, pour les recettes ayant trait à l'année 2020.
+En fonction du nombre d'ALE ayant introduit une demande, conformément à l'alinéa 6, et proportionnellement au montant de leurs dépenses supplémentaires, le FOREm répartit de manière égale le financement entre les agences qui justifient leurs dépenses dans le délai imparti visé à l'alinéa 6.
+Le financement attribué à l'ALE, conformément à l'alinéa 7 ne peut en aucun cas dépasser les coûts de formation effectivement supportés.
+
+Art. 10. § 1er. Par dérogation à l'article 79bis, § 2, alinéa 1er, du même arrêté royal, le prix d'acquisition des chèques-ALE pour les activités visées à l'article 8, alinéa 1er est fixé à 7,45 euros.
+§ 2. Par dérogation à l'article 79bis, § 4, alinéa 2, du même arrêté royal, entre le 30 novembre 2020 et le 30 juin 2021, le nombre maximum d'heures d'activités qui peuvent être effectuées par le travailleur ALE est fixé à 70 heures par mois calendrier.
+
+Art. 11. Sur la base de la répartition, fixée par l'AViQ, du nombre de chèques ALE réservés à chaque personne visée à l'article 8, alinéa 2, le FOREm finance, au bénéfice des personnes visées à l'article 8, alinéa 2, un total de 5 000 chèques-ALE pour la réalisation des activités visées à l'article 8, alinéa 1er. La répartition des 5 000 chèques-ALE entre les différentes personnes visées à l'article 8, alinéa 2, est décidée par l'AViQ et communiquée au FOREM avant le 15 décembre 2020.
+Le FOREm verse, à chaque ALE, un montant équivalant à la valeur d'achat du nombre de chèques-ALE attribués, selon la répartition décidée par l'AViQ, aux personnes visées à l'article 8, alinéa 2, relevant du territoire de l'ALE concernée. Le montant versé par le FOREm est utilisé par l'ALE pour commander des chèques non-nominatifs pour les activités visées à l'article 8, alinéa 1er.
+Si les chèques octroyés aux structures visées à l'article 8, alinéa 2 ne sont pas utilisés, l'ALE les échange et utilise les montants pour la formation des demandeurs d'emploi inscrits chez elle.
+A condition et dès que les structures visées à l'alinéa 1er sont inscrites auprès de l'ALE concernée, cette dernière distribue, conformément à la répartition décidée par l'AViQ, les chèques-ALE aux prestataires ALE pour les heures de prestations qu'ils effectuent au bénéfice des structures visées à l'alinéa 1er.
+
+Art. 12. L'article 11 de l'arrêté du Gouvernement wallon de pouvoirs spéciaux n° 51 du 16 juin 2020 relatif au déconfinement COVID-19, en matière d'emploi et d'insertion socioprofessionnelle, en ce compris dans le secteur de l'économie sociale est abrogé.
+
+### Section 2. - Titres-services
+
+Art. 13. La Région wallonne octroie une subvention à l'entreprise agréée, visée à l'article 2, § 1er, 6°, de la loi du 20 juillet 2001 visant à favoriser le développement de services et d'emplois de proximité, pour les mois de novembre et décembre 2020, afin de couvrir, en tout ou en partie, la rémunération, en ce compris les cotisations y relatives, des travailleurs titres-services, de l'entreprise agréée par la Région wallonne, qui a été effectivement supportée par cette dernière au cours des mois concernés, ainsi que les autres dépenses résultant de l'activité titres-services.
+Le montant mensuel de la subvention, visée à l'alinéa 1er, est égal à (a - b) X c
+où :
+- " a " est égal au nombre d'heures rémunérées par l'entreprise agréée, au cours du mois concerné, pour l'ensemble de ses travailleurs titres-services ;
+- " b " est égal au nombre de titres-services correspondant à des prestations titres-services réalisées par les travailleurs de l'entreprise agréée, au cours du mois concerné ;
+- " c " est égal à 18 euros.
+Le nombre d'heures pour lesquelles l'entreprise agréée percevra une subvention, au cours du mois concerné, pour chaque travailleur titres-services, ne peut être supérieur au nombre d'heures effectivement rémunérées ni au plus élevé des nombres suivants :
+1° le nombre d'heures prévues par le contrat de travail du travailleur titres-services, en ce compris les avenants, d'application au cours du mois d'octobre 2020 ;
+2° ou le nombre d'heures rémunérées du travailleur titres-services au cours du même mois de l'année 2019.
+Pour bénéficier de la subvention visée à l'alinéa 1er, l'entreprise agréée communique à la société émettrice de titres-services pour la Région wallonne, au plus tard dans les 30 jours qui suivent la fin du mois concerné, le nombre d'heures rémunérées pour chaque travailleur titres-services, au cours du mois concerné, tel que visé à l'alinéa 1er.
+La subvention, visée à l'alinéa 1er et calculée conformément à l'alinéa 2, est versée, par la société émettrice de titres-services pour la Région wallonne, dans les sept jours ouvrables après la communication visée à l'alinéa 4.
+Si le nombre d'heures rémunérées, communiqué par l'entreprise agréée conformément à l'alinéa 4, est supérieur aux limites fixées par les alinéas 2 et 3, la différence qui en résulte dans le calcul de la subvention, conformément à l'alinéa 2, est récupérée par le FOREm par toute voie de droit.
+Par travailleur titres-services, au sens du présent article, on entend le travailleur sous contrat de travail titres-services, au sens de l'article 1, alinéa 1er, 9°, de l'arrêté royal du 12 décembre 2001 concernant les titres-services, et pour les prestations qu'il effectue en faveur d'un utilisateur ayant sa résidence principale en Région wallonne.
+
+Art. 14. Par dérogation à l'article 3, § 2, alinéa 1er, de l'arrêté royal du 12 décembre 2001 concernant les titres-services, la durée de validité des titres-services, dont la date de validité couvre la période située entre le 1er octobre 2020 et 31 mars 2021, est prolongée d'une durée de six mois.
+Par dérogation à l'article 3, § 3, alinéa 2, du même arrêté, pour les titres-services dont la date de validité couvre la période située entre le 1er octobre 2020 et le 31 mars 2021, la période pendant laquelle ces titres-services peuvent être échangés, par l'utilisateur ou l'entreprise agréée, est prolongée de six mois
+
+### CHAPITRE IV. - Mesures relatives à l'accompagnement des demandeurs d'emploi inoccupés vers et dans l'emploi
+
+Art. 15. Par dérogation à l'article 16, alinéas 6 et 7, de l'arrêté du 27 mai 2009 portant exécution du décret du 11 mars 2004 relatif à l'agrément et au subventionnement des Missions régionales pour l'Emploi, chaque Mission régionale pour l'Emploi est irréfragablement réputée avoir atteint les objectifs de son plan d'action annuel pour l'année 2020.
+
+Art. 16. Pour l'application de l'article 8, § 1er, alinéas 2 et 3, b), de l'arrêté du 27 mai 2009 portant exécution du décret du 11 mars 2004 relatif à l'agrément et au subventionnement des missions régionales pour l'emploi, la comptabilisation des durées maximales de trois cent soixante-cinq jours et cent quatre-vingts jours, pour les accompagnements, est suspendue entre le 1er novembre 2020 et le 31 mars 2021.
+
+Art. 17. Le FOREm octroie, à la Mission régionale pour l'Emploi, une intervention financière de 500 euros par demandeur d'emploi inoccupé qu'il lui adresse en vue d'un jobcoaching vers et dans l'emploi auprès des structures visées à l'article 8, alinéa 2.
+Par dérogation à l'alinéa 1er, lorsqu'il s'agit d'un demandeur d'emploi inoccupé qui bénéficie du revenu d'intégration sociale ou de l'aide sociale financière, le FOREm octroie, au centre public d'action sociale, une intervention financière de 500 euros par demandeur d'emploi qu'il lui adresse en vue d'un accompagnement vers et dans l'emploi auprès des structures visées à l'article 8, alinéa 2.
+L'intervention visée aux alinéas 1er et 2 est octroyée aux Missions régionales pour l'Emploi et aux centres publics d'action sociale pour les jobcoachings et accompagnements qui ont commencé le 31 décembre 2020 au plus tard.
+
+### CHAPITRE V. - Mesures relatives à l'accompagnement et à l'aide à l'autocréation d'emploi
+
+### Section 1. - Structure d'accompagnement à l'autocréation d'emploi
+
+Art. 18. Par dérogation à l'article 3 du décret du 15 juillet 2008 relatif aux structures d'accompagnement à l'autocréation d'emploi, les durées maximales de l'accompagnement peuvent être prolongées pour une période de 3 mois pour les bénéficiaires dont l'accompagnement était en cours ou a démarré durant la période allant du 1er novembre au 31 mars 2021.
+
+### Section 2. - Mesures relatives au soutien à la création d'emploi favorisant la transition vers le statut d'indépendant à titre principal
+
+Art. 19. Par dérogation à l'article 3, alinéa 1er, 1°, c), du décret du 27 octobre 2011 relatif au soutien à la création d'emploi en favorisant les transitions professionnelles vers le statut d'indépendant à titre principal, l'incitant financier peut être octroyé à la personne qui en sollicite le bénéfice, dont l'exercice des activités d'indépendant est temporairement interrompu, entre le 1er juin 2020 et le 31 mars 2021, en raison de l'épidémie de COVID-19.
+Par dérogation à l'article 3, alinéa 1er, 1°, d), et, 2°, c), du même décret, l'incitant financier peut être cumulé avec le bénéfice de revenus professionnels, d'allocations de chômage, d'allocations d'attente, de revenus d'intégration, de revenus de remplacement, de l'aide sociale financière ou du droit passerelle, à condition que la personne qui sollicite le bénéfice de l'incitant financier, durant la période située entre le 1er juin 2020 et le 31 mars 2021, ait temporairement interrompu ou n'ait pas entamé l'exercice de ses activités d'indépendant en raison de l'épidémie de COVID-19.
+Par dérogation à l'article 3, alinéa 2, du même décret, l'obligation de s'affilier en qualité d'indépendant à titre principal à une caisse d'assurances sociales agréée pour travailleurs indépendants, au plus tard dans les trois mois à dater de la décision d'octroi visée à l'article 5, § 2, du même décret, et l'obligation de réaliser les conditions visées à l'article 3, alinéa 1er, 1°, d), et 2°, a) et c), au plus tard dans les trois mois à dater de la décision visée à l'article 5, § 2, du même décret, sont reportées pour une durée équivalente à la durée pendant laquelle le bénéficiaire visé à l'article 3, alinéa 1er, a interrompu l'exercice de ses activités d'indépendant, entre le 1er juin 2020 et le 31 mars 2021, en raison de l'épidémie de COVID-19
+
+Art. 20. § 1er. Par dérogation à l'article 8, § 2, alinéa 2, du même décret, la période maximale de 2 ans au cours de laquelle l'incitant financier peut être liquidé est prolongée d'une durée équivalant à la période durant laquelle le bénéficiaire de l'incitant financier a interrompu l'exercice de ses activités d'indépendant en raison de l'épidémie de COVID-19, entre le 1er juin et le 31 mars 2021.
+§ 2. Par dérogation à l'article 8, § 4, du même décret et à l'article 9, § 3, alinéa 2, de l'arrêté du Gouvernement wallon du 3 mai 2012 portant exécution du même décret, l'Office peut déroger, sur la base des justifications présentées par le bénéficiaire et de l'analyse des conséquences de l'épidémie de COVID-19 sur l'activité professionnelle de celui-ci, à la condition du développement de l'activité de manière effective et, pour les bénéficiaires visés à l'article 3, alinéa 1er, 1°, du même décret, à la condition que ce développement se traduise par une augmentation effective du chiffre d'affaires.
+Lorsque le bénéficiaire sollicite l'application de la dérogation visée à l'alinéa précédent, son rapport contient une motivation spécifiant les raisons pour lesquelles il n'a pas été en mesure, en raison de l'épidémie de COVID-19, de répondre à la condition relative au développement de son activité et, le cas échéant, de son chiffre d'affaires.
+Les alinéas 1er et 2 s'appliquent à toute personne qui bénéficie de l'incitant financier, conformément à la durée visée à l'article 8, § 2, alinéa 2, du même décret, entre le 1er juin 2020 et le 31 mars 2021.
+§ 3. Par dérogation à l'article 8, § 5, alinéa 2, du même décret et à l'article 9, § 4, alinéa 2, du même arrêté, le FOREm peut déroger à la condition du développement de l'activité de manière effective et, pour les bénéficiaires visés à l'article 3, alinéa 1er, 1°, du même décret, à la condition que ce développement se traduise par une augmentation effective du chiffre d'affaires, aux mêmes conditions et selon les mêmes modalités que celles prévues au paragraphe 2.
+
+Art. 21. § 1er Par dérogation à l'article 9, § 1er, du même arrêté, le délai relatif au versement de la première tranche de l'incitant financier est prolongé d'une durée équivalant à la période durant laquelle le bénéficiaire de l'incitant financier a interrompu, temporairement, entre le 1er juin 2020 et le 31 mars 2021, l'exercice de ses activités en raison de l'épidémie de COVID-19.
+§ 2. Par dérogation à l'article 9, § 2, alinéa 1er, § 3, alinéa 1er et § 4, alinéa 1er, du même arrêté, le délai pour adresser le document ou le rapport est prolongé d'une durée équivalant à la période durant laquelle le bénéficiaire de l'incitant financier a interrompu temporairement, entre le 1er juin 2020 et le 31 mars 2021, l'exercice de ses activités en raison de l'épidémie de COVID-19
+§ 3. Par dérogation à l'article 9, § 2, alinéa 4, § 3, alinéa 7, et § 4, aliéna 1er, du même arrêté, les délais relatifs au versement des tranches de l'incitant financier sont reportés d'une durée équivalant à la période durant laquelle le bénéficiaire de l'incitant financier a interrompu temporairement, entre le 1er juin 2020 et le 31 mars 2021, l'exercice de ses activités en raison de l'épidémie de COVID-19.
+
+### CHAPITRE VI. - Mesures relatives aux aides à l'emploi
+
+### Section 1. - Aide à la promotion de l'emploi (APE)
+
+Art. 22. Les obligations, visées aux articles 2, § 3, alinéa 1er, et 3, § 3, alinéa 1er, 3°, du décret du 25 avril 2002 relatif aux aides visant à favoriser l'engagement de demandeurs d'emploi inoccupés par les pouvoirs locaux, régionaux et communautaires, par certains employeurs du secteur non marchand, de l'enseignement, sont suspendues entre le 1er octobre 2020 et le 31 mars 2021.
+Par dérogation à l'article 16, alinéa 4, de l'arrêté du Gouvernement wallon du 19 décembre 2002 portant exécution du décret du 25 avril 2002 relatif aux aides visant à favoriser l'engagement de demandeurs d'emploi inoccupés par les pouvoirs locaux, régionaux et communautaires, par certains employeurs du secteur non marchand, de l'enseignement et d'autres dispositions légales, le calcul de l'augmentation nette du volume global de l'emploi, effectué par l'administration, chaque année, à la date anniversaire de la notification de la décision, ne tient pas compte de la période située entre le 1er octobre 2020 et le 31 mars 2021.
+Par dérogation à l'article 21, alinéa 7, du même arrêté et d'autres dispositions légales, le calcul du maintien du volume global de l'emploi, effectué par l'administration, chaque année, à la date anniversaire de la notification de la décision, se limite à la comparaison de l'effectif de référence à la moyenne des travailleurs, exprimée en équivalents temps plein, occupés pendant les quatre trimestres précédant la date d'anniversaire de la décision, à l'exclusion de la période située entre le 1er octobre 2020 et le 31 mars 2021.
+Si l'employeur en fait la demande motivée, la Ministre qui a l'Emploi dans ses attributions peut déroger à la condition visée à l'article 2, § 3, du même décret, lorsque le calcul du volume global de l'emploi inclut, en tout ou partie, la période située entre le 1er octobre 2020 et le 31 mars 2021, à condition que la diminution du volume global de l'emploi soit due aux conséquences économiques de l'épidémie du COVID-19.
+
+Art. 23. Par dérogation à l'article 24, alinéa 2, du même décret et à l'article 26, alinéas 1 et 2, du même arrêté, la liquidation de la subvention, visée à l'article 14 du même décret, pour les prestations d'octobre 2020 à fin mars 2021, fait l'objet d'une avance, versée par le FOREm, aux employeurs visés à l'article 3, § 1er, du même décret, et calculée sur la base des points octroyés pour chaque mois de prestations concerné, soit d'octobre 2020 à mars 2021 inclus, multiplié par le taux moyen de subventionnement des employeurs visés à l'article 3, § 1er, du même décret, pour l'année 2019, à savoir 92 %.
+A l'issue de la période faisant l'objet des mesures prises par le Comité de concertation, le FOREm effectuera le calcul de la subvention, visée à l'article 14 du même décret, effectivement due, conformément à l'article 24 du même décret et aux articles 26 et 26bis du même arrêté, pour les mois concernés, sur la base des états de salaires transmis, par l'employeur, soit d'octobre 2020 à mars 2021 inclus.
+Lorsque le montant de la subvention liquidée conformément à l'alinéa 1er est inférieur au montant de la subvention calculée conformément à l'alinéa 2, la différence fait l'objet d'un versement complémentaire, par le FOREm, au profit de l'employeur.
+Lorsque le montant de la subvention liquidée conformément à l'alinéa 1er est supérieur au montant de la subvention calculée conformément à l'alinéa 2, l'indu qui en résulte est récupéré par l'Office, par toute voie de droit, en ce compris la compensation.
+Par dérogation à l'article 27bis, § 2, du même arrêté, les états de salaire, visés à l'alinéa 2, peuvent être envoyés, au plus tard, jusqu'au :
+1° 30 avril 2021 pour les états de salaire relatifs aux mois d'octobre à février 2021 ;
+2° 31 mai 2021 pour les états de salaire relatifs au mois de mars 2021.
+A défaut d'envoi à l'issue des délais visés à l'alinéa précédent, le FOREm notifie, à l'employeur visé à l'article 3, § 1er, du même décret, la perte de la subvention pour le mois concerné en raison de l'absence de transmission de l'état de salaire.
+
+Art. 24. Les délais de rigueur, prévus dans le décret précité et dans l'arrêté du Gouvernement wallon précité, relatifs aux subventions visant à favoriser l'engagement de demandeurs d'emploi inoccupés auprès de certaines entreprises sont suspendus entre le 1er octobre et le 31 mars 2021.
+
+Art. 25. Par dérogation à l'article 12 du même arrêté et d'autres dispositions légales et sans préjudice des règles applicables en matière de droit du travail, l'obligation de respecter les fonctions octroyées à l'employeur, telles que prévues dans la décision d'octroi de l'A.P.E., est suspendue entre le 1er octobre2020 et le 31 mars 2021.
+
+### Section 2.
+
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 26.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 27.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 28.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+### Section 3.
+
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 29.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+### Section 4.
+
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 30.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 31.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 32.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 33.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 34.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 35.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 36.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+Art. 37.
+<Abrogé par DRW 2026-05-21/10, art. 19,3°, 008; En vigueur : 01-07-2026>
+
+### Section 5. - Mesure relative aux "subventions majorées économie sociale" pour les mises à l'emploi dans le cadre de l'article 60, § 7, de la loi organique des centres publics d'action sociale
+
+Art. 38. Par dérogation à l'arrêté royal du 14 novembre 2002 portant octroi d'une subvention majorée de l'Etat aux centres publics d'aide sociale pour des initiatives spécifiques d'insertion sociale dans l'économie sociale, pour des ayants droit à une aide sociale financière, et à l'arrêté royal du 11 juillet 2002 portant octroi d'une subvention majorée de l'Etat aux centres publics d'aide sociale pour des initiatives spécifiques d'insertion sociale dans l'économie sociale, les subventions majorées octroyées pour les mises à l'emploi dans le cadre de l'article 60, § 7, de la loi du 8 juillet 1976 organique des centres publics d'action sociale sont maintenues entre le 1er octobre 2020 et le 31 mars 2021 si, pour maintenir à l'emploi un ayant droit à une aide sociale financière, l'insertion sociale devait se faire, durant cette période, auprès d'un employeur non reconnu comme initiative d'économie sociale, et pour autant qu'à la date du 1er avril 2021, au plus tard, la mise à disposition soit terminée ou se réalise à nouveau auprès d'une initiative d'économie sociale.
+
+### CHAPITRE VII. - Mesures relatives aux dispenses de disponibilité sur le marché du travail
+
+Art. 39. L'application des articles 91, alinéa 2, 92, § 2, alinéas 2 et 3, 93, § 2, alinéa 2, et 94, § 2, alinéas 1er et 3, § 5, alinéa 4, et § 6, alinéa 4, de l'arrêté royal du 25 novembre 1991 est suspendue, jusqu'au 31 mars 2021.
+
+### CHAPITRE VIII. - Mesures relatives au congé-éducation payé
+
+Art. 40. Pour l'application de l'article 111, § 1er, alinéa 2, de la loi de redressement du 22 janvier 1985 contenant des dispositions sociales, les heures de cours dispensées à distance, entre 1er juillet 2020 et 31 août 2021, sont assimilées à des heures de présences effectives pour déterminer les quotas du congé-éducation payé accordé au travailleur.
+
+Art. 41. Le congé-éducation payé afférent aux cours et formations, organisés durant l'année 2020/2021 et qui sont reportés au plus tard au 30 septembre 2021, n'affecte pas le quota de congé-éducation payé de l'année 2021/2022.
+
+Art. 42. Pour l'application de l'article 21, § 1er, 2°, de l'arrêté royal du 23 juillet 1985 d'exécution de la section 6 - octroi du congé-éducation payé dans le cadre de la formation permanente des travailleurs - du chapitre IV de la loi de redressement du 22 janvier 1985 contenant des dispositions sociales, les heures de cours dispensées à distance, entre le 1er juillet 2020 et le 31 août 2021, pour lesquelles les chefs d'établissements d'enseignement et les responsables pour l'enseignement des organisations visées à l'article 109 de la même loi, ou leurs délégués, ne sont pas en mesure d'attester si elles ont été suivies ou non par le travailleur sont réputées avoir été suivies par le travailleur.
+
+### CHAPITRE IX. - Dispositions finales
+
+Art. 43. La Ministre qui a l'emploi, l'économie sociale, l'égalité des chances et les droits des femmes dans ses attributions est chargée de l'exécution du présent arrêté.
