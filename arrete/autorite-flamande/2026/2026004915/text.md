@@ -1,0 +1,37 @@
+# Besluit van de administrateur-generaal van 19 juni 2026 tot aanwijzing van het Departement Omgeving als administratie die bevoegd is voor de inning van bedragen die verschuldigd zijn op grond van publieke herstel- en beveiligingsmaatregelen als vermeld in artikel 70, §6 van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, in het kader van de omgevingshandhaving
+
+Rechtsgrond
+
+Dit besluit is gebaseerd op:
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, artikel 70 §6.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- in dit besluit wordt het Departement Omgeving aangewezen als administratie die bevoegd is voor de inning van bedragen, die verschuldigd zijn op grond van publieke herstel- en beveiligingsmaatregelen en opgelegd door een herstelinstantie, overeenkomstig artikel 70 §6 van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- de inning van de bedragen, die verschuldigd zijn op grond van publieke herstel- en beveiligingsmaatregelen, gebeurt door personen die personeelsleden zijn van het Departement Omgeving;
+
+- de herstelinstanties die namens de Openbare Vlaamse Afvalstoffenmaatschappij optreden zijn personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij die aangeduid zijn overeenkomstig artikel 1 van het besluit van de administrateur-generaal van 18 mei 2026 tot aanstelling van de toezichthouders en herstelinstanties overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025;
+
+- de herstelinstanties staan in voor beveiliging en herstel in het kader van alle door milieuvoorschriften beschermde belangen opgenomen in titel XVI van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid;
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- het Omgevingshandhavingsbesluit van 23 mei 2025;
+
+- het besluit van de administrateur-generaal van 18 mei 2026 tot aanstelling van de toezichthouders en herstelinstanties overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025.
+
+DE ADMINISTRATEUR-GENERAAL VAN DE OPENBARE VLAAMSE AFVALSTOFFENMAATSCHAPPIJ BESLUIT:
+
+### Artikel 1.
+
+Het Departement Omgeving wordt aangewezen tot administratie die bevoegd is voor de inning van bedragen, die verschuldigd zijn op grond van publieke herstel- en beveiligingsmaatregelen opgelegd door een herstelinstantie die bevoegd is om op te treden namens de Openbare Vlaamse Afvalstoffenmaatschappij.
