@@ -1,0 +1,100 @@
+# 4 AVRIL 2019. - Arrêté ministériel portant exécution partielle, en matière de transformation numérique de l'entreprise, de l'arrêté du Gouvernement wallon du 23 février 2017 portant exécution des chapitres 1er, 3, 4 du décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré
+
+Article 1er.Pour l'application du présent arrêté ministériel, l'on entend par :
+1° le décret du 21 décembre 2016 : le décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré;
+2° l'arrêté du Gouvernement wallon du 23 février 2017 : l'arrêté du Gouvernement wallon du 23 février 2017 portant exécution des chapitres 1er, 3 et 4 du décret du 21 décembre 2016 relatif portant octroi d'aides, au moyen d'un portefeuille intégré d'aides en Région wallonne, aux porteurs de projets et aux petites et moyennes entreprises pour rémunérer des services promouvant l'entrepreneuriat ou la croissance, et constituant une banque de données de sources authentiques liées à ce portefeuille intégré;
+3° la plateforme web : l'application web, visée à l'article 1er, § 1er, alinéa 1er, 6°, du décret du 21 décembre 2016, accessible à l'adresse www.cheques-entreprises.be;
+4° l'entreprise : l'entreprise définie à l'article 1er, § 1er, alinéa 1er, 2°, du décret du 21 décembre 2016 et ne relevant pas des secteurs suivants :
+a) le secteur de la pêche et l'aquaculture (code NACE-BEL : 03.);
+b) le secteur de la production primaire de produits agricoles (code NACE-BEL: 01.1 à 01.5);
+5° [¹ ...]¹
+6° [² ...]²
+
+----------
+(1)<AM 2022-09-30/04, art. 1, 002; En vigueur : 10-12-2022>
+(2)<AM 2026-06-09/01, art. 1, 003; En vigueur : 12-07-2026>
+
+Art. 2. Les aides octroyées en vertu du présent arrêté concernent le portefeuille intégré relatif aux chèques de la thématique " numérique ".
+
+Art. 3. Les dossiers relatifs aux aides du portefeuille intégré sont traités par tout agent de niveau A, B, C ou D tel que défini dans l'arrêté du Gouvernement wallon du 18 décembre 2003 portant le Code de la Fonction publique wallonne, désigné par le directeur général du " Service public de Wallonie Economie, emploi, recherche ".
+La décision de recevabilité, de paiement, du contrôle et du recouvrement des aides du portefeuille intégré relève de tout agent de niveau A tel que défini dans l'arrêté du Gouvernement wallon du 18 décembre 2003 portant le Code de la Fonction publique wallonne, désigné par le directeur général du " Service public de Wallonie Economie, Emploi, Recherche ".
+
+Art. 4.Lors de l'introduction, le dossier contient les documents suivants :
+1° la demande de chèque générée par la plateforme;
+2° la convention entre bénéficiaire et prestataire générée par la plateforme. Cette dernière peut être complétée par des éléments spécifiques à l'aide sollicitée;
+3° l'attestation de minimis téléchargeable sur la plateforme;
+4° l'attestation PME téléchargeable sur la plateforme.
+Lors de la clôture du chèque, le dossier contient les documents suivants :
+1° le rapport de prestations généré par la plateforme. Ce dernier peut être complétée par des éléments spécifiques à l'aide sollicitée;
+2° la facture émise par le prestataire.
+[¹ ...]¹
+
+----------
+(1)<AM 2022-09-30/04, art. 2, 002; En vigueur : 10-12-2022>
+
+Art. 5.[² Les chèques de la thématique " numérique " ont pour finalité de contribuer à la transformation digitale des entreprises objet et de favoriser la prise en compte de la cybersécurité au sein des entreprises wallonnes]².
+Les coûts admissibles couverts par les chèques de la thématique " numérique " relèvent du pilier " conseil " du portefeuille électronique de l'entreprise et concernent :
+1° la réalisation d'un audit ou d'un diagnostic, compris comme étant l'examen de la situation actuelle et l'analyse des besoins;
+2° les prestations d'accompagnement au suivi de la mise en oeuvre d'un plan d'actions ou à la mise en place d'une politique spécifique;
+3° [¹ ...]¹
+Sont exclus les coûts de réalisation effective et de mise en oeuvre des plans d'actions. De même, s'il est permis de facturer séparément les différentes phases d'une même prestation, ne sont pas admissibles les facturations portant sur des prestations récurrentes ou routinières effectuées par un prestataire pour compte d'un même bénéficiaire.
+
+----------
+(1)<AM 2022-09-30/04, art. 3, 002; En vigueur : 10-12-2022>
+(2)<AM 2026-06-09/01, art. 2, 003; En vigueur : 12-07-2026>
+
+Art. 6.Les chèques de la thématique " numérique " sont les suivants :
+1° [² ...]²;
+2° le chèque " cybersécurité ";
+3° [¹ ...]¹
+Ils sont accessibles [¹ ...]¹ aux entreprises [¹ ...]¹.
+
+----------
+(1)<AM 2022-09-30/04, art. 4, 002; En vigueur : 10-12-2022>
+(2)<AM 2026-06-09/01, art. 3, 003; En vigueur : 12-07-2026>
+
+Art. 7.
+<Abrogé par AM 2026-06-09/01, art. 4, 003; En vigueur : 12-07-2026>
+
+Art. 8.§ 1er. Le pourcentage de l'aide relative aux coûts admissibles [² ...]² des chèques " cybersécurité " est de septante-cinq [¹ pour cent]¹.
+[¹ ...]¹
+§ 2. Le montant total de l'intervention publique octroyée par bénéficiaire sur trois années dans le cadre des chèques numériques est limité à [¹ 70.000 euros]¹.
+[² ...]²
+Pour les chèques visés à l'article 6, 2°, le montant maximal de l'intervention publique par bénéficiaire est de [¹ 50.000 euros]¹ sur trois années.
+[¹ ...]¹
+§ 3. Les prestations de services sont réalisées dans les douze mois à dater de la recevabilité du dossier.
+
+----------
+(1)<AM 2022-09-30/04, art. 6, 002; En vigueur : 10-12-2022>
+(2)<AM 2026-06-09/01, art. 5, 003; En vigueur : 12-07-2026>
+
+Art. 9.Seuls les prestataires labellisés par le " Service public de Wallonie Economie, Emploi, Recherche ", après avis du centre de référence et, le cas échéant d'un centre d'avis spécifique, pour les coûts admissibles du chèque numérique, conformément à l'article 10 du décret du 21 décembre 2016 et aux articles 12 à 14 de l'arrêté du Gouvernement wallon du 23 février 2017, peuvent réaliser les prestations de conseil de ce chèque.
+Dans le cadre du chèque " cybersécurité ", le centre d'avis spécifique est entendu comme le centre géré par l'Agence du Numérique.
+[¹ ...]¹
+Un prestataire de services ne peut pas réaliser une prestation visée par le présent arrêté pour une entreprise dans laquelle il est impliqué de quelque manière que ce soit dans la gestion ou le contrôle.
+
+----------
+(1)<AM 2022-09-30/04, art. 7, 002; En vigueur : 10-12-2022>
+
+Art. 10.
+<Abrogé par AM 2026-06-09/01, art. 6, 003; En vigueur : 12-07-2026>
+
+Art. 11. Les types de coûts admissibles au travers du chèque " cybersécurité " concernent les coûts relatifs :
+1° à la réalisation d'un audit/diagnostic portant sur la situation de l'entreprise en termes de cybersécurité jusqu'à la préparation du cahier des charges ou portant sur une labellisation basée sur les processus existant en terme de cybersécurité;
+2° aux prestations d'accompagnement visant le suivi de la mise en place d'une politique de cybersécurité pour rencontrer les besoins identifiés dans le cadre de l'audit ou du diagnostic cybersécurité.
+Dans le cadre d'un chèque relevant exclusivement des coûts repris à l'alinéa 1er, 2°, complémentairement à l'article 4, le dossier de demande pour le chèque cyber sécurité comprend le diagnostic de maturité numérique, réalisé au sein du dispositif ou non.
+
+Art. 12.
+<Abrogé par AM 2022-09-30/04, art. 8, 002; En vigueur : 10-12-2022>
+
+Art. 13. Dans le cadre du chèque numérique, outre les éléments minimaux demandés à l'article 20 de l'arrêté du Gouvernement wallon du 23 février 2017, le prestataire joint à sa facture un rapport d'exécution qui contient au moins les informations suivantes :
+1° le planning détaillé des jours effectifs de prestation;
+2° en cas de sous-traitance, l'identité du sous-traitant ainsi que ses dates de prestation;
+3° le cas échéant, une distinction entre les prestations effectuées dans le cadre de la convention et celles qui sont en dehors de la convention;
+4° la mention :
+" Le montant de .....euros, correspondant au chèque n° [numéro du chèque], sera acquitté par l'émetteur de chèque, ventilé entre une intervention publique de ..... euros et une quote-part versée par le bénéficiaire de .... euros.
+Le solde à payer s'élève donc à.... euros et correspond à......... (ex. : la TVA, les frais de déplacement,...). ".
+
+Art. 14. Conformément au décret du 15 décembre 2011 portant organisation du budget, de la comptabilité et du rapportage des unités d'administration publique wallonnes, dans le cadre du contrôle et du recouvrement prévu à la section 6 du chapitre 1er du décret du 21 décembre 2016, le " Service public de Wallonie Economie, Emploi, Recherche " peut demander tout document utile prouvant que l'aide est utilisée aux fins pour lesquelles elle est accordée.
+
+Art. 15. Le présent arrêté entre en vigueur le 8 avril 2019.
