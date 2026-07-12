@@ -1,20 +1,22 @@
 {
   "id": "2019014092",
-  "title": "24 mai 2019. - Arrêté du Gouvernement flamand portant exécution du décret du 29 mars 2019 relatif au modèle de qualité et d'enregistrement des prestataires de services dans le [domaine politique de l'Emploi, de l'Economie, des Sciences, de l'Innovation, de l'Agriculture et de l'Economie sociale](Intitulé modifié par AGF 2026-05-08/15 , art. 81, ED : 12-07-2026)",
-  "act": "NUMAC 2019014092",
+  "title": "24 MAI 2019. - Arrêté du Gouvernement flamand portant exécution du décret du 29 mars 2019 relatif au modèle de qualité et d'enregistrement des prestataires de services dans le [domaine politique de l'Emploi, de l'Economie, des Sciences, de l'Innovation, de l'Agriculture et de l'Economie sociale](Intitulé modifié par AGF 2026-05-08/15 , art. 81, En vigueur : 12-07-2026)",
+  "act": "NUMAC 2019014092, dossier 2019-05-24/16",
   "made": "2019-05-24",
   "published": "2019-08-26",
-  "in_force": "2019-08-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 août 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 12 juillet 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-08-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2019014092.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-07-12",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 12 juillet 2026 (En vigueur : 12-07-2026); entrée en vigueur du texte : 2 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2026-07-12",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019014092&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-07-12"
+    "Source": "Autorité flamande",
+    "Publication": "26 août 2019",
+    "Numéro": "2019014092",
+    "page": "81024",
+    "Dossier numéro": "2019-05-24/16",
+    "Entrée en vigueur": "2 septembre 2019"
   },
   "history": "current-only"
 }
