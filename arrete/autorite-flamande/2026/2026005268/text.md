@@ -1,0 +1,325 @@
+# Besluit van de Vlaamse Regering van 5 juni 2026 tot wijziging van het besluit van de Vlaamse Regering van 17 februari 2012 tot vaststelling van het Vlaams reglement betreffende het duurzaam beheer van materiaalkringlopen en afvalstoffen en het besluit van de Vlaamse Regering van 23 mei 2025 over de omgevingshandhaving
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid, artikel 10.3.4, §6, ingevoegd bij het decreet van 7 mei 2004, artikel 16.1.1, §1, ingevoegd bij het decreet van 21 december 2007 en het laatst gewijzigd bij het decreet van 26 april 2024, artikel 16.1.2, 1°, f), ingevoegd bij het decreet van 21 december 2007 en gewijzigd bij het decreet van 26 april 2024 en artikel 16.4.27, derde lid, ingevoegd bij het decreet van 21 december 2007 en gewijzigd bij de decreten van 30 april 2009 en 8 juni 2018;
+
+- het decreet van 23 december 2011 betreffende het duurzaam beheer van materiaalkringlopen en afvalstoffen, artikel 5, artikel 6, §2, gewijzigd bij het decreet van 20 mei 2022, artikel 9, §1, derde lid, artikel 13, §1 en §2, artikel 14, eerste en tweede lid, gewijzigd bij het decreet van 18 december 2015, artikel 22, derde lid, artikel 32, eerste lid en artikel 35.
+
+Vormvereisten
+
+De volgende vormvereisten zijn vervuld:
+
+- De Inspectie van Financiën heeft op 31 oktober 2025 gunstig advies gegeven.
+
+- De Vlaamse toezichtcommissie voor de verwerking van persoonsgegevens heeft op 16 december 2025 advies nr. 2025/073 gegeven.
+
+- Op 2 december 2025 werd het advies gevraagd van de Milieu- en Natuurraad van Vlaanderen, alsook bij de Sociaal-Economische Raad van Vlaanderen. De Milieu- en Natuurraad van Vlaanderen liet op 9 december 2025 per brief weten dat zij besloot om geen advies uit te brengen bij dit dossier. De Sociaal-Economische Raad van Vlaanderen liet op 15 december 2025 per brief weten dat zij besloot om geen advies uit te brengen bij dit dossier.
+
+- Het ontwerp werd met mededeling nr. 2026/0064/B op 10 februari 2026 meegedeeld aan de Europese Commissie, met toepassing van artikel 5 van richtlijn (EU) 2015/1535 van het Europees Parlement en de Raad van 9 september 2015 betreffende een informatieprocedure op het gebied van technische voorschriften en regels betreffende de diensten van de informatiemaatschappij. De status-quoperiode van drie maanden is verstreken op 11 mei 2026 en de mededeling is beschikbaar via de online Tris-databank.
+
+- De Raad van State heeft advies 78.885/1 gegeven op 9 maart 2026, met toepassing van artikel 84, §1, eerste lid, 2°, van de wetten op de Raad van State, gecoördineerd op 12 januari 1973.
+
+Initiatiefnemer
+
+Dit besluit wordt voorgesteld door de Vlaamse minister van Omgeving en Landbouw.
+
+Na beraadslaging,
+
+DE VLAAMSE REGERING BESLUIT:
+
+### Artikel 1.
+
+Dit besluit voorziet in de gedeeltelijke omzetting van:
+
+1° richtlijn 2008/98/EG van het Europees Parlement en de Raad van 19 november 2008 betreffende afvalstoffen en tot intrekking van een aantal richtlijnen, zoals ingevoegd door richtlijn (EU) 2025/1892 van het Europees Parlement en de Raad van 10 september 2025 tot wijziging van Richtlijn 2008/98/EG betreffende afvalstoffen;
+
+2° richtlijn 1999/31/EG, zoals ingevoegd door richtlijn (EU) 2018/850 van het Europees Parlement en de Raad van 30 mei 2018 tot wijziging van Richtlijn 1999/31/EG van de Raad betreffende het storten van afvalstoffen.
+
+### Artikel 2.
+
+In artikel 1.1.1 van het besluit van de Vlaamse Regering van 17 februari 2012 tot vaststelling van het Vlaams reglement betreffende het duurzaam beheer van materiaalkringlopen en afvalstoffen, het laatst gewijzigd bij het besluit van de Vlaamse Regering van 2 mei 2025, worden de volgende wijzigingen aangebracht:
+
+1° aan het tweede lid wordt de zinsnede “en het gedelegeerd besluit (EU) 2025/934 van de Commissie van 5 maart 2025 tot wijziging van Beschikking 2000/532/EG wat betreft een bijwerking van de lijst van afvalstoffen met betrekking tot batterijgerelateerd afval” toegevoegd;
+
+2° het derde lid wordt vervangen door wat volgt:
+
+“Dit besluit voorziet in de gedeeltelijke uitvoering van:
+
+1° verordening (EU) 2023/1542 van het Europees Parlement en de Raad van 12 juli 2023 inzake batterijen en afgedankte batterijen, tot wijziging van Richtlijn 2008/98/EG en Verordening (EU) 2019/1020 en tot intrekking van Richtlijn 2006/66/EG;
+
+2° verordening (EU) 2024/1157 van het Europees Parlement en de Raad van 11 april 2024 betreffende de overbrenging van afvalstoffen, tot wijziging van de Verordeningen (EU) nr. 1257/2013 en (EU) 2020/1056 en tot intrekking van Verordening (EG) nr. 1013/2006.”.
+
+### Artikel 3.
+
+In artikel 1.2.1, §2, van hetzelfde besluit, het laatst gewijzigd bij het besluit van de Vlaamse Regering van 2 mei 2025, worden een punt 83°/0/1 en een punt 83°/0/2 ingevoegd, die luiden als volgt:
+
+“83°/0/1 verordening (EU) 2024/1157: verordening (EU) 2024/1157 van het Europees Parlement en de Raad van 11 april 2024 betreffende de overbrenging van afvalstoffen, tot wijziging van de Verordeningen (EU) nr. 1257/2013 en (EU) 2020/1056 en tot intrekking van Verordening (EG) nr. 1013/2006;
+
+83°/0/2 verordening (EU) 2019/1020: verordening (EU) 2019/1020 van het Europees Parlement en de Raad van 20 juni 2019 betreffende markttoezicht en conformiteit van producten en tot wijziging van Richtlijn 2004/42/EG en de Verordeningen (EG) nr. 765/2008 en (EU) nr. 305/2011.”.
+
+### Artikel 4.
+
+In artikel 3.4.4.11, eerste lid, van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 23 mei 2014, wordt de zinsnede “verordening (EG) 1013/2006 van 14 juni 2006 van het Europees Parlement en de Raad betreffende de overbrenging van afvalstoffen” vervangen door de zinsnede “verordening (EU) 2024/1157”.
+
+### Artikel 5.
+
+Aan artikel 4.5.1 van hetzelfde besluit, vervangen bij het besluit van de Vlaamse Regering van 22 maart 2019, wordt een derde lid toegevoegd, dat luidt als volgt:
+
+“In afwijking van het eerste lid kan er volgens de procedure, vermeld in artikel 4.5.3, een afwijking worden voorzien voor specifieke afvalstoffen waarvoor wordt aangetoond dat storten het beste milieuresultaat oplevert conform artikel 4 van het Materialendecreet.”.
+
+### Artikel 6.
+
+In artikel 4.5.2, §1, 1°, van hetzelfde besluit, het laatst gewijzigd bij het besluit van de Vlaamse Regering van 2 mei 2025, wordt tussen het woord “die” en het woord “voor” de zinsnede “ter voorbereiding voor hergebruik of” ingevoegd.
+
+### Artikel 7.
+
+In artikel 5.2.3.5 van hetzelfde besluit wordt punt 2° vervangen door wat volgt:
+
+“2° vaste afvalstoffen worden opgeborgen in een grijze kunststofzak die één keer wordt gebruikt en die is geproduceerd met gerecycleerde kunststoffen conform artikel 5.3.13.1. De kunststofzak is scheurbestendig, lekvrij en aangepast aan de aard en het gewicht van de inhoud. De kunststofzak wordt bedrukt of bestickerd om het onderscheid met andere afvalfracties te verduidelijken.”.
+
+### Artikel 8.
+
+In artikel 5.2.3.6 van hetzelfde besluit worden de woorden “door de fabrikant van de recipiënt of van de zak” en het woord “zwarte” opgeheven.
+
+### Artikel 9.
+
+In artikel 5.2.5.4 van hetzelfde besluit, vervangen bij het besluit van de Vlaamse Regering van 23 mei 2014 en gewijzigd bij de besluiten van de Vlaamse Regering van 23 september 2016 en 22 december 2017, wordt de zinsnede “verordening (EG) 1013/2006 van het Europees Parlement en de Raad van 14 juni 2006 betreffende de overbrenging van afvalstoffen” telkens vervangen door de zinsnede “verordening (EU) 2024/1157”.
+
+### Artikel 10.
+
+In artikel 5.2.6.2 van hetzelfde besluit wordt de zinsnede “verordening (EG) 1013/2006 van 14 juni 2006 betreffende de overbrenging van afvalstoffen” vervangen door de zinsnede “verordening (EU) 2024/1157”.
+
+### Artikel 11.
+
+In artikel 5.2.7.3 van hetzelfde besluit, vervangen bij het besluit van de Vlaamse Regering van 2 mei 2025, wordt de zinsnede “artikel 2, 15° van verordening (EG) 1013/2006 van 14 juni 2006 betreffende de overbrenging van afvalstoffen” vervangen door de zinsnede “artikel 3, 6° van verordening (EU) 2024/1157”.
+
+### Artikel 12.
+
+In artikel 5.2.14.2 van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 2 juli 2021, wordt de zinsnede “verordening (EG) 1013/2006 van 14 juni 2006 betreffende de overbrenging van afvalstoffen” vervangen door de zinsnede “verordening (EU) 2024/1157”.
+
+### Artikel 13.
+
+In artikel 5.3.13.1 van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 22 maart 2019 en gewijzigd bij het besluit van de Vlaamse Regering van 22 december 2023, worden de volgende wijzigingen aangebracht:
+
+1° in paragraaf 1, tweede lid, 2°, wordt het percentage “100%” vervangen door het percentage “90%”;
+
+2° in paragraaf 2, eerste lid, 2°, wordt de zinsnede “, en afvalzakken bestemd voor niet-risicohoudend medisch afval, zoals bedoeld in artikel 5.2.3.5” opgeheven.
+
+### Artikel 14.
+
+In artikel 5.3.16.1, §1, tweede lid, 2°, artikel 5.3.18.1, §1, tweede lid, 2°, artikel 5.3.19.1, §1, tweede lid, 2°, en artikel 5.3.22.1, §1, tweede lid, 2°, van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 22 december 2023, wordt het percentage “100%” vervangen door het percentage “90%”.
+
+### Artikel 15.
+
+Het opschrift van onderafdeling 5.3.17 van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 22 december 2023, wordt vervangen door wat volgt:
+
+“Onderafdeling 5.3.17. Voorwaarden voor het gebruik van recipiënten uit harde kunststof voor de inzameling van afvalstoffen aan huis”.
+
+### Artikel 17.
+
+In het opschrift van de onderafdeling 5.3.21 van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 22 december 2023, worden de volgende wijzigingen aangebracht:
+
+1° het woord “kunststoffen” wordt opgeheven;
+
+2° tussen het woord “buizen” en het woord “voor” worden de woorden “geproduceerd uit pvc” ingevoegd.
+
+### Artikel 18.
+
+Artikel 5.3.21.1 van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 22 december 2023, wordt vervangen door wat volgt:
+
+“Art. 5.3.21.1. §1. Het gebruik van ondergrondse drukloze buizen met een diameter van 110 mm tot en met 400 mm voor de afvoer van regen- en afvalwater die zijn geproduceerd uit pvc, aanbesteed door de gemeentelijke, provinciale en Vlaamse overheid, en die niet worden geproduceerd op basis van gerecycleerde kunststoffen, is verboden vanaf 1 januari 2027.
+
+Het minimale gehalte aan gerecycleerde kunststoffen is vastgelegd op:
+
+1° 5% vanaf 1 januari 2027, volledig bestaand uit postconsumer-pvc;
+
+2° 10% vanaf 1 januari 2030, volledig bestaand uit postconsumer-pvc.
+
+Als gerecycleerde kunststoffen worden gebruikt, wordt het gedeclareerde gehalte aan gerecycleerde kunststoffen bewezen door een certificatie, zoals QA-CER of gelijkwaardig, die uitgereikt wordt door een geaccrediteerde instelling die de oorsprong en het gehalte aan gerecycleerde kunststoffen in de kunststoffen buizen voor de afvoer van regenwater en afvalwater garandeert.
+
+§2. Bestaande ondergrondse drukloze pvc-buizen met een diameter als vermeld in paragraaf 1, eerste lid, voor de afvoer van regen- en afvalwater, aanbesteed door de overheid, die al in gebruik genomen zijn vóór 1 januari 2027, vallen niet onder het verbod, vermeld in paragraaf 1.
+
+Ondergrondse drukloze pvc-buizen met een diameter als vermeld in paragraaf 1, eerste lid, voor de afvoer van regen- en afvalwater, uit bestaande voorraden, die aangekocht zijn voor de ingangsdatum van het verbod, vermeld in paragraaf 1, kunnen nog tot en met 31 december 2029 in gebruik worden genomen.”.
+
+### Artikel 19.
+
+In artikel 6.1.1.2, §3, eerste lid, van hetzelfde besluit wordt de zinsnede “verordening (EG) 1013/2006 van het Europees Parlement en de Raad van 14 juni 2006 betreffende de overbrenging van afvalstoffen” vervangen door de zinsnede “verordening (EU) 2024/1157”.
+
+### Artikel 20.
+
+In artikel 6.1.1.4, vierde lid, van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 23 september 2016 en gewijzigd bij het besluit van de Vlaamse Regering van 22 december 2017, wordt de zinsnede “verordening (EG) 1013/2006 van het Europees Parlement en de Raad van 14 juni 2006 betreffende de overbrenging van afvalstoffen” vervangen door de zinsnede “verordening (EU) 2024/1157”.
+
+### Artikel 21.
+
+In artikel 6.1.3.1, vijfde lid, van hetzelfde besluit, ingevoegd bij het besluit van de Vlaamse Regering van 16 november 2012, wordt de zinsnede “verordening (EG) 1013/2006 van 14 juni 2006 betreffende de overbrenging van afvalstoffen” vervangen door de zinsnede “verordening (EU) 2024/1157”.
+
+### Artikel 22.
+
+In hetzelfde besluit, het laatst gewijzigd bij het besluit van de Vlaamse Regering van 2 mei 2025, worden de volgende wijzigingen aangebracht:
+
+1° afdeling 6.2, die bestaat uit artikel 6.2.1 tot en met 6.2.18, wordt vervangen door wat volgt:
+
+“Afdeling 6.2. Grensoverschrijdende overbrengingen van afvalstoffen
+
+Art. 6.2.1. Deze afdeling is van toepassing op de grensoverschrijdende overbrengingen van afvalstoffen als die afvalstoffen onderworpen zijn aan de bepalingen, vermeld in verordening (EU) 2024/1157.
+
+Art. 6.2.2. De indiening van een kennisgevingsdossier en de uitwisseling van informatie voor overbrengingen die vallen onder de voorafgaande schriftelijke kennisgeving en toestemming, vermeld in artikel 4 van verordening (EU) 2024/1157, verlopen via het webloket dat de OVAM via haar website aanbiedt.
+
+Voor het invullen van de vervoersdocumenten, vermeld in artikel 16 van verordening (EU) 2024/1157, kan het webloket dat de OVAM via haar website aanbiedt worden gebruikt, of de software, vermeld in artikel 2 van uitvoeringsverordening (EU) 2025/1290 van de Commissie van 2 juli 2025 tot vaststelling van uitvoeringsbepalingen voor Verordening (EU) 2024/1157 van het Europees Parlement en de Raad wat betreft de vereisten die nodig zijn voor de interoperabiliteit tussen het centrale systeem voor de elektronische indiening en uitwisseling van informatie en documenten met betrekking tot de overbrenging van afvalstoffen en andere systemen of software, evenals andere technische en organisatorische vereisten die nodig zijn voor de praktische uitvoering van dergelijke elektronische indiening en uitwisseling van informatie en documenten.
+
+Vervoerders die in het kader van artikel 16 van verordening (EU) 2024/1157 uitsluitend optreden als vervoerder vallen binnen het toepassingsgebied van artikel 5, lid 2 van uitvoeringsverordening (EU) 2025/1290 van de Commissie van 2 juli 2025 tot vaststelling van uitvoeringsbepalingen voor Verordening (EU) 2024/1157 van het Europees Parlement en de Raad wat betreft de vereisten die nodig zijn voor de interoperabiliteit tussen het centrale systeem voor de elektronische indiening en uitwisseling van informatie en documenten met betrekking tot de overbrenging van afvalstoffen en andere systemen of software, evenals andere technische en organisatorische vereisten die nodig zijn voor de praktische uitvoering van dergelijke elektronische indiening en uitwisseling van informatie en documenten.
+
+Wanneer de kennisgever geen zetel heeft in het land waar de afvalstoffen vertrekken, verloopt de indiening van een kennisgevingsdossier, de uitwisseling van informatie voor overbrengingen die vallen onder de voorafgaande schriftelijke kennisgeving en toestemming en het invullen van de vervoersdocumenten, vermeld in artikel 4 van verordening (EU) 2024/1157, via de systemen die de Europese Commissie aanbiedt.
+
+Voor overbrengingen die vallen onder de algemene informatieverplichtingen, vermeld in artikel 4 van verordening (EU) 2024/1157, wordt de informatie uitgewisseld via de systemen die de Europese Commissie aanbiedt.
+
+Art. 6.2.3. §1. In geval van uitvoer van afvalstoffen uit het Vlaamse Gewest stelt de kennisgever of een andere natuurlijke persoon of rechtspersoon namens de kennisgever een bankgarantie of borgsom ten gunste van de OVAM of sluit de kennisgever of een andere natuurlijke persoon of rechtspersoon namens de kennisgever een gelijkwaardige verzekering af om de kosten te dekken van het vervoer en van de verwijdering of de nuttige toepassing, overeenkomstig artikel 7 van verordening (EU) 2024/1157.
+
+In geval van invoer van afvalstoffen in het Vlaamse Gewest kan de OVAM een bankgarantie, een borgsom of een gelijkwaardige verzekering eisen van de kennisgever of van een andere natuurlijke persoon of rechtspersoon namens de kennisgever conform artikel 51, lid 3, a), en artikel 53, lid 3, van de voormelde verordening als die nodig is om te voldoen aan de bepalingen, vermeld in artikel 7 van de voormelde verordening.
+
+De OVAM stelt het bedrag van de bankgarantie, de borgsom of het te verzekeren risico vast.
+
+§2. Het bewijs van de bankgarantie, van de borgsom of van de verzekering, vermeld in paragraaf 1, vormt een onderdeel van het kennisgevingsdossier.
+
+Zonder het bewijs, vermeld in het eerste lid, beschouwt de OVAM het kennisgevingsdossier niet als volledig.
+
+§3. De bankgarantie of borgsom kan na akkoord van de OVAM gelicht worden als voldaan is aan de voorwaarden, vermeld in artikel 7, lid 5, van verordening (EU) 2024/1157. Het akkoord wordt verleend binnen dertig dagen nadat de OVAM het verzoek van de kennisgever tot vrijgave van de bankgarantie of borgsom heeft ontvangen.
+
+Art. 6.2.4. Aanvragen voor een vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen als vermeld in artikel 14 van verordening (EU) 2024/1157, worden ingediend via het webloket dat de OVAM via haar website ter beschikking stelt.
+
+Art. 6.2.5. De OVAM stelt een register van vooraf goedgekeurde inrichtingen voor de nuttige toepassing van afvalstoffen ter beschikking via haar website.
+
+Art. 6.2.6. De aanvraag, vermeld in artikel 6.2.4 van dit besluit, bevat de gegevens, vermeld in artikel 14, lid 2, van verordening (EU) 2024/1157, en ook nog de volgende gegevens:
+
+1° een contactpersoon;
+
+2° een telefoonnummer;
+
+3° een e-mailadres.
+
+Het registratienummer, vermeld in artikel 14, lid 2, punt 2, a), van de voormelde verordening, bestaat uit het ondernemingsnummer en, als dat beschikbaar is, het vestigingsnummer van de inrichting waarop de aanvraag betrekking heeft.
+
+Het adres, vermeld in artikel 14, lid 2, punt 2, a), van de voormelde verordening, bestaat uit de vermelding van de volgende gegevens:
+
+1° de straat;
+
+2° het huisnummer en busnummer;
+
+3° de postcode;
+
+4° de gemeente.
+
+Art. 6.2.7. De OVAM kan conform artikel 14, lid 7, van verordening (EU) 2024/1157 een aanvraag als vermeld in artikel 6.2.4 van dit besluit weigeren.
+
+Om de aanvraag te beoordelen, worden minstens de volgende elementen in beschouwing genomen:
+
+1° de bewezen ervaring gedurende drie jaar voorafgaand aan de aanvraag met de nuttige toepassing van de afvalstoffen waarvoor een registratie als vooraf goedgekeurde inrichting wordt aangevraagd;
+
+2° de mate waarin de voorgestelde nuttige toepassing een bijdrage levert aan de effectieve materiaalrecyclage van de afvalstoffen;
+
+3° de overtredingen en misbruiken van de milieuregelgeving die al zijn vastgesteld en waarvan de OVAM op de hoogte werd gesteld;
+
+4° alle andere relevante elementen dan de elementen, vermeld in punt 1° tot en met 3°, die blijken uit de gegevens die zijn ingediend bij de aanvraag, vermeld in artikel 6.2.6.
+
+Art. 6.2.8. De OVAM brengt de indiener van een aanvraag als vermeld in artikel 6.2.4, op de hoogte van de ontvangst van de aanvraag door een elektronische melding in het webloket voor vooraf goedgekeurde inrichtingen voor de nuttige toepassing van afvalstoffen. Zolang de aanvrager geen elektronische ontvangstmelding ontvangt, wordt de aanvraag beschouwd als niet ingediend.
+
+Art. 6.2.9. De OVAM brengt de aanvrager van een aanvraag als vermeld in artikel 6.2.4, op de hoogte van de beslissing via het webloket dat de OVAM via haar website ter beschikking stelt.
+
+Art. 6.2.10. Als de aanvraag, vermeld in artikel 6.2.4, niet de nodige informatie bevat conform artikel 6.2.6, vraagt de OVAM de ontbrekende informatie op via het webloket dat ze via haar website ter beschikking stelt. Nadat de aanvrager de aanvullingen via het webloket heeft ingediend, ontvangt die een elektronische ontvangstmelding.
+
+Een aanvraag opnieuw indienen na een weigering kan alleen als de inrichting voor de nuttige toepassing nieuwe informatie aanlevert die dat rechtvaardigt.
+
+Art. 6.2.11. Elke wijziging in de gegevens van de voorafgaande goedkeuring van de inrichting voor nuttige toepassing wordt meegedeeld via het webloket dat de OVAM via haar website ter beschikking stelt. De gewijzigde gegevens worden na goedkeuring door de OVAM in het register van vooraf goedgekeurde inrichtingen voor de nuttige toepassing van afvalstoffen, vermeld in artikel 6.2.5, aangepast.
+
+Art. 6.2.12. De voorafgaande goedkeuring van de inrichting voor de nuttige toepassing kan niet aan derden worden doorgegeven, behalve als de vooraf goedgekeurde inrichting wordt overgenomen.
+
+Bij een overname van de vooraf goedgekeurde inrichting als vermeld in het eerste lid, deelt de overgenomen inrichting de gegevens, vermeld in artikel 6.2.6, en een bewijs van de overname mee aan de OVAM.
+
+De gegevens en het bewijs, vermeld in het tweede lid, worden ingediend via het webloket dat de OVAM via haar website ter beschikking stelt. De nieuwe goedkeuring als vooraf goedgekeurde inrichting op naam van de overnemende inrichting is geldig tot dezelfde einddatum als de bestaande voorafgaande goedkeuring.
+
+Bij stopzetting van de inrichting of van activiteiten waar de voorafgaande goedkeuring voor geldt, wordt de voorafgaande goedkeuring voor de inrichting opgeheven. De voorafgaande goedkeuring wordt dan geschrapt uit het register van vooraf goedgekeurde inrichtingen voor de nuttige toepassing van afvalstoffen, vermeld in artikel 6.2.5. De houder van een vooraf goedgekeurde inrichting meldt de stopzetting van de inrichting of van activiteiten via het webloket dat de OVAM via haar website ter beschikking stelt. De OVAM stuurt een elektronische ontvangstmelding van de aanvraag tot opheffing en een elektronische melding van de opheffing.
+
+Art. 6.2.13. Elk misbruik van de goedkeuring en elke overtreding van de milieuwetgeving kunnen leiden tot de schorsing van de goedkeuring.
+
+Bij een vaststelling van misbruik van de goedkeuring of van een overtreding van de milieuwetgeving wordt de vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen door de OVAM met een beveiligde zending op de hoogte gebracht van de voorgenomen beslissing tot schorsing. De vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen heeft veertien dagen om de OVAM op de hoogte te brengen van diens verweermiddelen of om aan te tonen dat haar zaken ondertussen in orde zijn gebracht. De vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen kan vragen om gehoord te worden.
+
+De schorsing wordt door de OVAM met een beveiligde zending aan de vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen meegedeeld. Na de schorsing wordt de vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen verwijderd uit het register van vooraf goedgekeurde inrichtingen voor de nuttige toepassing van afvalstoffen, vermeld in artikel 6.2.5.
+
+Een schorsing van de goedkeuring als vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen blijft van kracht voor een termijn die afloopt samen met de einddatum van de goedkeuring. Als door de geschorste vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen intussen kan worden aangetoond dat de aanleiding tot schorsing niet meer bestaat, kan de schorsing ongedaan worden gemaakt. Tijdens de periode van de schorsing kan de vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen geen nieuwe goedkeuring als vooraf goedgekeurde inrichting voor de nuttige toepassing van afvalstoffen verkrijgen.”;
+
+2° artikel 6.2.14, 6.2.15, 6.2.16 en 6.2.18 worden opgeheven.
+
+### Artikel 23.
+
+In hetzelfde besluit, het laatst gewijzigd bij het besluit van de Vlaamse Regering van 2 mei 2025, wordt een artikel 9.2.3/1 ingevoegd, dat luidt als volgt:
+
+“Art. 9.2.3/1. Het bedrag van de administratieve kosten, verbonden aan de uitvoering van de kennisgevings- en toezichtprocedure bij invoer, uitvoer of doorvoer van afvalstoffen, die worden opgelegd aan de kennisgever en, als dat nodig is, aan de opdrachtgever, worden vastgesteld op 465 euro.
+
+Na de ontvangst van de betaalinformatie, inclusief de gestructureerde mededeling, wordt het bedrag, vermeld in het eerste lid, vrij van alle bankonkosten, aan de OVAM betaald volgens de specificaties die opgenomen zijn in de betaalinformatie. Bij de betaling wordt de gestructureerde mededeling vermeld die de OVAM heeft opgenomen in de betaalinformatie. Betalingen waarin die gestructureerde mededeling niet wordt vermeld, worden niet aanvaard en teruggestort.
+
+Zolang de OVAM de betaling van de dossierkosten niet heeft ontvangen, wordt het besluit van de kennisgeving niet verzonden.”.
+
+### Artikel 25.
+
+In artikel 2, 8° van het besluit van de Vlaamse Regering van 23 mei 2025 over de omgevingshandhaving wordt de zinsnede “tot en met 32°,” vervangen door de zinsnede “tot en met 34°,”.
+
+### Artikel 26.
+
+In artikel 3, van hetzelfde besluit, wordt een punt 33° en 34° toegevoegd, die luiden als volgt:
+
+“33° verordening (EU) 2023/1542 van het Europees Parlement en de Raad van 12 juli 2023 inzake batterijen en afgedankte batterijen, tot wijziging van Richtlijn 2008/98/EG en Verordening (EU) 2019/1020 en tot intrekking van Richtlijn 2006/66/EG;
+
+34° verordening (EU) 2024/1781 van het Europees Parlement en de Raad van 13 juni 2024 betreffende de totstandbrenging van een kader voor het vaststellen van vereisten inzake ecologisch ontwerp voor duurzame producten, tot wijziging van Richtlijn (EU) 2020/1828 en Verordening (EU) 2023/1542, en tot intrekking van Richtlijn 2009/125/EG;”.
+
+### Artikel 27.
+
+In artikel 24 in bijlage 1, van hetzelfde besluit, wordt de rij:
+
+“
+
+6.2.3 |
+De kennisgever kan de kennisgevingen die betrekking hebben op de uitvoer van afvalstoffen op de volgende manieren indienen bij de OVAM:
+
+1° de kennisgever kan de originele kennisgeving, met minstens één afschrift ervan, per post naar de OVAM sturen. Als er doorvoerlanden zijn, wordt er voor elk doorvoerland een exemplaar toegevoegd. De informatie-uitwisseling tussen de kennisgever en de OVAM in het kader van de behandeling van de kennisgeving gebeurt dan via post of e-mail;
+
+2° de kennisgever kan, als hij akkoord gaat met de digitale verzending van de bijlagen bij het kennisgevingsdossier en de digitale behandeling van zijn kennisgeving, de bijlagen indienen via het webloket dat de OVAM beschikbaar stelt via haar website. Hij stuurt dan enkel het originele kennisgevingsformulier, het originele vervoersdocument en het originele attest van de bankgarantie, de borgsom of de gelijkwaardige verzekering per post naar de OVAM en laadt de andere bijlagen bij het kennisgevingsformulier op in het webloket. De kennisgever voegt dan geen afschrift en geen extra exemplaar voor elk doorvoerland toe. Elke informatie-uitwisseling tussen de kennisgever en de OVAM in het kader van de behandeling van de kennisgeving gebeurt dan via het webloket;
+
+3° de kennisgever kan, als hij akkoord gaat met de digitale indiening en behandeling van zijn dossier, gebruikmaken van het webloket dat de OVAM via haar website aanbiedt. Het kennisgevingsdocument, het transportdocument, een door de financiële instelling digitaal ondertekende bankgarantie, borgsom of gelijkwaardige verzekering en de nodige bijlagen kunnen dan via het webloket bij de OVAM worden ingediend. Elke informatie-uitwisseling tussen de kennisgever en de OVAM in het kader van de behandeling van de kennisgeving gebeurt dan via het webloket. |
+
+“,
+
+vervangen door de rij:
+
+“
+
+6.2.2 |
+De indiening van een kennisgevingsdossier en de uitwisseling van informatie voor overbrengingen die vallen onder de voorafgaande schriftelijke kennisgeving en toestemming, vermeld in artikel 4 van verordening (EU) 2024/1157, verlopen via het webloket dat de OVAM via haar website aanbiedt.
+
+Voor het invullen van de vervoersdocumenten, vermeld in artikel 16 van verordening (EU) 2024/1157, kan het webloket dat de OVAM via haar website aanbiedt worden gebruikt, of de software, vermeld in artikel 2 van uitvoeringsverordening (EU) 2025/1290 van de Commissie van 2 juli 2025 tot vaststelling van uitvoeringsbepalingen voor Verordening (EU) 2024/1157 van het Europees Parlement en de Raad wat betreft de vereisten die nodig zijn voor de interoperabiliteit tussen het centrale systeem voor de elektronische indiening en uitwisseling van informatie en documenten met betrekking tot de overbrenging van afvalstoffen en andere systemen of software, evenals andere technische en organisatorische vereisten die nodig zijn voor de praktische uitvoering van dergelijke elektronische indiening en uitwisseling van informatie en documenten.
+
+Vervoerders die in het kader van artikel 16 van verordening (EU) 2024/1157 uitsluitend optreden als vervoerder vallen binnen het toepassingsgebied van artikel 5, lid 2 van uitvoeringsverordening (EU) 2025/1290 van de Commissie van 2 juli 2025 tot vaststelling van uitvoeringsbepalingen voor Verordening (EU) 2024/1157 van het Europees Parlement en de Raad wat betreft de vereisten die nodig zijn voor de interoperabiliteit tussen het centrale systeem voor de elektronische indiening en uitwisseling van informatie en documenten met betrekking tot de overbrenging van afvalstoffen en andere systemen of software, evenals andere technische en organisatorische vereisten die nodig zijn voor de praktische uitvoering van dergelijke elektronische indiening en uitwisseling van informatie en documenten.
+
+Wanneer de kennisgever geen zetel heeft in het land waar de afvalstoffen vertrekken, verloopt de indiening van een kennisgevingsdossier, de uitwisseling van informatie voor overbrengingen die vallen onder de voorafgaande schriftelijke kennisgeving en toestemming en het invullen van de vervoersdocumenten, vermeld in artikel 4 van verordening (EU) 2024/1157, via de systemen die de Europese Commissie aanbiedt.
+
+Voor overbrengingen die vallen onder de algemene informatieverplichtingen, vermeld in artikel 4 van verordening (EU) 2024/1157, wordt de informatie uitgewisseld via de systemen die de Europese Commissie aanbiedt. |
+
+“.
+
+### Artikel 28.
+
+Blauwe zakken die voldoen aan de bepalingen van artikel 5.2.3.5 van het besluit van de Vlaamse Regering van 17 februari 2012 tot vaststelling van het Vlaams reglement betreffende het duurzaam beheer van materiaalkringlopen en afvalstoffen, zoals van kracht vóór de datum van inwerkingtreding van artikel 7 van dit besluit, mogen nog gebruikt worden gedurende zes maanden vanaf de datum van inwerkingtreding van dit besluit.
+
+Na afloop van de termijn, vermeld in het eerste lid, is uitsluitend het gebruik van grijze kunststofzakken die voldoen aan de bepalingen, vermeld in artikel 5.2.3.5, zoals van kracht vanaf de datum van inwerkingtreding van artikel 7 van dit besluit, toegestaan.
+
+### Artikel 29.
+
+Artikel 16 treedt in werking 1 jaar na publicatie van dit besluit.
+
+Artikel 24 is voor het eerst van toepassing vanaf 9 december 2026.
+
+### Artikel 30.
+
+De Vlaamse minister, bevoegd voor de omgeving en de natuur, is belast met de uitvoering van dit besluit.
