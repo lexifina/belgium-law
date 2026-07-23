@@ -1,11 +1,13 @@
-# 22 décembre 2020. - Loi relative aux dispositifs médicaux
+# 22 DECEMBRE 2020. - Loi relative aux dispositifs médicaux
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2021030071.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Agence Fédérale des Médicaments et des Produits de Sante.
 
-Text as Justel publishes it, dated 2021-01-18. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2021030071&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2026-07-23), dated 2026-07-23, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2020-12-22. Published: 2021-01-18.
 
-In-force basis: publication tardive au Moniteur belge le 18 janvier 2021 (acte du 22 décembre 2020); texte tel que publié au Moniteur belge le 18 janvier 2021; première version, avant le texte consolidé Justel déjà publié (en vigueur 23 juillet 2026)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 23 juillet 2026 (En vigueur : 23-07-2026); entrée en vigueur du texte : 26 mai 2021
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
