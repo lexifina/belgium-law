@@ -1,0 +1,1 @@
+Die Todesstrafe ist abgeschafft.
