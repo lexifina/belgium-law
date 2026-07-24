@@ -1,6 +1,6 @@
 # De gecoördineerde Grondwet (17 februari 1994)
 
-Gw. · 17 versions, from 2008-12-02 (latest in force: 2025-06-30) · <https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=nl&lg_txt=n&cn_search=1994021730>
+Gw. · 18 versions, from 2008-12-02 (latest in force: 2026-07-24) · <https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=nl&lg_txt=n&cn_search=1994021730>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -209,7 +209,7 @@ Gw. · 17 versions, from 2008-12-02 (latest in force: 2025-06-30) · <https://ww
 | Art. 192 | [art-192.md](art-192.md) | 0 |  |
 | Art. 193 | [art-193.md](art-193.md) | 0 |  |
 | Art. 194 | [art-194.md](art-194.md) | 0 |  |
-| Art. 195 | [art-195.md](art-195.md) | 1 | 2012-04-06 |
+| Art. 195 | [art-195.md](art-195.md) | 2 | 2026-07-24 |
 | Art. 196 | [art-196.md](art-196.md) | 0 |  |
 | Art. 197 | [art-197.md](art-197.md) | 0 |  |
 | Art. 198 | [art-198.md](art-198.md) | 0 |  |
