@@ -1,0 +1,2 @@
+Der Föderalstaat, die Gemeinschaften und die Regionen verfolgen bei der Ausübung ihrer jeweiligen Befugnisse die Ziele einer nachhaltigen Entwicklung in deren sozialen, wirtschaftlichen und umweltbezogenen Aspekten unter Berücksichtigung der Solidarität zwischen den Generationen.
+Der Föderalstaat, die Gemeinschaften und die Regionen streben bei der Ausübung ihrer jeweiligen Befugnisse den Schutz und das Wohlergehen der Tiere als fühlende Wesen an.

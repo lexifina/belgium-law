@@ -1,0 +1,1 @@
+Innerhalb der Staatsgrenzen haben die Mitglieder der Parlamente der in den Artikeln 2 und 3 erwähnten Gemeinschaften und Regionen ein Recht auf freie Fahrt auf allen von den öffentlichen Behörden betriebenen oder konzessionierten Verkehrsverbindungen.

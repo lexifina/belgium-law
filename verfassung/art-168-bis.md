@@ -1,0 +1,2 @@
+Für die Wahlen des Europäischen Parlaments sieht das Gesetz Sondermodalitäten vor, um die rechtmäßigen Interessen der Niederländischsprachigen und der Französischsprachigen in der ehemaligen Provinz Brabant zu gewährleisten.
+Die Regeln, die diese Sondermodalitäten festlegen, können nur durch ein Gesetz, das mit der in Artikel 4 letzter Absatz bestimmten Mehrheit angenommen wird, abgeändert werden.

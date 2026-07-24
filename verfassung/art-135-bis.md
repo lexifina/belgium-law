@@ -1,0 +1,1 @@
+Durch ein Gesetz, das mit der in Artikel 4 letzter Absatz bestimmten Mehrheit angenommen wird, können für das zweisprachige Gebiet Brüssel-Hauptstadt der Region Brüssel-Hauptstadt Befugnisse anvertraut werden, die in den in Artikel 127 § 1 Absatz 1 Nr. 1 und - was diese Angelegenheiten betrifft - Nr. 3 erwähnten Angelegenheiten den Gemeinschaften nicht übertragen worden sind.
