@@ -1,0 +1,7 @@
+# 16 JUIN 2026. - Arrêté royal modifiant l'arrêté royal du 10 janvier 1991 établissant la nomenclature des prestations de rééducation visée à l'article 23, § 2, alinéa 2, de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, portant fixation des honoraires et prix de ces prestations et portant fixation du montant de l'intervention de l'assurance dans ces honoraires et prix
+
+Article 1er. A l'alinéa 1er du chapitre IV de l'annexe à l'arrêté royal du 10 janvier 1991 établissant la nomenclature des prestations de rééducation visée à l'article 23, § 2, alinéa 2 de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994, portant fixation des honoraires et prix de ces prestations et portant fixation du montant de l'intervention de l'assurance dans ces honoraires et prix, inséré par l'Arrêté royal du 10 mai 1996 et modifié par l'Arrêté royal du 11 décembre 2001 et l'Arrêté royal du 17 mars 2024, le montant " 35,35 EUR " est remplacé par le montant " 55,67 EUR " et le montant " 25,46 EUR " par le montant " 40,09 EUR ".
+
+Art. 2. Le présent arrêté entre en vigueur le premier jour du mois qui suit celui de sa publication au Moniteur belge.
+
+Art. 3. Le ministre qui a les Affaires sociales dans ses attributions est chargé de l'exécution du présent arrêté.
