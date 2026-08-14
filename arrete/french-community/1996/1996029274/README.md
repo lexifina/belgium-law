@@ -1,0 +1,13 @@
+# 22 JUILLET 1996. - Arrêté du Gouvernement de la Communauté française portant statut des agents des Services du Gouvernement de la Communauté française. (NOTE 1 : L'Arrêté du Gouvernement de la Communauté française du 9 mai 1997 est applicable aux membres du personnel statutaire du Commissariat général aux Relations internationales. Voir ACF 1997-05-09/32; En vigueur : 01-06-1997; M.B. 31-05-1997) (NOTE 2 : L'Arrêté du Gouvernement de la Communauté française du 12 janvier 1997 est applicable aux membres du personnel statutaire de l'Office de la Naissance et de l'Enfance. Voir ACF 1998-01-12/35; En vigueur : 01-12-1997; M.B. 28-02-1998 et voir ACF 2003-07-17/53, art. 41; En vigueur : 01-10-2003; M.B. 17-09/2003) (NOTE 3 : L'Arrêté du Gouvernement de la Communauté française du 20 octobre 1999 est applicable aux agents du Service de perception de la redevance radio et télévision de la Communauté française. Voir ACF 1999-10-20/31; En vigueur : 01-12-1999; M.B. 30-11-1999) (NOTE 4 : l'arrêté du Gouvernement de la Communauté française du 18 juin 1999 est applicables aux membres du personnel statutaire de l a carrière extérieure du Commissariat général aux relations internationales ; voir ACF 1999-06-18/46 ; En vigueur : 01-01-2000) (NOTE 5 : l'arrêté du Gouvernement de la Communauté française du 3 octobre 2002 est applicable aux agents de l'Entreprise publique des Technologies nouvelles de l'Information et de la Communication de la Communauté française ; voir ACF 2002-10-03/38, En vigueur : 28-11-2002) (NOTE 6 : Pour l'application, aux agents visés à ACF 2004-03-17/37, art. 1, des règles apportés par ACF 2004-03-17/37, art. 2, il y a lieu de substituer aux mots " agents des Services du Gouvernement " qui figurent dans celles-ci, les mots " agents du C.S.A. "; voir ACF 2004-03-17/37, art. 2; En vigueur : 03-06-2004)
+
+Official issuer: Communauté française.
+
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1996029274&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2026-08-14), dated 2026-08-14, the day its newest dated amendment took effect. Earlier versions are not included.
+
+Made: 1996-07-22. Published: 1996-08-29.
+
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 14 août 2026 (En vigueur : 14-08-2026); entrée en vigueur du texte : 1 septembre 1996 A132 1 janvier 1997 (ART. 50) indéterminée (ART. 119)
+
+Text is reproduced as Justel publishes it, including textual amendment notes.
