@@ -1,20 +1,22 @@
 {
   "id": "2019040370",
-  "title": "10 janvier 2019. - Décret relatif au [Service général de l'Inspection] NOTE : Consultation des versions antérieures à partir du 26-02-2019 et mise à jour au 10-01-2024)",
-  "act": "NUMAC 2019040370",
+  "title": "10 JANVIER 2019. - Décret relatif au [Service général de l'Inspection] NOTE : Consultation des versions antérieures à partir du 26-02-2019 et mise à jour au 10-01-2024)",
+  "act": "NUMAC 2019040370, dossier 2019-01-10/06",
   "made": "2019-01-10",
   "published": "2019-02-26",
-  "in_force": "2019-02-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 février 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 24 août 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-02-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2019040370.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-08-24",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 24 août 2026 (En vigueur : 24-08-2026); entrée en vigueur du texte : 1 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2026-08-24",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019040370&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-08-24"
+    "Source": "Communauté française",
+    "Publication": "26 février 2019",
+    "Numéro": "2019040370",
+    "page": "18837",
+    "Dossier numéro": "2019-01-10/06",
+    "Entrée en vigueur": "1 septembre 2019"
   },
   "history": "current-only"
 }
