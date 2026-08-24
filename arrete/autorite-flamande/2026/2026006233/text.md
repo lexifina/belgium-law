@@ -1,0 +1,478 @@
+# Besluit van het afdelingshoofd van 14 augustus 2026 Bodembeheer tot het vaststellen van gronden gelegen in Dilbeek als site 'Particuliere gronden met historische activiteiten in Dilbeek, deel 1'
+
+Rechtsgrond(en)
+
+Dit besluit is gebaseerd op:
+
+- het Bodemdecreet van 27 oktober 2006, artikel 23, 37, 42, artikelen 140 tot en met 145 en 156.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+OVAM heeft een beleid uitgewerkt waardoor zij meerdere (potentieel) verontreinigde gronden kan bundelen om een integrale aanpak van de bodemverontreiniging te realiseren. Deze gebundelde gronden vormen, volgens artikel 140 van het Bodemdecreet, een site.
+
+Het Bodemdecreet bepaalt in artikel 156: in geval van een vrijstelling van de onderzoeksplicht, vermeld in artikel 31, § 1, kan OVAM beslissen om ambtshalve een oriënterend bodemonderzoek uit te voeren of de grond op te nemen in een site om een siteonderzoek uit te voeren.
+
+Volgens artikelen 37 en 42 van het Bodemdecreet kan OVAM altijd overgaan tot het ambtshalve uitvoeren van een oriënterend of een beschrijvend bodemonderzoek.
+
+De gemeentelijke inventaris bevat alle risicogronden in een gemeente. OVAM heeft die percelen opgelijst waarop historische risico-inrichtingen gevestigd waren en die nu in eigendom zijn van particulieren die zelf geen risico-activiteiten uitvoeren.
+
+Een integrale aanpak voor deze percelen is aangewezen, gelet op de aanwezigheid van voormalige bodemverontreinigende activiteiten en gelet op het feit dat er meerdere eigenaars zijn die elk afzonderlijk een onderzoeksplicht hebben voor hun eigen perceel. Daarom is het aangewezen om een site vast te stellen voor deze percelen.
+
+Een integrale aanpak van de bodemverontreiniging voor de bovenvermelde gronden per locatie is aangewezen omwille van milieutechnische redenen, omdat alle potentieel verontreinigde gronden opnemen in één overkoepelend bodemonderzoek tot een efficiënte aanpak en een goede risico-evaluatie leidt.
+
+Een integrale aanpak van de bodemverontreiniging voor deze gebundelde gronden in een site is ook noodzakelijk omwille van administratieve en communicatie-informatieve redenen, zodat de gebruikers en eigenaars van de percelen gezamenlijk en gelijktijdig geïnformeerd worden over de verschillende fasen van het onderzoek en over de ernst van de verontreiniging.
+
+Volgens artikel 142 van het Bodemdecreet wordt een siteonderzoek uitgevoerd op een site om de bodemverontreiniging of potentiële bodemverontreiniging afkomstig van de bodemverontreinigende activiteiten waarvoor de site is vastgesteld in kaart te brengen en om de ernst ervan vast te stellen. Het siteonderzoek voldoet aan de doelstellingen van een oriënterend en beschrijvend bodemonderzoek voor de bodemverontreinigende activiteiten waarvoor de site is vastgesteld. Een siteonderzoek wordt uitgevoerd onder leiding van een bodemsaneringsdeskundige volgens de standaardprocedure, vermeld in artikel 44, tweede lid, voor de bodemverontreinigende activiteit waarvoor de site is vastgesteld. Bij gebrek aan een dergelijke standaardprocedure wordt het siteonderzoek uitgevoerd volgens een code van goede praktijk.
+
+Het siteonderzoek zal meer duidelijkheid geven over:
+
+- de omvang van de bodemverontreiniging in het vaste deel van de aarde en in het grondwater;
+
+- de oorsprong van de bodemverontreiniging, over de mogelijkheid tot verspreiding van de bodemverontreiniging;
+
+- de ernst van de bodemverontreiniging;
+
+- het gevaar op blootstelling van de bodemverontreiniging voor mensen, planten en dieren en grond- en oppervlaktewateren;
+
+- de prognose van de spontane evolutie van de bodemverontreiniging in de toekomst.
+
+OVAM heeft gronden in Dilbeek geselecteerd die in eigendom zijn van een particulier en nog niet werden onderzocht in een oriënterend bodemonderzoek.
+
+De geselecteerde gronden gelegen in Dilbeek worden vastgesteld als de site 'Particuliere gronden met historische activiteiten in Dilbeek, deel 1' waarvan de lijst van de gronden zijn opgenomen in de bijlage 1.
+
+Volgens artikel 141 heeft de vaststelling als site van rechtswege tot gevolg dat OVAM een siteonderzoek uitvoert. Het siteonderzoek wordt uitgevoerd binnen de termijn die in het besluit is bepaald.
+
+Het siteonderzoek spitst zich enkel toe op de (potentiële) historische verontreiniging afkomstig van de voormalige historische activiteiten zoals opgenomen in dit sitebesluit. De bepalingen van dit besluit hebben dus geen betrekking op eventuele andere risico-inrichtingen zoals bedoeld in artikel 6 van het Bodemdecreet of andere activiteiten of inrichtingen die de bodem kunnen verontreinigen. Hiervoor blijven bij overdracht van gronden de bepalingen van artikel 29 tot en met 30 en 101 tot en met 117 van het Bodemdecreet gelden.
+
+De voormalige activiteiten dateren hoofdzakelijk van vóór 1995. Alle locaties zijn hoofdzakelijk in eigendom van particulieren. Redelijkerwijs kan verondersteld worden dat de huidige eigenaars niet betrokken waren bij de toenmalige activiteiten en zij de potentiële historische bodemverontreiniging dus niet zelf hebben veroorzaakt.
+
+Volgens artikel 145 van het Bodemdecreet kan OVAM voor de overdracht van de risicogronden die deel uitmaken van de site, vrijstelling verlenen van de onderzoeksplicht vermeld in artikel 29, 30 en 102, §1. Artikel 102, §1 van het Bodemdecreet bepaalt dat risicogronden slechts kunnen worden overgedragen als er vooraf een oriënterend bodemonderzoek wordt uitgevoerd. Dat oriënterend bodemonderzoek moet volgens artikel 29, 30 en 102, §2 van het Bodemdecreet uitgevoerd worden op initiatief en op kosten van de overdrager of de gemandateerde voor de overdracht van de risicogrond. Het siteonderzoek zal voldoen aan de voorwaarden van een oriënterend en beschrijvend bodemonderzoek. Het zou onredelijk zijn de eigenaars van de gronden gelegen binnen deze site die hun grond wensen over te dragen gedurende de uitvoering van het siteonderzoek, zelf een oriënterend bodemonderzoek te laten uitvoeren. OVAM verleent volgens artikel 145, tweede lid, vrijstelling van de onderzoeksplicht, vermeld in artikel 29, 30 en 102 van het Bodemdecreet en in afwachting van de beslissing over de aard en de aanwezigheid van een bodemverontreiniging, mogen gronden overgedragen worden zonder voorafgaand oriënterend bodemonderzoek voor de historische bodemverontreiniging die verband houdt met de historische activiteiten. Als OVAM in de periode vóór het siteonderzoek en tijdens de uitvoering van het siteonderzoek alsnog vaststelt dat de eigenaar niet voldoet aan de voorwaarden van artikel 31, §3 van het Bodemdecreet en OVAM de eigenaar hier schriftelijk op gewezen heeft, dan vervalt de vrijstelling van de onderzoeksplicht, vermeld in artikel 102, §1 van het Bodemdecreet.
+
+Als OVAM na publicatie van het sitebesluit in het Belgisch Staatsblad of tijdens de uitvoering van het siteonderzoek alsnog vaststelt dat de eigenaar niet voldoet aan de voorwaarden van artikel 31, §3 van het Bodemdecreet en OVAM de eigenaar hier schriftelijk op gewezen heeft, dan vervalt de vrijstelling van de onderzoeksplicht, vermeld in artikel 102, §1 van het Bodemdecreet.
+
+Als OVAM na publicatie van het sitebesluit in het Belgisch Staatsblad of tijdens de uitvoering van het siteonderzoek vaststelt dat de eigenaar niet wenst mee te werken aan het siteonderzoek en geen gevolg geeft aan het bevel van OVAM, vermeld in artikel 171 van het Bodemdecreet, dan vervalt van rechtswege de vrijstelling van de onderzoeksplicht, vermeld in artikel 31, §1 en §2 en 102, §1 van het Bodemdecreet.
+
+Volgens artikel 23 van het Bodemdecreet kan OVAM op basis van het dossier van de grond oordelen of de eigenaar, exploitant of gebruiker van de grond cumulatief voldoet aan de voorwaarden opgenomen in artikel 23 van het Bodemdecreet en bijgevolg niet verplicht is om het beschrijvend bodemonderzoek of de bodemsanering uit te voeren. OVAM is, op basis van de huidige gegevens van de verschillende gronden behorende tot de site, van oordeel dat op basis van artikel 23 van het Bodemdecreet vrijstelling verleend kan worden aan de eigenaars en gebruikers van de gronden die behoren tot de site 'Particuliere gronden met historische activiteiten in Dilbeek, deel 1’. Als OVAM naar aanleiding van de uitvoering van het siteonderzoek zou vaststellen dat één of meerdere eigenaars of gebruikers toch niet voldoen aan de voorwaarden van artikel 23, zal OVAM deze eigenaars of gebruikers volgens artikel 22 van het Bodemdecreet op hun saneringsplicht wijzen.
+
+Als OVAM van rechtswege of ambtshalve optreedt, verhaalt zij in toepassing van artikel 160 van het Bodemdecreet de kosten op de persoon die aansprakelijk is volgens artikel 16 of 25.
+
+Als OVAM na de uitvoering van het siteonderzoek vaststelt dat er potentiële risico’s zijn, treedt OVAM enkel op als de potentiële risico’s binnen een termijn van 5 jaar na goedkeuring van het siteonderzoek actuele risico’s worden.
+
+Als de geplande herontwikkelingen niet worden aangevat binnen een termijn van 5 jaar na goedkeuring van het siteonderzoek, kan OVAM de eventuele bodemsanering van de actuele risico’s uitvoeren zonder integratie.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het besluit van de administrateur-generaal van de Openbare Vlaamse Afvalstoffenmaatschappij van 24 april 2025 tot regeling van de delegatie van handtekening aan sommige personeelsleden van de Openbare Vlaamse Afvalstoffenmaatschappij, artikel 16.
+
+HET AFDELINGSHOOFD BODEMBEHEER VAN OVAM BESLUIT:
+
+### Artikel 1.
+
+Er wordt een site 'Particuliere gronden met historische activiteiten in Dilbeek, deel 1' vastgesteld voor de gronden opgenomen in de lijst van bijlage 1.
+
+### Artikel 2.
+
+OVAM voert overeenkomstig artikel 141 van het Bodemdecreet het siteonderzoek uit voor de gronden opgenomen in de site 'Particuliere gronden met historische activiteiten in Dilbeek, deel 1' voor de (potentiële) historische bodemverontreiniging afkomstig van de voormalige historische activiteiten, opgelijst in bijlage 1. Het siteonderzoek zal uitgevoerd worden binnen de 36 maanden na de bekendmaking van de vaststelling van de site in het Belgisch staatsblad.
+
+### Artikel 3.
+
+Op basis van de beschikbare gegevens van de gronden opgenomen in dit sitebesluit is OVAM van oordeel dat, voor wat betreft de site 'Particuliere gronden met historische activiteiten in Dilbeek, deel 1', de eigenaars, exploitanten en gebruikers van deze gronden voldoen aan de voorwaarden opgenomen in artikel 23 van het Bodemdecreet.
+
+Bijgevolg worden de eigenaars, exploitanten en gebruikers vrijgesteld van de verplichting om tot bodemsanering over te gaan voor de mogelijke historische bodemverontreiniging die tot stand kwam door de historische activiteiten op de gronden opgenomen in dit sitebesluit.
+
+### Artikel 4.
+
+Als OVAM naar aanleiding van de uitvoering van het siteonderzoek op basis van een nieuw element vaststelt dat één of meerdere eigenaars of gebruikers niet voldoen aan de voorwaarden van artikel 23, kan OVAM deze eigenaars of gebruikers alsnog verplichten om te voldoen aan de bepalingen van de artikels 19 tot en met 23 en 102 tot en met 118.
+
+### Artikel 5.
+
+OVAM verleent overeenkomstig artikel 145, tweede lid, van het Bodemdecreet in geval van overdracht van een tot de site behorende grond en in afwachting van het siteonderzoek, de vrijstelling van de onderzoeksplicht vermeld in artikel 102, §1 van het Bodemdecreet, voor zover er geen andere risico-inrichtingen voorkomen of voorkwamen dan de voormalige historische activiteiten.
+
+In afwijking van het eerste lid, vervalt de vrijstelling van de onderzoeksplicht, vermeld in artikel 102, §1 van het Bodemdecreet als OVAM in de periode vóór het siteonderzoek en tijdens de uitvoering van het siteonderzoek alsnog vaststelt dat de eigenaar niet voldoet aan de voorwaarden van artikel 31, §3 van het Bodemdecreet en OVAM de eigenaar hier schriftelijk op gewezen heeft.
+
+Gelet op artikel 3 van dit besluit, kunnen de gronden opgenomen in deze site overgedragen worden zonder voorafgaande bodemsanering uit te voeren voor de (potentieel) historische bodemverontreiniging die verband houdt met de voormalige historische activiteiten, voor zover er geen andere risico-inrichtingen voorkomen of voorkwamen en er geen andere bodemverontreinigingen werden vastgesteld waarvoor verdere maatregelen noodzakelijk zijn dan deze afkomstig van de voormalige historische activiteiten.
+
+### Artikel 6.
+
+Als OVAM naar aanleiding van de uitvoering van het siteonderzoek vaststelt dat de eigenaar niet wenst mee te werken aan het siteonderzoek en geen gevolg geeft aan het bevel van OVAM, vermeld in artikel 171 van het Bodemdecreet vervalt van rechtswege de vrijstelling van onderzoeksplicht, vermeld in artikel 31, §§1 en 2 en 102, §1 van het Bodemdecreet.
+
+### Artikel 7.
+
+OVAM zal in toepassing van artikel 160 van het Bodemdecreet de kosten verhalen op de persoon die aansprakelijk is conform artikel 16 of 25.
+
+### Artikel 8.
+
+Dit besluit treedt in werking op de datum van de bekendmaking ervan in het Belgisch Staatsblad.
+
+### Bijlage
+
+Lijst met de gronden met hun kadastrale gegevens (kadastrale toestand 01.01.2026) die deel uitmaken van de site 'Particuliere gronden met historische activiteiten in Dilbeek, deel 1’
+
+Locatie |
+Voormalige activiteit |
+Percelen |
+Adres |
+
+98 |
+Steenbakkerij |
+23016D0296/00H000 |
+Kon. Elisabethlaan 10 |
+
+23016D0297/00S000 |
+Kon. Elisabethlaan 13 |
+
+23016D0297/00L000 |
+Kon. Elisabethlaan 11 |
+
+23016D0296/00S000 |
+Kon. Elisabethlaan 14 |
+
+23016D0296/00R000 |
+Kon. Elisabethlaan 12 |
+
+23016D0296/00P000 |
+Kon. Elisabethlaan z/n |
+
+23016D0297/00T000 |
+Kon. Elisabethlaan 7 |
+
+23016D0296/00K000 |
+Kon. Elisabethlaan 16 |
+
+23016D0296/00L000 |
+Kon. Elisabethlaan z/n |
+
+23016D0297/00W000 |
+Palokestraat 112 |
+
+23016D0297/00V000 |
+Kon. Elisabethlaan 9 |
+
+23016D0297/00R000 |
+Kon. Elisabethlaan z/n |
+
+23016D0296/00N000 |
+Kon. Elisabethlaan 14 A |
+
+23016D0297/00K000 |
+Palokestraat 106 |
+
+23016D0297/00C000 |
+Palokestraat 110 |
+
+102 |
+Steenbakkerij |
+23026B0116/00P021 |
+Petrus Bayensstraat 60 |
+
+23026B0116/00T016 |
+Robert Dansaertlaan z/n |
+
+23026B0116/00M012 |
+Petrus Bayensstraat 12 |
+
+23026B0116/00L012 |
+Petrus Bayensstraat 14 |
+
+23026B0116/00K020 |
+Robert Dansaertlaan 1 |
+
+23026B0116/00D009 |
+Petrus Bayensstraat 30 |
+
+23026B0116/00G020 |
+Robert Dansaertlaan 3 |
+
+23026B0116/00E012 |
+Petrus Bayensstraat 26 |
+
+23026B0116/00F009 |
+Petrus Bayensstraat 28 |
+
+23026B0116/00G012 |
+Petrus Bayensstraat 22 |
+
+23026B0116/00H012 |
+Petrus Bayensstraat 20 |
+
+23026B0116/00Z017 |
+Petrus Bayensstraat 18 |
+
+23026B0116/00D022 |
+Robert Dansaertlaan 15H |
+
+23026B0116/00K012 |
+Petrus Bayensstraat 16 |
+
+23026B0116/00F012 |
+Petrus Bayensstraat 24 |
+
+23026B0116/00A022 |
+Petrus Bayensstraat 10 |
+
+104 |
+Steenbakkerij |
+23016D0298/00D004 |
+Marie-Henriettelaan 82 |
+
+23016D0298/00F005 |
+Marie-Henriettelaan 107 |
+
+23016D0295/00R003 |
+Marie-Henriettelaan 95 |
+
+23016D0298/00G004 |
+Marie-Henriettelaan 100 |
+
+23016D0298/00H003 |
+Marie-Henriettelaan 129 |
+
+23016D0298/00A004 |
+Marie-Henriettelaan 90 |
+
+23016D0298/00H004 |
+Marie-Henriettelaan z/n |
+
+23016D0298/00E004 |
+Marie-Henriettelaan z/n |
+
+23016D0298/00C005 |
+Palokestraat z/n |
+
+23016D0298/00Y003 |
+Marie-Henriettelaan z/n |
+
+23016D0298/00K005 |
+Palokestraat 96 |
+
+23016D0298/00L003 |
+Palokestraat 90A |
+
+23016D0298/00L004 |
+Marie-Henriettelaan 84 |
+
+23016D0298/00L005 |
+Palokestraat 94 |
+
+23016D0298/00M004 |
+Marie-Henriettelaan z/n |
+
+23016D0298/00M005 |
+Sleutelplasstraat 92 |
+
+23016D0298/00N003 |
+Sleutelplasstraat 90 |
+
+23016D0298/00N005 |
+Palokestraat 90 |
+
+23016D0298/00K002 |
+Marie-Henriettelaan 102 |
+
+23016D0295/00V002 |
+Marie-Henriettelaan 97 |
+
+23016D0298/00C004 |
+Marie-Henriettelaan z/n |
+
+23016D0298/00B005 |
+Palokestraat 104 |
+
+23016D0295/00H002 |
+Marie-Henriettelaan 78 |
+
+23016D0295/00A003 |
+Marie-Henriettelaan 93 |
+
+23016D0295/00M003 |
+Marie-Henriettelaan 72 |
+
+23016D0295/00N003 |
+Kon. Elisabethlaan z/n |
+
+23016D0295/00C000 |
+Marie-Henriettelaan 103 |
+
+23016D0295/00P002 |
+Kon. Elisabethlaan 4 |
+
+23016D0295/00X000 |
+Marie-Henriettelaan z/n |
+
+23016D0295/00Y002 |
+Marie-Henriettelaan 74 |
+
+23016D0295/00D002 |
+Winkelveldstraat z/n |
+
+23016D0295/00K002 |
+Kon. Elisabethlaan 2 |
+
+23016D0295/00K003 |
+Kon. Elisabethlaan 8 |
+
+23016D0295/00T003 |
+Winkelveldstraat 36 |
+
+23016D0295/00F002 |
+Marie-Henriettelaan 91 |
+
+23016D0295/00F000 |
+Marie-Henriettelaan 87 |
+
+23016D0295/00L002 |
+Marie-Henriettelaan z/n |
+
+23016D0295/00L003 |
+Kon. Elisabethlaan z/n |
+
+23016D0295/00M002 |
+Marie-Henriettelaan 101 |
+
+23016D0295/00P003 |
+Marie-Henriettelaan 105 |
+
+23016D0298/00P004 |
+Marie-Henriettelaan 98 |
+
+23016D0295/00X002 |
+Winkelveldstraat 30 |
+
+23016D0295/00Z002 |
+Kon. Elisabethlaan 6 |
+
+23016D0298/00R005 |
+Sleutelplasstraat 82 |
+
+23016D0295/00C002 |
+Marie-Henriettelaan 76 |
+
+23016D0298/00N002 |
+Kon. Elisabethlaan 1A |
+
+23016D0298/00N004 |
+Palokestraat 100 |
+
+23016D0298/00P003 |
+Sleutelplasstraat 80 |
+
+23016D0298/00R004 |
+Marie-Henriettelaan z/n |
+
+23016D0298/00S005 |
+Marie-Henriettelaan 94 |
+
+23016D0298/00V004 |
+Kon. Elisabethlaan 1 |
+
+23016D0298/00V005 |
+Marie-Henriettelaan 92 |
+
+23016D0298/00N000 |
+Sleutelplasstraat 88 |
+
+23016D0295/00G002 |
+Marie-Henriettelaan 78 |
+
+23016D0298/00W005 |
+Marie-Henriettelaan 121 |
+
+23016D0300/00L000 |
+Winkelveldstraat 50 |
+
+23016D0300/00K000 |
+Winkelveldstraat 44 |
+
+23016D0300/00H000 |
+Winkelveldstraat 40 |
+
+23016D0300/00G000 |
+Winkelveldstraat 38 |
+
+23016D0298/00Z005 |
+Sleutelplasstraat 76 |
+
+23016D0298/00Z004 |
+Marie-Henriettelaan 127 |
+
+23016D0298/00Z002 |
+Kon. Elisabethlaan 3 |
+
+23016D0298/00W004 |
+Palokestraat 92 |
+
+23016D0298/00M003 |
+Sleutelplasstraat z/n |
+
+23016D0298/00M002 |
+Marie-Henriettelaan 86 |
+
+23016D0298/00G005 |
+Marie-Henriettelaan 109 |
+
+23016D0298/00T005 |
+Palokestraat 98 |
+
+23016D0298/00W003 |
+Palokestraat 102 |
+
+23016D0298/00X002 |
+Sleutelplasstraat 84 |
+
+23016D0298/00Y002 |
+Sleutelplasstraat 86 |
+
+23016D0300/00M000 |
+Winkelveldstraat 48 |
+
+23016D0300/00N000 |
+Winkelveldstraat 42 |
+
+23016D0295/00E002 |
+Winkelveldstraat z/n |
+
+23016D0298/00A005 |
+Marie-Henriettelaan 96 |
+
+23016D0298/00H005 |
+Marie-Henriettelaan 111 |
+
+23016D0295/00R002 |
+Marie-Henriettelaan 89 |
+
+23016D0298/00A006 |
+Sleutelplasstraat 74 |
+
+23016D0298/00C003 |
+Marie-Henriettelaan 115 |
+
+23016D0295/00B002 |
+Winkelveldstraat 32 |
+
+23016D0295/00V003 |
+Winkelveldstraat z/n |
+
+23016D0298/00D003 |
+Marie-Henriettelaan 117 |
+
+23016D0298/00E003 |
+Marie-Henriettelaan 119 |
+
+23016D0298/00E005 |
+Marie-Henriettelaan 113 |
+
+23016D0298/00F004 |
+Palokestraat z/n |
+
+23016D0298/00G002 |
+Kon. Elisabethlaan 5 |
+
+23016D0298/00Y000 |
+Marie-Henriettelaan 88 |
+
+23016D0295/00A002 |
+Winkelveldstraat 34 |
