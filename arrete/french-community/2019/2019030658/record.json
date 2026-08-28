@@ -1,20 +1,22 @@
 {
   "id": "2019030658",
-  "title": "15 mai 2019. - Arrêté du Gouvernement de la Communauté française fixant les modèles d'appel à candidatures pour les fonctions de promotion et de sélection dans l'enseignement fondamental, l'enseignement secondaire, l'enseignement [pour adultes] et l'enseignement secondaire artistique à horaire réduit (Intitulé modifié par ACF 2026-08-28/07 , art. 1, 002; En vigueur : 28-08-2026)",
-  "act": "NUMAC 2019030658",
+  "title": "15 MAI 2019. - Arrêté du Gouvernement de la Communauté française fixant les modèles d'appel à candidatures pour les fonctions de promotion et de sélection dans l'enseignement fondamental, l'enseignement secondaire, l'enseignement [pour adultes] et l'enseignement secondaire artistique à horaire réduit (Intitulé modifié par ACF 2026-08-28/07 , art. 1, 002; En vigueur : 28-08-2026)",
+  "act": "NUMAC 2019030658, dossier 2019-05-15/11",
   "made": "2019-05-15",
   "published": "2019-07-10",
-  "in_force": "2019-07-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 juillet 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 28 août 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-07-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2019030658.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-08-28",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 28 août 2026 (<ACF 2026-08-28/07 , art. 1, 002; En vigueur : 28-08-2026); entrée en vigueur du texte : 1 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2026-09-23",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019030658&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-08-28"
+    "Source": "Communauté française",
+    "Publication": "10 juillet 2019",
+    "Numéro": "2019030658",
+    "page": "69826",
+    "Dossier numéro": "2019-05-15/11",
+    "Entrée en vigueur": "1 septembre 2019"
   },
   "history": "current-only"
 }
