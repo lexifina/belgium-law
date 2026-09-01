@@ -1,20 +1,22 @@
 {
   "id": "2019011711",
-  "title": "15 février 2019. - Décret sur le droit en matière de délinquance juvénile",
-  "act": "NUMAC 2019011711",
+  "title": "15 FEVRIER 2019. - Décret sur le droit en matière de délinquance juvénile",
+  "act": "NUMAC 2019011711, dossier 2019-02-15/20",
   "made": "2019-02-15",
   "published": "2019-04-26",
-  "in_force": "2019-04-26",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 26 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-26",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011711.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2026 (En vigueur : 01-09-2026); entrée en vigueur du texte : 1 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2026-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019011711&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-09-01"
+    "Source": "Autorité flamande",
+    "Publication": "26 avril 2019",
+    "Numéro": "2019011711",
+    "page": "40851",
+    "Dossier numéro": "2019-02-15/20",
+    "Entrée en vigueur": "1 septembre 2019"
   },
   "history": "current-only"
 }
