@@ -1,0 +1,27 @@
+# 15 MARS 2019. - Arrêté du Gouvernement flamand relatif aux droits d'inscription dans l'éducation des adultes et à la subvention de fonctionnement pour les centres d'éducation de base et pour les centres d'éducation des adultes
+
+Article 1er.
+<Abrogé par AGF 2020-10-16/13, art. 1, 002; En vigueur : 01-11-2020>
+
+Art. 2. En exécution de l'article 108, § 2, du même décret, le montant fixe de la subvention de fonctionnement pour un centre d'éducation des adultes s'élève à 0,40 euro par unité de financement non pondérée.
+
+Art. 3.[¹ L'Agence de l'Enseignement supérieur, de l'Education des Adultes, des Qualifications et des Allocations d'Etudes (" Agentschap voor Hoger Onderwijs, Volwassenenonderwijs, Kwalificaties en Studietoelagen "), créée par l'arrêté du Gouvernement flamand du 24 avril 2009 portant création de l'agence autonomisée interne Agence de l'Enseignement supérieur, de l'Education des Adultes, des Qualifications et des Allocations d'Etudes, paie au centre :
+1° au plus tard le 1er mars de l'année budgétaire n, 50 % de la subvention de fonctionnement à laquelle le centre a droit pour l'année scolaire n-1/n ;
+2° au plus tard le 1er octobre de l'année budgétaire n, les 50 % restants de la subvention de fonctionnement à laquelle le centre a droit pour l'année scolaire n-1/n.
+Les centres versent les droits d'inscription de l'éducation des adultes à l'agence, visée à l'alinéa 1er, selon les modalités suivantes :
+1° au plus tard le 31 mars de l'année budgétaire n, 100 % des droits d'inscription perçus par le centre entre septembre n-1 et décembre n-1 ;
+2° au plus tard le 15 novembre de l'année budgétaire n, 100 % des droits d'inscription perçus par le centre entre janvier n et août n.]¹
+
+----------
+(1)<AGF 2026-07-17/36, art. 49, 003; En vigueur : 01-09-2026>
+
+Art. 4.
+<Abrogé par AGF 2020-10-16/13, art. 3, 002; En vigueur : 01-11-2020>
+
+Art. 5. Dans l'arrêté du Gouvernement flamand du 12 octobre 2007 réglant certaines matières pour les centres d'éducation des adultes, en application du décret du 15 juin 2007 relatif à l'éducation des adultes, modifié en dernier lieu par l'arrêté du Gouvernement flamand du 27 avril 2018, le chapitre IIIsexies, comprenant l'article 6decies, est abrogé.
+
+Art. 6. L'arrêté du Gouvernement flamand du 17 octobre 2008 relatif à la gestion financière et matérielle du service à gestion séparée du " Fonds Inschrijvingsgelden Centra voor Volwassenenonderwijs " (Fonds droits d'inscription centres d'éducation des adultes), modifié par les arrêtés du Gouvernement flamand des 1 juin 2012 et 3 juillet 2015, est abrogé.
+
+Art. 7. Le présent arrêté entre en vigueur le 1 septembre 2019, à l'exception de l'article 6, qui entre en vigueur le 31 décembre 2019.
+
+Art. 8. Le Ministre flamand qui a l'enseignement dans ses attributions, est chargé de l'exécution du présent arrêté.
