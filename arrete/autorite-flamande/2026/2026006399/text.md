@@ -1,0 +1,69 @@
+# Ministerieel besluit van 16 juli 2026 tot wijziging van het ministerieel besluit van 19 maart 2004 houdende vaststelling van de lijst van ammoniakemissiearme stalsystemen in uitvoering van artikel 1.1.2 en artikel 5.9.2.1bis van het besluit van de Vlaamse Regering van 1 juni 1995 houdende algemene en sectorale bepalingen inzake milieuhygiëne, wat betreft wijzigingen aangaande de maatregel verlengde leegstand bij vleeskalveren
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid, artikel 5.4.1, ingevoegd bij het decreet van 25 april 2014;
+
+- het besluit van de Vlaamse Regering van 1 juni 1995 houdende algemene en sectorale bepalingen inzake milieuhygiëne, artikel 1.1.2, het laatst gewijzigd bij het besluit van de Vlaamse Regering van 12 september 2025.
+
+Vormvereisten
+
+De volgende vormvereisten zijn vervuld:
+
+- De Inspectie van Financiën heeft advies gegeven op 20 mei 2026.
+
+- De Raad van State heeft advies 79.537/1 gegeven op 3 juli 2026, met toepassing van artikel 84, §1, eerste lid, 2°, van de wetten op de Raad van State, gecoördineerd op 12 januari 1973.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het decreet van 26 januari 2024 over de programmatische aanpak stikstof;
+
+- het decreet van 19 april 2024 over ammoniakemissiereducerende maatregelen.
+
+DE VLAAMSE MINISTER VAN OMGEVING EN LANDBOUW BESLUIT:
+
+### Artikel 1.
+
+In punt 7.1.28.3 van bijlage I bij het ministerieel besluit van 19 maart 2004 houdende vaststelling van de lijst van ammoniakemissiearme stalsystemen in uitvoering van artikel 1.1.2 en artikel 5.9.2.1bis van het besluit van de Vlaamse Regering van 1 juni 1995 houdende algemene en sectorale bepalingen inzake milieuhygiëne, ingevoegd bij het ministerieel besluit van 23 oktober 2025, worden de volgende wijzigingen aangebracht:
+
+1° aan het zevende lid wordt de volgende zin toegevoegd:
+
+“Het minimum aantal dagen leegstand over een periode van 2 kalenderjaren moet over om het even welke twee opeenvolgende kalenderjaren steeds worden behaald.”;
+
+2° in het achtste lid, punt 1, c. wordt tussen het woord “De” en de woorden “stal of stalafdeling” de woorden “ventilatie in de” ingevoegd.
+
+### Artikel 2.
+
+In punt 7.1.28.4 van dezelfde bijlage, ingevoegd bij het ministerieel besluit van 23 oktober 2025, worden de volgende wijzigingen aangebracht:
+
+1° in het derde lid wordt de zinsnede “tussen twee rondes” opgeheven, en wordt de zinssnede “moet worden gerespecteerd” vervangen door de zinssnede “wordt steeds gerespecteerd”;
+
+2° in het zesde lid wordt de het woord “projectjaar” vervangen door het woord “kalenderjaar”.
+
+### Artikel 3.
+
+Punt 7.1.28.5 van dezelfde bijlage wordt vervangen door het volgende:
+
+“7.1.28.5. Emissiereductie
+
+Minimum aantal dagen leegstand over een periode van twee kalenderjaren |
+Reductie (%) |
+
+75 |
+5 |
+
+92 |
+7,5 |
+
+110 |
+10 |
+
+Het minimum aantal dagen leegstand over een periode van 2 kalenderjaren moet over om het even welke twee opeenvolgende kalenderjaren steeds worden behaald.”.
+
+### Artikel 4.
+
+Dit besluit treedt in werking op de dag na de bekendmaking ervan in het Belgisch Staatsblad.
