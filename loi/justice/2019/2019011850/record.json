@@ -1,20 +1,22 @@
 {
   "id": "2019011850",
-  "title": "23 mars 2019. - Loi concernant les frais de justice en matière pénale et les frais assimilés et insérant un article 648 dans le Code d'instruction criminelle",
-  "act": "NUMAC 2019011850",
+  "title": "23 MARS 2019. - Loi concernant les frais de justice en matière pénale et les frais assimilés et insérant un article 648 dans le Code d'instruction criminelle",
+  "act": "NUMAC 2019011850, dossier 2019-03-23/18",
   "made": "2019-03-23",
   "published": "2019-04-19",
-  "in_force": "2019-04-19",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 19 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er septembre 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-19",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011850.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-09-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er septembre 2026 (En vigueur : 01-09-2026); entrée en vigueur du texte : 1 janvier 2020",
+  "kind": "consolidation",
+  "text_as_of": "2026-09-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019011850&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "service public federal justice",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-09-01"
+    "Source": "Justice",
+    "Publication": "19 avril 2019",
+    "Numéro": "2019011850",
+    "page": "39497",
+    "Dossier numéro": "2019-03-23/18",
+    "Entrée en vigueur": "1 janvier 2020"
   },
   "history": "current-only"
 }
