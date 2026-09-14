@@ -1,0 +1,3723 @@
+# Besluit van de Vlaamse Regering van 17 juli 2026 tot afbakening van de regionale zorgzones en tot wijziging van de bijlage bij het decreet van 23 mei 2003 betreffende de indeling in zorgregio's en betreffende de samenwerking en programmatie van gezondheidsvoorzieningen en welzijnsvoorzieningen
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het decreet van 23 mei 2003 betreffende de indeling in zorgregio's en betreffende de samenwerking en programmatie van gezondheidsvoorzieningen en welzijnsvoorzieningen, artikel 3, §1, derde en vierde lid, ingevoegd bij het decreet van 1 februari 2019;
+
+- het decreet van 26 april 2019 betreffende de organisatie van de eerstelijnszorg, de regionale zorgplatformen en de ondersteuning van de eerstelijnszorgaanbieders, artikel 18, gewijzigd bij de decreten van 1 maart 2024 en 19 december 2025.
+
+Vormvereisten
+
+De volgende vormvereisten zijn vervuld:
+
+- De Inspectie van Financiën heeft advies gegeven op 9 juni 2026.
+
+- Er is op 13 juli 2026 bij de Raad van State een aanvraag ingediend voor een advies binnen dertig dagen, met toepassing van artikel 84, §1, eerste lid, 2°, van de wetten op de Raad van State, gecoördineerd op 12 januari 1973. De Raad van State heeft op 13 juli 2026 beslist geen advies te geven, met toepassing van artikel 84, §5, van de wetten op de Raad van State, gecoördineerd op 12 januari 1973.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- Het besluit past in het beleid om de regionale zorgzones maximaal af te stemmen op de grenzen van de referentieregio’s.
+
+- De afbakening ondersteunt de beweging naar meer geïntegreerde zorg en ondersteuning, zoals vermeld in het Vlaams Regeerakkoord 2024-2029, en biedt een duidelijke geografische structuur waarop sectoren binnen het beleidsdomein Welzijn, Volksgezondheid en Gezin zich stapsgewijs kunnen enten.
+
+- Het protocolakkoord op 8 november 2023 tussen de verschillende overheden in België voor de uitrol van het Interfederaal Plan Geïntegreerde Zorg.
+
+- Voor de regionale zorgzone Vlaamse Ardennen wordt afgeweken van het vereiste minimumaantal inwoners omdat die afwijking nodig is om maximaal aan te sluiten bij de referentieregio’s zonder onmiddellijke impact op de bestaande zorgorganisatie en de bestaande samenwerkingsinitiatieven.
+
+- Daarnaast wordt de bijlage bij het decreet van 23 mei 2003 technisch aangepast door “Neerpelt” te vervangen door “Pelt” naar aanleiding van de gemeentefusie van Neerpelt en Overpelt.
+
+Initiatiefnemer
+
+Dit besluit wordt voorgesteld door de Vlaamse minister van Welzijn en Armoedebestrijding, Cultuur en Gelijke Kansen.
+
+Na beraadslaging,
+
+DE VLAAMSE REGERING BESLUIT:
+
+### Artikel 1.
+
+De volgende eerstelijnszones als vermeld in artikel 13, eerste lid, van het decreet van 26 april 2019 betreffende de organisatie van de eerstelijnszorg, de regionale zorgplatformen en de ondersteuning van de eerstelijnszorgaanbieders, vormen een regionale zorgzone:
+
+1° Limburg: Noord-Limburg, West-Limburg, MidWestLim, Herkenrode, Haspengouw, Kemp en Duin, Maasland, ZOLim;
+
+2° Oost-Brabant: Druivenstreek, Leuven-Noord, Leuven, Leuven-Zuid, Demerland, Zuidoost-Hageland;
+
+3° Halle-Vilvoorde: Zennevallei, Pajottenland, AMALO, Regio Grimbergen, BraViO;
+
+4° Kempen: Kempenland, Middenkempen, Zuiderkempen, Baldemore;
+
+5° Regio Antwerpen: Antwerpen-Centrum, Noord-Antwerpen, Antwerpen Oost, Antwerpen-Zuid, Noorderkempen, Voorkempen, ZORA, RupeLaar;
+
+6° Rivierenland: Klein-Brabant Vaartland, Mechelen-Katelijne, Pallieterland, Bonstato;
+
+7° Waasland: Z-W-Waasland, N-O-Waasland;
+
+8° Denderregio: Regio Aalst, Dender-Zuid, Dender;
+
+9° Regio Gent: West-Meetjesland, Oost-Meetjesland, Schelde en Leie, Gent, Scheldekracht;
+
+10° Vlaamse Ardennen: Vlaamse Ardennen, Panacea;
+
+11° Noord-West-Vlaanderen: Middenkust, Oostkust, Brugge, Houtland en Polder, WE40;
+
+12° Westhoek – Midwest: Westkust&Polder, Westhoek, Midden-WVL, RITS;
+
+13° Zuid-West-Vlaanderen: Regio Menen, Kortrijk-Kuurne-Harelbeke, Regio Waregem;
+
+14° Brussel: Bruzel.
+
+In het eerste lid wordt verstaan onder regionale zorgzone: een regionale zorgzone als vermeld in artikel 18, eerste lid, van het voormelde decreet.
+
+### Artikel 2.
+
+De bijlage bij het decreet van 23 mei 2003 betreffende de indeling in zorgregio's en betreffende de samenwerking en programmatie van gezondheidsvoorzieningen en welzijnsvoorzieningen, vervangen bij het besluit van de Vlaamse Regering van 24 mei 2024, wordt vervangen door de bijlage die bij dit besluit is gevoegd.
+
+### Artikel 3.
+
+De Vlaamse minister, bevoegd voor de zorg, de Vlaamse minister, bevoegd voor opgroeien, de Vlaamse minister, bevoegd voor de personen met een beperking, de Vlaamse minister, bevoegd voor de sociale bescherming, de Vlaamse minister, bevoegd voor de zorginfrastructuur, en de Vlaamse minister, bevoegd voor het armoedebeleid, zijn, ieder wat de eigen bevoegdheid betreft, belast met de uitvoering van dit besluit.
+
+### Bijlage
+
+Vervanging van de bijlage bij het decreet van 23 mei 2003 betreffende de indeling in zorgregio's en betreffende de samenwerking en programmatie van gezondheidsvoorzieningen en welzijnsvoorzieningen
+
+Zorgregio’s
+
+Regionale stad |
+jaar 2016 |
+Kleine stad |
+jaar 2016 |
+NIS |
+Fusiegemeente |
+jaar 2016 |
+Subniveau 1 |
+jaar 2016 |
+Subniveau 2 |
+jaar 2016 |
+
+BRUGGE |
+|
+BLANKENBERGE |
+35 346 |
+31004 |
+BLANKENBERGE |
+20 013 |
+BLANKENBERGE |
+35 346 |
+BLANKENBERGE |
+35 346 |
+
+BRUGGE |
+|
+BLANKENBERGE |
+|
+31042 |
+ZUIENKERKE |
+2 711 |
+ZUIENKERKE |
+|
+ZUIENKERKE |
+|
+
+BRUGGE |
+|
+BLANKENBERGE |
+|
+35029 |
+DE HAAN |
+12 622 |
+DE HAAN |
+|
+DE HAAN |
+|
+
+BRUGGE |
+315 773 |
+BRUGGE |
+203 935 |
+31005 |
+BRUGGE |
+118 053 |
+BRUGGE (BRUG-C) |
+128 960 |
+BRUGGE (BRUG-C) |
+128 960 |
+
+BRUGGE |
+|
+BRUGGE |
+|
+31006 |
+DAMME |
+10 907 |
+DAMME (BRUG-C) |
+|
+DAMME (BRUG-C) |
+|
+
+BRUGGE |
+|
+BRUGGE |
+|
+31022 |
+OOSTKAMP |
+23 132 |
+*OOSTKAMP* (BRUG-Z) |
+38 634 |
+*OOSTKAMP* (BRUG-Z) |
+38 634 |
+
+BRUGGE |
+|
+BRUGGE |
+|
+31003 |
+BEERNEM |
+15 502 |
+BEERNEM (BRUG-Z) |
+|
+BEERNEM (BRUG-Z) |
+|
+
+BRUGGE |
+|
+BRUGGE |
+|
+31040 |
+ZEDELGEM |
+22 479 |
+*ZEDELGEM* (BRUG-ZW) |
+36 341 |
+*ZEDELGEM* (BRUG-ZW) |
+36 341 |
+
+BRUGGE |
+|
+BRUGGE |
+|
+31012 |
+JABBEKE |
+13 862 |
+JABBEKE (BRUG-ZW) |
+|
+JABBEKE (BRUG-ZW) |
+|
+
+BRUGGE |
+|
+TORHOUT |
+43 181 |
+31033 |
+TORHOUT |
+20 486 |
+TORHOUT |
+43 181 |
+TORHOUT |
+43 181 |
+
+BRUGGE |
+|
+TORHOUT |
+|
+35006 |
+ICHTEGEM |
+13 945 |
+ICHTEGEM |
+|
+ICHTEGEM |
+|
+
+BRUGGE |
+|
+TORHOUT |
+|
+32010 |
+KOEKELARE |
+8 750 |
+KOEKELARE |
+|
+KOEKELARE |
+|
+
+BRUGGE |
+|
+KNOKKE-HEIST |
+33 311 |
+31043 |
+KNOKKE-HEIST |
+33 311 |
+KNOKKE-HEIST |
+33 311 |
+KNOKKE-HEIST |
+33 311 |
+
+OOSTENDE |
+189 329 |
+OOSTENDE |
+128 352 |
+35013 |
+OOSTENDE |
+70 600 |
+OOSTENDE (OOS-C) |
+87 960 |
+OOSTENDE (OOS-C) |
+87 960 |
+
+OOSTENDE |
+|
+OOSTENDE |
+|
+35002 |
+BREDENE |
+17 360 |
+BREDENE (OOS-C) |
+|
+BREDENE (OOS-C) |
+|
+
+OOSTENDE |
+|
+OOSTENDE |
+|
+35011 |
+MIDDELKERKE |
+19 262 |
+*MIDDELKERKE* (OOS-Z) |
+40 392 |
+*MIDDELKERKE* (OOS-Z) |
+40 392 |
+
+OOSTENDE |
+|
+OOSTENDE |
+|
+35005 |
+GISTEL |
+11 851 |
+GISTEL (OOS-Z) |
+|
+GISTEL (OOS-Z) |
+|
+
+OOSTENDE |
+|
+OOSTENDE |
+|
+35014 |
+OUDENBURG |
+9 279 |
+OUDENBURG (OOS-Z) |
+|
+OUDENBURG (OOS-Z) |
+|
+
+OOSTENDE |
+|
+VEURNE |
+60 977 |
+38025 |
+VEURNE |
+11 674 |
+VEURNE |
+60 977 |
+VEURNE (VEU-C) |
+16 713 |
+
+OOSTENDE |
+|
+VEURNE |
+|
+38002 |
+ALVERINGEM |
+5 039 |
+ALVERINGEM |
+|
+ALVERINGEM (VEU-C) |
+|
+
+OOSTENDE |
+|
+VEURNE |
+|
+38014 |
+KOKSIJDE |
+22 074 |
+KOKSIJDE |
+|
+*KOKSIJDE *(VEU-N) |
+44 264 |
+
+OOSTENDE |
+|
+VEURNE |
+|
+38008 |
+DE PANNE |
+10 811 |
+DE PANNE |
+|
+DE PANNE (VEU-N) |
+|
+
+OOSTENDE |
+|
+VEURNE |
+|
+38016 |
+NIEUWPOORT |
+11 379 |
+NIEUWPOORT |
+|
+NIEUWPOORT (VEU-N) |
+|
+
+ROESELARE |
+359 573 |
+ROESELARE |
+132 823 |
+36015 |
+ROESELARE |
+60 999 |
+ROESELARE (ROES-C) |
+90 531 |
+ROESELARE (ROES-C) |
+90 531 |
+
+ROESELARE |
+|
+ROESELARE |
+|
+37020 |
+ARDOOIE |
+9 053 |
+ARDOOIE (ROES-C) |
+|
+ARDOOIE (ROES-C) |
+|
+
+ROESELARE |
+|
+ROESELARE |
+|
+36010 |
+LEDEGEM |
+9 530 |
+LEDEGEM (ROES-C) |
+|
+LEDEGEM (ROES-C) |
+|
+
+ROESELARE |
+|
+ROESELARE |
+|
+36012 |
+MOORSLEDE |
+10 949 |
+MOORSLEDE (ROES-C) |
+|
+MOORSLEDE (ROES-C) |
+|
+
+ROESELARE |
+|
+ROESELARE |
+|
+36011 |
+LICHTERVELDE |
+8 688 |
+*LICHTERVELDE* (ROES-W) |
+42 292 |
+*LICHTERVELDE* (ROES-W) |
+42 292 |
+
+ROESELARE |
+|
+ROESELARE |
+|
+36006 |
+HOOGLEDE |
+10 016 |
+HOOGLEDE (ROES-W) |
+|
+HOOGLEDE (ROES-W) |
+|
+
+ROESELARE |
+|
+ROESELARE |
+|
+36019 |
+STADEN |
+11 173 |
+STADEN (ROES-W) |
+|
+STADEN (ROES-W) |
+|
+
+ROESELARE |
+|
+ROESELARE |
+|
+32011 |
+KORTEMARK |
+12 415 |
+KORTEMARK (ROES-W) |
+|
+KORTEMARK (ROES-W) |
+|
+
+ROESELARE |
+|
+DIKSMUIDE |
+26 588 |
+32003 |
+DIKSMUIDE |
+16 551 |
+DIKSMUIDE |
+26 588 |
+DIKSMUIDE |
+26 588 |
+
+ROESELARE |
+|
+DIKSMUIDE |
+|
+32006 |
+HOUTHULST |
+10 037 |
+HOUTHULST |
+|
+HOUTHULST |
+|
+
+ROESELARE |
+|
+IZEGEM |
+44 088 |
+36008 |
+IZEGEM |
+27 550 |
+IZEGEM |
+44 088 |
+IZEGEM |
+44 088 |
+
+ROESELARE |
+|
+IZEGEM |
+|
+36007 |
+INGELMUNSTER |
+10 792 |
+INGELMUNSTER |
+|
+INGELMUNSTER |
+|
+
+ROESELARE |
+|
+IZEGEM |
+|
+34025 |
+LENDELEDE |
+5 746 |
+LENDELEDE |
+|
+LENDELEDE |
+|
+
+ROESELARE |
+|
+TIELT |
+65 172 |
+37022 |
+TIELT |
+31 177 |
+TIELT |
+65 172 |
+TIELT |
+65 172 |
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+ROESELARE |
+|
+TIELT |
+|
+37011 |
+PITTEM |
+6 723 |
+PITTEM |
+|
+PITTEM |
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+ROESELARE |
+|
+TIELT |
+|
+37021 |
+WINGENE |
+19 572 |
+WINGENE |
+|
+WINGENE |
+|
+
+ROESELARE |
+|
+TIELT |
+|
+37010 |
+OOSTROZEBEKE |
+7 700 |
+OOSTROZEBEKE |
+|
+OOSTROZEBEKE |
+|
+
+ROESELARE |
+|
+IEPER |
+67 474 |
+33011 |
+IEPER |
+34 959 |
+IEPER |
+67 474 |
+IEPER |
+67 474 |
+
+ROESELARE |
+|
+IEPER |
+|
+32030 |
+LO-RENINGE |
+3 277 |
+LO-RENINGE |
+|
+LO-RENINGE |
+|
+
+ROESELARE |
+|
+IEPER |
+|
+33039 |
+HEUVELLAND |
+7 827 |
+HEUVELLAND |
+|
+HEUVELLAND |
+|
+
+ROESELARE |
+|
+IEPER |
+|
+33016 |
+MESEN |
+1 054 |
+MESEN |
+|
+MESEN |
+|
+
+ROESELARE |
+|
+IEPER |
+|
+33040 |
+LANGEMARK-POELKAPELLE |
+7 940 |
+LANGEMARK-POELKAPELLE |
+|
+LANGEMARK-POELKAPELLE |
+|
+
+ROESELARE |
+|
+IEPER |
+|
+33037 |
+ZONNEBEKE |
+12 417 |
+ZONNEBEKE |
+|
+ZONNEBEKE |
+|
+
+ROESELARE |
+|
+POPERINGE |
+23 428 |
+33021 |
+POPERINGE |
+19 755 |
+POPERINGE |
+23 428 |
+POPERINGE |
+23 428 |
+
+ROESELARE |
+|
+POPERINGE |
+|
+33041 |
+VLETEREN |
+3 673 |
+VLETEREN |
+|
+VLETEREN |
+|
+
+KORTRIJK |
+317 153 |
+KORTRIJK |
+195 653 |
+34022 |
+KORTRIJK |
+75 506 |
+KORTRIJK (KOR-C) |
+75 506 |
+KORTRIJK (KOR-C) |
+75 506 |
+
+KORTRIJK |
+|
+KORTRIJK |
+|
+34042 |
+ZWEVEGEM |
+24 353 |
+*ZWEVEGEM *(KOR-ZO) |
+36 442 |
+*ZWEVEGEM *(KOR-ZO) |
+36 442 |
+
+KORTRIJK |
+|
+KORTRIJK |
+|
+34003 |
+AVELGEM |
+9 956 |
+AVELGEM (KOR-ZO) |
+|
+AVELGEM (KOR-ZO) |
+|
+
+KORTRIJK |
+|
+KORTRIJK |
+|
+34043 |
+SPIERE-HELKIJN |
+2 133 |
+SPIERE-HELKIJN (KOR-ZO) |
+|
+SPIERE-HELKIJN (KOR-ZO) |
+|
+
+KORTRIJK |
+|
+KORTRIJK |
+|
+34041 |
+WEVELGEM |
+31 291 |
+*WEVELGEM* (KOR-W) |
+31 291 |
+*WEVELGEM* (KOR-W) |
+31 291 |
+
+KORTRIJK |
+|
+KORTRIJK |
+|
+34023 |
+KUURNE |
+13 140 |
+*KUURNE* (KOR-NO) |
+52 414 |
+*KUURNE* (KOR-NO) |
+52 414 |
+
+KORTRIJK |
+|
+KORTRIJK |
+|
+34013 |
+HARELBEKE |
+27 536 |
+HARELBEKE (KOR-NO) |
+|
+HARELBEKE (KOR-NO) |
+|
+
+KORTRIJK |
+|
+KORTRIJK |
+|
+34009 |
+DEERLIJK |
+11 738 |
+DEERLIJK (KOR-NO) |
+|
+DEERLIJK (KOR-NO) |
+|
+
+KORTRIJK |
+|
+MENEN |
+51 406 |
+34027 |
+MENEN |
+32 877 |
+MENEN |
+51 406 |
+MENEN |
+51 406 |
+
+KORTRIJK |
+|
+MENEN |
+|
+33029 |
+WERVIK |
+18 529 |
+WERVIK |
+|
+WERVIK |
+|
+
+KORTRIJK |
+|
+WAREGEM |
+70 094 |
+34040 |
+WAREGEM |
+37 606 |
+WAREGEM |
+70 094 |
+WAREGEM |
+70 094 |
+
+KORTRIJK |
+|
+WAREGEM |
+|
+34002 |
+ANZEGEM |
+14 589 |
+ANZEGEM |
+|
+ANZEGEM |
+|
+
+KORTRIJK |
+|
+WAREGEM |
+|
+37017 |
+WIELSBEKE |
+9 525 |
+WIELSBEKE |
+|
+WIELSBEKE |
+|
+
+KORTRIJK |
+|
+WAREGEM |
+|
+37002 |
+DENTERGEM |
+8 374 |
+DENTERGEM |
+|
+DENTERGEM |
+|
+
+GENT |
+900 014 |
+DEINZE |
+80 264 |
+44083 |
+DEINZE |
+42 738 |
+DEINZE |
+80 264 |
+DEINZE |
+80 264 |
+
+GENT |
+|
+DEINZE |
+|
+44086 |
+NAZARETH-DE PINTE |
+21 937 |
+NAZARETH-DE PINTE |
+|
+NAZARETH-DE PINTE |
+|
+
+GENT |
+|
+DEINZE |
+|
+44081 |
+ZULTE |
+15 589 |
+ZULTE |
+|
+ZULTE |
+|
+
+GENT |
+|
+GENT |
+385 178 |
+44021 |
+GENT |
+257 029 |
+GENT (GE-C) |
+265 546 |
+GENT (GE-C) |
+265 546 |
+
+GENT |
+|
+GENT |
+|
+44064 |
+SINT-MARTENS-LATEM |
+8 517 |
+ST-MARTENS-LATE (GE-C) |
+|
+ST-MARTENS-LATE (GE-C) |
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+GENT |
+|
+GENT |
+|
+44013 |
+DESTELBERGEN |
+17 867 |
+*DESTELBERGEN* (GE-O) |
+47 572 |
+*DESTELBERGEN* (GE-O) |
+47 572 |
+
+GENT |
+|
+GENT |
+|
+44087 |
+LOCHRISTI |
+29 705 |
+LOCHRISTI (GE-O) |
+|
+LOCHRISTI (GE-O) |
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+GENT |
+|
+GENT |
+|
+44088 |
+MERELBEKE-MELLE |
+35 468 |
+*MERELBEKE-MELLE* (GE-Z) |
+61 693 |
+*MERELBEKE-MELLE* (GE-Z) |
+61 693 |
+
+GENT |
+|
+GENT |
+|
+44052 |
+OOSTERZELE |
+13 545 |
+OOSTERZELE (GE-Z) |
+|
+OOSTERZELE (GE-Z) |
+|
+
+GENT |
+|
+GENT |
+|
+44020 |
+GAVERE |
+12 680 |
+GAVERE (GE-Z) |
+|
+GAVERE (GE-Z) |
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+GENT |
+|
+EEKLO |
+172 542 |
+43005 |
+EEKLO |
+20 561 |
+EEKLO (EEK-C) |
+73 473 |
+EEKLO (EEK-C) |
+73 473 |
+
+GENT |
+|
+EEKLO |
+|
+43007 |
+KAPRIJKE |
+6 321 |
+KAPRIJKE (EEK-C) |
+|
+KAPRIJKE (EEK-C) |
+|
+
+GENT |
+|
+EEKLO |
+|
+43014 |
+SINT-LAUREINS |
+6 666 |
+SINT-LAUREINS (EEK-C) |
+|
+SINT-LAUREINS (EEK-C) |
+|
+
+GENT |
+|
+EEKLO |
+|
+43002 |
+ASSENEDE |
+14 083 |
+ASSENEDE (EEK-C) |
+|
+ASSENEDE (EEK-C) |
+|
+
+GENT |
+|
+EEKLO |
+|
+44085 |
+LIEVEGEM |
+25 842 |
+LIEVEGEM (EEK-C) |
+|
+LIEVEGEM (EEK-C) |
+|
+
+GENT |
+|
+EEKLO |
+|
+43010 |
+MALDEGEM |
+23 452 |
+*MALDEGEM* (EEK-W) |
+31 669 |
+*MALDEGEM* (EEK-W) |
+31 669 |
+
+GENT |
+|
+EEKLO |
+|
+44084 |
+AALTER |
+28 435 |
+*AALTER* |
+28 435 |
+*AALTER* |
+28 435 |
+
+GENT |
+|
+EEKLO |
+|
+44019 |
+EVERGEM |
+34 692 |
+*EVERGEM* |
+47 182 |
+*EVERGEM* |
+47 182 |
+
+GENT |
+|
+EEKLO |
+|
+43018 |
+ZELZATE |
+12 490 |
+ZELZATE |
+|
+ZELZATE |
+|
+
+GENT |
+|
+OUDENAARDE |
+61 261 |
+45035 |
+OUDENAARDE |
+30 990 |
+OUDENAARDE |
+61 261 |
+OUDENAARDE |
+61 261 |
+
+GENT |
+|
+OUDENAARDE |
+|
+45068 |
+KRUISEM |
+15 664 |
+KRUISEM |
+|
+KRUISEM |
+|
+
+GENT |
+|
+OUDENAARDE |
+|
+45061 |
+WORTEGEM-PETEGEM |
+6 326 |
+WORTEGEM-PETEGEM |
+|
+WORTEGEM-PETEGEM |
+|
+
+GENT |
+|
+OUDENAARDE |
+|
+45062 |
+HOREBEKE |
+2 000 |
+HOREBEKE |
+|
+HOREBEKE |
+|
+
+GENT |
+|
+OUDENAARDE |
+|
+45064 |
+MAARKEDAL |
+6 281 |
+MAARKEDAL |
+|
+MAARKEDAL |
+|
+
+GENT |
+|
+RONSE |
+32 370 |
+45041 |
+RONSE |
+25 925 |
+RONSE |
+32 370 |
+RONSE |
+32 370 |
+
+GENT |
+|
+RONSE |
+|
+45060 |
+KLUISBERGEN |
+6 445 |
+KLUISBERGEN |
+|
+KLUISBERGEN |
+|
+
+GENT |
+|
+LOKEREN |
+46 954 |
+46029 |
+LOKEREN |
+46 954 |
+LOKEREN |
+46 954 |
+LOKEREN |
+46 954 |
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+GENT |
+|
+ZOTTEGEM |
+82 978 |
+41081 |
+ZOTTEGEM |
+25 899 |
+ZOTTEGEM |
+82 978 |
+ZOTTEGEM |
+82 978 |
+
+GENT |
+|
+ZOTTEGEM |
+|
+41063 |
+SINT-LIEVENS-HOUTEM |
+10 152 |
+SINT-LIEVENS-HOUTEM |
+|
+SINT-LIEVENS-HOUTEM |
+|
+
+GENT |
+|
+ZOTTEGEM |
+|
+41027 |
+HERZELE |
+17 550 |
+HERZELE |
+|
+HERZELE |
+|
+
+GENT |
+|
+ZOTTEGEM |
+|
+45065 |
+ZWALM |
+8 040 |
+ZWALM |
+|
+ZWALM |
+|
+
+GENT |
+|
+ZOTTEGEM |
+|
+45059 |
+BRAKEL |
+14 787 |
+BRAKEL |
+|
+BRAKEL |
+|
+
+GENT |
+|
+ZOTTEGEM |
+|
+45063 |
+LIERDE |
+6 550 |
+LIERDE |
+|
+LIERDE |
+|
+
+GENT |
+|
+WETTEREN |
+48 834 |
+42025 |
+WETTEREN |
+24 818 |
+WETTEREN |
+48 834 |
+WETTEREN |
+48 834 |
+
+GENT |
+|
+WETTEREN |
+|
+42026 |
+WICHELEN |
+11 501 |
+WICHELEN |
+|
+WICHELEN |
+|
+
+GENT |
+|
+WETTEREN |
+|
+42010 |
+LAARNE |
+12 515 |
+LAARNE |
+|
+LAARNE |
+|
+
+AALST |
+345 662 |
+AALST |
+160 253 |
+41002 |
+AALST |
+84 329 |
+AALST (AALST-C) |
+104 017 |
+AALST (AALST-C) |
+104 017 |
+
+AALST |
+|
+AALST |
+|
+41011 |
+DENDERLEEUW |
+19 688 |
+DENDERLEEUW (AALST-C) |
+|
+DENDERLEEUW (AALST-C) |
+|
+
+AALST |
+|
+AALST |
+|
+41082 |
+ERPE-MERE |
+19 720 |
+*ERPE-MERE* (AALST-W) |
+56 236 |
+*ERPE-MERE* (AALST-W) |
+56 236 |
+
+AALST |
+|
+AALST |
+|
+41024 |
+HAALTERT |
+18 117 |
+HAALTERT (AALST-W) |
+|
+HAALTERT (AALST-W) |
+|
+
+AALST |
+|
+AALST |
+|
+41034 |
+LEDE |
+18 399 |
+LEDE (AALST-W) |
+|
+LEDE (AALST-W) |
+|
+
+AALST |
+|
+DENDERMONDE |
+114 222 |
+42006 |
+DENDERMONDE |
+45 367 |
+DENDERMONDE (DEND-C) |
+78 679 |
+DENDERMONDE (DEND-C) |
+78 679 |
+
+AALST |
+|
+DENDERMONDE |
+|
+42004 |
+BUGGENHOUT |
+14 469 |
+BUGGENHOUT (DEND-C) |
+|
+BUGGENHOUT (DEND-C) |
+|
+
+AALST |
+|
+DENDERMONDE |
+|
+42011 |
+LEBBEKE |
+18 843 |
+LEBBEKE (DEND-C) |
+|
+LEBBEKE (DEND-C) |
+|
+
+AALST |
+|
+DENDERMONDE |
+|
+42028 |
+ZELE |
+20 785 |
+*ZELE (DEND-O)* |
+35 543 |
+*ZELE (DEND-O)* |
+35 543 |
+
+AALST |
+|
+DENDERMONDE |
+|
+42003 |
+BERLARE |
+14 758 |
+BERLARE (DEND-O) |
+|
+BERLARE (DEND-O) |
+|
+
+AALST |
+|
+GERAARDSBERGEN |
+33 136 |
+41018 |
+GERAARDSBERGEN |
+33 136 |
+GERAARDSBERGEN |
+33 136 |
+GERAARDSBERGEN |
+33 136 |
+
+AALST |
+|
+NINOVE |
+38 051 |
+41048 |
+NINOVE |
+38 051 |
+NINOVE |
+38 051 |
+NINOVE |
+38 051 |
+
+LEUVEN |
+489 576 |
+AARSCHOT |
+39 587 |
+24001 |
+AARSCHOT |
+29 529 |
+AARSCHOT |
+39 587 |
+AARSCHOT |
+39 587 |
+
+LEUVEN |
+|
+AARSCHOT |
+|
+24007 |
+BEGIJNENDIJK |
+10 058 |
+BEGIJNENDIJK |
+|
+BEGIJNENDIJK |
+|
+
+LEUVEN |
+|
+LEUVEN |
+297 592 |
+24062 |
+LEUVEN |
+99 288 |
+LEUVEN (LEU-C) |
+99 288 |
+LEUVEN (LEU-C) |
+99 288 |
+
+LEUVEN |
+|
+LEUVEN |
+|
+24066 |
+LUBBEEK |
+14 206 |
+*LUBBEEK (LEU-O)* |
+51 254 |
+*LUBBEEK (LEU-O)* |
+51 254 |
+
+LEUVEN |
+|
+LEUVEN |
+|
+24135 |
+TIELT-WINGE |
+10 674 |
+TIELT-WINGE (LEU-O) |
+|
+TIELT-WINGE (LEU-O) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24094 |
+ROTSELAAR |
+16 439 |
+ROTSELAAR |
+|
+ROTSELAAR |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24043 |
+HOLSBEEK |
+9 935 |
+HOLSBEEK (LEU-O) |
+|
+HOLSBEEK (LEU-O) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24033 |
+HAACHT |
+14 296 |
+*HAACHT (LEU-NW)* |
+65 651 |
+*HAACHT (LEU-NW)* |
+65 651 |
+
+LEUVEN |
+|
+LEUVEN |
+|
+24109 |
+TREMELO |
+14 733 |
+TREMELO (LEU-NW) |
+|
+TREMELO (LEU-NW) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24014 |
+BOORTMEERBEEK |
+12 102 |
+BOORTMEERBEEK (LEU-NW)) |
+|
+BOORTMEERBEEK (LEU-NW) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24048 |
+KEERBERGEN |
+12 831 |
+KEERBERGEN (LEU-NW) |
+|
+KEERBERGEN (LEU-NW) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+23038 |
+KAMPENHOUT |
+11 689 |
+KAMPENHOUT (LEU-NW) |
+|
+KAMPENHOUT (LEU-NW) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24055 |
+KORTENBERG |
+19 714 |
+*KORTENBERG* (LEU-W) |
+40 927 |
+*KORTENBERG* (LEU-W) |
+40 927 |
+
+LEUVEN |
+|
+LEUVEN |
+|
+24038 |
+HERENT |
+21 213 |
+HERENT (LEU-W) |
+|
+HERENT (LEU-W) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24009 |
+BERTEM |
+9 803 |
+*BERTEM (LEU-Z)* |
+40 472 |
+*BERTEM (LEU-Z)* |
+40 472 |
+
+LEUVEN |
+|
+LEUVEN |
+|
+24045 |
+HULDENBERG |
+9 743 |
+HULDENBERG (LEU-Z) |
+|
+HULDENBERG (LEU-Z) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24011 |
+BIERBEEK |
+9 953 |
+BIERBEEK (LEU-Z) |
+|
+BIERBEEK (LEU-Z) |
+|
+
+LEUVEN |
+|
+LEUVEN |
+|
+24086 |
+OUD-HEVERLEE |
+10 973 |
+OUD-HEVERLEE (LEU-Z) |
+|
+OUD-HEVERLEE (LEU-Z) |
+|
+
+LEUVEN |
+|
+TIENEN |
+99 909 |
+24107 |
+TIENEN |
+34 185 |
+TIENEN (TIE-C) |
+69 631 |
+TIENEN (TIE-C) |
+69 631 |
+
+LEUVEN |
+|
+TIENEN |
+|
+24133 |
+LINTER |
+7 188 |
+LINTER (TIE-C) |
+|
+LINTER (TIE-C) |
+|
+
+LEUVEN |
+|
+TIENEN |
+|
+24041 |
+HOEGAARDEN |
+6 891 |
+HOEGAARDEN (TIE-C) |
+|
+HOEGAARDEN (TIE-C) |
+|
+
+LEUVEN |
+|
+TIENEN |
+|
+24137 |
+GLABBEEK |
+5 305 |
+GLABBEEK (TIE-C) |
+|
+GLABBEEK (TIE-C) |
+|
+
+LEUVEN |
+|
+TIENEN |
+|
+24054 |
+KORTENAKEN |
+7 930 |
+KORTENAKEN (TIE-C) |
+|
+KORTENAKEN (TIE-C) |
+|
+
+LEUVEN |
+|
+TIENEN |
+|
+24016 |
+BOUTERSEM |
+8 132 |
+BOUTERSEM (TIE-C) |
+|
+BOUTERSEM (TIE-C) |
+|
+
+LEUVEN |
+|
+TIENEN |
+|
+24059 |
+LANDEN |
+15 944 |
+*LANDEN* (TIE-O) |
+30 278 |
+*LANDEN* (TIE-O) |
+30 278 |
+
+LEUVEN |
+|
+TIENEN |
+|
+24028 |
+GEETBETS |
+5 970 |
+GEETBETS (TIE-O) |
+|
+GEETBETS (TIE-O) |
+|
+
+LEUVEN |
+|
+TIENEN |
+|
+24130 |
+ZOUTLEEUW |
+8 364 |
+ZOUTLEEUW (TIE-O) |
+|
+ZOUTLEEUW (TIE-O) |
+|
+
+LEUVEN |
+|
+DIEST |
+52 488 |
+24020 |
+DIEST |
+23 538 |
+DIEST |
+52 488 |
+DIEST |
+52 488 |
+
+LEUVEN |
+|
+DIEST |
+|
+24134 |
+SCHERPENHEUVEL-ZICHEM |
+22 833 |
+SCHERPENHEUVEL-ZICHEM |
+|
+SCHERPENHEUVEL-ZICHEM |
+|
+
+LEUVEN |
+|
+DIEST |
+|
+24008 |
+BEKKEVOORT |
+6 117 |
+BEKKEVOORT |
+|
+BEKKEVOORT |
+|
+
+HASSELT |
+609 032 |
+HASSELT |
+318 699 |
+71072 |
+HASSELT |
+85 044 |
+HASSELT (HAS-C) |
+85 044 |
+HASSELT (HAS-C) |
+85 044 |
+
+HASSELT |
+|
+HASSELT |
+|
+71024 |
+HERK-DE-STAD |
+12 608 |
+*HERK-DE-STAD (HAS-W)* |
+36 777 |
+*HERK-DE-STAD* (HAS-W) |
+36 777 |
+
+HASSELT |
+|
+HASSELT |
+|
+71037 |
+LUMMEN |
+14 603 |
+LUMMEN (HAS-W) |
+|
+LUMMEN (HAS-W) |
+|
+
+HASSELT |
+|
+HASSELT |
+|
+71020 |
+HALEN |
+9 566 |
+HALEN (HAS-W) |
+|
+HALEN (HAS-W) |
+|
+
+HASSELT |
+|
+HASSELT |
+|
+71004 |
+BERINGEN |
+45 242 |
+*BERINGEN (HAS-NW1)* |
+74 263 |
+*BERINGEN (HAS-NW1)* |
+74 263 |
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+HASSELT |
+|
+HASSELT |
+|
+71071 |
+TESSENDERLO-HAM |
+29 021 |
+TESSENDERLO-HAM (HAS-NW1) |
+|
+TESSENDERLO-HAM (HAS-NW1)) |
+|
+
+HASSELT |
+|
+HASSELT |
+|
+71011 |
+DIEPENBEEK |
+18 906 |
+*DIEPENBEEK* (HAS-ZO) |
+37 736 |
+*DIEPENBEEK* (HAS-ZO) |
+37 736 |
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+HASSELT |
+|
+HASSELT |
+|
+73001 |
+ALKEN |
+11 456 |
+ALKEN (HAS-ZO) |
+|
+ALKEN (HAS-ZO) |
+|
+
+HASSELT |
+|
+HASSELT |
+|
+73098 |
+WELLEN |
+7 374 |
+WELLEN (HAS-ZO) |
+|
+WELLEN (HAS-ZO) |
+|
+
+HASSELT |
+|
+HASSELT |
+|
+71070 |
+HEUSDEN-ZOLDER |
+33 011 |
+*HEUSDEN-ZOLDER* (HAS-NW2) |
+33 011 |
+*HEUSDEN-ZOLDER* (HAS-NW2) |
+33 011 |
+
+HASSELT |
+|
+HASSELT |
+|
+72039 |
+HOUTHALEN-HELCHTEREN |
+30 592 |
+*HOUTHALEN-HELCH *(HAS-N) |
+51 868 |
+*HOUTHALEN-HELCH *(HAS-N) |
+51 868 |
+
+HASSELT |
+|
+HASSELT |
+|
+71066 |
+ZONHOVEN |
+21 276 |
+ZONHOVEN (HAS-N) |
+|
+ZONHOVEN (HAS-N) |
+|
+
+HASSELT |
+|
+PELT |
+74 882 |
+72043 |
+PELT |
+31 920 |
+PELT |
+74 882 |
+PELT (PELT-C) |
+46 276 |
+
+HASSELT |
+|
+PELT |
+|
+72037 |
+HAMONT-ACHEL |
+14 356 |
+HAMONT-ACHEL |
+|
+HAMONT-ACHEL (PELT-C) |
+|
+
+HASSELT |
+|
+PELT |
+|
+72030 |
+PEER |
+16 312 |
+PEER |
+|
+*PEER* (PELT-Z) |
+28 606 |
+
+HASSELT |
+|
+PELT |
+|
+72038 |
+HECHTEL-EKSEL |
+12 294 |
+HECHTEL-EKSEL |
+|
+HECHTEL-EKSEL (PELT-Z) |
+|
+
+HASSELT |
+|
+LOMMEL |
+49 315 |
+72020 |
+LOMMEL |
+33 957 |
+LOMMEL |
+49 315 |
+LOMMEL |
+49 315 |
+
+HASSELT |
+|
+LOMMEL |
+|
+71034 |
+LEOPOLDSBURG |
+15 358 |
+LEOPOLDSBURG |
+|
+LEOPOLDSBURG |
+|
+
+HASSELT |
+|
+BILZEN-HOESELT |
+41 472 |
+73110 |
+BILZEN-HOESELT |
+41 472 |
+BILZEN-HOESELT |
+41 472 |
+BILZEN-HOESELT |
+41 472 |
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+HASSELT |
+|
+TONGEREN-BORGLOON |
+62 059 |
+73111 |
+TONGEREN-BORGLOON |
+41 299 |
+TONGEREN-BORGLOON |
+62 059 |
+TONGEREN-BORGLOON |
+62 059 |
+
+HASSELT |
+|
+TONGEREN-BORGLOON |
+|
+73066 |
+RIEMST |
+16 572 |
+RIEMST |
+|
+RIEMST |
+|
+
+HASSELT |
+|
+TONGEREN-BORGLOON |
+|
+73028 |
+HERSTAPPE |
+89 |
+HERSTAPPE |
+|
+HERSTAPPE |
+|
+
+HASSELT |
+|
+TONGEREN-BORGLOON |
+|
+73109 |
+VOEREN |
+4 099 |
+VOEREN |
+|
+VOEREN |
+|
+
+HASSELT |
+|
+SINT-TRUIDEN |
+62 605 |
+71053 |
+SINT-TRUIDEN |
+40 158 |
+SINT-TRUIDEN |
+62 605 |
+SINT-TRUIDEN |
+62 605 |
+
+HASSELT |
+|
+SINT-TRUIDEN |
+|
+71045 |
+NIEUWERKERKEN |
+6 865 |
+NIEUWERKERKEN |
+|
+NIEUWERKERKEN |
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+HASSELT |
+|
+SINT-TRUIDEN |
+|
+73022 |
+HEERS |
+7 205 |
+HEERS |
+|
+HEERS |
+|
+
+HASSELT |
+|
+SINT-TRUIDEN |
+|
+71017 |
+GINGELOM |
+8 377 |
+GINGELOM |
+|
+GINGELOM |
+|
+
+GENK |
+254 393 |
+GENK |
+104 473 |
+71016 |
+GENK |
+65 691 |
+GENK |
+104 473 |
+GENK |
+104 473 |
+
+GENK |
+|
+GENK |
+|
+71002 |
+AS |
+8 164 |
+AS |
+|
+AS |
+|
+
+GENK |
+|
+GENK |
+|
+72042 |
+OUDSBERGEN |
+23 379 |
+OUDSBERGEN |
+|
+OUDSBERGEN |
+|
+
+GENK |
+|
+GENK |
+|
+71067 |
+ZUTENDAAL |
+7 239 |
+ZUTENDAAL |
+|
+ZUTENDAAL |
+|
+
+GENK |
+|
+MAASMECHELEN |
+83 776 |
+73107 |
+MAASMECHELEN |
+37 696 |
+MAASMECHELEN |
+83 776 |
+MAASMECHELEN |
+83 776 |
+
+GENK |
+|
+MAASMECHELEN |
+|
+73042 |
+LANAKEN |
+25 793 |
+LANAKEN |
+|
+LANAKEN |
+|
+
+GENK |
+|
+MAASMECHELEN |
+|
+72041 |
+DILSEN-STOKKEM |
+20 287 |
+DILSEN-STOKKEM |
+|
+DILSEN-STOKKEM |
+|
+
+GENK |
+|
+MAASEIK |
+37 442 |
+72021 |
+MAASEIK |
+25 133 |
+MAASEIK |
+37 442 |
+MAASEIK |
+37 442 |
+
+GENK |
+|
+MAASEIK |
+|
+72018 |
+KINROOI |
+12 309 |
+KINROOI |
+|
+KINROOI |
+|
+
+GENK |
+|
+BREE |
+28 702 |
+72004 |
+BREE |
+15 785 |
+BREE |
+28 702 |
+BREE |
+28 702 |
+
+GENK |
+|
+BREE |
+|
+72003 |
+BOCHOLT |
+12 917 |
+BOCHOLT |
+|
+BOCHOLT |
+|
+
+ANTWERPEN |
+938 035 |
+ANTWERPEN |
+527 582 |
+11002 |
+ANTWERPEN |
+527 582 |
+ANTWERPEN (ANT-C) |
+527 582 |
+ANTWERPEN (ANT-C) |
+527 582 |
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+ANTWERPEN |
+|
+SCHILDE |
+172 533 |
+11039 |
+*SCHILDE* |
+19 434 |
+*SCHILDE *(ANT-NO1) |
+41 390 |
+*SCHILDE *(ANT-NO1) |
+41 390 |
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11050 |
+WIJNEGEM |
+9 365 |
+WIJNEGEM (ANT-NO1) |
+|
+WIJNEGEM (ANT-NO1) |
+|
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11052 |
+WOMMELGEM |
+12 591 |
+WOMMELGEM (ANT-NO1) |
+|
+WOMMELGEM (ANT-NO1) |
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11040 |
+SCHOTEN |
+34 063 |
+*SCHOTEN* (ANT-NO3) |
+34 063 |
+*SCHOTEN* (ANT-NO3) |
+34 063 |
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11057 |
+MALLE |
+15 158 |
+*MALLE* (ANT-NO2) |
+65 456 |
+*MALLE* (ANT-NO2) |
+36 922 |
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11055 |
+ZOERSEL |
+21 764 |
+ZOERSEL (ANT-NO2) |
+|
+ZOERSEL (ANT-NO2) |
+|
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11009 |
+BRECHT |
+28 534 |
+BRECHT (ANT-NO2) |
+|
+*BRECHT* (ANT-NO4) |
+28 534 |
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11035 |
+RANST |
+18 856 |
+*RANST * |
+31 624 |
+*RANST * |
+31 624 |
+
+ANTWERPEN |
+|
+SCHILDE |
+|
+11054 |
+ZANDHOVEN |
+12 768 |
+ZANDHOVEN |
+|
+ZANDHOVEN |
+|
+
+ANTWERPEN |
+|
+BRASSCHAAT |
+140 112 |
+11008 |
+BRASSCHAAT |
+37 673 |
+BRASSCHAAT (BRA-C) |
+37 673 |
+BRASSCHAAT (BRA-C) |
+37 673 |
+
+ANTWERPEN |
+|
+BRASSCHAAT |
+|
+11023 |
+KAPELLEN |
+26 745 |
+*KAPELLEN* (BRA-N1) |
+45 260 |
+*KAPELLEN* (BRA-N1) |
+45 260 |
+
+ANTWERPEN |
+|
+BRASSCHAAT |
+|
+11044 |
+STABROEK |
+18 515 |
+STABROEK (BRA-N1) |
+|
+STABROEK (BRA-N1) |
+|
+
+ANTWERPEN |
+|
+BRASSCHAAT |
+|
+11022 |
+KALMTHOUT |
+18 336 |
+*KALMTHOUT* (BRA-N2) |
+36 951 |
+*KALMTHOUT* (BRA-N2) |
+36 951 |
+
+ANTWERPEN |
+|
+BRASSCHAAT |
+|
+11016 |
+ESSEN |
+18 615 |
+ESSEN (BRA-N2) |
+|
+ESSEN (BRA-N2) |
+|
+
+ANTWERPEN |
+|
+BRASSCHAAT |
+|
+11053 |
+WUUSTWEZEL |
+20 228 |
+WUUSTWEZEL |
+20 228 |
+WUUSTWEZEL |
+20 228 |
+
+ANTWERPEN |
+|
+MORTSEL |
+97 808 |
+11029 |
+MORTSEL |
+25 551 |
+MORTSEL (MOR-C) |
+68 114 |
+MORTSEL (MOR-C) |
+68 114 |
+
+ANTWERPEN |
+|
+MORTSEL |
+|
+11004 |
+BOECHOUT |
+12 844 |
+BOECHOUT (MOR-C) |
+|
+BOECHOUT (MOR-C) |
+|
+
+ANTWERPEN |
+|
+MORTSEL |
+|
+11021 |
+HOVE |
+8 141 |
+HOVE (MOR-C) |
+|
+HOVE (MOR-C) |
+|
+
+ANTWERPEN |
+|
+MORTSEL |
+|
+11013 |
+EDEGEM |
+21 578 |
+EDEGEM (MOR-C) |
+|
+EDEGEM (MOR-C) |
+|
+
+ANTWERPEN |
+|
+MORTSEL |
+|
+11024 |
+KONTICH |
+20 873 |
+*KONTICH* (MOR-ZW) |
+29 694 |
+*KONTICH* (MOR-ZW) |
+29 694 |
+
+ANTWERPEN |
+|
+MORTSEL |
+|
+11025 |
+LINT |
+8 821 |
+LINT (MOR-ZW) |
+|
+LINT (MOR-ZW) |
+|
+
+MECHELEN |
+414 021 |
+MECHELEN |
+154 355 |
+12025 |
+MECHELEN |
+84 523 |
+MECHELEN (MECH-C) |
+84 523 |
+MECHELEN (MECH-C) |
+84 523 |
+
+MECHELEN |
+|
+MECHELEN |
+|
+12035 |
+SINT-KATELIJNE-WAVER |
+20 609 |
+*SINT-KATELIJNE-WAVER* (MECH-NO) |
+69 832 |
+*SINT-KATELIJNE-WAVER *(MECH-NO) |
+69 832 |
+
+MECHELEN |
+|
+MECHELEN |
+|
+12009 |
+DUFFEL |
+17 292 |
+DUFFEL (MECH-NO) |
+|
+DUFFEL (MECH-NO) |
+|
+
+MECHELEN |
+|
+MECHELEN |
+|
+12005 |
+BONHEIDEN |
+14 704 |
+BONHEIDEN (MECH-NO) |
+|
+BONHEIDEN (MECH-NO) |
+|
+
+MECHELEN |
+|
+MECHELEN |
+|
+12029 |
+PUTTE |
+17 227 |
+PUTTE (MECH-NO) |
+|
+PUTTE (MECH-NO) |
+|
+
+MECHELEN |
+|
+LIER |
+110 869 |
+12021 |
+LIER |
+34 905 |
+LIER (LIER-C) |
+34 905 |
+LIER (LIER-C) |
+34 905 |
+
+MECHELEN |
+|
+LIER |
+|
+12002 |
+BERLAAR |
+11 203 |
+*BERLAAR (LIER-O)* |
+33 854 |
+*BERLAAR (LIER-O)* |
+33 854 |
+
+MECHELEN |
+|
+LIER |
+|
+12026 |
+NIJLEN |
+22 651 |
+NIJLEN (LIER-O) |
+|
+NIJLEN (LIER-O) |
+|
+
+MECHELEN |
+|
+LIER |
+|
+12014 |
+HEIST-OP-DEN-BERG |
+42 110 |
+HEIST-OP-DEN-BERG |
+42 110 |
+HEIST-OP-DEN-BERG |
+42 110 |
+
+MECHELEN |
+|
+BOOM |
+148 797 |
+11005 |
+BOOM |
+17 737 |
+BOOM (BOOM-C) |
+68 758 |
+BOOM (BOOM-C) |
+68 758 |
+
+MECHELEN |
+|
+BOOM |
+|
+11037 |
+RUMST |
+15 140 |
+RUMST (BOOM-C) |
+|
+RUMST (BOOM-C) |
+|
+
+MECHELEN |
+|
+BOOM |
+|
+11030 |
+NIEL |
+10 136 |
+NIEL (BOOM-C) |
+|
+NIEL (BOOM-C) |
+|
+
+MECHELEN |
+|
+BOOM |
+|
+12040 |
+WILLEBROEK |
+25 745 |
+WILLEBROEK (BOOM-C) |
+|
+WILLEBROEK (BOOM-C) |
+|
+
+MECHELEN |
+|
+BOOM |
+|
+11001 |
+AARTSELAAR |
+14 262 |
+*AARTSELAAR* (BOOM-N) |
+33 669 |
+*AARTSELAAR* (BOOM-N) |
+33 669 |
+
+MECHELEN |
+|
+BOOM |
+|
+11018 |
+HEMIKSEM |
+11 148 |
+HEMIKSEM BOOM-N) |
+|
+HEMIKSEM BOOM-N) |
+|
+
+MECHELEN |
+|
+BOOM |
+|
+11038 |
+SCHELLE |
+8 259 |
+SCHELLE (BOOM-N) |
+|
+SCHELLE (BOOM-N) |
+|
+
+MECHELEN |
+|
+BOOM |
+|
+12007 |
+BORNEM |
+21 039 |
+*BORNEM* (BOOM-Z) |
+46 370 |
+*BORNEM* (BOOM-Z) |
+46 370 |
+
+MECHELEN |
+|
+BOOM |
+|
+12041 |
+PUURS-SINT-AMANDS |
+25 331 |
+PUURS-SINT-AMANDS (BOOM-Z) |
+|
+PUURS-SINT-AMANDS (BOOM-Z) |
+|
+
+TURNHOUT |
+453 123 |
+TURNHOUT |
+170 049 |
+13040 |
+TURNHOUT |
+42 965 |
+TURNHOUT (TUR-C) |
+60 363 |
+TURNHOUT (TUR-C) |
+60 363 |
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13002 |
+BAARLE-HERTOG |
+2 663 |
+BAARLE-HERTOG (TUR-C) |
+|
+BAARLE-HERTOG (TUR-C) |
+|
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13035 |
+RAVELS |
+14 735 |
+RAVELS (TUR-C) |
+|
+RAVELS (TUR-C) |
+|
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13031 |
+OUD-TURNHOUT |
+13 307 |
+*OUD-TURNHOUT* (TUR-O) |
+37 545 |
+*OUD-TURNHOUT* (TUR-O) |
+37 545 |
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13001 |
+ARENDONK |
+13 142 |
+ARENDONK (TUR-O) |
+|
+ARENDONK (TUR-O) |
+|
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13036 |
+RETIE |
+11 096 |
+RETIE (TUR-O) |
+|
+RETIE (TUR-O) |
+|
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13004 |
+BEERSE |
+17 829 |
+*BEERSE* (TUR-W) |
+37 406 |
+*BEERSE* (TUR-W) |
+37 406 |
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13023 |
+MERKSPLAS |
+8 642 |
+MERKSPLAS (TUR-W) |
+|
+MERKSPLAS (TUR-W) |
+|
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13046 |
+VOSSELAAR |
+10 935 |
+VOSSELAAR (TUR-W) |
+|
+VOSSELAAR (TUR-W) |
+|
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13017 |
+KASTERLEE |
+18 331 |
+*KASTERLEE* (TUR-Z) |
+34 735 |
+*KASTERLEE* (TUR-Z) |
+34 735 |
+
+TURNHOUT |
+|
+TURNHOUT |
+|
+13019 |
+LILLE |
+16 404 |
+LILLE (TUR-Z) |
+|
+LILLE (TUR-Z) |
+|
+
+TURNHOUT |
+|
+HOOGSTRATEN |
+33 006 |
+13014 |
+HOOGSTRATEN |
+21 183 |
+HOOGSTRATEN |
+33 006 |
+HOOGSTRATEN |
+33 006 |
+
+TURNHOUT |
+|
+HOOGSTRATEN |
+|
+13037 |
+RIJKEVORSEL |
+11 823 |
+RIJKEVORSEL |
+|
+RIJKEVORSEL |
+|
+
+TURNHOUT |
+|
+MOL |
+67 622 |
+13025 |
+MOL |
+36 034 |
+MOL |
+67 622 |
+MOL |
+67 622 |
+
+TURNHOUT |
+|
+MOL |
+|
+13006 |
+DESSEL |
+9 420 |
+DESSEL |
+|
+DESSEL |
+|
+
+TURNHOUT |
+|
+MOL |
+|
+13003 |
+BALEN |
+22 168 |
+BALEN |
+|
+BALEN |
+|
+
+TURNHOUT |
+|
+GEEL |
+114 689 |
+13008 |
+GEEL |
+39 225 |
+GEEL |
+114 689 |
+GEEL (GEEL-C) |
+65 238 |
+
+TURNHOUT |
+|
+GEEL |
+|
+13021 |
+MEERHOUT |
+10 162 |
+MEERHOUT |
+|
+MEERHOUT (GEEL-C) |
+|
+
+TURNHOUT |
+|
+GEEL |
+|
+13053 |
+LAAKDAL |
+15 851 |
+LAAKDAL |
+|
+LAAKDAL (GEEL-C) |
+|
+
+TURNHOUT |
+|
+GEEL |
+|
+13049 |
+WESTERLO |
+24 705 |
+WESTERLO |
+|
+*WESTERLO *(GEEL-ZO) |
+49 451 |
+
+TURNHOUT |
+|
+GEEL |
+|
+13016 |
+HULSHOUT |
+10 255 |
+HULSHOUT |
+|
+HULSHOUT (GEEL-ZO) |
+|
+
+TURNHOUT |
+|
+GEEL |
+|
+13013 |
+HERSELT |
+14 491 |
+HERSELT |
+|
+HERSELT (GEEL-ZO) |
+|
+
+TURNHOUT |
+|
+HERENTALS |
+67 757 |
+13011 |
+HERENTALS |
+27 728 |
+HERENTALS (HER-C) |
+67 757 |
+HERENTALS (HER-C) |
+67 757 |
+
+TURNHOUT |
+|
+HERENTALS |
+|
+13010 |
+GROBBENDONK |
+11 204 |
+GROBBENDONK (HER-C) |
+|
+GROBBENDONK (HER-C) |
+|
+
+TURNHOUT |
+|
+HERENTALS |
+|
+13012 |
+HERENTHOUT |
+8 806 |
+HERENTHOUT (HER-C) |
+|
+HERENTHOUT (HER-C) |
+|
+
+TURNHOUT |
+|
+HERENTALS |
+|
+13044 |
+VORSELAAR |
+7 777 |
+VORSELAAR (HER-C) |
+|
+VORSELAAR (HER-C) |
+|
+
+TURNHOUT |
+|
+HERENTALS |
+|
+13029 |
+OLEN |
+12 242 |
+OLEN (HER-C) |
+|
+OLEN (HER-C) |
+|
+
+SINT-NIKLAAS |
+260 003 |
+SINT-NIKLAAS |
+176 932 |
+46021 |
+SINT-NIKLAAS |
+75 208 |
+SINT-NIKLAAS (ST-NI-C) |
+75 208 |
+SINT-NIKLAAS (ST-NI-C) |
+75 208 |
+
+SINT-NIKLAAS |
+|
+SINT-NIKLAAS |
+|
+42008 |
+HAMME |
+24 702 |
+*HAMME* (ST-NI-ZW) |
+35 438 |
+*HAMME* (ST-NI-ZW) |
+35 438 |
+
+SINT-NIKLAAS |
+|
+SINT-NIKLAAS |
+|
+42023 |
+WAASMUNSTER |
+10 736 |
+WAASMUNSTER (ST-NI-ZW) |
+|
+WAASMUNSTER (ST-NI-ZW) |
+|
+
+SINT-NIKLAAS |
+|
+SINT-NIKLAAS |
+|
+46020 |
+SINT-GILLIS-WAAS |
+19 204 |
+*SINT-GILLIS-WAAS* (ST-NI-N) |
+37 092 |
+*SINT-GILLIS-WAAS* (ST-NI-N) |
+37 092 |
+
+SINT-NIKLAAS |
+|
+SINT-NIKLAAS |
+|
+46024 |
+STEKENE |
+17 888 |
+STEKENE (ST-NI-N) |
+|
+STEKENE (ST-NI-N) |
+|
+
+SINT-NIKLAAS |
+|
+SINT-NIKLAAS |
+|
+46025 |
+TEMSE |
+29 194 |
+*TEMSE* (ST-NI-ZO) |
+29 194 |
+*TEMSE* (ST-NI-ZO) |
+29 194 |
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+SINT-NIKLAAS |
+|
+BEVEREN-KRUIBEKE-ZWIJNDRECHT |
+83 071 |
+46030 |
+BEVEREN-KRUIBEKE-ZWIJNDRECHT |
+83 071 |
+BEVEREN-KRUIBEKE-ZWIJNDRECHT |
+83 071 |
+BEVEREN-KRUIBEKE-ZWIJNDRECHT |
+83 071 |
+
+BRUSSEL |
+|
+ASSE |
+156 921 |
+23002 |
+ASSE |
+32 402 |
+ASSE (ASSE-C) |
+62 693 |
+ASSE (ASSE-C) |
+62 693 |
+
+BRUSSEL |
+|
+ASSE |
+|
+23060 |
+OPWIJK |
+14 208 |
+OPWIJK (ASSE-C) |
+|
+OPWIJK (ASSE-C) |
+|
+
+BRUSSEL |
+|
+ASSE |
+|
+23052 |
+MERCHTEM |
+16 083 |
+MERCHTEM (ASSE-C) |
+|
+MERCHTEM (ASSE-C) |
+|
+
+BRUSSEL |
+|
+ASSE |
+|
+23086 |
+TERNAT |
+15 286 |
+*TERNAT* (ASSE-ZW) |
+52 778 |
+*TERNAT *(ASSE-ZW) |
+52 778 |
+
+BRUSSEL |
+|
+ASSE |
+|
+23044 |
+LIEDEKERKE |
+12 919 |
+LIEDEKERKE (ASSE-ZW) |
+|
+LIEDEKERKE (ASSE-ZW) |
+|
+
+BRUSSEL |
+|
+ASSE |
+|
+23097 |
+ROOSDAAL |
+11 494 |
+ROOSDAAL (ASSE-ZW) |
+|
+ROOSDAAL (ASSE-ZW) |
+|
+
+BRUSSEL |
+|
+ASSE |
+|
+23105 |
+AFFLIGEM |
+13 079 |
+AFFLIGEM (ASSE-ZW) |
+|
+AFFLIGEM (ASSE-ZW) |
+|
+
+BRUSSEL |
+|
+ASSE |
+|
+23016 |
+DILBEEK |
+41 450 |
+*DILBEEK *(ASSE-O) |
+41 450 |
+*DILBEEK *(ASSE-O) |
+41 450 |
+
+BRUSSEL |
+|
+VILVOORDE |
+191 960 |
+23088 |
+VILVOORDE |
+43 017 |
+VILVOORDE (VILV-C) |
+92 773 |
+VILVOORDE (VILV-C) |
+92 773 |
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23047 |
+MACHELEN |
+14 764 |
+MACHELEN (VILV-C) |
+|
+MACHELEN (VILV-C) |
+|
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23081 |
+STEENOKKERZEEL |
+11 924 |
+STEENOKKERZEEL (VILV-C) |
+|
+STEENOKKERZEEL (VILV-C) |
+|
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23096 |
+ZEMST |
+23 068 |
+ZEMST (VILV-C) |
+|
+ZEMST (VILV-C) |
+|
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23025 |
+GRIMBERGEN |
+36 742 |
+*GRIMBERGEN* (VILV-W) |
+*99 187* |
+*GRIMBERGEN *(VILV-W) |
+99 187 |
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23050 |
+MEISE |
+18 742 |
+MEISE (VILV-W) |
+|
+MEISE (VILV-W) |
+|
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23045 |
+LONDERZEEL |
+18 274 |
+LONDERZEEL (VILV-W) |
+|
+LONDERZEEL (VILV-W) |
+|
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23039 |
+KAPELLE-OP-DEN-BOS |
+9 370 |
+KAPELLE-OP-DEN- (VILV-W) |
+|
+KAPELLE-OP-DEN- (VILV-W) |
+|
+
+BRUSSEL |
+|
+VILVOORDE |
+|
+23102 |
+WEMMEL |
+16 059 |
+WEMMEL (VILV-W) |
+|
+WEMMEL (VILV-W) |
+|
+
+BRUSSEL |
+|
+HALLE |
+164 948 |
+23027 |
+HALLE |
+38 289 |
+HALLE (HAL-C) |
+71 801 |
+HALLE (HAL-C) |
+71 801 |
+
+BRUSSEL |
+|
+HALLE |
+|
+23077 |
+SINT-PIETERS-LEEUW |
+33 512 |
+SINT-PIETERS-LE (HAL-C) |
+|
+SINT-PIETERS-LE (HAL-C) |
+|
+
+BRUSSEL |
+|
+HALLE |
+|
+23064 |
+PEPINGEN |
+4 424 |
+PEPINGEN (HAL-W) |
+|
+PEPINGEN (HAL-C) |
+|
+
+BRUSSEL |
+|
+HALLE |
+|
+23104 |
+LENNIK |
+9 033 |
+*LENNIK* (HAL-W) |
+40 107 |
+*LENNIK* (HAL-W) |
+40 107 |
+
+BRUSSEL |
+|
+HALLE |
+|
+23106 |
+PAJOTTEGEM |
+24 499 |
+PAJOTTEGEM (HAL-W) |
+|
+PAJOTTEGEM (HAL-W) |
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+BRUSSEL |
+|
+HALLE |
+|
+23009 |
+BEVER |
+2 151 |
+BEVER (HAL-W) |
+|
+BEVER (HAL-W) |
+|
+
+BRUSSEL |
+|
+HALLE |
+|
+23003 |
+BEERSEL |
+24 745 |
+*BEERSEL * (HAL-O) |
+53 040 |
+*BEERSEL * (HAL-O) |
+53 040 |
+
+BRUSSEL |
+|
+HALLE |
+|
+23098 |
+DROGENBOS |
+5 372 |
+DROGENBOS (HAL-O) |
+|
+DROGENBOS (HAL-O) |
+|
+
+BRUSSEL |
+|
+HALLE |
+|
+23100 |
+LINKEBEEK |
+4 752 |
+LINKEBEEK (HAL-O) |
+|
+LINKEBEEK (HAL-O) |
+|
+
+BRUSSEL |
+|
+HALLE |
+|
+23101 |
+SINT-GENESIUS-RODE |
+18 171 |
+ST-GENESIUS-ROD (HAL-O) |
+|
+ST-GENESIUS-ROD (HAL-O) |
+|
+
+BRUSSEL |
+|
+TERVUREN |
+118 288 |
+24104 |
+TERVUREN |
+21 572 |
+*TERVUREN *(BRUS-O) |
+82 414 |
+*TERVUREN* (BRUS-O) |
+82 414 |
+
+BRUSSEL |
+|
+TERVUREN |
+|
+23094 |
+ZAVENTEM |
+33 034 |
+ZAVENTEM (BRUS-O) |
+|
+ZAVENTEM (BRUS-O) |
+|
+
+BRUSSEL |
+|
+TERVUREN |
+|
+23099 |
+KRAAINEM |
+13 713 |
+KRAAINEM (BRUS-O) |
+|
+KRAAINEM (BRUS-O) |
+|
+
+BRUSSEL |
+|
+TERVUREN |
+|
+23103 |
+WEZEMBEEK-OPPEM |
+14 095 |
+WEZEMBEEK-OPPEM (BRUS-O) |
+|
+WEZEMBEEK-OPPEM (BRUS-O) |
+|
+
+BRUSSEL |
+|
+TERVUREN |
+|
+23062 |
+OVERIJSE |
+24 959 |
+*OVERIJSE (BRUS-ZO)* |
+35 874 |
+*OVERIJSE (BRUS-ZO)* |
+35 874 |
+
+BRUSSEL |
+|
+TERVUREN |
+|
+23033 |
+HOEILAART |
+10 915 |
+HOEILAART (BRUS-ZO) |
+|
+HOEILAART (BRUS-ZO) |
+|
+
+BRUSSEL |
+632 117 |
+|
+6 477 804 |
+|
+|
+6 477 804 |
+|
+|
+|
+|
+
+|
+6 477 804 |
+|
+|
+|
+* * |
+|
+|
+|
+|
+|
