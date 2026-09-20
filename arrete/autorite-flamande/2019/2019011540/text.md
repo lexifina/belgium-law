@@ -1,191 +1,397 @@
-# 29 mars 2019. - Arrêté du Gouvernement flamand fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, [...] en réseaux et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, [...], en réseaux et locaux )<Intitulé modifié par AGF 2021-07-02/09 , art.1, 003; En vigueur : 01-01-2023
+# 29 MARS 2019. - Arrêté du Gouvernement flamand fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, [...] en réseaux et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, [...], en réseaux et locaux )<Intitulé modifié par AGF 2021-07-02/09 , art.1, 003; En vigueur : 01-01-2023
 
-29 MARS 2019. - Arrêté du Gouvernement flamand fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, régionaux, en réseaux et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, régionaux, en réseaux et locaux
+Article 1er.Pour la Communauté flamande, le nombre suivant d'organismes de radiodiffusion sonore privés par catégorie peut être agréé :
+1° [¹ 3]¹organismes de radiodiffusion sonore communautaires ;
+2° [¹ ...]¹
+3° [² 3]² organismes de radiodiffusion sonore en réseaux ;
+4° 132 organismes de radiodiffusion sonore locaux.
 
-LE GOUVERNEMENT FLAMAND, Vu le décret du 27 mars 2009 relatif à la radiodiffusion et à la télévision, l'article 133, § 2, alinéa 1er ;
+----------
+(1)<AGF 2021-07-02/09, art. 2, 003; En vigueur : 01-01-2023>
+(2)<AGF 2023-09-29/10, art. 2, 004; En vigueur : 25-12-2023>
 
-Vu l'arrêté du Gouvernement flamand du 1er septembre 2006 fixant le nombre de radiodiffuseurs privés communautaires, régionaux et locaux qui peuvent être agréés et déterminant les plans de fréquences et les paquets de fréquences et les fréquences mis à disposition des radiodiffuseurs privés communautaires, régionaux et locaux ;
+Art. 2.Le plan de fréquences repris à l'annexe 1re au présent arrêté est fixé pour les organismes de radiodiffusion sonore privés communautaires, [¹ ...]¹ en réseaux et locaux.
 
-Vu l'arrêté du Gouvernement flamand du 21 décembre 2012 établissant un plan des fréquences et fixant les fréquences mises à disposition des radiodiffuseurs privés communautaires et locaux ;
-
-Vu l'arrêté du Gouvernement flamand du 19 janvier 2018 établissant un plan des fréquences et fixant les fréquences mises à disposition des organismes de radiodiffusion privés régionaux et communautaires ;
-
-Vu l'avis de l'Inspection des Finances, rendu le 5 novembre 2018 ;
-
-Vu l'avis du Conseil sectoriel des Médias du Conseil stratégique de la Culture, de la Jeunesse, des Sports et des Médias du 7 décembre 2018 ;
-
-Vu l'avis n° 65.083/3 du Conseil d'Etat, donné le 4 février 2019 ;
-
-Vu la consultation sur le présent arrêté, organisée par le Département de la Culture, de la Jeunesse et des Médias de l'Autorité flamande entre le 12 novembre 2018 et le 11 décembre 2018 et le rapport correspondant de cette consultation ;
-
-Vu la deuxième consultation sur le présent arrêté, organisée par le Département de la Culture, de la Jeunesse et des Médias de l'Autorité flamande entre le 12 février 2019 et le 13 mars 2019 et le rapport correspondant de cette consultation ;
-
-Considérant que le présent arrêté vise à regrouper toutes les fréquences qui peuvent être attribuées à des organismes de radiodiffusion sonore privés flamands ;
-
-Considérant l'arrêté du Gouvernement flamand du 21 avril 2017 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, régionaux, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, régionaux, en réseau et locaux ;
-
-Considérant l'arrêté du Gouvernement flamand du 19 janvier 2018 établissant un plan des fréquences et fixant les fréquences mises à disposition des organismes de radiodiffusion privés régionaux et communautaires ; que pour des motifs de logique et de cohérence, le contenu du cet arrêté est repris dans le présent arrêté afin d'y inclure toutes les fréquences destinées aux organismes de radiodiffusion privés ;
-
-Considérant l'arrêt du Conseil d'Etat n° 242.804 du 25 octobre 2018 ; considérant que cet arrêt a annulé à cette date l'arrêté du Gouvernement flamand du 21 avril 2017 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, régionaux, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, régionaux, en réseau et locaux ;
-
-Considérant que l'annulation de l'ensemble du plan de fréquences résulte de et se fonde sur l'absence d'un certain nombre de fréquences qui n'ont pas été incluses dans le plan de fréquences ; que le Conseil d'Etat déclare à cet égard : « Toutefois, aucune information n'a été fournie sur les fréquences disponibles mais non incluses dans le plan de fréquences, ce qui constitue une restriction des droits d'utilisation des radiofréquences. Cela ne permet pas aux parties intéressées au sens de l'article 7, alinéa 1er, b), de la directive « autorisation » de se prononcer sur cette restriction. Les parties intéressées ne savaient pas quelles fréquences étaient disponibles mais n'étaient pas incluses dans le plan de fréquences et n'étaient donc pas mises à disposition.
-
-Elles n'ont donc pas été en mesure d'adopter une position motivée sur ce point.
-
-En outre, aucun document du dossier administratif ne présente un exposé des motifs pour lesquels ces fréquences ne sont pas incluses dans le plan de fréquences. Une tentative subséquente de la partie défenderesse, et seulement dans le dernier exposé, de fournir une justification a posteriori, ne peut remédier à cette situation. La possibilité envisagée également dans le dernier exposé que la restriction des droits d'utilisation soit réexaminée n'excuse pas non plus la méconnaissance des garanties procédurales prescrites. » Considérant que, pour ces motifs, le Conseil d'Etat annule le plan de fréquences ;
-
-Considérant cependant que le Conseil d'Etat déclare ;
-
-En tant que juge de la légalité, il ne revient pas au Conseil d'Etat de juger si des droits d'utilisation peuvent être accordés pour ces fréquences qui n'ont pas été mises à disposition et si elles doivent être incluses dans un plan de fréquences. L'Autorité flamande dispose d'un pouvoir d'appréciation discrétionnaire à cet égard. Il ne peut être exclu que « l'utilisation efficace des radiofréquences », visée à l'article 5, alinéa 5, de la directive « autorisation », s'oppose à l'inclusion dans le plan de fréquences. Cette appréciation revient à la partie défenderesse et non au Conseil d'Etat.
-
-Considérant qu'il ressort des passages précités de l'arrêt du Conseil d'Etat que l'Autorité flamande peut effectivement juger, sur la base de son pouvoir discrétionnaire, si certaines fréquences doivent ou peuvent être incluses dans la planification des fréquences sur la base d'une « utilisation efficace des radiofréquences » et de manière dûment motivée ;
-
-Considérant que, en ce qui concerne les fréquences incluses dans l'arrêté du 21 avril 2017, les consultations ont eu lieu et les étapes juridiques requises pour l'établissement de cet arrêté ont été parcourues (avis du Conseil sectoriel des Médias du Conseil de la Culture, de la Jeunesse, des Sports et des Médias et avis du Conseil d'Etat) ;
-
-Considérant les autres fréquences prévues dans les « documents [...] contenant des analyses et calculs techniques sur les fréquences FM mutuellement perturbatrices des deux communautés, en vue d'éliminer ou du moins de minimiser ces perturbations », comme le précise l'arrêt du Conseil d'Etat ; que ces analyses techniques proviennent de documents présentés par la partie requérante et concernent des bases de données obsolètes ;
-
-Considérant que les données techniques les plus récentes concernant les fréquences sont actuellement contenues dans l'accord de coopération du 31 août 2018 entre l'Etat fédéral, la Communauté flamande, la Communauté française et la Communauté germanophone relatif à la coordination des radiofréquences en matière de radiodiffusion dans la bande de fréquences 87,5-108 MHz, conformément à l'article 17 de la loi du 13 juin 2005 relative aux communications électroniques, que le Gouvernement flamand a approuvé une première fois le 20 juillet 2018 ; que les annexes à ces accords contiennent des fréquences qui ne sont pas incluses dans le plan de fréquences flamand du 21 avril 2017 ;
-
-Considérant que ces fréquences constituent la base de l'annulation par le Conseil d'Etat du plan de fréquences du 21 avril 2017 ;
-
-Rappelant le texte de l'arrêt : En tant que juge de la légalité, il ne revient pas au Conseil d'Etat de juger si des droits d'utilisation peuvent être accordés pour ces fréquences qui n'ont pas été mises à disposition et si elles doivent être incluses dans un plan de fréquences. L'Autorité flamande dispose d'un pouvoir d'appréciation discrétionnaire à cet égard. Il ne peut être exclu que « l'utilisation efficace des radiofréquences », visée à l'article 5, alinéa 5, de la directive « autorisation », s'oppose à l'inclusion dans le plan de fréquences. Cette appréciation revient à la partie défenderesse et non au Conseil d'Etat.
-
-Considérant que, en ce sens, un certain nombre de fréquences utilisées pour des autorisations d'émission temporaires et non incluses dans l'accord de coopération du 31 août 2018 entre l'Etat fédéral, la Communauté flamande, la Communauté française et la Communauté germanophone relatif à la coordination des radiofréquences en matière de radiodiffusion dans la bande de fréquences 87,5-108 MHz, conformément à l'article 17 de la loi du 13 juin 2005 relative aux communications électroniques, que le Gouvernement flamand a approuvé une première fois le 20 juillet 2018, ne peuvent pas non plus être incluses dans ce plan en raison de l'importance sociale et économique de certains événements et de l'octroi d'autorisations d'émission temporaires pour ces événements, sur la base notamment de l'article 193 du décret du 27 mars 2009 relatif à la radiodiffusion et à la télévision, qui prévoit et rend possibles de telles autorisations d'émission temporaires, délivrées par le VRM, pour des événements ;
-
-Considérant que les 26 fréquences suivantes sont prises en considération : Everberg 101.7 MHz, Kleine Brogel (AFN) 106.2 MHz, Audenarde 87.9 MHz, Audenarde 96.9 MHz, Anvers 102.6 MHz, Courtrai 103.2 MHz, Brussegem 95.2 MHz, Gand 87.6 MHz, Overijse 90.6 MHz, Veltem 94.4 MHz, Saint-Nicolas 94.7 MHz, Berlaar 95.3 MHz, Herentals 98.4 MHz, Tirlemont 98.9 MHz, Berlaar 99.6 MHz, Gand 102.5 MHz, Anvers 103.9 MHz, Zaventem 107.7 MHz, Brakel 88.8 MHz, Ninove 95.0 MHz, Tirlemont 96.5 MHz, Tirlemont 92.2 MHz, Maaseik 95.0 MHz, Roulers 97.40 MHz, Mol 100.4 MHz, Saint-Nicolas 102.6 MHz ;
-
-Considérant que la fréquence Brussegem 95.2 MHz fait l'objet de l'accord de coopération du 21 décembre 2018 entre la Communauté flamande et la Communauté germanophone concernant l'utilisation de la fréquence FM Brussegem 95.2 MHz par la BRF et n'est dès lors pas disponible pour les organismes de radiodiffusion sonore privés flamands ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que les fréquences Everberg 101.7 MHz et Kleine Brogel (AFN) 106.2 MHz sont des fréquences en service pour des puissances étrangères et ne sont dès lors pas disponibles pour les organismes de radiodiffusion sonore privés flamands ; qu'elles ne sont dès lors pas reprises dans le présent arrêté ;
-
-Considérant que les fréquences Audenarde 87.9 MHz, Audenarde 96.9 MHz et Courtrai 103.2 MHz n'ont pas été acceptées dans les coordinations internationales et ne peuvent dès lors pas être attribuées ; que, dans l'attente d'une nouvelle coordination par les autres autorités nationales et internationales, elles ne seront dès lors pas reprises dans le présent arrêté tant que cette nouvelle coordination ne sera pas approuvée ;
-
-Considérant que la fréquence Anvers 102.6 MHz a été modifiée au niveau international pour devenir Saint-Nicolas 102.6 MHz, comme indiqué ci-après ; que cette fréquence ne peut dès lors pas être attribuée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que la fréquence Gand 87.6 MHz est soumise à des restrictions de puissance depuis l'étranger et qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 0.5 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 2.8 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Overijse 90.6 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 1.4 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 7 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que la fréquence Veltem 94.4 MHz est soumise à des restrictions de puissance depuis l'étranger et qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 0.5 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 2.5 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que la fréquence Saint-Nicolas 94.7 MHz est soumise à des restrictions de puissance depuis l'étranger et qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 0.8 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 4 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Berlaar 95.3 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 1.5 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 7.4 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Herentals 98.4 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 0.16 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 0.79 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Tirlemont 98.9 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 1.25 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 6.31 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Berlaar 99.6 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 0.3 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 1.48 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Gand 102.5 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 1.66 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 8.32 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Anvers 103.9 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 1.34 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 6.7 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que, en ce qui concerne la fréquence Zaventem 107.7 MHz, une étude de compatibilité a montré qu'une éventuelle libération de cette fréquence entraîne des restrictions de puissance afin d'éviter toute interférence avec d'autres fréquences, de sorte que, en utilisant une antenne omnidirectionnelle, l'on dispose d'une puissance rayonnée effective de 1.18 Watt, ce qui donne une portée très limitée et, en utilisant une antenne dipôle, la puissance rayonnée effective maximale est de 5.89 Watt, ce qui donne également une portée très limitée ; qu'elle n'est dès lors pas reprise dans le présent arrêté ;
-
-Considérant que les fréquences Gand 87.6 MHz, Overijse 90.6 MHz, Veltem 94.4 MHz, Saint-Nicolas 94.7 MHz, Berlaar 95.3 MHz, Herentals 98.4 MHz, Tirlemont 98.9 MHz, Berlaar 99.6 MHz, Gand 102.5 MHz, Anvers 103.9 MHz, Zaventem 107.7 MHz ne sont pas des fréquences utilisables en permanence ; que la politique relative au nouveau paysage radiophonique vise notamment la viabilité des organismes de radiodiffusion sonore (locaux) sur la base de fréquences qui offrent une certaine étendue et, dans la plupart des cas, au moyen de paquets de fréquences composés de plusieurs fréquences regroupées en paquets, précisément afin de permettre la viabilité économique des organismes de radiodiffusion sonore ; que, dans l'état actuel des choses, la mise sur le marché de fréquences ayant des niveaux de puissance même minimes ou très limités, qui dans certains cas n'atteindraient même pas quelques centaines de mètres, ne serait pas conforme à cette politique ; qu'elles ne sont dès lors pas reprises dans le présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Brakel 88.8 MHz pourrait être mise à disposition avec une puissance de 79 Watt en utilisant une antenne omnidirectionnelle ou dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Ninove 95.0 MHz pourrait être mise à disposition avec une puissance rayonnée effective de 2.5 Watt en utilisant une antenne omnidirectionnelle et avec une puissance rayonnée effective maximale de 12.5 Watt en utilisant une antenne dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Tirlemont 96.5 MHz pourrait être mise à disposition avec une puissance rayonnée effective de 20 Watt en utilisant une antenne omnidirectionnelle et avec une puissance rayonnée effective maximale de 100 Watt en utilisant une antenne dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Tirlemont 92.2 MHz pourrait être mise à disposition avec une puissance rayonnée effective de 5 Watt en utilisant une antenne omnidirectionnelle et avec une puissance rayonnée effective maximale de 25 Watt en utilisant une antenne dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Maaseik 95.0 MHz pourrait être mise à disposition avec une puissance rayonnée effective de 15 Watt en utilisant une antenne omnidirectionnelle et avec une puissance rayonnée effective maximale de 63 Watt en utilisant une antenne dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Roulers 97.4 MHz pourrait être mise à disposition avec une puissance rayonnée effective de 39 Watt en utilisant une antenne omnidirectionnelle et avec une puissance rayonnée effective maximale de 100 Watt en utilisant une antenne dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Mol 100.4 MHz pourrait être mise à disposition avec une puissance rayonnée effective de 5 Watt en utilisant une antenne omnidirectionnelle et avec une puissance rayonnée effective maximale de 25 Watt en utilisant une antenne dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant qu'une étude de compatibilité a montré que, en cas d'une éventuelle libération, la fréquence Saint-Nicolas 102.6 MHz pourrait être mise à disposition avec une puissance rayonnée effective de 9.33 Watt en utilisant une antenne omnidirectionnelle et avec une puissance rayonnée effective maximale de 47 Watt en utilisant une antenne dipôle ; que cette fréquence pourrait dès lors servir à un usage privé et est par conséquent ajoutée au présent arrêté ;
-
-Considérant les résultats de l'étude de compatibilité, tels que disponibles sur le site internet du Département de la Culture, de la Jeunesse et des Médias de l'Autorité flamande ;
-
-Sur proposition du ministre flamand de la Culture, des Médias, de la Jeunesse et des Affaires bruxelloises ;
-
-Après délibération, Arrête :
-
-Article 1er.Pour la Communauté flamande, le nombre suivant d'organismes de radiodiffusion sonore privés par catégorie peut être agréé : 1° 2 organismes de radiodiffusion sonore communautaires ;2° 1 organisme de radiodiffusion sonore régional par province ;3° 4 organismes de radiodiffusion sonore en réseaux ;4° 132 organismes de radiodiffusion sonore locaux.
-
-Art. 2. Le plan de fréquences repris à l'annexe 1re au présent arrêté est fixé pour les organismes de radiodiffusion sonore privés communautaires, régionaux, en réseaux et locaux.
+----------
+(1)<AGF 2021-07-02/09, art. 3, 003; En vigueur : 01-01-2023>
 
 Art. 3. A chacun des organismes de radiodiffusion sonore communautaires est mis à disposition l'un des paquets de fréquences mentionnés dans la liste reprise à l'annexe 2 au présent arrêté.
 
-Art. 4. A chacun des organismes de radiodiffusion sonore régionaux par province sont mises à disposition les fréquences mentionnées dans la liste reprise à l'annexe 3 au présent arrêté.
+Art. 4.
+<Abrogé par AGF 2021-07-02/09, art. 3, 003; En vigueur : 01-01-2023>
 
 Art. 5. A chacun des organismes de radiodiffusion sonore en réseaux est mis à disposition l'un des paquets de fréquences mentionnés dans la liste reprise à l'annexe 4 au présent arrêté.
 
 Art. 6. A chacun des organismes de radiodiffusion sonore locaux est mis à disposition l'un des paquets de fréquences mentionnés dans la liste reprise à l'annexe 5 au présent arrêté.
 
-Art. 7. Les dispositions réglementaires suivantes sont abrogées : 1° l'arrêté du Gouvernement flamand du 1er septembre 2006 fixant le nombre de radiodiffuseurs privés communautaires, régionaux et locaux qui peuvent être agréés et déterminant les plans de fréquences et les paquets de fréquences et les fréquences mis à disposition des radiodiffuseurs privés communautaires, régionaux et locaux ;2° l'arrêté du Gouvernement flamand du 21 décembre 2012 établissant un plan des fréquences et fixant les fréquences mises à disposition des radiodiffuseurs privés communautaires et locaux ;3° l'arrêté du Gouvernement flamand du 19 janvier 2018 établissant un plan des fréquences et fixant les fréquences mises à disposition des organismes de radiodiffusion privés régionaux et communautaires.
+Art. 6/1. [¹ La redistribution des fréquences FM libérées, visées à l'article 134/1 du décret du 27 mars 2009, n'est possible qu'au sein de la même catégorie d'organismes de radiodiffusion sonore privés agréés.
+L'optimisation de la réception des agréments existants exige que le degré de couverture initial de l'organisme de radiodiffusion sonore agréé soit augmenté.]¹
+
+----------
+(1)<Inséré par AGF 2026-09-04/02, art. 2, 005; En vigueur : 20-09-2026>
+
+Art. 7. Les dispositions réglementaires suivantes sont abrogées :
+1° l'arrêté du Gouvernement flamand du 1er septembre 2006 fixant le nombre de radiodiffuseurs privés communautaires, régionaux et locaux qui peuvent être agréés et déterminant les plans de fréquences et les paquets de fréquences et les fréquences mis à disposition des radiodiffuseurs privés communautaires, régionaux et locaux ;
+2° l'arrêté du Gouvernement flamand du 21 décembre 2012 établissant un plan des fréquences et fixant les fréquences mises à disposition des radiodiffuseurs privés communautaires et locaux ;
+3° l'arrêté du Gouvernement flamand du 19 janvier 2018 établissant un plan des fréquences et fixant les fréquences mises à disposition des organismes de radiodiffusion privés régionaux et communautaires.
 
 Art. 8. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
 
 Art. 9. Le ministre flamand ayant la politique des médias dans ses attributions est chargé de l'exécution du présent arrêté.
 
-Bruxelles, le 29 mars 2019.
+### ANNEXES.
 
-Le ministre-président du Gouvernement flamand, G. BOURGEOIS Le ministre flamand de la Culture, des Médias, de la Jeunesse et des Affaires bruxelloises, S. GATZ
+Art. N. (Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33606)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33607)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33608)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33609)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33610)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33611)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33612)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33613)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33614)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33615)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33616)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33617)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33618)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33619)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33620)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33621)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33622)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33623)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33624)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33625)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33626)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33627)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33628)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33629)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33630)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33631)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33632)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33633)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33634)
+(Image non reprise pour des raisons techniques, voir M.B. du 04-04-2019, p. 33635)
 
-Pour la consultation du tableau, voir image
+----------
+modifié par:
 
-Pour la consultation du tableau, voir image
+<AGF 2020-09-18/05, art. 1-2, 002; En vigueur: 24-10-2020>
+<AGF 2021-07-02/09, art. 5, 003; En vigueur : 14-08-2021>
+<AGF2021-07-02/09, art. 6, 003; En vigueur : 14-08-2021>
+<AGF2021-07-02/09, art. 7, 003; En vigueur : 14-08-2021>
+<AGF2021-07-02/09, art. 8, 003; En vigueur : 14-08-2021>
+<AGF2021-07-02/09, art. 9, 003; En vigueur: 14-08-2021>
+<AGF2021-07-02/09, art. 10, 003; En vigueur : 14-08-2021>
+<AGF2021-07-02/09, art. 11, 003; En vigueur : 14-08-2021>
 
-Pour la consultation du tableau, voir image
+Art. N1. [¹ Annexe 1re de l'arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 21 avril 2017 portant diverses dispositions d'exécution relatives aux organismes de radiodiffusion sonore communautaires, en réseau et locaux et modifiant divers arrêtés relatifs à la radiodiffusion sonore, et l'arrêté du Gouvernement flamand du 29 mars 2019 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, en réseau et locaux
+Annexe 1re de l'arrêté du Gouvernement flamand du 29 mars 2019 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, en réseau et locaux
+Annexe 1re. Plan de fréquences visé à l'article 2
 
-Pour la consultation du tableau, voir image
+Liste de fréquences flamandes pour radios privées Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 90.0 501 D 2. Alost 93.0 316 D 3. Alost 102.7 1995 D 4. Alost 104.2 1000 D 5. Alost 104.8 3162 D 6. Alost 105.1 100 D 7. Alost 106.7 100 D 8. Alost 107.8 87 D 9. Aalter 104.7 501 D 10. Aalter 105.0 100 D 11. Aalter 107.4 31 D 12. Aalter 107.8 100 ND 13. Aarschot 106.9 100 ND 14. Aarschot 107.2 100 ND 15. Aarschot 107.6 100 D 16. Affligem 107.1 100 ND 17. Anvers 92.9 501 D 18. Anvers 98.0 1000 D 19. Anvers 99.2 12 589 D 20. Anvers 103.4 7943 D 21. Anvers 104.2 1995 D 22. Anvers 104.6 3162 D 23. Anvers 105.4 10 D 24. Anvers 106.5 100 ND 25. Anvers 106.7 100 D 26. Anvers 107.0 32 D 27. Anvers 107.3 100 D 28. Anvers 107.4 65 D 29. Anvers 107.8 100 ND 30. Arendonk 106.8 100 D 31. Arendonk 107.9 100 ND 32. Asse 106.4 67 ND 33. Asse 107.5 100 D 34. Assenede 107.6 100 ND 35. Avelgem 107.0 100 D 36. Baelen 107.6 98 D 37. Beerse 106.9 100 D 38. Beerse 107.8 100 D 39. Beersel 105.6 100 D 40. Begijnendijk 107.9 100 ND 41. Beringen 92.8 1585 D 42. Beringen 98.4 1000 D 43. Beringen 106.4 100 ND 44. Berlaar 105.3 100 D 45. Berlaar 107.1 100 D 46. Berlare 107.4 100 D 47. Beveren-Kruibeke-Zwijndrecht 93.5 1995 D 48. Beveren-Kruibeke-Zwijndrecht 105.7 100 D 49. Beveren-Kruibeke-Zwijndrecht 106.1 100 ND 50. Beveren-Kruibeke-Zwijndrecht 107.2 100 ND 51. Bierbeek 105.3 100 D 52. Bilzen-Hoeselt 105.1 100 D 53. Bilzen-Hoeselt 106.2 100 D 54. Bilzen-Hoeselt 106.9 100 ND 55. Blankenberge 107.6 100 ND 56. Boom 106.9 100 D 57. Bornem 107.6 100 D 58. Brakel 88.8 79 D 59. Brakel 105.6 34 ND 60. Brasschaat 105.2 100 D 61. Brasschaat 105.6 100 ND 62. Brecht 107.6 100 D 63. Bree 99.3 1000 D 64. Bree 105.9 100 D 65. Bruges 88.1 1000 D 66. Bruges 91.3 3162 D 67. Bruges 102.7 3162 D 68. Bruges 103.3 1000 D 69. Bruges 105.3 100 D 70. Bruges 105.7 100 D 71. Bruges 106.0 100 D 72. Bruges 106.4 100 ND 73. Bruges 107.3 100 D 74. Bruges 107.7 100 D 75. Brussegem 95.6 631 D 76. Bruxelles 94.6 501 D 77. Bruxelles 98.1 3981 D 78. Bruxelles 98.8 3162 D 79. Bruxelles 102.5 1000 D 80. Bruxelles 102.8 1000 D 81. Bruxelles 103.4 31 623 D 82. Bruxelles 105.0 40 ND 83. Bruxelles 106.5 100 D 84. Bruxelles 107.9 100 D 85. De Haan 105.6 100 ND 86. La Panne 107.6 100 D 87. Deerlijk 105.7 100 D 88. Deerlijk 107.7 100 ND 89. Deinze 105.1 100 D 90. Deinze 106.2 100 D 91. Deinze 107.1 16 ND 92. Termonde 92.2 3162 D 93. Termonde 103.9 100 D 94. Termonde 106.3 100 D 95. Diepenbeek 106.5 100 D 96. Diest 103.3 1000 D 97. Diest 103.9 501 D 98. Diest 105.1 74 ND 99. Dixmude 88.9 1000 D 100. Dixmude 107.3 100 D 101. Dilbeek 105.9 100 D 102. Eeklo 102.6 1000 D 103. Eeklo 104.8 100 D 104. Eeklo 105.2 95 D 105. Eeklo 105.6 100 D 106. Eeklo 106.3 100 ND 107. Egem 94.0 1995 D 108. Egem 98.2 15 849 D 109. Egem 103.0 19 953 D 110. Egem 104.1 50 119 ND 111. Essen 105.5 100 D 112. Essen 107.5 100 D 113. Gavere 105.9 100 D 114. Gavere 107.9 100 D 115. Geel 107.0 100 ND 116. Genk 88.0 501 D 117. Genk 94.7 1000 D 118. Genk 102.5 50 119 ND 119. Genk 103.4 19 953 D 120. Genk 104.3 501 D 121. Genk 105.4 60 D 122. Genk 105.8 100 ND 123. Genk 107.4 100 ND 124. Gand 88.6 3162 D 125. Gand 92.8 1000 D 126. Gand 96.3 1995 D 127. Gand 99.4 3162 D 128. Gand 102.8 794 D 129. Gand 103.5 19 953 ND 130. Gand 103.8 1995 D 131. Gand 104.5 1000 D 132. Gand 104.9 96 D 133. Gand 105.3 100 ND 134. Gand 105.7 100 D 135. Gand 106.4 100 ND 136. Gand 107.3 100 D 137. Gand 107.7 40 ND 138. Grammont 104.9 40 ND 139. Grammont 106.9 100 D 140. Glabbeek 106.6 100 ND 141. Haaltert 105.8 100 D 142. Halen 105.5 100 D 143. Hal 105.2 100 D 144. Hamme 105.2 100 ND 145. Hamont-Achel 96.5 1259 D 146. Hasselt 96.8 501 D 147. Hasselt 99.2 501 D 148. Hasselt 103.8 1000 D 149. Hasselt 104.1 1995 D 150. Hasselt 104.7 1000 D 151. Hasselt 106.1 35 D 152. Hasselt 107.2 100 D 153. Hasselt 107.6 100 ND 154. Hechtel-Eksel 107.3 100 D 155. Hechtel-Eksel 107.7 100 ND 156. Heist-op-den-Berg 106.1 46 ND 157. Heist-op-den-Berg 106.8 100 D 158. Herent 106.7 100 D 159. Herentals 92.2 1995 D 160. Herentals 105.0 86 ND 161. Herentals 105.7 100 D 162. Herentals 107.7 95 D 163. Herenthout 107.4 40 D 164. Herck-la-Ville 107.9 100 D 165. Herzele 90.9 3981 D 166. Herzele 106.5 100 D 167. Heusden-Zolder 105.0 100 D 168. Heuvelland 93.2 316 D 169. Hoeilaart 105.8 100 ND 170. Hoogstraten 105.0 98 ND 171. Hoogstraten 105.4 100 D 172. Hoogstraten 105.8 100 D 173. Houthalen-Helchteren 107.0 100 ND 174. Hove 105.1 100 ND 175. Hulshout 106.5 100 ND 176. Ypres 101.0 19 953 D 177. Ypres 104.5 1000 D 178. Ypres 105.7 100 D 179. Ypres 106.4 100 D 180. Izegem 105.6 100 D 181. Izegem 107.6 100 ND 182. Kalmthout 107.9 100 D 183. Kampenhout 107.4 100 D 184. Kapellen 105.9 100 D 185. Kaprijke 107.2 100 ND 186. Kasterlee 91.4 501 D 187. Kasterlee 105.9 100 D 188. Kasterlee 106.6 100 D 189. Keerbergen 105.2 100 D 190. Kinrooi 105.1 100 D 191. Kinrooi 106.5 100 ND 192. Kinrooi 107.9 100 ND 193. Kluisbergen 105.0 100 D 194. Kluisbergen 107.4 63 D 195. Knokke-Heist 105.1 100 D 196. Knokke-Heist 105.8 100 D 197. Knokke-Heist 106.2 100 ND 198. Koekelare 105.8 100 D 199. Koksijde 104.8 316 D 200. Kortemark 106.6 100 D 201. Courtrai 88.0 7943 D 202. Courtrai 88.4 100 D 203. Courtrai 92.7 1995 D 204. Courtrai 104.4 501 D 205. Courtrai 105.3 100 D 206. Courtrai 106.4 100 D 207. Kuurne 104.9 100 D 208. Laakdal 107.8 100 D 209. Lanaken 106.0 100 D 210. Lanaken 107.1 85 D 211. Louvain 99.7 501 D 212. Louvain 102.6 794 D 213. Louvain 103.8 3162 D 214. Louvain 104.2 3162 D 215. Louvain 104.9 100 D 216. Louvain 105.6 100 D 217. Louvain 106.0 100 D 218. Louvain 107.1 100 D 219. Lichtervelde 93.6 19 953 D 220. Lierre 92.7 316 D 221. Lierre 106.4 100 ND 222. Lierre 107.5 100 D 223. Lille 107.3 100 ND 224. Linter 107.0 95 ND 225. Lokeren 105.9 100 ND 226. Lommel 95.9 501 D 227. Lommel 103.7 1995 D 228. Lommel 106.5 100 ND 229. Londerzeel 105.3 100 ND 230. Lubbeek 107.3 100 D 231. Lummen 88.8 1175 D 232. Lummen 107.5 80 D 233. Maaseik 95.0 63 D 234. Maaseik 105.6 100 ND 235. Maaseik 107.6 100 ND 236. Maasmechelen 106.7 100 ND 237. Maldegem 105.9 100 D 238. Maldegem 107.9 100 D 239. Malines 96.7 1995 D 240. Malines 99.0 1000 D 241. Malines 104.5 251 D 242. Malines 104.8 316 D 243. Malines 105.5 100 ND 244. Malines 105.9 100 D 245. Malines 106.2 100 D 246. Malines 106.6 100 ND 247. Meerhout 106.7 100 ND 248. Menin 89.9 100 D 249. Merchtem 87.8 100 D 250. Merelbeke-Melle 106.8 76 D 251. Merelbeke-Melle 107.5 98 D 252. Middelkerke 107.8 100 ND 253. Mol 100.4 25 D 254. Mol 105.2 100 D 255. Mol 105.6 100 D 256. Nieuport 106.1 100 ND 257. Nieuport 107.2 100 D 258. Ninove 95.0 12.5 D 259. Ninove 99.7 200 D 260. Ninove 106.2 87 ND 261. Ninove 106.6 59 D 262. Ostende 87.6 5012 D 263. Ostende 103.6 1000 D 264. Ostende 104.5 1000 D 265. Ostende 105.0 100 D 266. Ostende 105.4 65 D 267. Ostende 106.3 100 ND 268. Ostende 107.1 100 ND 269. Ostende 107.4 100 D 270. Oosterzele 107.2 80 D 271. Oostkamp 89.6 1995 D 272. Oostkamp 104.9 100 ND 273. Oostvleteren 88.3 1000 D 274. Audenarde 104.8 316 D 275. Audenarde 106.3 77 D 276. Oudsbergen 93.5 2512 D 277. Oudsbergen 103.0 1000 D 278. Oudsbergen 106.3 100 D 279. Oud-Turnhout 95.1 1000 D 280. Oud-Turnhout 103.9 501 D 281. Oud-Turnhout 104.2 200 D 282. Oud-Turnhout 104.5 1000 D 283. Oud-Turnhout 105.1 100 D 284. Oud-Turnhout 106.2 100 ND 285. Oud-Turnhout 107.5 100 ND 286. Overijse 107.8 100 ND 287. Peer 106.6 100 D 288. Pelt 104.2 100 D 289. Pepingen 103.9 100 D 290. Poperinge 107.5 100 ND 291. Ravels 106.0 100 ND 292. Ravels 107.1 100 ND 293. Retie 107.2 100 ND 294. Roulers 96.2 501 D 295. Roulers 97.4 100 D 296. Roulers 106.3 85 ND 297. Roulers 106.7 100 D 298. Roulers 107.2 21 D 299. Renaix 103.3 200 D 300. Roosdaal 105.5 67 ND 301. Montaigu-Zichem 99.0 1000 D 302. Montaigu-Zichem 104.4 158 D 303. Montaigu-Zichem 105.8 100 ND 304. Schoten 100.2 2512 D 305. Schoten 102.9 75 858 D 306. Schoten 106.3 100 D 307. Sint-Lievens-Houtem 105.4 98 ND 308. Saint-Nicolas 102.6 47 D 309. Saint-Nicolas 103.7 1585 D 310. Saint-Nicolas 105.3 100 D 311. Saint-Nicolas 106.4 80 D 312. Saint-Nicolas 106.8 100 ND 313. Saint-Nicolas 107.9 100 D 314. Sint-Pieters-Leeuw 95.5 1000 D 315. Sint-Pieters-Leeuw 103.1 50 119 ND 316. Saint-Trond 89.2 1000 D 317. Saint-Trond 96.9 1000 D 318. Saint-Trond 105.2 85 ND 319. Saint-Trond 106.3 100 ND 320. Staden 105.5 100 D 321. Steenokkerzeel 107.0 100 ND 322. Stekene 105.5 100 ND 323. Stekene 107.5 100 D 324. Tessenderlo-Ham 104.9 100 ND 325. Tessenderlo-Ham 106.0 100 ND 326. Tielt 105.8 100 ND 327. Tielt 106.5 100 D 328. Tielt 106.9 100 ND 329. Tielt-Winge 90.3 501 D 330. Tirlemont 92.2 25 D 331. Tirlemont 96.5 98 D 332. Tirlemont 105.0 85 D 333. Tirlemont 105.7 100 ND 334. Tirlemont 107.7 100 D 335. Tongres-Looz 89.1 3162 D 336. Tongres-Looz 94.8 1000 D 337. Tongres-Looz 105.6 100 D 338. Tongres-Looz 106.6 100 ND 339. Tongres-Looz 107.3 100 ND 340. Tongres-Looz 107.7 100 ND 341. Torhout 106.8 8 ND 342. Torhout 107.5 100 D 343. Torhout 107.9 100 ND 344. Turnhout 90.6 5012 D 345. Turnhout 105.5 100 D 346. Veltem 95.8 1000 D 347. Vilvorde 98.4 126 D 348. Vilvorde 105.7 32 ND 349. Fourons 97.4 251 D 350. Waregem 105.4 96 ND 351. Wellen 104.9 100 ND 352. Westerlo 93.5 1995 D 353. Westerlo 103.8 794 D 354. Westerlo 104.6 1000 D 355. Westerlo 105.4 100 ND 356. Westerlo 106.3 100 D 357. Wetteren 106.1 100 ND 358. Wevelgem 107.1 100 D 359. Wielsbeke 107.3 100 ND 360. Willebroek 104.9 100 D 361. Wortegem-Petegem 106.6 100 D 362. Wuustwezel 100.0 1000 D 363. Wuustwezel 103.7 1995 D 364. Wuustwezel 106.1 100 ND 365. Wuustwezel 107.2 100 ND 366. Zele 106.6 100 D 367. Zele 107.0 100 D 368. Zelzate 106.2 100 D 369. Zelzate 106.9 100 ND 370. Zoersel 104.9 100 D 371. Zonnebeke 105.0 100 ND 372. Zottegem 105.2 100 D 373. Zottegem 107.6 100 D
 
-Pour la consultation du tableau, voir image
+]¹
 
-Pour la consultation du tableau, voir image
+----------
+(1)<Inséré par AGF 2026-09-04/02, art. 3, 005; En vigueur : 20-09-2026>
 
-Pour la consultation du tableau, voir image
+Art. N2. [¹ Annexe 2 de l'arrêté du Gouvernement flamand modifiant l'arrêté du Gouvernement flamand du 21 avril 2017 portant diverses dispositions d'exécution relatives aux organismes de radiodiffusion sonore communautaires, en réseau et locaux et modifiant divers arrêtés relatifs à la radiodiffusion sonore, et l'arrêté du Gouvernement flamand du 29 mars 2019 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, en réseau et locaux
+Annexe 2 de l'arrêté du Gouvernement flamand du 29 mars 2019 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, en réseau et locaux
+Annexe 2. Liste des fréquences flamandes pour les organismes de radiodiffusion sonore communautaires, telle que visée à l'article 3
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences réseau communautaire 1 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 104.2 1000 D 2. Anvers 103.4 7943 D 3. Beringen 98.4 1000 D 4. Beveren-Kruibeke-Zwijndrecht 93.5 1995 D 5. Brussegem 95.6 631 D 6. Bruxelles 103.4 31 623 D 7. Termonde 92.2 3162 D 8. Diest 103.3 1000 D 9. Egem 104.1 50 119 ND 10. Genk 103.4 19 953 D 11. Gand 92.8 1000 D 12. Herzele 90.9 3981 D 13. Kasterlee 91.4 501 D 14. Louvain 99.7 501 D 15. Lommel 103.7 1995 D 16. Lummen 88.8 1175 D 17. Malines 96.7 1995 D 18. Ninove 99.7 200 D 19. Oudsbergen 93.5 2512 D 20. Saint-Trond 89.2 1000 D 21. Sint-Pieters-Leeuw 95.5 1000 D 22. Tielt-Winge 90.3 501 D 23. Tongres-Looz 89.1 3162 D 24. Turnhout 90.6 5012 D 25. Fourons 97.4 251 D 26. Westerlo 93.5 1995 D 27. Wuustwezel 103.7 1995 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences réseau communautaire 2 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 92.9 501 D 2. Anvers 99.2 12 589 D 3. Bruges 103.3 1000 D 4. Bruxelles 102.5 1000 D 5. Eeklo 104.8 100 D 6. Egem 103.0 19 953 D 7. Genk 102.5 50 119 ND 8. Gand 88.6 3162 D 9. Herentals 92.2 1995 D 10. Heuvelland 93.2 316 D 11. Lierre 92.7 316 D 12. Oostvleteren 88.3 1000 D 13. Oud-Turnhout 104.2 200 D 14. Sint-Pieters-Leeuw 103.1 50 119 ND 15. Veltem 95.8 1000 D 16. Wuustwezel 100.0 1000 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences réseau communautaire 3 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 104.8 3162 D 2. Beringen 92.8 1585 D 3. Bruges 88.1 1000 D 4. Bruxelles 98.1 3981 D 5. Egem 98.2 15 849 D 6. Genk 94.7 1000 D 7. Gand 103.5 19 953 ND 8. Hamont-Achel 96.5 1259 D 9. Hasselt 96.8 501 D 10. Ypres 101.0 19 953 D 11. Courtrai 88.0 7943 D 12. Louvain 103.8 3162 D 13. Lommel 95.9 501 D 14. Malines 104.5 251 D 15. Ostende 87.6 5012 D 16. Audenarde 104.8 316 D 17. Oudsbergen 103.0 1000 D 18. Oud-Turnhout 104.5 1000 D 19. Pelt 104.2 100 D 20. Renaix 103.3 200 D 21. Montaigu-Zichem 99.0 1000 D 22. Montaigu-Zichem 104.4 158 D 23. Schoten 102.9 75 858 D 24. Saint-Nicolas 103.7 1585 D 25. Saint-Trond 96.9 1000 D 26. Tongres-Looz 94.8 1000 D 27. Vilvorde 98.4 126 D 28. Westerlo 104.6 1000 D
 
-Pour la consultation du tableau, voir image
+]¹
 
-Pour la consultation du tableau, voir image
+----------
+(1)<Inséré par AGF 2026-09-04/02, art. 4, 005; En vigueur : 20-09-2026>
 
-Pour la consultation du tableau, voir image
+Art. N4. [¹ Annexe 4 de l'arrêté du Gouvernement flamand du 29 mars 2019 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, en réseau et locaux
+Annexe 4. Liste des fréquences flamandes pour les organismes de radiodiffusion sonore en réseau, telle que visée à l'article 5
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences organisme de radiodiffusion sonore en réseau 1 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 93.0 316 D 2. Anvers 104.6 3162 D 3. Bruges 91.3 3162 D 4. Bruxelles 94.6 501 D 5. Dixmude 88.9 1000 D 6. Genk 88.0 501 D 7. Gand 99.4 3162 D 8. Hasselt 104.1 1995 D 9. Ypres 104.5 1000 D 10. Courtrai 88.4 100 D 11. Louvain 104.2 3162 D 12. Malines 99.0 1000 D 13. Malines 105.9 100 D 14. Ostende 103.6 1000 D 15. Ostende 107.1 100 ND 16. Roulers 96.2 501 D 17. Stekene 105.5 100 ND 18. Saint-Nicolas 106.4 80 D 19. Oud-Turnhout 95.1 1000 D 20 Westerlo 103.8 794 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences organisme de radiodiffusion sonore en réseau 3 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 102.7 1995 D 2. Alost 90.0 501 D 3. Anvers 104.2 1995 D 4. Bruxelles 102.8 1000 D 5. Egem 94.0 1995 D 6. Genk 105.4 60 D 7. Gand 96.3 1995 D 8. Gand 102.8 794 D 9. Hasselt 99.2 501 D 10. Hasselt 103.8 1000 D 11. Ypres 105.7 100 D 12. Courtrai 92.7 1995 D 13. Louvain 102.6 794 D 14. Malines 104.8 316 D 15. Ostende 105.4 65 D 16. Oud-Turnhout 103.9 501 D 17. Oud-Turnhout 105.1 100 D 18. Roulers 106.7 100 D 19. Saint-Nicolas 105.3 100 D 20. Staden 105.5 100 D 21. Westerlo 106.3 100 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences organisme de radiodiffusion sonore en réseau 4 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 106.7 100 D 2. Anvers 107.4 65 D 3. Beerse 106.9 100 D 4. Beveren-Kruibeke-Zwijndrecht 107.2 100 ND 5. Bierbeek 105.3 100 D 6. Bilzen-Hoeselt 106.2 100 D 7. Bruxelles 105.0 40 ND 8. Bruxelles 107.9 100 D 9. Genk 104.3 501 D 10. Gand 103.8 1995 D 11. Hasselt 104.7 1000 D 12. Ypres 106.4 100 D 13. Courtrai 104.4 501 D 14. Kuurne 104.9 100 D 15. Louvain 105.6 100 D 16. Lichtervelde 93.6 19 953 D 17. Malines 105.5 100 ND 18. Meerhout 106.7 100 ND 19. Ostende 104.5 1000 D 20. Oostkamp 89.6 1995 D 21. Poperinge 107.5 100 ND 22. Schoten 100.2 2512 D
 
-Pour la consultation du tableau, voir image
+]¹
 
-Pour la consultation du tableau, voir image
+----------
+(1)<Inséré par AGF 2026-09-04/02, art. 5, 005; En vigueur : 20-09-2026>
 
-Pour la consultation du tableau, voir image
+Art. N5.[¹ Annexe 5 de l'arrêté du Gouvernement flamand du 29 mars 2019 fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, en réseau et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, en réseau et locaux
+Annexe 5. Liste des fréquences flamandes pour les organismes de radiodiffusion sonore locaux, telle que visée à l'article 6
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 1 1 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 105.1 100 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 2 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Alost 107.8 87 D 2. Haaltert 105.8 100 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 3 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Aalter 104.7 501 D 2. Eeklo 106.3 100 ND 3. Maldegem 105.9 100 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 4 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Aalter 105.0 100 D 2. Tielt 105.8 100 ND
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 5 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Aalter 107.4 31 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 6 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Aalter 107.8 100 ND 2. Deinze 106.2 100 D
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 7 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Aarschot 106.9 100 ND 2. Begijnendijk 107.9 100 ND
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 8 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Aarschot 107.2 100 ND 2. Heist-op-den-Berg 106.1 46 ND 3. Hulshout 106.5 100 ND
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 9 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 106.5 100 ND 2. Hove 105.1 100 ND
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 10 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Affligem 107.1 100 ND 2. Asse 107.5 100 D 3. Roosdaal 105.5 67 ND
 
-Pour la consultation du tableau, voir image
+Paquet de fréquences 11 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 98.0 1000 D
+
+Paquet de fréquences 12 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 105.4 10 D
+
+Paquet de fréquences 13 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 106.7 100 D
+
+Paquet de fréquences 14 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 107.0 32 D
+
+Paquet de fréquences 15 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 107.3 100 D 2. Brasschaat 105.2 100 D 3. Kapellen 105.9 100 D
+
+Paquet de fréquences 16 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Anvers 107.8 100 ND
+
+Paquet de fréquences 17 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Arendonk 106.8 100 D 2. Oud-Turnhout 107.5 100 ND
+
+Paquet de fréquences 18 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Arendonk 107.9 100 ND 2. Retie 107.2 100 ND
+
+Paquet de fréquences 19 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Asse 106.4 67 ND 2. Dilbeek 105.9 100 D 3. Pepingen 103.9 100 D
+
+Paquet de fréquences 20 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Assenede 107.6 100 ND 2. Eeklo 105.2 95 D 3. Maldegem 107.9 100 D
+
+Paquet de fréquences 21 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Avelgem 107.0 100 D
+
+Paquet de fréquences 22 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Mol 105.6 100 D
+
+Paquet de fréquences 23 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Baelen 107.6 98 D 2. Mol 105.2 100 D
+
+Paquet de fréquences 24 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Beerse 107.8 100 D 2. Oud-Turnhout 106.2 100 ND
+
+Paquet de fréquences 25 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Beersel 105.6 100 D
+
+Paquet de fréquences 26 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Aarschot 107.6 100 D 2. Berlaar 107.1 100 D 3. Heist-op-den-Berg 106.8 100 D
+
+Paquet de fréquences 27 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Beringen 106.4 100 ND 2. Houthalen-Helchteren 107.0 100 ND 3. Tessenderlo-Ham 106.0 100 ND
+
+Paquet de fréquences 28 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Berlare 107.4 100 D 2. Termonde 103.9 100 D 3. Zele 107.0 100 D
+
+Paquet de fréquences 29 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Beveren-Kruibeke-Zwijndrecht 105.7 100 D
+
+Paquet de fréquences 30 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Beveren-Kruibeke-Zwijndrecht 106.1 100 ND
+
+Paquet de fréquences 31 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bilzen-Hoeselt 105.1 100 D 2. Lanaken 107.1 85 D 3. Tongres-Looz 107.3 100 ND
+
+Paquet de fréquences 32 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Blankenberge 107.6 100 ND 2. Knokke-Heist 105.1 100 D
+
+Paquet de fréquences 33 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Boom 106.9 100 D 2. Malines 106.2 100 D
+
+Paquet de fréquences 34 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Saint-Trond 105.2 85 ND 2. Tongres-Looz 105.6 100 D
+
+Paquet de fréquences 35 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bornem 107.6 100 D 2. Willebroek 104.9 100 D
+
+Paquet de fréquences 36 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Brakel 105.6 34 ND 2. Oosterzele 107.2 80 D 3. Zottegem 107.6 100 D
+
+Paquet de fréquences 37 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Brasschaat 105.6 100 ND 2. Schoten 106.3 100 D
+
+Paquet de fréquences 38 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Brecht 107.6 100 D 2. Zoersel 104.9 100 D
+
+Paquet de fréquences 39 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bree 99.3 1000 D 2. Kinrooi 107.9 100 ND
+
+Paquet de fréquences 40 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bree 105.9 100 D 2. Kinrooi 105.1 100 D 3. Maaseik 107.6 100 ND
+
+Paquet de fréquences 41 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruges 102.7 3162 D
+
+Paquet de fréquences 42 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruges 105.3 100 D 2. Knokke-Heist 105.8 100 D
+
+Paquet de fréquences 43 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruges 106.0 100 D
+
+Paquet de fréquences 44 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruges 106.4 100 ND 2. Torhout 107.9 100 ND
+
+Paquet de fréquences 45 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruges 107.3 100 D
+
+Paquet de fréquences 46 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruxelles 98.8 3162 D
+
+Paquet de fréquences 47 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruxelles 106.5 100 D
+
+Paquet de fréquences 48 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. De Haan 105.6 100 ND 2. Ostende 107.4 100 D
+
+Paquet de fréquences 49 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. La Panne 107.6 100 D 2. Nieuport 106.1 100 ND
+
+Paquet de fréquences 50 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Deerlijk 107.7 100 ND 2. Waregem 105.4 96 ND
+
+Paquet de fréquences 51 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Deinze 105.1 100 D 2. Gavere 107.9 100 D 3. Merelbeke-Melle 107.5 98 D
+
+Paquet de fréquences 52 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Deinze 107.1 16 ND 2. Gand 105.7 100 D
+
+Paquet de fréquences 53 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Termonde 106.3 100 D 2. Hamme 105.2 100 ND
+
+Paquet de fréquences 54 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Diepenbeek 106.5 100 D 2. Hasselt 106.1 35 D
+
+Paquet de fréquences 55 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Diest 103.9 501 D
+
+Paquet de fréquences 56 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Diest 105.1 74 ND 2. Herck-la-Ville 107.9 100 D 3. Montaigu-Zichem 105.8 100 ND
+
+Paquet de fréquences 57 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Dixmude 107.3 100 D 2. Kortemark 106.6 100 D
+
+Paquet de fréquences 58 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Lierre 107.5 100 D 2. Malines 106.6 100 ND
+
+Paquet de fréquences 59 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Eeklo 102.6 1000 D 2. Kaprijke 107.2 100 ND
+
+Paquet de fréquences 60 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Essen 105.5 100 D 2. Wuustwezel 107.2 100 ND
+
+Paquet de fréquences 61 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Essen 107.5 100 D 2. Kalmthout 107.9 100 D 3. Wuustwezel 106.1 100 ND
+
+Paquet de fréquences 62 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Eeklo 105.6 100 D 2. Zelzate 106.9 100 ND
+
+Paquet de fréquences 63 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Geel 107.0 100 ND 2. Laakdal 107.8 100 D
+
+Paquet de fréquences 64 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Genk 105.8 100 ND
+
+Paquet de fréquences 65 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Genk 107.4 100 ND
+
+Paquet de fréquences 66 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Gand 104.5 1000 D
+
+Paquet de fréquences 67 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Gand 104.9 96 D 2. Wetteren 106.1 100 ND
+
+Paquet de fréquences 68 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Gand 105.3 100 ND
+
+Paquet de fréquences 69 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Gand 106.4 100 ND 2. Zele 106.6 100 D
+
+Paquet de fréquences 70 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Gand 107.3 100 D 2. Zelzate 106.2 100 D
+
+Paquet de fréquences 71 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Gand 107.7 40 ND 2. Merelbeke-Melle 106.8 76 D
+
+Paquet de fréquences 72 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Grammont 104.9 40 ND 2. Ninove 106.2 87 ND 3. Zottegem 105.2 100 D
+
+Paquet de fréquences 73 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Grammont 106.9 100 D 2. Ninove 106.6 59 D
+
+Paquet de fréquences 74 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Glabbeek 106.6 100 ND 2. Linter 107.0 95 ND 3. Tirlemont 105.0 85 D
+
+Paquet de fréquences 75 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Halen 105.5 100 D 2. Heusden-Zolder 105.0 100 D 3. Lummen 107.5 80 D
+
+Paquet de fréquences 76 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Hal 105.2 100 D
+
+Paquet de fréquences 77 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Tessenderlo-Ham 104.9 100 ND
+
+Paquet de fréquences 78 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Hasselt 107.2 100 D 2. Hasselt 107.6 100 ND
+
+Paquet de fréquences 79 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Hechtel-Eksel 107.3 100 D 2. Oudsbergen 106.3 100 D 3. Peer 106.6 100 D
+
+Paquet de fréquences 80 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Hechtel-Eksel 107.7 100 ND 2. Lommel 106.5 100 ND
+
+Paquet de fréquences 81 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Herent 106.7 100 D 2. Louvain 107.1 100 D 3. Lubbeek 107.3 100 D
+
+Paquet de fréquences 82 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Herentals 105.0 86 ND 2. Kasterlee 105.9 100 D 3. Lille 107.3 100 ND
+
+Paquet de fréquences 83 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Herentals 105.7 100 D 2. Westerlo 105.4 100 ND
+
+Paquet de fréquences 84 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Herentals 107.7 95 D 2. Herenthout 107.4 40 D
+
+Paquet de fréquences 85 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Herzele 106.5 100 D 2. Sint-Lievens-Houtem 105.4 98 ND
+
+Paquet de fréquences 86 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Hoeilaart 105.8 100 ND 2. Overijse 107.8 100 ND
+
+Paquet de fréquences 87 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bilzen-Hoeselt 106.9 100 ND 2. Tongres-Looz 107.7 100 ND
+
+Paquet de fréquences 88 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Hoogstraten 105.0 98 ND 2. Hoogstraten 105.8 100 D
+
+Paquet de fréquences 89 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Hoogstraten 105.4 100 D
+
+Paquet de fréquences 90 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Izegem 105.6 100 D 2. Tielt 106.9 100 ND
+
+Paquet de fréquences 91 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Izegem 107.6 100 ND 2. Roulers 107.2 21 D
+
+Paquet de fréquences 92 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Keerbergen 105.2 100 D 2. Steenokkerzeel 107.0 100 ND
+
+Paquet de fréquences 93 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Kampenhout 107.4 100 D 2. Vilvorde 105.7 32 ND
+
+Paquet de fréquences 94 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Kasterlee 106.6 100 D 2. Ravels 107.1 100 ND 3. Turnhout 105.5 100 D
+
+Paquet de fréquences 95 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Kinrooi 106.5 100 ND 2. Maaseik 105.6 100 ND
+
+Paquet de fréquences 96 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Kluisbergen 105.0 100 D 2. Audenarde 106.3 77 D
+
+Paquet de fréquences 97 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Gavere 105.9 100 D 2. Kluisbergen 107.4 63 D 3. Wortegem-Petegem 106.6 100 D
+
+Paquet de fréquences 98 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Knokke-Heist 106.2 100 ND
+
+Paquet de fréquences 99 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Koekelare 105.8 100 D 2. Ostende 106.3 100 ND
+
+Paquet de fréquences 100 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Koksijde 104.8 316 D
+
+Paquet de fréquences 101 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Courtrai 105.3 100 D 2. Wevelgem 107.1 100 D
+
+Paquet de fréquences 102 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Deerlijk 105.7 100 D 2. Courtrai 106.4 100 D
+
+Paquet de fréquences 103 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Lanaken 106.0 100 D
+
+Paquet de fréquences 104 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Louvain 104.9 100 D
+
+Paquet de fréquences 105 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Louvain 106.0 100 D
+
+Paquet de fréquences 106 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Berlaar 105.3 100 D 2. Lierre 106.4 100 ND
+
+Paquet de fréquences 107 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Lokeren 105.9 100 ND 2. Saint-Nicolas 107.9 100 D
+
+Paquet de fréquences 108 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Londerzeel 105.3 100 ND 2. Merchtem 87.8 100 D
+
+Paquet de fréquences 109 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Maasmechelen 106.7 100 ND
+
+Paquet de fréquences 110 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Menin 89.9 100 D
+
+Paquet de fréquences 111 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Middelkerke 107.8 100 ND 2. Nieuport 107.2 100 D
+
+Paquet de fréquences 112 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Ostende 105.0 100 D
+
+Paquet de fréquences 113 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Oostkamp 104.9 100 ND
+
+Paquet de fréquences 114 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruges 105.7 100 D 2. Torhout 107.5 100 D
+
+Paquet de fréquences 115 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Bruges 107.7 100 D
+
+Paquet de fréquences 116 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Ravels 106.0 100 ND
+
+Paquet de fréquences 117 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Roulers 106.3 85 ND 2. Zonnebeke 105.0 100 ND
+
+Paquet de fréquences 118 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Saint-Nicolas 106.8 100 ND 2. Stekene 107.5 100 D
+
+Paquet de fréquences 119 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Saint-Trond 106.3 100 ND 2. Wellen 104.9 100 ND
+
+Paquet de fréquences 120 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Tielt 106.5 100 D 2. Wielsbeke 107.3 100 ND
+
+Paquet de fréquences 121 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Tirlemont 105.7 100 ND
+
+Paquet de fréquences 122 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Tirlemont 107.7 100 D
+
+Paquet de fréquences 123 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Tongres-Looz 106.6 100 ND
+
+Paquet de fréquences 124 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Torhout 106.8 8 ND
+
+Paquet de fréquences 125 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Brakel 88.8 79 D
+
+Paquet de fréquences 126 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Maaseik 95.0 63 D
+
+Paquet de fréquences 127 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Mol 100.4 25 D
+
+Paquet de fréquences 128 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Ninove 95.0 12.5 D
+
+Paquet de fréquences 129 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Roulers 97.4 100 D
+
+Paquet de fréquences 130 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Saint-Nicolas 102.6 47 D
+
+Paquet de fréquences 131 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Tirlemont 92.2 25 D
+
+Paquet de fréquences 132 Localité Fréquence (MHz) Puissance (Watts) Directivité 1. Tirlemont 96.5 98 D
+
+]¹
+
+----------
+(1)<Inséré par AGF 2026-09-04/02, art. 6, 005; En vigueur : 20-09-2026>
