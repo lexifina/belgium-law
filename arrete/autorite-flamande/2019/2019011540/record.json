@@ -1,20 +1,22 @@
 {
   "id": "2019011540",
-  "title": "29 mars 2019. - Arrêté du Gouvernement flamand fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, [...] en réseaux et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, [...], en réseaux et locaux )<Intitulé modifié par AGF 2021-07-02/09 , art.1, 003; En vigueur : 01-01-2023",
-  "act": "NUMAC 2019011540",
+  "title": "29 MARS 2019. - Arrêté du Gouvernement flamand fixant le nombre d'organismes de radiodiffusion sonore privés communautaires, [...] en réseaux et locaux qui peuvent être agréés et fixant le plan de fréquences et les paquets de fréquences mis à disposition des organismes de radiodiffusion sonore privés communautaires, [...], en réseaux et locaux )<Intitulé modifié par AGF 2021-07-02/09 , art.1, 003; En vigueur : 01-01-2023",
+  "act": "NUMAC 2019011540, dossier 2019-03-29/02",
   "made": "2019-03-29",
   "published": "2019-04-04",
-  "in_force": "2019-04-04",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 4 avril 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 20 septembre 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-04-04",
-  "source_url": "https://etaamb.openjustice.be/fr/2019011540.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-09-20",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 20 septembre 2026 (En vigueur : 20-09-2026); entrée en vigueur du texte : 4 avril 2019",
+  "kind": "consolidation",
+  "text_as_of": "2026-09-20",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019011540&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-09-20"
+    "Source": "Autorité flamande",
+    "Publication": "4 avril 2019",
+    "Numéro": "2019011540",
+    "page": "33602",
+    "Dossier numéro": "2019-03-29/02",
+    "Entrée en vigueur": "4 avril 2019"
   },
   "history": "current-only"
 }
