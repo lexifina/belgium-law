@@ -1,11 +1,13 @@
-# 11 septembre 2020. - Arrêté du Gouvernement flamand portant exécution du Code flamand du Logement de 2021. Cité comme arrêté Code flamand du Logement de 2021
+# 11 SEPTEMBRE 2020. - Arrêté du Gouvernement flamand portant exécution du Code flamand du Logement de 2021. Cité comme arrêté Code flamand du Logement de 2021
 
-[Official consolidated text](https://etaamb.openjustice.be/fr/2020016229.html) (Moniteur belge (copie eTAAMB, OpenJustice.be) (copy: etaamb.openjustice.be)).
+Official issuer: Autorité flamande.
 
-Text as Justel publishes it, dated 2020-12-08. Justel notes no dated amendment.
+[Official consolidated text](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020016229&caller=list) (Justel (SPF Justice, Moniteur belge)).
+
+Current consolidated text as Justel publishes it (updated to 2026-10-10), dated 2026-10-10, the day its newest dated amendment took effect. Earlier versions are not included.
 
 Made: 2020-09-11. Published: 2020-12-08.
 
-In-force basis: texte tel que publié au Moniteur belge le 8 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 10 octobre 2026)
+In-force basis: Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 10 octobre 2026 (En vigueur : 10-10-2026); entrée en vigueur du texte : 1 janvier 2021
 
 Text is reproduced as Justel publishes it, including textual amendment notes.
