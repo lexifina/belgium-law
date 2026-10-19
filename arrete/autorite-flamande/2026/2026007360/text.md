@@ -1,0 +1,573 @@
+# Besluit van de administrateur-generaal van 3 oktober 2026 tot aanstelling van de toezichthouders overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, artikel 2, 15° en artikel 8, §2 en §4;
+
+- het Decreet houdende algemene bepalingen inzake milieubeleid van 5 april 1995, artikel 16.1.3;
+
+- het Omgevingshandhavingsbesluit van 23 mei 2025, artikel 11 en artikel 6, §2 en §3.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- in dit besluit worden personen aangesteld als toezichthouder overeenkomstig artikel 6, §2 en §3 van het Omgevingshandhavingsbesluit van 23 mei 2025. Deze personen zijn personeelsleden van het Agentschap voor Natuur en Bos;
+
+- in dit besluit worden personen aangesteld als herstelinstantie overeenkomstig artikel 11 van het Omgevingshandhavingsbesluit van 23 mei 2025. Deze personen zijn personeelsleden van het Agentschap voor Natuur en Bos;
+
+- voor de personen vermeld in artikelen 1 tot en met 3 van dit besluit, geldt het onderstaande:
+
+o deze personen zijn van rechtswege toezichthouder met toepassing van artikel 107, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023 en zijn bijgevolg in toepassing van artikel 8, §8, derde lid, van het Omgevingshandhavingsbesluit van 23 mei 2025 vrijgesteld van opleidingsvereisten;
+
+- de toezichthouders staan in voor het toezicht in het kader van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid;
+
+- de herstelinstanties zien toe op de beveiligings- en herstelmaatregelen in het kader van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid.
+
+DE ADMINISTRATEUR-GENERAAL VAN HET AGENTSCHAP VOOR NATUUR EN BOS BESLUIT:
+
+### Artikel 1.
+
+De volgende personeelsleden, vermeld in artikel 6, §2, 2 van het Omgevingshandhavingsbesluit van 23 mei 2025 worden aangewezen als toezichthouder voor de handhaving van de milieubeheerregelgeving als vermeld in artikel 6, §3 van hetzelfde besluit:
+
+1° Appermont Jan
+
+2° Ballet Alex
+
+3° Bartholomees Erik
+
+4° Batselier Eva
+
+5° Bauwens Danny
+
+6° Beckers Geert
+
+7° Bergmans Lucas
+
+8° Beirlaen Tom
+
+9° Bogaert Wannes
+
+10° Boonen Thomas
+
+11° Bossuyt Lieven
+
+12° Branckaerts Jerez
+
+13° Brichau Tom
+
+14° Brône Istvan
+
+15° Broux Jef
+
+16° Bryon Anuschka
+
+17° Cannaerts Bram
+
+18° Clerckx Shelly
+
+19° Cleymans Elke
+
+20° Coninx Geert
+
+21° Coninx Marie
+
+22° Cools Corina
+
+23° Corluy Tobie
+
+24° Cox Steve
+
+25° Cromphout Reinhart
+
+26° Cumps Steven
+
+27° Daelemans Danny
+
+28° De Clercq Heleen
+
+29° De Groote Margot
+
+30° De Keersmaecker Liesbet (vanaf 1/10/2026)
+
+31° De Kinderen Werner
+
+32° De Schryver Sander
+
+33° Deckers Bart
+
+34° Deduytsche Bjorn
+
+35° Dekeyser Waldo
+
+36° Delbecque Frank
+
+37° Delcroix Paul
+
+38° Demey Jeremy
+
+39° Deruyter Jan
+
+40° Desmet Alexander
+
+41° Desodt Tom
+
+42° Desseyn Yvan
+
+43° De Winter Jef
+
+44° Eeckhout Tineke
+
+45° Eggers Kris
+
+46° Engels Patrick
+
+47° Flipkens Karel
+
+48° Flostroy Laurent
+
+49° Fourier Marc
+
+50° Froyen Lutgart
+
+51° Geeraerts Bert
+
+52° Geudens Jan
+
+53° Goossens Joris
+
+54° Hermans Emilie (vanaf 1/10/2026)
+
+55° Heyens Veerle
+
+56° Hoeymans Bart
+
+57° Huvenne Patrick
+
+58° Huygens Wouter
+
+59° Huysmans Tom
+
+60° Jacobs Karen
+
+61° Janssen Sam
+
+62° Lamaire Johan
+
+63° Laureys Steven
+
+64° Lefevre Sam
+
+65° Leys Stijn
+
+66° Lozie Piet
+
+67° Luyck Stefan
+
+68° Maertens Koen
+
+69° Maertens Arne
+
+70° Maes Maxime
+
+71° Maréchal Koenraad
+
+72° Melis Jurgen
+
+73° Menschaert Jan
+
+74° Meulebrouck Klaar
+
+75° Meulemans Paul
+
+76° Minnen Dieter
+
+77° Moreels Tim
+
+78° Nachtergaele Jeroen
+
+79° Nelissen Annelies
+
+80° Ottati Gino
+
+81° Pauwels Wim
+
+82° Proesmans Joost
+
+83° Quintens Hildegarde
+
+84° Raymaekers Peter
+
+85° Reymer Steven
+
+86° Reynders Patrick
+
+87° Roggeman Sarah
+
+88° Rombouts Kris
+
+89° Roose Bart
+
+90° Ruymen Jan
+
+91° Scheepers Luc
+
+92° Schelfhout Tijl
+
+93° Schoenmaekers Peter
+
+94° Schreurs Koen
+
+95° Schuurmans Patrick
+
+96° Sobkowiak Michael
+
+97° Struelens Marc
+
+98° Sturbois Philippe
+
+99° Swiggers Veerle
+
+100° Swinnen Robert
+
+101° Tessens Bart
+
+102° Thijs Koen
+
+103° Ulenaers Eddy
+
+104° Urlings Ralph (vanaf 1/10/2026)
+
+105° Van Assche Luc
+
+106° Van Camp Luk
+
+107° Van de Velde Philippe
+
+108° Van der Veen Carlo
+
+109° Van Hove Werner
+
+110° Van Kerckhoven Gijs
+
+111° van Mierlo Eline
+
+112° Van Meerbeeck Bart
+
+113° Vanpoecke Kurt
+
+114° Vanberghen Bart
+
+115° Vanbriel Erwin
+
+116° Vandaele Ralph
+
+117° Vandepitte Koen
+
+118° Vandersteegen Jan
+
+119° Vanduffel Leen
+
+120° Verbruggen Gert
+
+121° Vereecken Bram
+
+122° Verfaillie Erwin
+
+123° Verhaeghe Lise
+
+124° Vermander Berten
+
+125° Vermeulen Manuel
+
+126° Vileyn Guy
+
+127° Vlaeminck Bram
+
+128° Vuylsteke Jelle
+
+129° Wellekens Bram
+
+130° Winters Guido
+
+131° Wuytack Jan
+
+132° Ysewijn Mark
+
+133° Zvar Ernesto.
+
+### Artikel 2.
+
+De volgende personeelsleden, vermeld in artikel 6, §2, 2 van het Omgevingshandhavingsbesluit van 23 mei 2025 worden aangewezen als herstelinstantie als vermeld in artikel 11 van hetzelfde besluit:
+
+1° Batselier Eva
+
+2° Bauwens Danny
+
+3° Beirlaen Tom
+
+4° Bogaert Wannes
+
+5° Bossuyt Lieven
+
+6° Brône Istvan
+
+7° Bryon Anuschka
+
+8° Corluy Tobie
+
+9° Cumps Steven
+
+10° De Clercq Heleen
+
+11° De Keersmaecker Liesbet (vanaf 1/10/2026)
+
+12° Deckers Bart
+
+13° Delcroix Paul
+
+14° Eeckhout Tineke
+
+15° Fourier Marc
+
+16° Froyen Lutgart
+
+17° Geudens Jan
+
+18° Laureys Steven
+
+19° Lefevre Sam
+
+20° Leys Stijn
+
+21° Maertens Arne
+
+22° Minnen Dieter
+
+23° Moreels Tim
+
+24° Nelissen Annelies
+
+25° Roggeman Sarah
+
+26° Schreurs Koen
+
+27° Sobkowiak Michael
+
+28° Swiggers Veerle
+
+29° Swinnen Robert
+
+30° Urlings Ralph (vanaf 1/10/2026)
+
+31° Van Camp Luk
+
+32° Van de Velde Philippe
+
+33° Van Meerbeeck Bart
+
+34° Vlaeminck Bram
+
+35° Vrielynck Sven
+
+36° Wellekens Bram
+
+37° Ysewijn Mark.
+
+### Artikel 3.
+
+De volgende personeelsleden, vermeld in artikel 6, §2, 2 van het Omgevingshandhavingsbesluit van 23 mei 2025 worden aangewezen als toezichthouder zonder hoedanigheid van agent van gerechtelijke politie voor de handhaving van de milieubeheerregelgeving:
+
+1° Aarts An
+
+2° Allein Lars
+
+3° Audenaert Tim
+
+4° Berghmans Peter
+
+5° Bosmans Maria
+
+6° Bouts Evi
+
+7° Boeckxstaens Kevin
+
+8° Breugelmans Emmely
+
+9° Callens Veerle
+
+10° Casier Margaux
+
+11° Casteels Jeroen
+
+12° Claessens Annick
+
+13° Clement Tim
+
+14° Coelembier Dieter
+
+15° Collet Filip
+
+16° Coppens Yves
+
+17° Cornelis Johnny
+
+18° Costermans Elke
+
+19° Cresens Cédric
+
+20° D’hooge Aaron
+
+21° Deckers Patrick
+
+22° de Hemptinne Delphine
+
+23° De Meulemeester Kurt
+
+24° De Rycke Ann
+
+25° De Schrijver Andries
+
+26° De Schryver Else
+
+27° De Sterck Frauke
+
+28° Deblier Wim
+
+29° Deckers Patrick
+
+30° Dekoninck Lieven
+
+31° Desmet Alexander
+
+32° Dessers Daan
+
+33° Devos Jeremy
+
+34° El Barham Marwan
+
+35° el Boutaibe Youssef
+
+36° Flamand Geert
+
+37° Franck Laure-Anne
+
+38° Galle Kristien
+
+39° Geens Jolien
+
+40° Genot Cédric
+
+41° Gielen Robin
+
+42° Goyvaerts Katrin
+
+43° Hardies Nele
+
+44° Heerinckx Sara
+
+45° Helsen Vicky
+
+46° Henckaerts Benoit
+
+47° Joillet Patricia
+
+48° Kempenaers Marijke
+
+49° Lafort Steven
+
+50° Lamoot Indra
+
+51° Meyermans Axelle
+
+52° Michiels Kurt
+
+53° Monsieurs Sara
+
+54° Monsieurs Stijn
+
+55° Moreau Ann
+
+56° Ostermeyer Jan
+
+57° Reynaert Vanessa
+
+58° Rijkelijkhuizen Marcel
+
+59° Rosiers Nils
+
+60° Sahbaz Kadir
+
+61° Schoemans Ivan
+
+62° Schols Jeroen
+
+63° Stalmans Jenice
+
+64° Sweetlove Maxime
+
+65° Thys Nobby
+
+66° Tureluren Bart
+
+67° Van Baelen Kristine
+
+68° Van Ballaert Siege
+
+69° Van Daele Bert
+
+70° Van Damme Jolien
+
+71° Van den Eynde Caro
+
+72° Van der Veken Soetkin
+
+73° Van Haelst Nadia
+
+74° Van Heddegem Ellen
+
+75° Van Holsbeeck Liessa
+
+76° Van Houdt Tim
+
+77° Van Lierde Aaron
+
+78° Van Looveren Britt
+
+79° Van Opdenbosch Sandro
+
+80° Van Praet Joachim
+
+81° Vandenberghe Jenike
+
+82° Vanloffelt Lawrence
+
+83° Vanneste Julie
+
+84° Vanweddingen Raf
+
+85° Vanwesenbeeck Wouter
+
+86° Verhofsté Kathleen
+
+87° Verschaeren Luna
+
+88° Verstuyft Iris
+
+89° Vyvey Sam
+
+90° Willeghems Peter
+
+91° Willems Sehiene.
+
+Op grond van artikel 8, §4 van het Kaderdecreet Vlaamse Handhaving beschikken de in het eerste lid vermelde personeelsleden enkel over deze bevoegdheden binnen hun specifieke opdracht om, in het kader van de behandeling en opvolging van machtigings-, vergunnings- en subsidiedossiers, het terrein te betreden voor het uitvoeren van feitelijke vaststellingen en controles die noodzakelijk zijn voor de beoordeling of de opvolging van een dossier.
+
+### Artikel 4.
+
+De benoemingen, vermeld in artikelen 1 tot 3, eindigen op de dag dat de functiehouder het Agentschap verlaat of ingedeeld wordt bij een andere dienst.
+
+### Artikel 5.
+
+Het besluit van de administrateur-generaal van 23 maart 2026 tot aanstelling van de toezichthouders overeenkomstig het Omgevingshandhavingsbesluit van 23 mei 2025 wordt opgeheven.
