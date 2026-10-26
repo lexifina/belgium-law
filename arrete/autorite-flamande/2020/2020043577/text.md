@@ -1,0 +1,354 @@
+### CHAPITRE 1er. - Définitions
+
+Article 1er.Dans le présent arrêté, on entend par :
+1° agence : l'agence autonomisée interne dotée de la personnalité juridique " Opgroeien regie " (Grandir régie), telle que mentionnée à l'article 3 du décret du 30 avril 2004 portant création de l'agence autonomisée interne dotée de la personnalité juridique Grandir régie ;
+2° plan stratégique : un plan stratégique [¹ ...]¹, tel que mentionné à l'article 45/1, § 2, alinéa 2, du décret du 12 juillet 2013 ;
+3° client : l'une des personnes suivantes :
+a) un enfant ou un jeune qui fait ou a fait appel à l'aide à la jeunesse ;
+b) un jeune qui fait appel à l'aide continue à la jeunesse, telle que mentionnée à l'article 18, § 3, du décret du 12 juillet 2013 ;
+c) un parent ou un responsable de l'éducation qui fait ou a fait appel à l'aide à la jeunesse ;
+4° forum des clients : le forum des clients, tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse ;
+5° décret du 7 décembre 2007 : le décret du 7 décembre 2007 portant création d'une Commission consultative pour les Structures de l'Aide sociale, de la Santé publique et de la Famille et des (Candidats) Accueillants ;
+6° décret du 12 juillet 2013 : le décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse ;
+7° ministre : le ministre flamand ayant le grandir dans ses attributions.
+
+----------
+(1)<AGF 2026-09-11/20, art. 1, 003; En vigueur : 26-10-2026>
+
+### CHAPITRE 2. - Agrément des organisations des clients
+
+### Section 1re. - Conditions d'agrément complémentaires
+
+Art. 2.[¹ § 1er. Outre les conditions d'agrément, visées à l'article 45/1 du décret du 12 juillet 2013, une association peut uniquement être agréée en tant qu'organisation des clients si toutes les conditions suivantes sont remplies :
+1° pour au moins la moitié des personnes ayant une expérience en tant que client dans l'aide à la jeunesse, telle que mentionnée à l'article 45/1, § 1er, alinéa 3, du décret précité, l'aide à la jeunesse a pris fin il y a maximum dix ans ;
+2° l'association est en activité depuis au moins une année dans la défense d'intérêts de clients ayant une demande pour de l'aide à la jeunesse ou de l'expérience dans ce domaine.
+Les autorités publiques ou organisations qui proposent de l'aide à la jeunesse ne peuvent pas être agréées en tant qu'organisation des clients.
+§ 2. Une association peut uniquement rester agréée comme organisation des clients si toutes les conditions complémentaires sont remplies :
+1° elle satisfait aux conditions d'agrément mentionnées à l'article 45/1 du décret du 12 juillet 2013, et aux conditions mentionnées dans le présent arrêté ;
+2° elle est membre de l'assemblée générale du forum des clients ;
+3° elle remet chaque année au plus tard le 1er avril un rapport de fond à l'agence dans lequel elle démontre que les missions visées à l'article 45/1, § 1er, alinéa 2, du décret précité, sont remplies.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 2, 003; En vigueur : 26-10-2026>
+
+### Section 2. - Procédure d'octroi, de prolongation et de suppression de l'agrément
+
+### Sous-section 1re. - Procédure d'octroi de l'agrément
+
+Art. 3. L'agrément ne peut être octroyé que lorsqu'il a été satisfait à toutes les conditions suivantes :
+1° l'association a introduit une demande recevable, telle que mentionnée à l'article 4 du présent arrêté ;
+2° l'association satisfait aux conditions d'agrément, telles que mentionnées à l'article 2 du présent arrêté et à l'article 45/1, § 1er, du décret du 12 juillet 2013.
+
+Art. 4.§ 1er. Une demande d'agrément est recevable lorsque toutes les conditions suivantes sont remplies :
+1° l'association introduit la demande auprès de l'agence par voie électronique, accompagnée d'un formulaire de demande mis à disposition par cette dernière ;
+2° le dossier de demande contient tous les documents et informations suivants :
+a) [¹ ...]¹ ;
+b) la décision valide de demande de l'agrément ;
+c) la composition des organes de direction dans laquelle l'association déclare au moyen d'une déclaration sur l'honneur qu'elle satisfait aux conditions d'agrément en matière d'expérience en tant que client dans le domaine de l'aide à la jeunesse, telle que mentionnée à l'article 45/1, § 1er, alinéa 3, du décret du 12 juillet 2013 et à l'article 2 du présent arrêté ;
+d) [¹ ...]¹ ;
+e) [¹ ...]¹ ;
+f) la date et la signature du responsable de l'association.
+Si une association demande un agrément après le refus d'une demande précédente d'octroi ou de prolongation de l'agrément, ou à la suite d'un retrait de l'agrément, cette demande sera recevable uniquement si l'association, outre les informations et les documents, tels que mentionnés à l'alinéa 1er, fournit des documents supplémentaires démontrant que la raison du refus ou du retrait préalable n'existe plus.
+§ 2. Dès que l'agence a reçu la demande, elle envoie un accusé de réception à l'association et évalue la recevabilité de la demande introduite.
+Au plus tard trente jours suivant l'expiration de la date mentionnée dans l'accusé de réception, l'agence informe l'association par courrier électronique de la recevabilité ou non de la demande d'agrément.
+Si la demande n'est pas recevable du fait qu'une ou plusieurs des informations ou pièces telles que mentionnées à l'article 4, § 1er, 2°, fait ou font défaut, l'agence réclame les informations ou pièces manquantes. Le délai d'introduction des informations ou pièces s'élève à 15 jours. Durant cette période, le délai de décision est suspendu. Lorsqu'aucune information ou pièce n'a été transmise à l'agence dans le délai précité, la demande est réputée irrecevable.
+Si la demande est irrecevable, cette notification mentionne :
+1° la motivation conformément à l'article 2 de la loi du 29 juillet 1991 relative à la motivation formelle des actes administratifs;
+2° la possibilité d'introduire une nouvelle demande.
+
+----------
+(1)<AGF 2026-09-11/20, art. 3, 003; En vigueur : 26-10-2026>
+
+Art. 5.§ 1er. L'agence examine le bien-fondé de la demande. L'agence confronte pour cela la demande aux conditions d'agrément, telles que mentionnées à l'article 2 du présent arrêté et à l'article 45/1, § 1er, du décret du 12 juillet 2013. L'agence peut à cet égard tenir compte des informations contenues dans le dossier, ainsi que d'autres éléments qui constituent une indication fondée que l'association ne remplit pas ou ne sera pas en mesure de remplir les conditions.
+Si l'agence a l'intention de refuser l'agrément sur la base d'une indication fondée, telle que mentionnée à l'alinéa 1er, l'association sera entendue. Cela n'entraîne pas une suspension du délai, tel que mentionné à l'alinéa 3.
+Au plus tard quarante-cinq jours après la notification de la recevabilité, l'agence informe l'association de sa décision par courrier électronique.
+[¹ § 1/1. Si le dossier est incomplet, l'agence peut demander des informations ou pièces supplémentaires à l'organisateur. Le délai d'introduction des informations ou pièces s'élève à quinze jours. Le délai de décision est suspendu pendant cette période. Lorsqu'aucune information ou pièce n'a été transmise à l'agence dans le délai précité, la demande est non fondée.]¹
+§ 2. La décision d'octroi de l'agrément mentionne la durée d'agrément et les modalités de demande d'une prolongation de l'agrément.
+La décision de refus de l'agrément mentionne la possibilité d'introduire une réclamation.
+
+----------
+(1)<AGF 2026-09-11/20, art. 4, 003; En vigueur : 26-10-2026>
+
+Art. 6. § 1er. L'association peut introduire une réclamation auprès de l'agence contre la décision de refus de l'agrément, telle que mentionnée à l'article 5, § 2, alinéa 2.
+La réclamation est recevable lorsqu'elle remplit toutes les conditions suivantes :
+1° elle est introduite au plus tard 30 jours après la date de réception par l'association de la décision de refus d'agrément ;
+2° elle est introduite par courrier électronique au moyen d'un formulaire mis à disposition par l'agence ;
+3° le formulaire contient les informations suivantes :
+a) le nom et l'adresse de l'association ;
+b) la motivation de la réclamation ;
+c) une mention précisant si l'association souhaite être entendue ;
+d) la date et la signature du responsable de l'association.
+Dès que l'agence a reçu la réclamation, elle envoie un accusé de réception à l'association.
+L'agence se prononce sur la recevabilité de la réclamation au plus tard trente jours après l'expiration du délai indiqué dans l'accusé de réception.
+§ 2. La réclamation est traitée selon les règles fixées dans le chapitre III du décret du 7 décembre 2007 ou en exécution de celui-ci.
+Si le recours est accepté, l'article 5, § 2, alinéa 1er, est applicable par analogie.
+Si le recours n'est pas accepté, la décision de refus de l'agrément est motivée conformément à l'article 2 de la loi du 29 juillet 1991 relative à la motivation formelle des actes administratifs.
+
+### Sous-section 2. - Procédure de prolongation de l'agrément
+
+Art. 7. L'association introduit la demande de prolongation de l'agrément auprès de l'agence par courrier électronique, au moyen d'un formulaire de demande mis à disposition par cette dernière, au plus tard six mois avant l'expiration de l'agrément ;
+Les articles 3 à 6 inclus s'appliquent par analogie, étant entendu que la description, telle que mentionnée à l'article 4, § 1er, alinéa 1er, 2°, e), du présent arrêté, doit être un rapport de la manière dont l'association a accompli les missions, telles que mentionnées à l'article 45/1, § 1er, alinéa 2, du décret du 12 juillet 2013, pendant la durée de l'agrément en cours.
+Dans son évaluation du respect des conditions d'agrément de la demande, l'agence peut prendre en compte les informations issues des inspections sur place.
+
+### Sous-section 3. - Procédure de suppression de l'agrément
+
+Art. 8. § 1er. S'il est constaté qu'une organisation agréée des clients ne respecte pas une ou plusieurs des conditions d'agrément, telles que mentionnées à l'article 2 du présent arrêté et à l'article 45/1, § 1er, du décret du 12 juillet 2013, l'agence peut mettre en demeure l'organisation des clients par courrier électronique et par lettre recommandée.
+La mise en demeure, telle que mentionnée à l'alinéa 1er, contient les informations suivantes :
+1° les conditions d'agrément que l'organisation des clients ne respecte pas et les raisons pour lesquelles l'agence considère que ces conditions n'ont pas été respectées ;
+2° le délai de régularisation dans lequel l'organisation des clients doit respecter les conditions, telles que mentionnées au point 1°, qui ne peut excéder six mois ;
+3° le cas échéant, les conditions spécifiques imposées par l'agence à l'organisation des clients afin de respecter les conditions d'agrément qui n'ont pas été respectées ;
+4° les conséquences juridiques si, à l'issue du délai, tel que mentionné au point 2°, les conditions, telles que mentionnées au point 1°, ne sont pas satisfaites ;
+5° la possibilité de réagir à la mise en demeure par courrier électronique.
+Si l'organisation des clients n'a pas résolu les infractions aux conditions d'agrément constatées dans le délai, tel que mentionné à l'alinéa 2, 2°, l'agence peut décider de retirer l'agrément.
+L'agence informe par courrier électronique l'organisation des clients, au plus tard trois mois suivant l'expiration du délai, tel que mentionné à l'alinéa 2, 2°, de la décision de retrait de l'agrément. Cette décision mentionne la possibilité d'introduire une réclamation.
+§ 2. L'association peut introduire une réclamation auprès de l'agence contre la décision de retrait de l'agrément, telle que mentionnée au paragraphe 1er, alinéa 3.
+La réclamation est recevable lorsqu'elle remplit toutes les conditions suivantes :
+1° elle est introduite au plus tard 30 jours après la date de réception par l'association de la décision de retrait de l'agrément ;
+2° elle est introduite par courrier électronique au moyen d'un formulaire mis à disposition par l'agence ;
+3° elle contient toutes les données suivantes :
+a) le nom et l'adresse de l'association ;
+b) la motivation de la réclamation ;
+c) la mention précisant si l'association souhaite être entendue ;
+d) la date et la signature du responsable de l'association.
+L'agence se prononce sur la recevabilité de la réclamation au plus tard trente jours après la date de réception de la réclamation.
+La réclamation est traitée selon les règles fixées dans le chapitre III du décret du 7 décembre 2007 ou en exécution de celui-ci. La réclamation suspend l'exécution de la décision.
+
+### Sous-section 4. - Durée d'agrément
+
+Art. 9. L'agrément est octroyé pour une durée de trois ans.
+En cas de prolongation de l'agrément, ce dernier est prolongé pour une durée indéterminée par dérogation à l'alinéa 1er.
+
+### CHAPITRE 3. - Subventionnement des organisations des clients
+
+### Section 1re. - Montant de la subvention
+
+Art. 10.[¹ Dans les limites du crédit budgétaire disponible, l'agence octroie une subvention annuelle de 475 966 euro par organisation des clients qui répond aux conditions de subvention, visées à l'article 11 du présent arrêté.
+En plus de ce montant, l'agence octroie une subvention supplémentaire de 173 221 euros à l'organisation des clients subventionnée qui, en vertu de l'article 45/1, alinéa 2, § 1er, 1°, a) et 2° du décret du 12 juillet 2013, contribue au renforcement de la position, dans l'aide à la jeunesse, des enfants et des jeunes qui fait ou ont fait appel à l'aide à la jeunesse ou à l'aide continue à la jeunesse, afin de renforcer la participation des enfants et des jeunes ayant une expérience personnelle de soins de santé mentale, et qui remplit les conditions de subvention visées à l'article 11 du présent arrêté. Cette subvention supplémentaire est octroyée pour les missions complémentaires décrites dans le plan stratégique visé à l'article 14 du présent arrêté.
+Les subventions visées aux alinéas 1er et 2 sont liées à l'indice-pivot applicable au 1er mars 2026. Elles sont liées à l'indice santé lissé, visé à l'article 2, § 2, alinéa 1er, de l'arrêté royal du 24 décembre 1993 portant exécution de la loi du 6 janvier 1989 de sauvegarde de la compétitivité du pays, qui est calculé et appliqué conformément aux articles 2 à 2quater de l'arrêté précité. Les montants sont adaptés deux mois après que l'indice santé lissé dépasse une valeur seuil déterminée.
+Le versement de la subvention pendant la durée du plan stratégique est lié de plein droit au maintien de l'agrément visé à l'article 2 du présent arrêté. En cas de retrait ou de suppression de l'agrément, le droit au subventionnement s'éteint de plein droit à compter de la date du retrait ou de la suppression.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 5, 003; En vigueur : 26-10-2026>
+
+### Section 2. - Conditions de subvention
+
+Art. 11.[¹ Pour l'application du présent arrêté, une organisation des clients est considérée comme organisateur et est éligible à un subventionnement si elle remplit les conditions suivantes :
+1° elle respecte les conditions d'agrément, visées à l'article 45/1, § 1er, du décret du 12 juillet 2013, et les conditions d'agrément complémentaires, visée à l'article 2 du présent arrêté ;
+2° elle est ouverte à tout client, indépendamment de la problématique ou du secteur depuis lequel ce client fait appel à l'aide à la jeunesse, en tenant compte des catégories de personnes auxquelles l'association s'adresse ;
+3° elle a de l'expérience et de l'expertise dans l'exécution de toutes les missions, visées à l'article 45/1, § 1er, alinéa 2, du décret du 12 juillet 2013 ;
+4° elle déploie ses activités dans la région de langue néerlandaise et la région bilingue de Bruxelles-Capitale ;
+5° elle dispose, en application de l'article 5, § 1er, du décret du 17 octobre 2003 relatif à la qualité des structures de soins de santé et d'aide sociale, d'une politique de qualité contenant tous les éléments suivants :
+a) la mission de l'organisation des clients ;
+b) la vision de l'organisation des clients ;
+c) les valeurs ;
+d) la plus-value sociétale à créer, ainsi que les objectifs stratégiques pour réaliser cette plus-value ;
+6° elle évalue systématiquement sa politique de qualité, visée au point 5°, et l'exécution des missions, visées à l'article 45/1, § 1er, alinéa 2, du décret du 12 juillet 2013, et formule sur la base de cette évaluation des points d'amélioration ;
+7° elle est éligible à la subvention complémentaire visée à l'article 10, alinéa 2, si elle remplit en outre la condition consistant à proposer une offre spécialisée et adaptée aux traumatismes destinée au groupe cible des enfants et des jeunes ayant une expérience dans les soins de santé mentale ambulatoires ou résidentiels ;
+8° elle dispose, pour chaque année d'activité, d'un plan annuel s'inscrivant dans le cadre du plan stratégique visé à l'article 14, adopté par l'agence ;
+9° elle reconnaît l'importance de l'utilisation du néerlandais.
+Le plan annuel visé à l'alinéa 1er, point 8°, couvre une période d'une année civile et décrit les missions issues du plan stratégique que l'organisation des clients mettra en oeuvre au cours de cette année, la manière dont elle les mettra en oeuvre, les résultats escomptés assortis d'indicateurs tant quantitatifs que qualitatifs, ainsi que le budget correspondant.
+L'organisation des clients transmet le plan annuel, visé à l'alinéa 1er, 8°, à l'agence au plus tard le 1er novembre de l'année précédant la période à laquelle le plan annuel se rapporte. Pour l'année au cours de laquelle un plan stratégique, tel que visé à l'article 13, 2°, f), est présenté, le plan annuel de la première année d'activité est transmis en même temps que ce plan stratégique. Si le plan annuel est incomplet, l'agence en informe le forum des clients par courrier électronique dans un délai de sept jours. A compter de cette notification, le forum des clients dispose de sept jours pour compléter le plan annuel.
+L'agence statue au plus tard le 1er décembre de l'année précédant l'année d'activité à laquelle se rapporte le plan annuel visé à l'alinéa 1er, 8°, quant à l'approbation de ce plan annuel. Avant d'approuver le plan annuel, l'agence peut, après consultation, demander à l'organisation des clients de modifier ce plan annuel.
+Sur la base des missions des organisations des clients, visées à l'article 45/1, § 1er, alinéa 2, du décret du 12 juillet 2013, et à condition que les conditions visées au présent article soient respectées, le subventionnement contribue à une aide à la jeunesse de qualité, mieux adaptée aux besoins, aux expériences et aux droits des clients. Cela passe par l'ancrage structurel de la voix des usagers dans les politiques, par le soutien et l'information des clients ainsi que par le renforcement de leur autonomie, par la promotion d'une image réaliste et positive de l'aide à la jeunesse et de ses clients, et par la formulation de recommandations contribuant à l'amélioration de la politique d'aide à la jeunesse.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 6, 003; En vigueur : 26-10-2026>
+
+### Section 3. - Procédure d'octroi d'une subvention
+
+Art. 12. Lorsque des crédits budgétaires sont disponibles, l'agence lance un appel aux organisations des clients agréées pour qu'elles demandent une subvention.
+L'appel est publié sur le site web de l'agence et envoyé aux organisations des clients agréées.
+L'appel contient tous les éléments suivants :
+1° une explication de la procédure ;
+2° les conditions de recevabilité et de fond, dont une référence aux conditions de subventionnement, telles que mentionnées à l'article 11 du présent arrêté ;
+3° l'obligation d'établir un plan stratégique, et la référence aux informations obligatoires de ce plan stratégique, telles que mentionnées à l'article 14 du présent arrêté ;
+4° les informations à propos des critères de pondération appliqués afin d'octroyer les subventions et d'établir le classement entre les demandeurs s'il y a plus d'un demandeur ;
+5° le nombre d'organisations des clients agréées éligibles à un subventionnement ;
+6° le délai, fixé à au moins trente jours ;
+7° la méthode d'introduction de la demande ;
+8° les délais de décision.
+Les critères de pondération, tels que mentionnés au point 4°, se rapportent au moins aux informations obligatoires du plan stratégique, telles que mentionnées à l'article 14.
+
+### Section 4. - Demande de subvention
+
+Art. 13.Une demande de subvention est recevable lorsqu'elle remplit toutes les conditions suivantes :
+1° elle est introduite auprès de l'agence endéans le délai d'introduction et selon les modalités figurant dans l'appel ;
+2° elle contient un dossier contentant l'ensemble des informations et documents suivants :
+a) les données d'identification de l'association.
+b) les données d'identité de l'administration et de la direction du demandeur ;
+c) les prénom et nom, le numéro de téléphone, l'adresse électronique de la personne de contact du demandeur ;
+d) la preuve d'autorisation pour introduire une demande ;
+e) la décision valide de l'association de demander l'autorisation ;
+f) un plan stratégique pour une période de [¹ cinq]¹ ans, qui prend cours au début d'une année civile, contenant les informations, telles que mentionnées à l'article 14;
+[¹ g) un plan annuel, comprenant les données visées à l'article 11, alinéa 2]¹.
+
+----------
+(1)<AGF 2026-09-11/20, art. 7, 003; En vigueur : 26-10-2026>
+
+Art. 14. Le plan stratégique contient toutes les données suivantes :
+1° les caractéristiques propres à l'organisation de l'association, à savoir :
+a) la structure d'organisation interne ;
+b) le nombre de professionnels et les données relatives à l'engagement, l'encadrement et le soutien des bénévoles ;
+c) le degré d'expertise et l'expérience relatives aux missions, telles que mentionnées à l'article 45/1, § 1er, du décret du 12 juillet 2013 ;
+2° une description des clients auxquels l'organisation des clients s'adresse et des actions qu'elle entreprend afin d'atteindre ces clients ;
+3° un aperçu de la collaboration avec d'autres organisations, y compris les organisations régionales, qui contribuent au renforcement de la position du client dans l'aide à la jeunesse, y compris les engagements dans le forum des clients, ou dans son développement ;
+4° la manière dont l'association accomplit les missions, telles que mentionnées à l'article 45/1, § 1er, du décret précité, et innove dans son fonctionnement, avec une description des objectifs opérationnels accompagnée des indicateurs correspondants ;
+5° les résultats visés, spécifiés au niveau flamand et par région ;
+6° la manière dont la participation directe des clients à la préparation et à l'exécution du plan stratégique est assurée ;
+7° la manière dont l'association concrétise sa politique de qualité, telle que mentionnée à l'article 11, 5° et 6°, du présent arrêté ;
+8° le budget pour la période intégrale du plan stratégique ;
+9° la manière dont l'association satisfait aux conditions complémentaires, telles que mentionnées dans l'appel ;
+10° la date et la signature du responsable de l'association.
+
+Art. 15. § 1er. Dès que l'agence a reçu la demande de subvention, elle envoie un accusé de réception à l'organisation des clients.
+Dans les quinze jours suivant l'expiration de la date mentionnée dans l'accusé de réception, l'agence communique à l'organisation des clients si la demande est recevable.
+Si la demande n'est pas recevable du fait qu'un ou plusieurs des documents ou informations, tels que mentionnés à l'article 13, fait ou font défaut, l'agence réclame les informations ou documents manquants. Le délai de soumission de ces informations ou documents est de quinze jours suivant la date à laquelle l'agence a demandé les informations ou documents manquants. Durant cette période, le délai de décision est suspendu. Si ces informations ou documents ne sont pas transmis à l'agence dans ce délai, la demande est réputée irrecevable.
+§ 2. Si l'agence accorde à une ou plusieurs organisations des clients le délai, tel que mentionné au paragraphe 1, alinéa 3, pour la soumission des informations ou des documents manquants, le délai de décision pour toutes les demandes est prolongé du délai, tel que mentionné au paragraphe 1, alinéa 3. L'agence informe tous les demandeurs de cette prolongation par courrier électronique.
+
+Art. 16.L'agence examine le bien-fondé de la demande en confrontant la demande aux conditions, telles que mentionnées aux articles 11, 13 et 14, et aux conditions, telles que mentionnées dans l'appel. L'agence établit un classement des demandeurs selon les critères de pondération, tels que mentionnés dans l'appel.
+Dans les trente jours suivant la dernière notification à une organisation des clients quant à la recevabilité de la demande, telle que mentionnée à l'article 15, § 1er, alinéa 2, l'agence informe les demandeurs par courrier électronique de l'octroi ou du refus de la subvention.
+La décision de subvention, octroyée à la suite d'un appel tel que mentionné à l'article 12, est délivrée pour un délai de [¹ cinq]¹ ans.
+
+----------
+(1)<AGF 2026-09-11/20, art. 8, 003; En vigueur : 26-10-2026>
+
+Art. 17. Si pendant la durée du plan stratégique l'organisation des clients souhaite apporter une modification au plan stratégique, l'organisation remet à cette fin un dossier à l'agence comprenant le contexte et la motivation de cette modification.
+L'agence se prononce sur l'approbation de la modification dans les deux mois suivant sa réception du dossier.
+L'agence peut également demander elle-même que des modifications soient apportées au plan stratégique après concertation avec l'organisation des clients.
+
+### Section 5. - Prolongation du subventionnement
+
+Art. 18.A l'issue de la première période de subventionnement de [¹ cinq]¹ ans, l'organisation des clients peut demander une prolongation du subventionnement.
+Dans la limite des crédits budgétaires disponibles et à condition que l'organisation ait, au cours de la période de subvention précédente [¹ ...]¹, continué à satisfaire aux conditions, telles que mentionnées à l'article 11, et qu'elle remette un plan stratégique [¹ quinquennal]¹, le ministre peut prendre une décision de subvention pour une [¹ période subséquente de cinq ans]¹. L'agence fixe les critères d'évaluation du respect des conditions, telles que mentionnées à l'article 11.
+La demande de prolongation de la décision de subvention contient les informations et les documents, tels que mentionnés à l'article 13, et est introduite six mois avant l'expiration de la période de subvention en cours.
+L'agence communique la décision de prolongation ou de refus de la prolongation de la période de subvention au plus tard deux mois avant l'expiration de la période de subvention.
+
+----------
+(1)<AGF 2026-09-11/20, art. 9, 003; En vigueur : 26-10-2026>
+
+### Section 6. - Paiement et justification de la subvention
+
+Art. 19. Le montant est accordé pour le fonctionnement pour une année civile complète et est réduit au prorata des mois au cours desquels aucune prestation n'est effectuée dans l'année en question.
+
+Art. 19/1 DROIT FUTUR.
+
+[¹ L'organisation des clients consacre au moins 75 % de la subvention annuelle aux frais de personnel. La partie restante peut être affectée aux frais de fonctionnement.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 10, 003; En vigueur : 01-01-2027>
+
+Art. 20.[¹ La subvention est versée sous forme d'avances trimestrielles et d'un solde de régularisation. Les avances s'élèvent au total, sur une base annuelle, à 90 % de la subvention et sont versées au cours du premier mois de chaque trimestre. Le solde est versé après approbation des rapports visés aux articles 21 et 21/1.
+Si l'organisation des clients ne transmet pas à l'agence les rapports visés aux articles 21 et 21/1, ou ne les transmet pas dans les délais, le versement de la première avance et du solde est suspendu de plein droit. Le versement n'est repris qu'après la réception et l'approbation par l'agence de l'ensemble des rapports requis. En cas de retard de paiement, l'organisation des clients ne peut prétendre à aucun intérêt ni à aucune indemnité en raison de la suspension du versement.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 11, 003; En vigueur : 26-10-2026>
+
+Art. 21. § 1er. L'organisation des clients justifie chaque année l'octroi de la subvention dans un rapport de fond et dans un rapport financier démontrant les éléments suivants :
+1° les frais réalisés afin d'accomplir les missions, telles que mentionnées à l'article 45/1, § 1er, alinéa 2, du décret du 12 juillet 2013 ;
+2° les rapports provenant de ces missions elles-mêmes, de leur exécution ou d'autres sources.
+Les rapports sont transmis par courrier électronique à l'agence au plus tard le 1er juillet de l'année suivant l'année civile concernée.
+§ 2. Le rapport de fond est un document décrivant et expliquant la situation actuelle de l'exécution du plan stratégique, y compris une évaluation de l'exécution pendant l'année écoulée et un planning pour l'année en cours. Le cas échéant, les modifications dans les objectifs opérationnels et dans les actions en exécution de ces objectifs y sont mises dans leur contexte et motivées.
+§ 3. Le rapport financier contient tous les éléments suivants :
+1° un compte de résultats reprenant tous les frais et produits se rapportant à la période subventionnée pour les activités subventionnées. Les éventuelles subventions supplémentaires octroyées par la Communauté flamande ou d'autres autorités à l'organisation des clients sont également reprises dans ce compte de résultats ;
+2° un bilan des actifs et des passifs ;
+3° une déclaration sur l'honneur à l'appui de la condition d'agrément, telle que mentionnée à l'article 2, alinéa 1er.
+4° une liste numérotée et datée des pièces justificatives indiquant à chaque fois le montant.
+Le rapport financier est signé par les représentants de l'association.
+Les pièces justificatives originales, numérotées et datées relatives à la période de subvention et à l'exécution des missions sont tenues à disposition pour inspection.
+§ 4. L'agence décide de l'approbation du rapport de fond et du rapport financier au plus tard trois mois après la réception des rapports par l'agence.
+Si l'agence demande à l'organisation des clients de compléter ou de modifier le dossier au niveau du planning, le délai de trois mois, tel que mentionné à l'alinéa 1er, est suspendu à compter de la date de l'envoi de la demande jusqu'à la date de réception par l'agence des informations manquantes ou des modifications.
+§ 5. Si le rapport de fond ou le rapport financier est soumis tardivement, 5% seront déduits de la subvention, telle que mentionnée à l'article 10.
+
+Art. 21 DROIT FUTUR.
+
+[¹ § 1er. L'organisation des clients justifie chaque année l'affectation de la subvention, visée à l'article 10, alinéa 1er, du présent arrêté, dans un rapport de fond et dans un rapport financier démontrant les éléments suivants :
+1° les frais réalisés afin d'accomplir les missions, visées à l'article 45/1, § 1er, alinéa 2, du décret du 12 juillet 2013 ;
+2° les recettes provenant de ces missions, de leur exécution ou d'autres sources.
+§ 2. Le rapport de fond est un document dans lequel l'exécution du plan annuel est décrite et expliquée sous la forme d'une chaîne de résultats cohérente. Le rapport de fond est établi sur le plan qualitatif et quantitatif et contient, outre une évaluation transparente de l'efficacité et de l'efficience du fonctionnement, au moins les indicateurs suivants, qui mettent en évidence le lien explicite entre les moyens mis en oeuvre, les activités menées, les réalisations obtenues et les résultats escomptés :
+1° une description des activités menées par l'organisation pour atteindre les objectifs stratégiques et opérationnels définis dans le plan stratégique ;
+2° la manière dont l'organisation se fait activement connaître auprès des usagers de l'aide à la jeunesse, en organisant chaque année au moins trois actions visant à faire connaître son fonctionnement au groupe cible, en organisant chaque année un moment de dialogue destiné au groupe cible et en rendant compte du nombre de personnes qu'elle a atteintes au cours de l'année écoulée ;
+3° la manière dont l'organisation participe à la sensibilisation des usagers de l'aide à la jeunesse à leurs droits et devoirs, en organisant chaque année une activité qui contribue à mettre en lumière la façon dont son public cible fait l'expérience de ses droits ;
+4° la manière dont l'organisation renforce la perspective des clients au sein de la société au sens large et rend compte publiquement des expériences des usagers de l'aide à la jeunesse. A l'appui de cela, l'organisation développe au moins un thème de fond à partir des expériences des usagers, qui renforce la perspective des clients et sur lequel elle rend compte publiquement ;
+5° la manière dont la participation des usagers se concrétise au sein de l'organisation ;
+6° un rapport présentant les principaux signaux stratégiques ou recommandations de l'organisation, sur la base d'une perspective critique des clients, concernant le renforcement d'une aide à la jeunesse participative. A l'appui de cela, l'organisation met à disposition les dossiers pour lesquels le groupe cible a apporté sa contribution et décrit l'impact de cette contribution. En outre, l'organisation formule chaque année au moins trois orientations stratégiques ou avis à l'intention des décideurs politiques ou du secteur, sur la base d'une perspective critique des clients, concernant le renforcement d'une aide à la jeunesse participative ;
+7° la manière dont les recommandations en matière de bonne gouvernance dans les organisations de bien-être et de soins sont mises en oeuvre au sein de l'organisation ;
+8° la manière dont l'organisation contribue activement au fonctionnement d'un forum indépendant de clients ;
+9° la manière dont l'organisation propose des formations accessibles du point de vue des clients en organisant chaque année au moins une initiative de formation destinée aux professionnels du secteur ;
+10° la manière dont le plan annuel répond aux besoins du groupe cible.
+§ 3. Le rapport financier contient tous les éléments suivants :
+1° un compte de résultat reprenant l'ensemble des charges et produits se rapportant à la période subventionnée pour les activités subventionnées. Les éventuelles subventions supplémentaires octroyées par la Communauté flamande ou d'autres autorités à l'organisation des clients sont également reprises dans ce compte de résultat ;
+2° un bilan des actifs et passifs ;
+3° une déclaration sur l'honneur à l'appui de la condition d'agrément, visée à l'article 2, alinéa 1er ;
+4° une liste numérotée et datée des pièces justificatives indiquant à chaque fois le montant.
+Le rapport financier est signé par les représentants de l'association.
+Les pièces justificatives originales, numérotées et datées relatives à la période de subvention et à l'exécution des missions sont tenues à disposition pour inspection.
+§ 4. Les rapports visés au présent article sont transmis par courrier électronique à l'agence au plus tard le 1er avril de l'année suivant l'année civile concernée. Si le rapport de fond ou le rapport financier est soumis tardivement, 5% seront déduits de la subvention, visée à l'article 10, alinéa 1er.
+§ 5. L'agence décide de l'approbation du rapport de fond et du rapport financier au plus tard nonante jours après la réception des rapports par l'agence.
+§ 6. Si l'agence demande à l'organisation des clients de compléter ou de modifier le dossier au niveau du planning, le délai de nonante jours, visé au paragraphe 5, est suspendu à compter de la date de l'envoi de la demande jusqu'à la date de réception par l'agence des informations manquantes ou des modifications.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 12, 003; En vigueur : 01-01-2027>
+
+Art. 21/1. [¹ § 1er. L'organisation des clients justifie chaque année l'affectation de la subvention, visée à l'article 10, alinéa 2, dans un rapport de fond et dans un rapport financier.
+§ 2. Le rapport de fond est établi sur le plan qualitatif et quantitatif sous la forme d'une chaîne de résultats cohérente, et contient une évaluation de l'efficacité et de l'efficience de cette chaîne. Le rapport met en évidence le lien explicite entre les moyens accordés et la mise en oeuvre des missions, et contient au moins les indicateurs suivants :
+1° un aperçu du nombre de rencontres avec des jeunes, en groupe et individuelles, avec un minimum de dix rencontres en groupe et dix entretiens individuels ;
+2° un aperçu des thèmes abordés lors des rencontres qui ont fait l'objet d'une analyse critique du point de vue des jeunes et qui doivent faire l'objet d'un suivi prioritaire ;
+3° une note synthétisant les expériences des jeunes ;
+4° un aperçu des actions menées à l'intention des structures et des services, mises en place à la suite des thèmes prioritaires issus des rencontres avec les jeunes ;
+5° un aperçu des formations développées et proposées aux prestataires de soins et de services, actuels ou futurs, dont au moins cinq doivent être organisées ;
+6° un aperçu des actions mises en place par l'organisation des clients pour sensibiliser et renforcer les structures et les services afin d'engager le dialogue avec les jeunes sur leurs propres services ;
+7° un aperçu des plateformes sur lesquelles les signaux et les contributions des jeunes ayant une expérience dans les soins de santé mentale ont été abordés, ainsi que les thèmes qui y ont été discutés ;
+8° un aperçu des actions entreprises pour diffuser largement les contributions relatives aux thèmes qui ont fait l'objet d'une analyse critique du point de vue des jeunes et pour renforcer les partenariats avec les acteurs existants du secteur ;
+9° un aperçu des accords conclus avec les coaches de participation dans le but de renforcer la participation des enfants et des jeunes dans les soins de santé mentale ;
+10° un aperçu d'au moins cinq demandes d'avis qui ont été traitées ;
+11° la publication d'au moins un rapport présentant les conclusions sur un thème proposé par le groupe cible.
+§ 3. Le rapport financier démontre les éléments visés à l'article 21, § 3.
+§ 4. Les rapports visés au présent article sont transmis par courrier électronique à l'agence au plus tard le 1er avril de l'année suivant l'année civile concernée. Si le rapport de fond ou le rapport financier est soumis tardivement, 5% seront déduits de la subvention, visée à l'article 10, alinéa 2.
+§ 5. L'agence décide de l'approbation des rapports dans le délai visé à l'article 21, § 5. Ce délai peut être suspendu pour les raisons et selon les modalités visées à l'article 21, § 6.]¹
+
+----------
+(1)<Inséré par AGF 2026-09-11/20, art. 13, 003; En vigueur : 26-10-2026>
+
+Art. 21/2. [¹ L'organisation des clients notifie toute campagne médiatique relative aux activités visées au présent arrêté à l'agence au moins quatorze jours au préalable.
+La publication des résultats des activités financées dans le cadre du présent arrêté ne peut avoir lieu qu'après leur transmission à l'agence.
+Toute publication, présentation ou autre communication sur les activités visées au présent arrêté doit faire mention du soutien de l'Autorité flamande. A cette fin, le logo de l'Autorité flamande, accompagné de la mention " Vlaanderen is zorg ", sera apposé sur les publications, les présentations et autres communications.
+L'Autorité flamande et les organisations ou personnes qu'elle désigne peuvent utiliser gratuitement et sans autres obligations l'ensemble des données, produits, documents et matériaux, tels que logiciels développés et les codes sources correspondants, logos et publications développés dans le cadre du présent arrêté, dont le bénéficiaire ou son sous-traitant détiennent les droits.
+Deux représentants de l'agence peuvent participer gratuitement à des journées de formation ou d'étude organisées par le bénéficiaire en exécution du présent arrêté. Les frais de participation à des formations intensives et les frais de parcours et de séjour restent à charge de l'agence.]¹
+
+----------
+(1)<Inséré par AGF 2026-09-11/20, art. 14, 003; En vigueur : 26-10-2026>
+
+### Section 7. - Constitution de réserves
+
+Art. 22. Si l'organisation des clients n'affecte pas entièrement la subvention au cours de l'année concernée par la subvention, elle peut affecter la partie non affectée à la constitution de réserves. Elle affectera ces réserves à la réalisation du plan stratégique.
+Un maximum de 5% de la subvention annuelle peut être transféré en tant que réserve à l'année suivante. Les réserves constituées au cours de l'exercice comptable et supérieures à 5% de la subvention annuelle, sont reversées à la Communauté flamande à hauteur du montant dépassant les 5% de la subvention annuelle.
+Les réserves cumulées constituées à l'aide des subventions annuelles, ne peuvent dépasser 10% de la dernière subvention annuelle octroyée. Si les réserves cumulées à la date de clôture de l'exercice comptable sont supérieures à 10% de la dernière subvention annuelle octroyée, le montant supérieur à 10% de la subvention annuelle est reversé à la Communauté flamande.
+
+Art. 22 DROIT FUTUR.
+
+[¹ Une organisation des clients peut constituer des réserves au moyen des subventions visées à l'article 10, en procédant de l'une des manières suivantes :
+1° les réserves sont affectées à la réalisation des missions spécifiques du plan stratégique ;
+2° un maximum de 20 % du montant annuel de subvention visé à l'article 10, alinéas 1er et 2, peut être reporté à l'année civile suivante en tant que réserve ;
+3° la réserve cumulée, y compris le passif social, s'élève à au maximum 50 % des montants de subvention annuels, visés au point 2° ;
+4° lorsque le maximum visé aux points 2° et 3° est dépassé, le montant excédentaire est reversé à l'agence. La réserve cumulée à charge de la subvention est calculée et conservée par l'agence, et est portée à la connaissance de l'organisation des clients chaque année lors du solde de régularisation, visé à l'article 20.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 15, 003; En vigueur : 01-01-2027>
+
+### Section 8. - Remboursement ou suspension des subventions
+
+Art. 23. Si l'agence constate une infraction, conformément aux articles 13 et 14, de la loi du 16 mai 2003 fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, l'agence transmet la décision de remboursement ou de suspension du subventionnement à l'organisation des clients. La décision précise le délai dans lequel l'organisation des clients peut utilement faire connaître sa défense. L'organisation des clients peut demander à être entendue.
+
+Art. 24. L'agence transmet la décision de remboursement ou de suspension des subventions dans les plus brefs délais par voie électronique et par courrier recommandé à l'organisation des clients.
+
+Art. 25. La décision de remboursement ou de suspension de la subvention mentionne l'ensemble des données suivantes :
+1° le montant auquel se rapporte la décision ;
+2° le délai d'exécution de la décision ;
+3° les motifs de l'imposition de la mesure relative à la décision, conformément à l'article 2 de la loi du 29 juillet 1991 relative à la motivation formelle des actes administratifs ;
+4° la manière dont un recours peut être introduit contre la décision et le délai d'introduction de ce recours.
+
+### CHAPITRE 4. - Dispositions finales
+
+Art. 26. Le présent arrêté entre en vigueur le 1er août 2020, à l'exception de l'article 2, alinéa 2, 2°, qui entre en vigueur le 1er janvier 2022.
+
+Art. 27. Le ministre flamand qui a le grandir dans ses attributions est chargé de l'exécution du présent arrêté.
