@@ -1,75 +1,235 @@
-# 16 octobre 2020. - Arrêté du Gouvernement flamand relatif à la composition, aux missions et au subventionnement d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse
+### CHAPITRE 1er. - Définitions
 
-16 OCTOBRE 2020. - Arrêté du Gouvernement flamand relatif à la composition, aux missions et au subventionnement d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse
+Article 1er. Dans le présent arrêté, on entend par :
+1° agence : l'agence autonomisée interne dotée de la personnalité juridique " Opgroeien regie " (Grandir régie), telle que mentionnée à l'article 3 du décret du 30 avril 2004 portant création de l'agence autonomisée interne dotée de la personnalité juridique Grandir régie ;
+2° client : une personne qui appartient à l'une des catégories, telles que mentionnées à l'article 45/1, § 1er, alinéa 2, 1°, a) et b), du décret du 12 juillet 2013 ;
+3° forum des clients : le forum des clients, tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 ;
+4° décret du 12 juillet 2013 : le décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse.
 
-Fondements juridiques Le présent arrêté est fondé sur : - la loi spéciale du 8 août 1980 de réformes institutionnelles, l'article 20, modifié par la loi spéciale du 16 juillet 1993 ; - le décret du 30 avril 2004 portant création de l'agence autonomisée interne dotée de la personnalité juridique « Opgroeien regie » (Grandir régie), l'article 19, modifié par le décret du 1er mars 2019 ; - le décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse, l'article 45/2, alinéa 1er, 3 et 4, inséré par le décret du 21 décembre 2018, l'article 66 ; - le Code flamand des Finances publiques du 29 mars 2019, l'article 75.
+### CHAPITRE 2. - Composition et missions du forum des clients
 
-Formalités Les formalités suivantes ont été remplies : - Le ministre flamand ayant le budget dans ses attributions a donné son accord le 17 juillet 2020. - Le Conseil d'Etat a rendu l'avis 67.880/1/V le 28 septembre 2020, en application de l'article 84, § 1er, alinéa 1er, 2°, des lois sur le Conseil d'Etat, coordonnées le 12 janvier 1973.
-
-Initiateur Le présent arrêté est proposé par le Ministre flamand du Bien-être, de la Santé publique, de la Famille et de la Lutte contre la Pauvreté.
-
-Après délibération, LE GOUVERNEMENT FLAMAND ARRETE : CHAPITRE 1er. - Définitions
-
-Article 1er.Dans le présent arrêté, on entend par : 1° agence : l'agence autonomisée interne dotée de la personnalité juridique « Opgroeien regie » (Grandir régie), telle que mentionnée à l'article 3 du décret du 30 avril 2004 portant création de l'agence autonomisée interne dotée de la personnalité juridique Grandir régie ;2° client : une personne qui appartient à l'une des catégories, telles que mentionnées à l'article 45/1, § 1er, alinéa 2, 1°, a) et b), du décret du 12 juillet 2013 ;3° forum des clients : le forum des clients, tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 ;4° décret du 12 juillet 2013 : le décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse. CHAPITRE 2. - Composition et missions du forum des clients Section 1re. - Composition du forum des clients
+### Section 1re. - Composition du forum des clients
 
 Art. 2. Les organisations des clients, agréées conformément à l'arrêté du Gouvernement flamand du 16 octobre 2020 relatif aux conditions d'agrément complémentaires et aux conditions de subventionnement d'organisations des clients dans l'aide intégrale à la jeunesse, telles que mentionnées à l'article 45/1 du décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse, sont de plein droit membres du forum des clients.
+D'autres organisations ont le droit de devenir membres du forum des clients si elles satisfont aux conditions suivantes :
+1° elles sont une personne morale ou une association de fait ;
+2° elles sont en activité depuis au moins une année dans la défense d'intérêts de clients ayant une demande pour de l'aide à la jeunesse ou de l'expérience dans ce domaine.
+Les autorités publiques ou organisations qui proposent de l'aide à la jeunesse ne sont pas autorisées à devenir membres du forum des clients.
 
-D'autres organisations ont le droit de devenir membres du forum des clients si elles satisfont aux conditions suivantes : 1° elles sont une personne morale ou une association de fait ;2° elles sont en activité depuis au moins une année dans la défense d'intérêts de clients ayant une demande pour de l'aide à la jeunesse ou de l'expérience dans ce domaine. Les autorités publiques ou organisations qui proposent de l'aide à la jeunesse ne sont pas autorisées à devenir membres du forum des clients. Section 2. - Missions complémentaires du forum des clients
+### Section 2. - Missions complémentaires du forum des clients
 
-Art. 3. Outre les missions, telles que mentionnées à l'article 45/2, alinéa 2, du décret du 12 juillet 2013, le forum des clients accomplit les missions suivantes : 1° divulguer le forum des clients et ses activités ;2° aller à la recherche active d'expériences en matière d'aide à la jeunesse de clients qui ne sont pas représentés par une personne morale ou une association de fait ;3° agir en tant que point de contact de l'Autorité flamande afin d'intégrer la perspective du client dans l'aide à la jeunesse ;4° évaluer systématiquement son fonctionnement et au minimum l'exécution des missions, telles que mentionnées à l'article 45/2, alinéa 2, du décret précité, et les missions, telles que mentionnées dans le présent article, et formuler sur la base de cette évaluation des points d'amélioration à reprendre dans le plan annuel suivant, tel que mentionné à l'article 4, § 1er, alinéa 1er, du présent arrêté ;5° créer un partenariat avec les organisations suivantes : a) les organisations qui ne sont pas membres du forum des clients, mais en mesure de participer à l'intégration de la perspective du client dans l'aide à la jeunesse ;b) les organisations ayant de l'expertise en matière de droits des clients et de participation ;c) d'autres organisations qui peuvent apporter une contribution pertinente dans l'exécution des missions, telles que mentionnées aux points 1° à 4°, et à l'article 45/2, alinéa 2, du décret précité ;6° veiller dans le cadre de l'exécution des missions, telles que mentionnées aux points 1° à 4°, et à l'article 45/2, alinéa 2, du décret précité, à ce que la perspective de tous les groupes cibles de l'aide à la jeunesse soit manifestement prise en compte. CHAPITRE 3. - Subventionnement du forum des clients Section 1re. - Conditions de subvention
+Art. 3. Outre les missions, telles que mentionnées à l'article 45/2, alinéa 2, du décret du 12 juillet 2013, le forum des clients accomplit les missions suivantes :
+1° divulguer le forum des clients et ses activités ;
+2° aller à la recherche active d'expériences en matière d'aide à la jeunesse de clients qui ne sont pas représentés par une personne morale ou une association de fait ;
+3° agir en tant que point de contact de l'Autorité flamande afin d'intégrer la perspective du client dans l'aide à la jeunesse ;
+4° évaluer systématiquement son fonctionnement et au minimum l'exécution des missions, telles que mentionnées à l'article 45/2, alinéa 2, du décret précité, et les missions, telles que mentionnées dans le présent article, et formuler sur la base de cette évaluation des points d'amélioration à reprendre dans le plan annuel suivant, tel que mentionné à l'article 4, § 1er, alinéa 1er, du présent arrêté ;
+5° créer un partenariat avec les organisations suivantes :
+a) les organisations qui ne sont pas membres du forum des clients, mais en mesure de participer à l'intégration de la perspective du client dans l'aide à la jeunesse ;
+b) les organisations ayant de l'expertise en matière de droits des clients et de participation ;
+c) d'autres organisations qui peuvent apporter une contribution pertinente dans l'exécution des missions, telles que mentionnées aux points 1° à 4°, et à l'article 45/2, alinéa 2, du décret précité ;
+6° veiller dans le cadre de l'exécution des missions, telles que mentionnées aux points 1° à 4°, et à l'article 45/2, alinéa 2, du décret précité, à ce que la perspective de tous les groupes cibles de l'aide à la jeunesse soit manifestement prise en compte.
 
-Art. 4. § 1er. Le forum des clients est éligible à un subventionnement pour l'exécution des missions, telles que mentionnées à l'article 3 du présent arrêté et à l'article 45/2, alinéa 2, du décret du 12 juillet 2013, si le forum des clients dispose d'un plan annuel approuvé et s'il est satisfait à l'ensemble des conditions suivantes : 1° le forum des clients a été créé sous la forme d'une association de droit privé dotée de la personnalité juridique non autorisée à distribuer ou procurer directement ou indirectement un quelconque avantage patrimonial, sauf dans le but désintéressé déterminé par les statuts ;2° le forum des clients définit ses statuts conformément à l'article 45/2 du décret précité et aux dispositions du présent arrêté ;3° l'organe d'administration du forum des clients comprend au moins deux administrateurs ayant de l'expérience en tant que client dans le domaine de l'aide à la jeunesse, dont un appartient à chaque catégorie, telle que mentionnée à l'article 45/1, § 1er, alinéa 2, 1°, a) et b), du décret précité. § 2. Le plan annuel, tel que mentionné au paragraphe 1er, concerne la période d'une année civile et comprend l'ensemble des données suivantes : 1° les données de l'organisation et les caractéristiques spécifiques du forum des clients, à savoir : a) la mission et la vision relative à une aide à la jeunesse participative ;b) la structure organisationnelle interne, dont une liste des organisations qui sont membres du forum des clients ;c) le nombre de professionnels et les données relatives à l'engagement, l'encadrement et le soutien des bénévoles ;2° une description de la manière dont le forum des clients exécutera les missions, telles que mentionnées à l'article 3 du présent arrêté et à l'article 45/2, alinéa 2, du décret du 12 juillet 2013, avec une définition d'un maximum de cinq priorités sur lesquelles le forum des clients se concentrera cette année-là ;3° les résultats visés ;4° le moment et le mode d'évaluation des résultats ;5° la manière dont la participation directe des clients à la préparation et à l'exécution du plan annuel est assurée ;6° le budget pour la période intégrale du plan annuel ;7° la date et la signature d'un représentant légal du forum des clients. Le forum des clients soumet le plan à l'agence par courrier électronique au plus tard le 1er octobre de l'année précédant la période couverte par le plan annuel. Si le plan annuel est incomplet, l'agence en informe le forum des clients par courrier électronique dans les sept jours. Le forum des clients dispose de sept jours à compter de cette notification pour compléter le plan annuel.
+### CHAPITRE 3. - Subventionnement du forum des clients
 
-L'agence décide de l'approbation du plan annuel. Avant que l'agence n'approuve le plan annuel, elle peut demander au forum des clients, après consultation, de modifier le plan annuel. L'agence informe le forum des clients de sa décision par courrier électronique au plus tard le 1er décembre de l'année précédant la période couverte par le plan annuel. Section 2. - Octroi de la subvention
+### Section 1re. - Conditions de subvention
 
-Art. 5. Dans la limite des crédits budgétaires disponibles, l'agence octroie au forum des clients une subvention annuelle de maximum 200 000 euros.
+Art. 4.[¹ § 1er. Le forum des clients est considéré comme organisateur pour l'application du présent arrêté, et est éligible à un subventionnement pour l'exécution des missions, visées à l'article 3 du présent arrêté et à l'article 45/2, alinéa 2, du décret du 12 juillet 2013, s'il est satisfait à l'ensemble des conditions suivantes :
+1° le forum des clients a été créé sous la forme d'une association de droit privé dotée de la personnalité juridique non autorisée à distribuer ou procurer directement ou indirectement un quelconque avantage patrimonial, sauf dans le but désintéressé déterminé par les statuts ;
+2° le forum des clients définit ses statuts conformément à l'article 45/2 du décret précité et aux dispositions du présent arrêté ;
+3° l'assemblée générale du forum des clients comprend au moins deux membres ayant de l'expérience en tant que client dans le domaine de l'aide à la jeunesse, dont un appartient à chaque catégorie visée à l'article 45/1, § 1er, alinéa 2, 1°, a) et b), du décret précité.
+4° le forum des clients dispose, en application de l'article 5, § 1er, du décret du 17 octobre 2003 relatif à la qualité des structures de soins de santé et d'aide sociale, d'une politique de qualité contenant tous les éléments suivants :
+a) la mission du forum des clients ;
+b) la vision du forum des clients ;
+c) les valeurs ;
+d) la plus-value sociétale à créer, ainsi que les objectifs stratégiques pour réaliser cette plus-value ;
+5° le forum des clients évalue systématiquement sa politique de qualité, visée au point 4°, et l'exécution des missions, visées à l'article 45/2, alinéa 2, du décret du 12 juillet 2013, et formule sur la base de cette évaluation des points d'amélioration ;
+6° le forum des clients contribue à définir une vision de l'aide à la jeunesse participative du point de vue des clients ;
+7° le forum des clients dispose d'un plan stratégique pour une période de cinq ans, qui prend cours au début d'une année civile, contenant les informations visées au paragraphe 2 ;
+8° le forum des clients dispose, pour chaque année d'activité, d'un plan annuel approuvé par l'agence ;
+9° le forum des clients reconnaît l'importance de l'utilisation du néerlandais.
+Sur la base des missions du forum des clients, visées à l'article 3 du présent arrêté et l'article 45/2, alinéa 2, du décret du 12 juillet 2013, et à condition que les conditions visées au présent article soient respectées, le subventionnement contribue à une aide à la jeunesse de qualité, mieux adaptée aux besoins, aux expériences et aux droits des clients. Cela se fait par une transmission systématique des signaux et des recommandations du point de vue des clients vers les responsables politiques, le forum des usagers jouant le rôle d'interlocuteur structurel, en accordant une attention particulière aux groupes de clients difficiles à atteindre.
+§ 2. Le plan annuel, visé au § 1er, alinéa 1er, 7°, concerne la période de cinq années civiles et comprend l'ensemble des données suivantes :
+1° les données de l'organisation et les caractéristiques spécifiques du forum des clients, à savoir :
+a) la structure organisationnelle interne, dont une liste des organisations qui sont membres du forum des clients ;
+b) le nombre de professionnels et les données relatives à l'engagement, l'encadrement et le soutien des bénévoles ;
+2° la mission et la vision du forum des clients ;
+3° une description de la manière dont le forum des clients exécutera les missions, visées à l'article 3 du présent arrêté et à l'article 45/2, alinéa 2, du décret du 12 juillet 2013, avec une description des objectifs opérationnels accompagnés des indicateurs correspondants ;
+4° la manière dont le forum innove son fonctionnement ;
+5° la manière dont le forum concrétise la politique de qualité, visée au § 1er, alinéa 1er, 4° et 5° ;
+6° le budget pour la période intégrale du plan stratégique ;
+7° la date et la signature d'un représentant légal du forum des clients.
+Si pendant la durée du plan stratégique visé au § 1er, alinéa 1er, 7°, le forum des clients souhaite apporter une modification au plan stratégique, le forum des clients remet à cette fin un dossier à l'agence comprenant le contexte et la motivation de cette modification. L'agence décide de l'approbation de la modification dans les soixante jours suivant la réception du dossier.
+L'agence peut également demander elle-même que des modifications soient apportées au plan stratégique après concertation avec le forum des clients.
+§ 3. Le plan annuel visé au § 1er, alinéa 1er, 8°, couvre une période d'une année civile qui s'inscrit dans le cadre du plan stratégique, visé au § 1er, alinéa 1er, 7°, et décrit les missions issues du plan stratégique que le forum des clients mettra en oeuvre au cours de cette année, la manière dont il les mettra en oeuvre, les résultats escomptés assortis d'indicateurs tant quantitatifs que qualitatifs, ainsi que le budget correspondant.
+Le forum des clients soumet le plan à l'agence par courrier électronique au plus tard le 1er novembre de l'année précédant la période couverte par le plan annuel. Pour l'année au cours de laquelle un plan stratégique, tel que visé au § 1er, alinéa 1er, 7°, est présenté, le plan annuel de la première année d'activité est transmis en même temps que ce plan stratégique. Si le plan annuel est incomplet, l'agence en informe le forum des clients par courrier électronique dans un délai de sept jours. A compter de cette notification, le forum des clients dispose de sept jours pour compléter le plan annuel.
+L'agence décide de l'approbation du plan annuel. Avant que l'agence n'approuve le plan annuel, elle peut demander au forum des clients, après consultation, de modifier le plan annuel. L'agence informe le forum des clients de sa décision par courrier électronique au plus tard le 1er décembre de l'année précédant la période couverte par le plan annuel.]¹
 
-La subvention, telle que mentionnée à l'alinéa 1er, est liée à l'indice des prix à la consommation, d'application au 1er janvier 2021.
+----------
+(1)<AGF 2026-09-11/20, art. 16, 003; En vigueur : 26-10-2026>
 
-Art. 6. Le forum des clients consacre au moins 70 % de la subvention annuelle aux frais de personnel. La partie restante peut être utilisée pour le financement d'un ou de plusieurs des coûts suivants : 1° frais de fonctionnement ;2° accords avec des tiers, y compris les accords relatifs à l'acquisition d'expertise de la perspective du client.
+### Section 2. - Octroi de la subvention
 
-Art. 7. La subvention est payée dans les trois tranches suivantes : 1° une première tranche de 45 % est payée dans le courant du mois de février de l'année concernée par la subvention ;2° une deuxième tranche de 45 % est payée dans le courant du mois de septembre de l'année concernée par la subvention ;3° le solde de 10 % est payé après approbation des rapports, tels que mentionnés à l'article 8. Par dérogation à l'alinéa 1er, au cours de sa première année d'octroi, le subside est payé selon les tranches suivantes : 1° une première tranche de 90 % est payée dans le courant du mois de février ;2° le solde de 10 % est payé après approbation des rapports, tels que mentionnés à l'article 8.
+Art. 5.[¹ Dans les limites des crédits budgétaires disponibles, l'agence octroie à l'ASBL Cliëntenforum, portant le numéro d'entreprise 0779375994, une subvention annuelle de 249 040 euros.
+La subvention, visée à l'alinéa 1er, est liée à l'indice-pivot en vigueur le 1er mars 2026. Elle est liée à l'indice santé lissé, visé à l'article 2, § 2, alinéa 1er, de l'arrêté royal du 24 décembre 1993 portant exécution de la loi du 6 janvier 1989 de sauvegarde de la compétitivité du pays, qui est calculé et appliqué conformément aux articles 2 à 2quater de l'arrêté précité. Le montant est adapté deux mois après que l'indice santé lissé dépasse une valeur seuil déterminée.
+La décision de subvention octroyée est délivrée pour un délai de cinq ans. Le versement de la subvention pendant la durée du plan stratégique, est arrêté de plein droit si le forum des clients ne répond plus aux conditions visées à l'article 4, § 1er. Dans ce cas, le paiement de la subvention est immédiatement cessé.]¹
 
-Art. 8. § 1er. Le forum des clients justifie chaque année l'octroi de la subvention dans un rapport de fond et dans un rapport financier démontrant les éléments suivants : 1° les frais réalisés afin d'accomplir les missions, telles que mentionnées à l'article 3 du présent arrêté et à l'article 45/2, alinéa 2, du décret du 12 juillet 2013 ;2° les recettes provenant de ces missions, de leur exécution ou d'autres sources. Les rapports sont transmis par courrier électronique à l'agence au plus tard le 1er juillet de l'année suivant l'année civile concernée. § 2. Le rapport de fond est un document dans lequel l'exécution du plan annuel est décrite et expliquée.
+----------
+(1)<AGF 2026-09-11/20, art. 17, 003; En vigueur : 26-10-2026>
 
-Le rapport financier contient tous les éléments suivants : 1° un compte de résultats reprenant tous les frais pour les activités subventionnées au cours de la période subventionnée.Les éventuelles subventions supplémentaires octroyées par la Communauté flamande ou d'autres autorités au forum des clients sont également reprises dans ce compte de résultats ; 2° un bilan des actifs et des passifs ;3° une déclaration sur l'honneur à l'appui de la condition, telle que mentionnée à l'article 4, § 1er, 3°, du présent arrêté ;4° une liste numérotée et datée des pièces justificatives indiquant à chaque fois le montant. Le rapport financier est signé par le représentant légal du forum des clients.
+Art. 6. Le forum des clients consacre au moins 70 % de la subvention annuelle aux frais de personnel. La partie restante peut être utilisée pour le financement d'un ou de plusieurs des coûts suivants :
+1° frais de fonctionnement ;
+2° accords avec des tiers, y compris les accords relatifs à l'acquisition d'expertise de la perspective du client.
 
-Les pièces justificatives originales, numérotées et datées relatives à la période de subvention et à l'exécution des missions sont tenues à disposition pour inspection. § 3. L'agence décide de l'approbation du rapport de fond et du rapport financier au plus tard trois mois après la réception des rapports par l'agence.
+Art. 6 DROIT FUTUR.
 
+Le forum des clients consacre au moins [¹ 75]¹ % de la subvention annuelle aux frais de personnel. La partie restante peut être utilisée pour le financement d'un ou de plusieurs des coûts suivants :
+1° frais de fonctionnement ;
+2° accords avec des tiers, y compris les accords relatifs à l'acquisition d'expertise de la perspective du client.
+
+----------
+(1)<AGF 2026-09-11/20, art. 18, 003; En vigueur : 01-01-2027>
+
+Art. 7.[¹ La subvention est versée sous forme d'avances trimestrielles et d'un solde de régularisation. Les avances s'élèvent au total, sur une base annuelle, à 90 % de la subvention et sont versées au cours du premier mois de chaque trimestre. Le solde est versé après approbation des rapports visés à l'article 8.
+Si le forum des clients ne transmet pas à l'agence les rapports visés à l'article 8, ou ne les transmet pas dans les délais, le versement de la première avance et du solde est suspendu de plein droit. Le versement n'est repris qu'après la réception et l'approbation par l'agence de l'ensemble des rapports requis. En cas de retard de paiement, le forum des clients ne peut prétendre à aucun intérêt ni à aucune indemnité en raison de la suspension du versement.]¹
+
+----------
+(1)<AGF 2026-09-11/20, art. 19, 003; En vigueur : 26-10-2026>
+
+Art. 8. § 1er. Le forum des clients justifie chaque année l'octroi de la subvention dans un rapport de fond et dans un rapport financier démontrant les éléments suivants :
+1° les frais réalisés afin d'accomplir les missions, telles que mentionnées à l'article 3 du présent arrêté et à l'article 45/2, alinéa 2, du décret du 12 juillet 2013 ;
+2° les recettes provenant de ces missions, de leur exécution ou d'autres sources.
+Les rapports sont transmis par courrier électronique à l'agence au plus tard le 1er juillet de l'année suivant l'année civile concernée.
+§ 2. Le rapport de fond est un document dans lequel l'exécution du plan annuel est décrite et expliquée.
+Le rapport financier contient tous les éléments suivants :
+1° un compte de résultats reprenant tous les frais pour les activités subventionnées au cours de la période subventionnée. Les éventuelles subventions supplémentaires octroyées par la Communauté flamande ou d'autres autorités au forum des clients sont également reprises dans ce compte de résultats ;
+2° un bilan des actifs et des passifs ;
+3° une déclaration sur l'honneur à l'appui de la condition, telle que mentionnée à l'article 4, § 1er, 3°, du présent arrêté ;
+4° une liste numérotée et datée des pièces justificatives indiquant à chaque fois le montant.
+Le rapport financier est signé par le représentant légal du forum des clients.
+Les pièces justificatives originales, numérotées et datées relatives à la période de subvention et à l'exécution des missions sont tenues à disposition pour inspection.
+§ 3. L'agence décide de l'approbation du rapport de fond et du rapport financier au plus tard trois mois après la réception des rapports par l'agence.
 Si l'agence demande au forum des clients de compléter le dossier, le délai de trois mois, tel que mentionné à l'alinéa 1er, est suspendu à compter de la date de l'envoi de la demande jusqu'à la date de réception par l'agence des informations manquantes.
+Dès que les rapports sont approuvés, la subvention est définitivement acquise pour le forum des clients.
+§ 4. Si le rapport de fond ou le rapport financier est soumis tardivement, 5 % seront déduits de la subvention, telle que mentionnée à l'article 5.
 
-Dès que les rapports sont approuvés, la subvention est définitivement acquise pour le forum des clients. § 4. Si le rapport de fond ou le rapport financier est soumis tardivement, 5 % seront déduits de la subvention, telle que mentionnée à l'article 5. Section 3. - Constitution de réserves
+Art. 8 DROIT FUTUR.
+
+§ 1er. Le forum des clients justifie chaque année l'octroi de la subvention dans un rapport de fond et dans un rapport financier démontrant les éléments suivants :
+1° les frais réalisés afin d'accomplir les missions, telles que mentionnées à l'article 3 du présent arrêté et à l'article 45/2, alinéa 2, du décret du 12 juillet 2013 ;
+2° les recettes provenant de ces missions, de leur exécution ou d'autres sources.
+Les rapports sont transmis par courrier électronique à l'agence au plus tard le 1er [¹ avril]¹ de l'année suivant l'année civile concernée.
+§ 2. [¹ Le rapport de fond est un document établi sur le plan qualitatif et quantitatif sous la forme d'une chaîne de résultats cohérente, axé sur une évaluation transparente de l'efficacité et de l'efficience du fonctionnement, ainsi que sur les résultats et les effets des objectifs du plan annuel de l'année écoulée. Le rapport met en évidence le lien explicite entre les moyens mis en oeuvre, les activités, les réalisations obtenues et les résultats, et contient au moins les indicateurs suivants :
+1° une description des activités prévues dans le plan annuel que l'organisation a menées pour atteindre les objectifs stratégiques et opérationnels ;
+2° les manières dont l'organisation se fait activement connaitre auprès des organisations des clients et auprès des représentants des clients dans l'aide à la jeunesse, et une liste des organisations avec lesquelles un partenariat a été organisé. A cette fin, le forum organise chaque année au moins trois actions visant à faire connaître son fonctionnement, il organise tous les deux ans une rencontre entre les organisations des clients, les partenaires et les personnes ayant une expertise par expérience dans le domaine de l'aide à la jeunesse, le forum rend compte du nombre d'organisations et de personnes qu'il a atteintes au cours de l'année écoulée, dresse la liste des organisations qu'il a contactées et décrit, le cas échéant, le partenariat ;
+3° la manière dont l'organisation renforce la perspective des clients au sein de la société au sens large et rend compte publiquement des expériences des usagers de l'aide à la jeunesse. A l'appui de cela, le forum développe au moins un thème de fond à partir des expériences des usagers, qui renforce la perspective des clients et sur lequel il rend compte publiquement ;
+4° la manière dont la participation des usagers se concrétise au sein de l'organisation ;
+5° les principaux signaux stratégiques ou recommandations de l'organisation, sur la base d'une perspective critique des clients, concernant le renforcement d'une aide à la jeunesse participative. A l'appui de cela, le forum met à disposition les dossiers pour lesquels une contribution a été fournie du point de vue des clients, et décrit l'impact de cette contribution. En outre, le forum formule chaque année au moins trois orientations stratégiques ou avis à l'intention des décideurs politiques ou du secteur, sur la base d'une perspective critique des clients, concernant le renforcement d'une aide à la jeunesse participative ;
+6° la manière dont les recommandations en matière de bonne gouvernance dans les organisations de bien-être et de soins sont mises en oeuvre au sein de l'organisation ;
+7° une description de la manière dont le plan annuel répond aux besoins du groupe cible]¹.
+Le rapport financier contient tous les éléments suivants :
+1° un compte de résultats reprenant tous les frais pour les activités subventionnées au cours de la période subventionnée. Les éventuelles subventions supplémentaires octroyées par la Communauté flamande ou d'autres autorités au forum des clients sont également reprises dans ce compte de résultats ;
+2° un bilan des actifs et des passifs ;
+3° une déclaration sur l'honneur à l'appui de la condition, telle que mentionnée à l'article 4, § 1er, 3°, du présent arrêté ;
+4° une liste numérotée et datée des pièces justificatives indiquant à chaque fois le montant.
+Le rapport financier est signé par le représentant légal du forum des clients.
+Les pièces justificatives originales, numérotées et datées relatives à la période de subvention et à l'exécution des missions sont tenues à disposition pour inspection.
+§ 3. L'agence décide de l'approbation du rapport de fond et du rapport financier au plus tard trois mois après la réception des rapports par l'agence.
+Si l'agence demande au forum des clients de compléter le dossier, le délai de trois mois, tel que mentionné à l'alinéa 1er, est suspendu à compter de la date de l'envoi de la demande jusqu'à la date de réception par l'agence des informations manquantes.
+Dès que les rapports sont approuvés, la subvention est définitivement acquise pour le forum des clients.
+§ 4. Si le rapport de fond ou le rapport financier est soumis tardivement, 5 % seront déduits de la subvention, telle que mentionnée à l'article 5.
+
+----------
+(1)<AGF 2026-09-11/20, art. 20, 003; En vigueur : 01-01-2027>
+
+Art. 8/1. [¹ Le forum des clients notifie toute campagne médiatique relative aux activités visées au présent arrêté à l'agence au moins quatorze jours au préalable.
+La publication des résultats des activités financées dans le cadre du présent arrêté ne peut avoir lieu qu'après leur transmission à l'agence.
+Toute publication, présentation ou autre communication sur les activités visées au présent arrêté doit faire mention du soutien de l'Autorité flamande. A cette fin, le logo de l'Autorité flamande, accompagné de la mention " Vlaanderen is zorg ", sera apposé sur les publications, les présentations et autres communications.
+L'Autorité flamande et les organisations ou personnes qu'elle désigne peuvent utiliser gratuitement et sans autres obligations l'ensemble des données, produits, documents et matériaux, tels que logiciels développés et les codes sources correspondants, logos et publications développés dans le cadre du présent arrêté, dont le bénéficiaire ou son sous-traitant détiennent les droits.
+Deux représentants de l'agence peuvent participer gratuitement à des journées de formation ou d'étude organisées par le bénéficiaire en exécution du présent arrêté. Les frais de participation à des formations intensives et les frais de parcours et de séjour restent à charge de l'agence.]¹
+
+----------
+(1)<Inséré par AGF 2026-09-11/20, art. 21, 003; En vigueur : 26-10-2026>
+
+### Section 2/1. [¹ Prolongation du subventionnement]¹
+
+----------
+(1)<Inséré par AGF 2026-09-11/20, art. 22, 003; En vigueur : 26-10-2026>
+
+Art. 8/2. [¹ Dans les limites des crédits budgétaires disponibles et à condition que l'organisation ait continué à satisfaire aux conditions visées à l'article 4, le forum des clients peut, à l'issue de la période de subventionnement de cinq ans, demander une prolongation du subventionnement.]¹
+
+----------
+(1)<Inséré par AGF 2026-09-11/20, art. 22, 003; En vigueur : 26-10-2026>
+
+Art. 8/3. [¹ La demande de prolongation de la décision de subvention est recevable lorsqu'elle remplit toutes les conditions suivantes :
+1° elle est introduite six mois avant l'expiration de la période de subvention en cours ;
+2° elle contient un dossier contentant l'ensemble des informations et documents suivants :
+a) les données d'identification de l'organisateur ;
+b) les données d'identité de l'administration et de la direction du demandeur ;
+c) les prénom et nom, le numéro de téléphone, l'adresse électronique de la personne de contact du demandeur ;
+d) la preuve d'autorisation pour introduire une demande ;
+e) la décision valide de l'organisateur de demander la subvention ;
+f) un plan stratégique, visé à l'article 4, § 1er, alinéa 1er, 7° ;
+g) un plan annuel, comprenant les données visées à l'article 4, § 3.
+L'agence communique la décision de prolongation ou de refus de la prolongation de la période de subvention au plus tard soixante jours avant l'expiration de la période de subvention.]¹
+
+----------
+(1)<Inséré par AGF 2026-09-11/20, art. 22, 003; En vigueur : 26-10-2026>
+
+### Section 3. - Constitution de réserves
 
 Art. 9. Si le forum des clients n'affecte pas entièrement la subvention au cours de l'année concernée par la subvention, elle peut affecter la partie non affectée à la constitution de réserves. Elle affectera ces réserves à la réalisation des plans annuels des années suivantes.
-
 Un maximum de 5 % de la subvention annuelle peut être transféré en tant que réserve à l'année suivante. Les réserves constituées au cours de l'exercice comptable, supérieures à 5 % de la subvention annuelle, sont remboursées à la Communauté flamande à hauteur du montant dépassant les 5 % de la subvention annuelle.
+Les réserves cumulées constituées à partir des subventions annuelles, ne peuvent dépasser 10 % de la dernière subvention annuelle octroyée. Si les réserves cumulées à la date de clôture de l'exercice comptable sont supérieures à 10 % de la dernière subvention annuelle octroyée, le montant supérieur à 10 % de la subvention annuelle est remboursé à la Communauté flamande.
 
-Les réserves cumulées constituées à partir des subventions annuelles, ne peuvent dépasser 10 % de la dernière subvention annuelle octroyée.
+Art. 9 DROIT FUTUR.
 
-Si les réserves cumulées à la date de clôture de l'exercice comptable sont supérieures à 10 % de la dernière subvention annuelle octroyée, le montant supérieur à 10 % de la subvention annuelle est remboursé à la Communauté flamande. Section 4. - Remboursement ou suspension des subventions
+[¹ Si le forum des clients n'affecte pas entièrement la subvention au cours de l'année concernée par la subvention, elle peut affecter la partie non affectée à la constitution de réserves. Il affectera ces réserves à la réalisation des plans annuels des années suivantes.
+Un maximum de 20% de la subvention annuelle peut être transféré en tant que réserve à l'année suivante. Les réserves constituées au cours de l'exercice et supérieures à 20 % de la subvention annuelle, sont reversées à l'agence.
+Les réserves cumulées constituées à l'aide des subventions annuelles, ne peuvent dépasser 50% de la dernière subvention annuelle octroyée, y compris le passif social. Si les réserves cumulées à la date de clôture de l'exercice comptable sont supérieures à 50% de la dernière subvention annuelle octroyée, le montant supérieur à 50% de la subvention annuelle est reversé à l'agence.]¹
 
-Art. 10. Si l'agence constate une infraction, conformément aux articles 13 et 14, de la loi du 16 mai 2003Documents pertinents retrouvés type loi prom. 16/05/2003 pub. 25/06/2003 numac 2003003343 source service public federal budget et controle de la gestion et service public federal finances Loi fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, ainsi qu'à l'organisation du contrôle de la Cour des comptes type loi prom. 16/05/2003 pub. 30/07/2015 numac 2015000394 source service public federal interieur Loi fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, ainsi qu'à l'organisation du contrôle de la Cour des comptes. - Coordination officieuse en langue allemande fermer fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, l'agence transmet son intention de remboursement ou de suspension de la subvention au forum des clients. L'intention intègre le délai dans lequel le forum des clients peut utilement faire connaître sa défense. Le forum des clients peut demander à être entendu.
+----------
+(1)<AGF 2026-09-11/20, art. 1, 003; En vigueur : 01-01-2027>
+
+### Section 4. - Remboursement ou suspension des subventions
+
+Art. 10. Si l'agence constate une infraction, conformément aux articles 13 et 14, de la loi du 16 mai 2003 fixant les dispositions générales applicables aux budgets, au contrôle des subventions et à la comptabilité des communautés et des régions, l'agence transmet son intention de remboursement ou de suspension de la subvention au forum des clients. L'intention intègre le délai dans lequel le forum des clients peut utilement faire connaître sa défense. Le forum des clients peut demander à être entendu.
 
 Art. 11. L'agence transmet la décision de remboursement ou de suspension des subventions dans les plus brefs délais par voie électronique et par courrier recommandé au forum des clients.
 
-Art. 12. La décision de remboursement ou de suspension des subventions mentionne l'ensemble des données suivantes : 1° le montant auquel se rapporte la décision ;2° le délai d'exécution de la décision ;3° les motifs de l'imposition de la mesure relative à la décision, conformément à l'article 2 de la loi du 29 juillet 1991Documents pertinents retrouvés type loi prom. 29/07/1991 pub. 18/12/2007 numac 2007001008 source service public federal interieur Loi relative à la motivation formelle des actes administratifs. - Traduction allemande fermer relative à la motivation formelle des actes administratifs ;4° la manière dont un recours peut être introduit contre la décision et le délai d'introduction de ce recours. CHAPITRE 4. - Dispositions modificatives Section 1re. - Modifications de l'arrêté du Gouvernement flamand du 19
+Art. 12. La décision de remboursement ou de suspension des subventions mentionne l'ensemble des données suivantes :
+1° le montant auquel se rapporte la décision ;
+2° le délai d'exécution de la décision ;
+3° les motifs de l'imposition de la mesure relative à la décision, conformément à l'article 2 de la loi du 29 juillet 1991 relative à la motivation formelle des actes administratifs ;
+4° la manière dont un recours peut être introduit contre la décision et le délai d'introduction de ce recours.
 
-juillet 2007 portant composition et fonctionnement des conseils consultatifs auprès des agences autonomisées internes du domaine politique de l'Aide sociale, de la Santé publique et de la Famille
+### CHAPITRE 4. - Dispositions modificatives
 
-Art. 13. A l'article 4 de l'arrêté du Gouvernement flamand du 19 juillet 2007 portant composition et fonctionnement des conseils consultatifs auprès des agences autonomisées internes du domaine politique de l'Aide sociale, de la Santé publique et de la Famille, modifié par les arrêtés du gouvernement flamand des 28 octobre 2016, 16 juin 2017 et 5 avril 2019, les modifications suivantes sont apportées : 1° à l'alinéa 1er, le membre de phrase « § 3, alinéa 1er, 1° » est remplacé par le membre de phrase « § 3, alinéa 1er, 2° » ;2° il est inséré un troisième et un quatrième alinéas, libellés comme suit : « Quatre parmi les huit représentants des utilisateurs, tels que mentionnés à l'article 2, § 3, alinéa 1er, 1°, du présent arrêté, sont présentés par un forum des clients, tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse. La présentation des quatre représentants des utilisateurs autres que les représentants, tels que mentionnés à l'alinéa 3, se déroule en application des alinéas 1er et 2. ». Section 2. - Modifications de l'arrêté du Gouvernement flamand du 21
+### Section 1re. - Modifications de l'arrêté du Gouvernement flamand du 19 juillet 2007 portant composition et fonctionnement des conseils consultatifs auprès des agences autonomisées internes du domaine politique de l'Aide sociale, de la Santé publique et de la Famille
 
-février 2014 relatif à l'aide intégrale à la jeunesse
+Art. 13. A l'article 4 de l'arrêté du Gouvernement flamand du 19 juillet 2007 portant composition et fonctionnement des conseils consultatifs auprès des agences autonomisées internes du domaine politique de l'Aide sociale, de la Santé publique et de la Famille, modifié par les arrêtés du gouvernement flamand des 28 octobre 2016, 16 juin 2017 et 5 avril 2019, les modifications suivantes sont apportées :
+1° à l'alinéa 1er, le membre de phrase " § 3, alinéa 1er, 1° " est remplacé par le membre de phrase " § 3, alinéa 1er, 2° " ;
+2° il est inséré un troisième et un quatrième alinéas, libellés comme suit :
+" Quatre parmi les huit représentants des utilisateurs, tels que mentionnés à l'article 2, § 3, alinéa 1er, 1°, du présent arrêté, sont présentés par un forum des clients, tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 relatif à l'aide intégrale à la jeunesse.
+La présentation des quatre représentants des utilisateurs autres que les représentants, tels que mentionnés à l'alinéa 3, se déroule en application des alinéas 1er et 2. ".
+
+### Section 2. - Modifications de l'arrêté du Gouvernement flamand du 21 février 2014 relatif à l'aide intégrale à la jeunesse
 
 Art. 14. A l'article 75 de l'arrêté du Gouvernement flamand du 21 février 2014 relatif à l'aide intégrale à la jeunesse, modifié par l'arrêté du Gouvernement flamand du 22 mars 2019, le point 3° est abrogé.
 
-Art. 15. A l'article 97 du même arrêté, modifié par l'arrêté du Gouvernement flamand du 22 mars 2019, les modifications suivantes sont apportées : 1° à l'alinéa 2, 1° et 2°, les mots « sur la base d'une candidature motivée par des lettres envoyées à une liste de noms d'associations dans la région concernée » sont remplacés par le membre de phrase « sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 » ;2° à l'alinéa 2, 3°, les mots « présenté par le " Minderhedenforum " (Forum des minorités) » sont remplacés par le membre de phrase « sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 » ;3° à l'alinéa 2, 4°, les mots « présenté par le " Vlaams Netwerk van verenigingen waar armen het woord nemen " (Réseau flamand d'associations où les pauvres prennent la parole) » sont remplacés par le membre de phrase « sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 » ;4° à l'alinéa 2, 5°, les mots « présenté par la " Vlaams Gebruikersoverleg voor Personen met een Handicap " (Plate-forme flamande d'associations de personnes handicapées) » sont remplacés par le membre de phrase « sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 » ;5° à l'alinéa 2, le point 10° est rétabli dans la rédaction suivante : « 10° un représentant de la Communauté flamande, chargé du soutien de la Concertation régionale et intersectorielle d'Aide à la Jeunesse;» ; 6° à l'alinéa 3, il est ajouté un point 3°, libellé comme suit : « 3° un représentant des utilisateurs du placement familial, sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 » ; CHAPITRE 5. - Dispositions finales
+Art. 15. A l'article 97 du même arrêté, modifié par l'arrêté du Gouvernement flamand du 22 mars 2019, les modifications suivantes sont apportées :
+1° à l'alinéa 2, 1° et 2°, les mots " sur la base d'une candidature motivée par des lettres envoyées à une liste de noms d'associations dans la région concernée " sont remplacés par le membre de phrase " sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 " ;
+2° à l'alinéa 2, 3°, les mots " présenté par le " Minderhedenforum " (Forum des minorités) " sont remplacés par le membre de phrase " sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 " ;
+3° à l'alinéa 2, 4°, les mots " présenté par le " Vlaams Netwerk van verenigingen waar armen het woord nemen " (Réseau flamand d'associations où les pauvres prennent la parole) " sont remplacés par le membre de phrase " sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 " ;
+4° à l'alinéa 2, 5°, les mots " présenté par la " Vlaams Gebruikersoverleg voor Personen met een Handicap " (Plate-forme flamande d'associations de personnes handicapées) " sont remplacés par le membre de phrase " sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 " ;
+5° à l'alinéa 2, le point 10° est rétabli dans la rédaction suivante :
+" 10° un représentant de la Communauté flamande, chargé du soutien de la Concertation régionale et intersectorielle d'Aide à la Jeunesse; " ;
+6° à l'alinéa 3, il est ajouté un point 3°, libellé comme suit :
+" 3° un représentant des utilisateurs du placement familial, sur présentation d'un forum des clients tel que mentionné à l'article 45/2 du décret du 12 juillet 2013 " ;
+
+### CHAPITRE 5. - Dispositions finales
 
 Art. 16. Les représentants des utilisateurs et leurs suppléants nommés par l'arrêté du Gouvernement flamand du 24 mai 2019 portant nomination des membres et membres suppléants du comité consultatif de l'agence Grandir régie continuent de siéger jusqu'à la fin de leur mandat.
 
 Art. 17. Le présent arrêté entre en vigueur le 1 janvier 2021.
 
 Art. 18. Le ministre flamand qui a le grandir dans ses attributions est chargé de l'exécution du présent arrêté.
-
-Bruxelles, le 16 octobre 2020.
-
-Le Ministre-Président du Gouvernement flamand, J. JAMBON Le Ministre flamand du Bien-être, de la Santé publique, de la Famille et de la Lutte contre la Pauvreté, W. BEKE
