@@ -1,0 +1,3 @@
+# 5 OCTOBRE 2026. - Arrêté ministériel accordant l'agrément de la Communauté française au Laboratoire de l'Université de Gand pour l'analyse des échantillons des contrôles antidopage
+
+Article 1. Article unique. L'agrément de la Communauté française, visé à l'article 17, § 3, du décret du 14 juillet 2021 relatif à la lutte contre le dopage et à sa prévention, est accordé au laboratoire de l'Université de Gand (département du contrôle du dopage), pour une période de cinq ans prenant cours le 1er janvier 2027 et se terminant le 31 décembre 2031 à 23h59, pour l'analyse des échantillons des contrôles antidopage planifiés et exécutés par l'ONAD Communauté française.
