@@ -1,20 +1,22 @@
 {
   "id": "2020044528",
-  "title": "17 décembre 2020. - Arrêté du Gouvernement de la Communauté française portant exécution des articles 1.5.2-14 et suivants du Code de l'enseignement fondamental et de l'enseignement secondaire relatifs au dispositif d'ajustement et au protocole de collaboration",
-  "act": "NUMAC 2020044528",
+  "title": "17 DECEMBRE 2020. - Arrêté du Gouvernement de la Communauté française portant exécution des articles 1.5.2-14 et suivants du Code de l'enseignement fondamental et de l'enseignement secondaire relatifs au dispositif d'ajustement et au protocole de collaboration",
+  "act": "NUMAC 2020044528, dossier 2020-12-17/18",
   "made": "2020-12-17",
   "published": "2020-12-29",
-  "in_force": "2020-12-29",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 29 décembre 2020; première version, avant le texte consolidé Justel déjà publié (en vigueur 31 octobre 2026)",
-  "kind": "enactment",
-  "text_as_of": "2020-12-29",
-  "source_url": "https://etaamb.openjustice.be/fr/2020044528.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-10-31",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 31 octobre 2026 (En vigueur : 31-10-2026); entrée en vigueur du texte : 1 septembre 2020",
+  "kind": "consolidation",
+  "text_as_of": "2026-10-31",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020044528&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "ministere de la communaute francaise",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-10-31"
+    "Source": "Communauté française",
+    "Publication": "29 décembre 2020",
+    "Numéro": "2020044528",
+    "page": "95913",
+    "Dossier numéro": "2020-12-17/18",
+    "Entrée en vigueur": "1 septembre 2020"
   },
   "history": "current-only"
 }
