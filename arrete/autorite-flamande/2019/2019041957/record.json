@@ -1,20 +1,22 @@
 {
   "id": "2019041957",
-  "title": "24 mai 2019. - Arrêté du Gouvernement flamand déterminant le mode de désignation et de rémunération des vétérinaires désignés par le service et déterminant les missions effectuées par ces vétérinaires",
-  "act": "NUMAC 2019041957",
+  "title": "24 MAI 2019. - Arrêté du Gouvernement flamand déterminant le mode de désignation et de rémunération des vétérinaires désignés par le service et déterminant les missions effectuées par ces vétérinaires",
+  "act": "NUMAC 2019041957, dossier 2019-05-24/22",
   "made": "2019-05-24",
   "published": "2019-09-10",
-  "in_force": "2019-09-10",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 10 septembre 2019; première version, avant le texte consolidé Justel déjà publié (en vigueur 1er novembre 2026)",
-  "kind": "enactment",
-  "text_as_of": "2019-09-10",
-  "source_url": "https://etaamb.openjustice.be/fr/2019041957.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-11-01",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 1er novembre 2026 (En vigueur : 01-11-2026); entrée en vigueur du texte : 20 septembre 2019",
+  "kind": "consolidation",
+  "text_as_of": "2026-11-01",
+  "source_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019041957&caller=list",
+  "publisher": "Justel (SPF Justice, Moniteur belge)",
   "source_metadata": {
-    "source": "autorite flamande",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-11-01"
+    "Source": "Autorité flamande",
+    "Publication": "10 septembre 2019",
+    "Numéro": "2019041957",
+    "page": "85534",
+    "Dossier numéro": "2019-05-24/22",
+    "Entrée en vigueur": "20 septembre 2019"
   },
   "history": "current-only"
 }
