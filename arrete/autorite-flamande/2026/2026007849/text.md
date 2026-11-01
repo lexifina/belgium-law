@@ -1,0 +1,71 @@
+# Ministerieel besluit van 20 oktober 2026 tot aanwijzing van toezichthouders met de hoedanigheid van officier van gerechtelijke politie – hulpofficier van de procureur des Konings en tot aanwijzing van toezichthouders bevoegd voor een visitatie als vermeld in artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, in het kader van de omgevingshandhaving en de handhaving van het decreet betreffende het integraal handelsvestigingsbeleid van 15 juli 2016
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, artikel 8, §1, tweede lid, en artikel 22, §1, eerste lid;
+
+- het Omgevingshandhavingsbesluit van 23 mei 2025, artikel 7, eerste en derde lid;
+
+- het besluit van de Vlaamse Regering van 26 september 2025 over de handhaving van het integraal handelsvestigingsbeleid, artikel 5.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- Het college van burgemeester en schepenen van de stad Oostende heeft op 21 september 2026 toezichthouders voorgedragen om de hoedanigheid te verkrijgen van officier van gerechtelijke politie - hulpofficier van de procureur des Konings. In hetzelfde besluit worden deze toezichthouders voorgedragen om de hoedanigheid te verkrijgen van toezichthouder die bestuurlijke visitaties mag uitvoeren, conform artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- Het college van burgemeester en schepenen van de gemeente Knokke-Heist heeft op 25 september 2026 toezichthouders voorgedragen om de hoedanigheid te verkrijgen van officier van gerechtelijke politie - hulpofficier van de procureur des Konings. In hetzelfde besluit worden deze toezichthouders voorgedragen om de hoedanigheid te verkrijgen van toezichthouder die bestuurlijke visitaties mag uitvoeren, conform artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- De administrateur-generaal van het Agentschap voor Natuur en Bos heeft op 3 oktober 2026 toezichthouders voorgedragen om de hoedanigheid te verkrijgen van officier van gerechtelijke politie - hulpofficier van de procureur des Konings. In hetzelfde besluit worden deze toezichthouders voorgedragen om de hoedanigheid te verkrijgen van toezichthouder die bestuurlijke visitaties mag uitvoeren, conform artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- Het college van burgemeester en schepenen van de stad Ieper heeft op 7 oktober 2026 een toezichthouder voorgedragen om de hoedanigheid te verkrijgen van toezichthouder die bestuurlijke visitaties mag uitvoeren, conform artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023;
+
+- De administrateur-generaal van het Agentschap Innoveren en Ondernemen heeft op 9 oktober 2026 toezichthouders voorgedragen om de hoedanigheid te verkrijgen van toezichthouder die bestuurlijke visitaties mag uitvoeren, conform artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid;
+
+- de Vlaamse Codex Ruimtelijke Ordening van 15 mei 2009;
+
+- het decreet van 15 juli 2016 betreffende het integraal handelsvestigingsbeleid.
+
+DE VLAAMSE MINISTER VAN ONDERWIJS, JUSTITIE EN WERK BESLUIT:
+
+### Artikel 1.
+
+De volgende persoon wordt aangewezen als toezichthouder als vermeld in artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, ieder voor hun respectieve opdrachten en bevoegdheden:
+
+1° Peggy BOSMAN, toezichthouder bevoegd voor de handhaving van het decreet van het integraal handelsvestigingsbeleid;
+
+2° Gina NIJNS, toezichthouder bevoegd voor de handhaving van het decreet van het integraal handelsvestigingsbeleid;
+
+3° Carmen TIBERGHEIN, toezichthouder voor het grondgebied van de stad Ieper.
+
+### Artikel 2.
+
+De volgende personen worden aangewezen met de hoedanigheid van officier van gerechtelijke politie - hulpofficier van de procureur des Konings en aangewezen als toezichthouder als vermeld in artikel 22, §1, eerste lid, van het Kaderdecreet Vlaamse Handhaving van 14 juli 2023, ieder voor hun respectieve opdrachten en bevoegdheden:
+
+1° Liesbet DE KEERSMAECKER, toezichthouder bevoegd voor de omgevingshandhaving;
+
+2° Dennis MONBALIU, toezichthouder voor het grondgebied van de gemeente Knokke-Heist;
+
+3° Kevin OPSTAELE, toezichthouder voor het grondgebied van de stad Oostende;
+
+4° Conner PROVOOST, toezichthouder voor het grondgebied van de stad Oostende;
+
+5° Barry SEY, toezichthouder voor het grondgebied van de gemeente Knokke-Heist;
+
+6° Ralph URLINGS, toezichthouder bevoegd voor de omgevingshandhaving.
+
+### Artikel 3.
+
+De aanstellingen, vermeld in artikel 1 tot en met 2, eindigen op de dag dat de functiehouder respectievelijk de administratie van het lokaal bestuur of de Vlaamse administratie verlaat of diens bevoegdheden als toezichthouder als vermeld in artikel 1 tot en met 2, verliest.
+
+### Artikel 4.
+
+Dit besluit treedt in werking op 1 november 2026.
