@@ -1,0 +1,103 @@
+# Besluit van de administrateur-generaal van 3 november 2026 van het Agentschap Innoveren en Ondernemen tot aanstelling van de gemachtigden en vertegenwoordigers betreffende de omgevingsvergunning
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het decreet van 25 april 2014 betreffende de omgevingsvergunning, artikel 10/1, §2, ingevoegd bij het decreet van 17 mei 2024, artikel 19, tweede lid, gewijzigd bij het decreet van 8 december 2017, artikel 25, eerste en tweede lid, gewijzigd bij het decreet van 8 december 2017, artikel 53 eerste lid, 7°, toegevoegd bij het decreet van 15 juli 2016, artikel 57, tweede lid, gewijzigd bij het decreet van 8 december 2017, artikel 60, eerste en tweede lid, gewijzigd bij het decreet van 8 december 2017, en artikel 105, §2, eerste lid, 7°, toegevoegd bij het decreet van 15 juli 2017;
+
+- het besluit van de Vlaamse Regering van 27 november 2015 tot uitvoering van het decreet van 25 april 2014 betreffende de omgevingsvergunning, artikel 39, eerste lid, 5°, gewijzigd bij het besluit van de Vlaamse Regering van 9 maart 2018, en artikel 40, §1, 5°, gewijzigd bij het besluit van de Vlaamse Regering van 9 maart 2018.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+- het besluit van de administrateur-generaal van 13 februari 2019 houdende diverse bepalingen inzake de omgevingsvergunning en de handhaving ervan, gewijzigd bij de besluiten van de administrateur-generaal van 23 maart 2022 en 9 oktober 2026, werd wat betreft de handhaving van het integraal handelsvestigingsbeleid vervangen door het besluit van de administrateur-generaal van 9 oktober 2026;
+
+- het voormelde besluit van de administrateur-generaal van 13 februari 2019 is wat betreft de aanstelling van gemachtigden betreffende de omgevingsvergunning niet meer up-to-date door de wijzigingen in het personeelsbestand.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het besluit van de administrateur-generaal van 13 februari 2019 houdende diverse bepalingen inzake de omgevingsvergunning en de handhaving ervan, gewijzigd bij de besluiten van de administrateur-generaal van 23 maart 2022 en 9 oktober 2026.
+
+DE LEIDEND AMBTENAAR VAN HET AGENTSCHAP INNOVEREN EN ONDERNEMEN BESLUIT:
+
+### Artikel 1.
+
+In dit besluit wordt verstaan onder:
+
+1° agentschap: het bij besluit van de Vlaamse Regering van 7 oktober 2005 aangaande het Agentschap Innoveren en Ondernemen opgerichte intern verzelfstandigd agentschap zonder rechtspersoonlijkheid;
+
+2° decreet van 25 april 2014: het decreet van 25 april 2014 betreffende de omgevingsvergunning.
+
+### Artikel 3.
+
+De volgende personeelsleden van het agentschap worden aangesteld als gemachtigde als vermeld in artikel 19, tweede lid, van het decreet van 25 april 2014:
+
+1° Sonja JALON;
+
+2° Stefaan PIENS.
+
+### Artikel 4.
+
+De volgende personeelsleden van het agentschap worden aangesteld als gemachtigde als vermeld in artikel 25, eerste en tweede lid, van het decreet van 25 april 2014:
+
+1° Sonja JALON;
+
+2° Stefaan PIENS.
+
+### Artikel 5.
+
+De volgende personeelsleden van het agentschap worden aangesteld als vertegenwoordigers van het agentschap als vermeld in artikel 39, eerste lid, 5°, en artikel 40, §1, 5°, van het besluit van de Vlaamse Regering van 27 november 2015 tot uitvoering van het decreet van 25 april 2014 betreffende de omgevingsvergunning:
+
+1° Sonja JALON;
+
+2° Stefaan PIENS;
+
+3° Sam SADRABADI.
+
+### Artikel 6.
+
+De volgende personeelsleden van het agentschap worden aangesteld als gemachtigde als vermeld in artikel 53, eerste lid, 7°, van het decreet van 25 april 2014:
+
+1° Sonja JALON;
+
+2° Stefaan PIENS.
+
+### Artikel 7.
+
+De volgende personeelsleden van het agentschap worden aangesteld als gemachtigde als vermeld in artikel 57, tweede lid, van het decreet van 25 april 2014:
+
+1° Sonja JALON;
+
+2° Stefaan PIENS.
+
+### Artikel 8.
+
+De volgende personeelsleden van het agentschap worden aangesteld als gemachtigde als vermeld in artikel 60, eerste en tweede lid, van het decreet van 25 april 2014:
+
+1° Sonja JALON;
+
+2° Stefaan PIENS.
+
+### Artikel 9.
+
+De volgende personeelsleden van het agentschap worden aangesteld als gemachtigde als vermeld in artikel 105, §2, eerste lid 7°, van het decreet van 25 april 2014:
+
+1° Sonja JALON;
+
+2° Stefaan PIENS.
+
+### Artikel 10.
+
+De aanstellingen van de gemachtigden en de vertegenwoordigers, vermeld in artikel 2 tot en met 9, eindigen op de dag dat de functiehouder het Agentschap Innoveren en Ondernemen verlaat of ingedeeld wordt bij een andere dienst dan deze bevoegd voor de omgevingsvergunningen.
+
+### Artikel 11.
+
+Het besluit van de administrateur-generaal van 13 februari 2019 houdende diverse bepalingen inzake de omgevingsvergunning en de handhaving ervan, gewijzigd bij de besluiten van de administrateur-generaal van 23 maart 2022 en 9 oktober 2026, wordt opgeheven.
+
+### Artikel 13.
+
+Dit besluit treedt in werking op de datum van ondertekening door de administrateur-generaal van het agentschap, met uitzondering van artikel 2 en 12 die in werking treden op de datum van inwerkingtreding, vermeld in artikel 207 van het decreet van 17 mei 2024 tot wijziging van de regelgeving betreffende de omgevingsvergunning wat betreft de invoering van een modulaire omgevingsvergunningsprocedure en het omgevingsbesluit.
