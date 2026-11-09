@@ -1,0 +1,155 @@
+### CHAPITRE Ier. - Dispositions générales
+
+###### Article 1er. Le présent décret institue un régime d'aides en faveur de la presse écrite périodique non commerciale, ci-après, " régime d'aides ", en vue de garantir le pluralisme de la presse écrite périodique non commerciale en région de langue française et dans la région bilingue de Bruxelles-Capitale et de soutenir le journalisme de qualité.
+
+###### Article 2. Pour l'application du présent décret, il faut entendre par :
+
+1° éditeur de presse écrite périodique non commerciale, ci-après, l'éditeur : toute personne morale visée aux articles 1:2, 1:3, 6:1, 8:4 et 8:5 du Code des sociétés et des associations qui remplit cumulativement les conditions suivantes :
+
+- éditer un titre de presse périodique au sens de la définition visée au 2° ;
+
+- disposer d'un siège social situé en région de langue française ou dans la région bilingue de Bruxelles-Capitale ;
+
+- être indépendant de tout groupe de presse, de toute entreprise de médias et de toute entreprise commerciale ;
+
+- être membre de l'Autorité pour l'autorégulation de la déontologie journalistique ;
+
+- ne percevoir au cours de chaque exercice (année civile) des recettes propres provenant de la publicité commerciale que pour un montant inférieur ou égal à 25 % des recettes propres totales. Par recettes propres totales, on entend les recettes, hors subventions, générées par l'activité d'édition du titre de presse périodique. Les recettes de la publicité commerciale sont comptabilisées hors taxes, commissions et frais de régie déduits ;
+
+2° titre de presse périodique : tout titre de presse écrite périodique imprimé et en ligne qui remplit cumulativement les conditions suivantes :
+
+- présenter un contenu éditorial rédigé en langue française ;
+
+- ne pas avoir fait l'objet d'une condamnation judiciaire définitive de l'éditeur, du rédacteur en chef, de la rédactrice en chef, de l'auteur ou de l'autrice de l'article litigieux, dans les dix dernières années, pour une violation soit de l'une des valeurs démocratiques énoncées à l'article 2 du Traité sur l'Union européenne, soit de la convention européenne des droits de l'homme et des libertés fondamentales, soit de la loi du 30 juillet 1981 tendant à réprimer certains actes inspirés par le racisme ou la xénophobie, de la loi du 23 mars 1995 tendant à réprimer la négation, la minimisation, la justification ou l'approbation du génocide commis par le régime national-socialiste allemand pendant la Seconde Guerre mondiale, ou de toute autre forme de génocide, soit de la loi générale du 10 mai 2007 tendant à lutter contre certaines formes de discrimination, soit de la loi du 10 mai 2007 tendant à lutter contre les discriminations entre les hommes et les femmes [¹ L'éditeur responsable ou le rédacteur ou la rédactrice en chef doivent présenter une attestation sur l'honneur de ne pas avoir été condamné et de ne pas avoir collaboré sciemment avec un auteur ou une autrice ayant fait l'objet d'une telle condamnation durant les dix années précédant l'introduction de la demande de reconnaissance ;]¹
+
+- contenir des informations générales, des analyses, des commentaires, des interviews et des débats portant principalement et cumulativement sur des matières politiques, socio-économiques, sociétales et culturelles ;
+
+- contenir un volume éditorial total par année civile des titres imprimés, à l'exclusion des annonces publicitaires et du contenu parrainé, d'au moins 800.000 signes, espaces compris ;
+
+- faire l'objet d'une publication régulière, avec au minimum quatre publications par année civile ;
+
+3° la loi du 30 décembre 1963 : la loi du 30 décembre 1963 relative à la reconnaissance et à la protection du titre de journaliste professionnel ;
+
+4° journaliste professionnel : la personne physique qui bénéficie du titre de journaliste professionnel au sens de la loi du 30 décembre 1963 relative à la reconnaissance et à la protection du titre de journaliste professionnel ;
+
+5° stagiaire : journaliste répondant à l'ensemble des critères prévus à l'article 1er de la loi du 30 décembre 1963 relative à la reconnaissance et à la protection du titre de journaliste professionnel, à l'exception du 4°, et pouvant prouver au moins trois mois consécutifs d'activité journalistique ;
+
+6° Gouvernement : le Gouvernement de la Communauté française ;
+
+7° Services du Gouvernement : le Ministère de la Communauté française.
+
+[¹ 8° " point de vente " : un commerce qui est spécifiquement organisé en vue de recevoir un public pour lui vendre des biens et aisément identifiable comme tel par le public ;
+
+9° " rémunération du journaliste professionnel dans le cadre d'un contrat d'emploi " : le salaire brut, en ce compris les charges patronales ;
+
+10° " rémunération d'un contrat de commande d'articles " : le montant total de la facture hors T.V.A. du prestataire, en ce compris la part de la rémunération pour droits d'auteur et le précompte mobilier qui y est lié. ]¹
+
+----------
+
+(1)<DCFR [2026-10-22/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2026102204), art. 1, 002; En vigueur : 09-11-2026>
+
+### CHAPITRE II. - Dispositions relatives à la reconnaissance
+
+###### Article 3. § 1er. Pour bénéficier du régime d'aides, l'éditeur doit faire l'objet d'une reconnaissance en qualité d'éditeur de presse écrite périodique non commerciale délivrée par le Gouvernement, moyennant le respect, durant les deux années précédant l'année de sa demande, des conditions cumulatives suivantes :
+
+1° éditer un titre de presse périodique au sens de l'article 2, 2° ;
+
+2° proposer le titre de presse périodique à la vente dans au moins vingt-cinq points de vente situés en Belgique dans la région de langue française et dans la région bilingue de Bruxelles-Capitale ;
+
+3° vendre chaque année civile au minimum 3.000 exemplaires du titre de presse périodique ;
+
+4° rémunérer au moins un journaliste professionnel ou un journaliste stagiaire [¹ dans le cadre d'un contrat de travail ou d'un contrat de commande d'articles pour un montant minimum de 15.000 euros par an ]¹ ;
+
+5° publier sur son site internet les éléments constitutifs de sa ligne éditoriale.
+
+§ 2. [¹ ...]¹
+
+----------
+
+(1)<DCFR [2026-10-22/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2026102204), art. 2, 002; En vigueur : 09-11-2026>
+
+###### Article 4. § 1er. La reconnaissance visée à l'article 3 est accordée pour une durée de [¹ cinq]¹ ans, pour autant que son bénéficiaire respecte les conditions énoncées à l'article 3, paragraphe 1er. [¹ ...]¹
+
+§ 2. La reconnaissance peut être renouvelée, sans que sa durée cumulée ne puisse excéder la durée du régime d'aides définie à l'article 7. Pour que la reconnaissance puisse être renouvelée par le Gouvernement, l'éditeur doit introduire une demande de renouvellement en se conformant aux conditions prévues par l'article 3. [¹ ...]¹
+
+----------
+
+(1)<DCFR [2026-10-22/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2026102204), art. 3, 002; En vigueur : 09-11-2026>
+
+###### Article 5. Lorsque les crédits budgétaires disponibles sont insuffisants pour reconnaître l'ensemble des éditeurs répondant aux conditions de l'article 3, un ordre de reconnaissance prioritaire est défini selon un classement établi sur la base [¹ du montant des rémunérations attribuées aux journalistes professionnels et stagiaires.
+
+En cas d'égalité du montant de rémunération, l'éditeur ayant la masse salariale la plus élevée dans le cadre de contrats d'emploi de journalistes professionnels ou stagiaires est privilégié.]¹
+
+----------
+
+(1)<DCFR [2026-10-22/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2026102204), art. 4, 002; En vigueur : 09-11-2026>
+
+###### Article 6. Le Gouvernement arrête les modalités [¹ relatives à la procédure de reconnaissance, au contrôle du respect des conditions de ces reconnaissances, et à la déchéance de ces reconnaissances.]¹
+
+----------
+
+(1)<DCFR [2026-10-22/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2026102204), art. 5, 002; En vigueur : 09-11-2026>
+
+### CHAPITRE III. - Modalités du régime d'aides aux éditeurs de presse écrite périodique non commerciale faisant l'objet d'une reconnaissance
+
+###### Article 7. La durée du régime d'aides est de 10 ans à compter de la date d'entrée en vigueur du présent décret.
+
+Au plus tard douze mois avant l'arrivée de l'échéance du terme visé à l'alinéa 1er, le présent régime d'aides peut être reconduit pour une durée équivalente, sous réserve de l'autorisation préalable de la Commission européenne, sur base d'une objectivation de la situation économique des éditeurs et du marché pertinent réalisée par un opérateur indépendant désigné par le Gouvernement en application de la législation sur les marchés publics.
+
+###### Article 8. Un montant de [¹ 510.000 euros]¹ est consacré à ce régime d'aides. Ce montant est indexé annuellement sur la base des prix à la consommation [¹ à l'indice de base janvier 2024]¹.
+
+----------
+
+(1)<DCFR [2026-10-22/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2026102204), art. 6, 002; En vigueur : 09-11-2026>
+
+###### Article 9. § 1er. L'éditeur qui fait l'objet d'une reconnaissance ne peut bénéficier d'une subvention annuelle que pour un seul titre de presse.
+
+§ 2. [¹ La subvention est d'un montant de 85.000 euros dont au moins 20.000 euros doivent être consacrés à la rémunération des journalistes professionnels ou stagiaires.]¹
+
+§ 3. Les montants mentionnés au § 2 sont indexés annuellement sur la base de l'indice des prix à la consommation [¹ à l'indice de base janvier 2024]¹.
+
+§ 4. [¹ ...]¹
+
+§ 5. Le montant total de la subvention annuelle allouée à un éditeur ne peut dépasser 80% de ses coûts propres de fonctionnement liés à l'activité d'édition du titre de presse périodique au cours de l'année d'octroi de la subvention annuelle.
+
+§ 6. Les dépenses éligibles sont liées à la couverture des coûts de fonctionnement liés à l'activité d'édition du titre de presse périodique, à savoir :
+
+1° les coûts de personnel [¹ ...]¹;
+
+2° les frais d'imprimerie ;
+
+3° les frais de distribution ;
+
+4° les frais informatiques ;
+
+5° les frais de promotion ;
+
+6° les frais juridiques ;
+
+7° les frais d'assurance.
+
+§ 7. Seules les dépenses engagées durant l'année civile de l'année d'octroi de la subvention sont admissibles.
+
+§ 8. Si le bénéficiaire exerce d'autres activités, les dépenses directement liées à l'édition du titre de presse écrite périodique doivent être clairement identifiées dans le cadre d'une comptabilité analytique.
+
+§ 9. [¹ ...]¹ [¹ Dans le cas où le bénéficiaire percevrait une subvention pour l'activité d'édition du titre de presse périodique par un autre pouvoir public,]¹ il devra le mentionner explicitement. Dans ce cas, le principe de non double subventionnement d'une même dépense sera strictement respecté.
+
+§ 10. Le bénéficiaire doit justifier l'utilisation de sa subvention en communiquant chaque année la liste des dépenses identifiées conformément aux dispositions du présent article aux Services du Gouvernement pour le 30 juin de l'année suivant l'année d'octroi de la subvention.
+
+§ 11. Le Gouvernement arrête les modalités de liquidation de la subvention.
+
+----------
+
+(1)<DCFR [2026-10-22/04](https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&cn_search=2026102204), art. 7, 002; En vigueur : 09-11-2026>
+
+###### Article 10. Le versement de l'aide prévue dans le cadre du régime d'aides est suspendu dans les cas où l'éditeur a toujours à sa disposition une aide illégale antérieure déclarée incompatible avec le marché intérieur par une décision de la Commission (qu'il s'agisse d'une aide individuelle ou d'une aide octroyée dans le cadre d'un régime d'aides déclaré incompatible avec le marché intérieur), jusqu'à ce qu'il ait remboursé ou versé sur un compte bloqué le montant total de l'aide illégale et incompatible avec le marché intérieur, en ce compris les intérêts de récupération correspondants.
+
+###### Article 11. § 1er. Les documents relatifs aux aides allouées dans le cadre du régime d'aides sont conservés par les Services du Gouvernement pendant dix ans à compter de la date d'octroi de l'aide.
+
+§ 2. Les informations relatives aux montants et aux bénéficiaires des aides allouées sont publiées annuellement par les Services du Gouvernement sur leur site internet.
+
+### CHAPITRE IV. - Disposition finale
+
+###### Article 12. Le présent décret entre en vigueur le 1er janvier 2024.
+
+Promulguons le présent décret, ordonnons qu'il soit publié au Moniteur belge.
