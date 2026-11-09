@@ -1,20 +1,24 @@
 {
   "id": "2013003285",
-  "title": "17 juillet 2013. - Loi relative à la protection contre le faux monnayage et au maintien de la qualité de la circulation fiduciaire",
-  "act": "NUMAC 2013003285",
+  "title": "17 JUILLET 2013. - Loi relative à la protection contre le faux monnayage et au maintien de la qualité de la circulation fiduciaire",
+  "act": "NUMAC 2013003285, dossier 2013-07-17/38",
   "made": "2013-07-17",
   "published": "2013-09-03",
-  "in_force": "2013-09-03",
-  "in_force_basis": "texte tel que publié au Moniteur belge le 3 septembre 2013; première version, avant le texte consolidé Justel déjà publié (en vigueur 9 novembre 2026)",
-  "kind": "enactment",
-  "text_as_of": "2013-09-03",
-  "source_url": "https://etaamb.openjustice.be/fr/2013003285.html",
-  "publisher": "Moniteur belge (copie eTAAMB, OpenJustice.be)",
-  "source_copy": "etaamb.openjustice.be",
+  "in_force": "2026-11-09",
+  "in_force_basis": "Justel: texte consolidé; la modification la plus récente notée dans le texte est en vigueur depuis le 9 novembre 2026 (En vigueur : 09-11-2026); entrée en vigueur du texte : 13 septembre 2013",
+  "kind": "consolidation",
+  "text_as_of": "2026-11-09",
+  "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2013/07/17/2013003285/justel",
+  "publisher": "legalize-be (copie de Justel)",
+  "source_copy": "legalize-be, github.com/legalize-dev/legalize-be commit 31687fff2c8f, file be/2013003285.md (CC0 copy of Justel)",
   "source_metadata": {
-    "source": "service public federal finances",
-    "version": "as published (Moniteur belge)",
-    "followed_by": "consolidation in force 2026-11-09"
+    "Source": "Finances",
+    "Publication": "2013-09-03",
+    "Numéro": "2013003285",
+    "page": "60536",
+    "Dossier numéro": "2013-07-17/38",
+    "Entrée en vigueur": "13 septembre 2013",
+    "Statut": "in_force"
   },
   "history": "current-only"
 }
