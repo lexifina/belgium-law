@@ -1,0 +1,7 @@
+# 2 NOVEMBRE 2026. - Arrêté royal modifiant l'article 168 de l'arrêté royal du 3 juillet 1996 portant exécution de la loi relative à l'assurance obligatoire soins de santé et indemnités, coordonnée le 14 juillet 1994
+
+Article 1er. Dans l'article 168, alinéa 1er, 1°, de l'arrêté royal du 3 juillet 1996 portant exécution de la loi relative à l'assurance obligatoire soins de santé et indemnités coordonnée le 14 juillet 1994, modifié par l'arrêté royal du 5 mars 2017, les mots " douze membres suppléants, docteurs en médecine, " sont remplacés par les mots " trente-six membres suppléants, docteurs en médecine ou médecins,".
+
+Art. 2. Le présent arrêté entre en vigueur le jour de sa publication au Moniteur belge.
+
+Art. 3. Le ministre qui a les Affaires sociales dans ses attributions est chargé de l'exécution du présent arrêté.
