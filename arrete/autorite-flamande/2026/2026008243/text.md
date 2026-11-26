@@ -1,0 +1,69 @@
+# Ministerieel besluit van 29 oktober 2026 houdende delegatie van de beslissingsbevoegdheid over bepaalde administratieve beroepen tegen beslissingen van de OVAM inzake bodemsanering aan de secretaris-generaal van het Departement Omgeving
+
+Rechtsgronden
+
+Dit besluit is gebaseerd op:
+
+- het Bodemdecreet van 27 oktober 2006, artikel 155, §2, vervangen bij het decreet van 12 december 2008 en gewijzigd bij het decreet van 26 juni 2026, en artikel 155, §3, ingevoegd bij het decreet van 12 december 2008;
+
+- het besluit van de Vlaamse Regering van 30 oktober 2015 tot regeling van de delegatie van beslissingsbevoegdheden aan de hoofden van de departementen en van de intern verzelfstandigde agentschappen, artikel 19, §1 en §3, 2°;
+
+- het besluit van de Vlaamse Regering van 5 juli 2024 tot delegatie van beslissingsbevoegdheden aan de leden van de Vlaamse Regering, artikel 2, 1° en artikel 15.
+
+Motivering
+
+Dit besluit is gebaseerd op de volgende motieven:
+
+Tegen de beslissingen van de OVAM inzake bodemsanering staat een georganiseerde administratieve beroepsmogelijkheid open. De artikelen 146 en 153 van het Bodemdecreet van 27 oktober 2006 voorzien dat elke belanghebbende tegen de in het Bodemdecreet van 27 oktober 2006 genoemde beslissingen van de OVAM beroep kan indienen bij de Vlaamse Regering. De artikelen 150, §2 en 155, §2 van het Bodemdecreet van 27 oktober 2006 bepalen vervolgens dat de Vlaamse Regering uitspraak doet over het beroep.
+
+Op grond van het besluit van 5 juli 2024 tot delegatie van beslissingsbevoegdheden aan de leden van de Vlaamse Regering beslist de Vlaamse minister, bevoegd voor de omgeving, over de administratieve beroepen inzake bodemsanering. Met het oog op een efficiënte en resultaatgerichte behandeling van deze administratieve beroepen is het wenselijk om de bevoegdheid om over deze beroepen te beslissen, te delegeren aan de secretaris-generaal van het Departement Omgeving. Hierbij dient de continuïteit van behandeling van deze beroepen te allen tijde gegarandeerd te zijn.
+
+Deze delegatie is evenwel enkel wenselijk voor welbepaalde beroepen, met name de beroepen ingediend overeenkomstig de bepalingen van artikel 153 tot en met 155 van het Bodemdecreet van 27 oktober 2006, met uitzondering van de beroepen tegen beslissingen waarbij de OVAM aanvullingen of wijzigingen aan een bodemsaneringsproject oplegt en het bodemsaneringsproject met andere woorden niet conform verklaart met de bepalingen van het Bodemdecreet van 27 oktober 2006.
+
+Laatstgenoemde beroepen én de beroepen ingediend overeenkomstig de bepalingen van artikel 146 tot en met 152 (dit zijn beroepen tegen conformverklaringen van een bodemsaneringsproject of beperkt bodemsaneringsproject en tegen de vaststelling van de voorwaarden en de termijn voor de uitvoering van de bodemsaneringswerken) betreffen immers enerzijds deels beslissingen waarover in eerste aanleg, bij de behandeling door de OVAM, in de door het VLAREBO-besluit van 14 december 2007 bepaalde gevallen advies wordt gevraagd aan entiteiten van het Departement Omgeving. Deze entiteiten kunnen tegen die beslissingen van de OVAM ook administratief beroep indienen en worden bij de behandeling van het ontvankelijk administratief beroep in tussenkomst gevraagd. Anderzijds wordt bij een ontvankelijk administratief beroep ex artikel 146 van het Bodemdecreet van 27 oktober 2006 de Vlaamse administratie bevoegd voor milieu-inspectie steevast in tussenkomst gevraagd.
+
+Wanneer het Departement Omgeving bij een beroepsdossier betrokken zou zijn als adviesinstantie in eerste aanleg, tussenkomende partij of beroepsindiener, is het met het oog op het waarborgen van de onpartijdigheid niet wenselijk dat de secretaris-generaal van het Departement Omgeving over dit beroep uitspraak doet. In deze gevallen zal nog steeds uitspraak gedaan worden door de minister, bevoegd voor de omgeving.
+
+Juridisch kader
+
+Dit besluit sluit aan bij de volgende regelgeving:
+
+- het Bodemdecreet van 27 oktober 2006;
+
+- het VLAREBO-besluit van 14 december 2007.
+
+DE VLAAMSE MINISTER VAN OMGEVING EN LANDBOUW BESLUIT:
+
+### Artikel 1.
+
+Dit besluit is van toepassing op het Departement Omgeving.
+
+### Artikel 2.
+
+De bevoegdheid om te beslissen over administratieve beroepen ingediend overeenkomstig de bepalingen van artikel 153 tot en met 155 van het Bodemdecreet van 27 oktober 2006 tegen beslissingen van de OVAM inzake bodemsanering, met uitzondering van de beroepen tegen beslissingen over een bodemsaneringsproject, wordt gedelegeerd aan de secretaris-generaal van het Departement Omgeving.
+
+Administratieve beroepen ingediend overeenkomstig de bepalingen van artikel 146 tot en met 152 van het Bodemdecreet van 27 oktober 2006 tegen beslissingen over een bodemsaneringsproject of een beperkt bodemsaneringsproject, vallen niet onder de toepassing van dit besluit.
+
+### Artikel 3.
+
+De gedelegeerde beslissingsbevoegdheid wordt uitgeoefend binnen de perken en met inachtneming van de voorwaarden en maatregelen die zijn vastgelegd in de bepalingen van de relevante wetten, decreten, besluiten, omzendbrieven, dienstorders en andere vormen van reglementeringen, instructies, richtlijnen en beslissingen.
+
+### Artikel 4.
+
+De secretaris-generaal van het Departement Omgeving neemt de nodige zorgvuldigheid in acht bij het gebruik van de verleende delegatie. De minister, bevoegd voor de omgeving, kan het gebruik van de verleende delegatie nader regelen bij eenvoudige beslissing die wordt verspreid onder de vorm van een dienstorder of nota.
+
+### Artikel 5.
+
+De secretaris-generaal van het Departement Omgeving organiseert een systeem van interne controle op zodanige wijze dat de verleende delegatie op een adequate wijze wordt gebruikt en misbruiken worden vermeden.
+
+### Artikel 6.
+
+De secretaris-generaal is ten aanzien van de minister, bevoegd voor de omgeving, verantwoordelijk voor het verantwoord gebruik van de verleende delegatie.
+
+### Artikel 7.
+
+Over het gebruik van de verleende delegatie wordt op vraag van de minister, bevoegd voor de omgeving, verantwoording afgelegd door de secretaris-generaal.
+
+### Artikel 8.
+
+De minister, bevoegd voor de omgeving, kan bij eenvoudige beslissing, de verleende delegatie geheel of gedeeltelijk opheffen. In voorkomend geval worden de beslissingen betreffende de aangelegenheden waarvoor de delegatie werd opgeheven, genomen door de minister in kwestie.
