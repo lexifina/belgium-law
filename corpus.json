@@ -1,0 +1,17 @@
+{
+ "corpus": "be/national/acts",
+ "path": "belgium/national/acts",
+ "acts": 29,
+ "future_branch": "futur",
+ "publisher": "Justel (SPF Justice, Moniteur belge)",
+ "name": "Belgium",
+ "code": "BE",
+ "language": "fr",
+ "coverage": "29 acts, 2188 dated versions from 1981-04-28 to 2026-07-24",
+ "history": "in-force",
+ "history_from": "1981-04-28",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Justel (SPF Justice, Moniteur belge).",
+ "in_force_trailer": "In-force"
+}
