@@ -1,0 +1,658 @@
+{
+  "status": [
+    {
+      "provision": "Art. 157, disposition transitoire",
+      "state": "spent",
+      "by": "abrogation de la loi du 15 juin 1899 comprenant les titres I et II du Code de procédure pénale militaire par L 2003-04-10/59, art. 108",
+      "date": "2004-01-01",
+      "source": "https://www.ejustice.just.fgov.be/eli/loi/1899/06/15/1899061501/justel"
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Art. 5",
+      "note": "<L 2014-01-06/36 , art. 1, 061; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "TITRE IerBIS",
+      "note": "<Inséré par L 2007-04-25/30 , art. 1, En vigueur : 26-04-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 7bis",
+      "note": "<Inséré par L 2007-04-25/30 , art. 1, En vigueur : 26-04-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 7bis",
+      "note": "<L 2024-05-15/01 , art. 1, 078; En vigueur : 03-06-2024>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 8",
+      "note": "<L 1998-12-11/30, art. 1, 010; En vigueur : 15-12-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 10",
+      "note": "<L 2002-02-21/33, art. 1, 015; En vigueur : 26-02-2002>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 11bis",
+      "note": "<Inséré par L 2002-02-21/34, art. 1; En vigueur : 26-02-2002>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 11bis",
+      "note": "<L 2014-01-06/37 , art. 1, 062; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 12",
+      "note": "<L 2017-10-24/03 , art. 1, 075; En vigueur : 29-11-2017>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 14bis",
+      "note": "<Inséré par L 2005-02-02/31, art. 1, En vigueur : 17-02-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 22bis",
+      "note": "<Inséré par L 2000-03-23/38, art. 1; En vigueur : 25-05-2000>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 22bis",
+      "note": "<L 2008-12-22/31 , art. 1, 027; En vigueur : 29-12-2008>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 22ter",
+      "note": "<Inséré par L 2021-03-17/02 , art. 1, 077; En vigueur : 30-03-2021>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 23",
+      "note": "<L 2014-01-06/41 , art. 1, 066; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 39bis",
+      "note": "<Inséré par L 2014-01-06/04 , art. 1, 033; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 39ter",
+      "note": "<Inséré par L 2014-01-06/31 , art. 1, 056; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<L 2005-03-26/31, art. 1, 020; En vigueur : 07-04-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<L 1997-03-11/36, art. 1, 005; En vigueur : 02-04-1997>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<L 1999-03-12/35, art. 1, 011; En vigueur : 09-04-1999>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<L 2005-03-26/31, art. 1, 020; En vigueur : 07-04-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<L 2014-01-06/38 , art. 1, 063; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 43",
+      "note": "<L 2014-01-06/07 , art. 1, 036; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 44",
+      "note": "<L 2014-01-06/08 , art. 1, 037; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 46",
+      "note": "<L 2014-01-06/09 , art. 1, 038; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 56",
+      "note": "<L 2014-01-06/18 , art. 1, 046; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 57",
+      "note": "<L 2014-01-06/19 , art. 1, 047; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 59",
+      "note": "<L 1997-02-28/31, art. 1, 004; En vigueur : 01-03-1997>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 63",
+      "note": "<L 2012-07-19/20 , art. 1, 029; En vigueur : 22-08-2012>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 64",
+      "note": "<L 2014-01-06/10 , art. 1, 039; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 65",
+      "note": "<L 2014-01-06/32 , art. 1, 057; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 66",
+      "note": "<L 1996-03-25/32, art. 1, 002; En vigueur : 19-04-1996>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 66",
+      "note": "<L 1996-03-25/32, art. 1, 002; En vigueur : 19-04-1996>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 67",
+      "note": "<L 2014-01-06/11 , art. 1, 040; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 68",
+      "note": "<L 2014-01-06/12 , art. 1, 041; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 69",
+      "note": "<L 2014-01-06/13 , art. 1, 042; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 70",
+      "note": "<L 2014-01-06/14 , art. 1, 043; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 71",
+      "note": "<L 1996-03-25/33, art. 1, 003; En vigueur : 19-04-1996>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 71",
+      "note": "<L 1996-03-25/33, art. 1, 003; En vigueur : 19-04-1996>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 71",
+      "note": "<L 2014-01-06/15 , art. 1, 044; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 72",
+      "note": "<Abrogé par L 2014-01-06/16 , art. 1, 071; En vigueur : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 74",
+      "note": "<L 2014-01-06/21 , art. 1, 049; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 75",
+      "note": "<L 2014-01-06/24 , art. 1, 052; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 76",
+      "note": "<L 2014-01-06/25 , art. 1, 053; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 77",
+      "note": "<L 2014-01-06/22 , art. 1, 050; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 78",
+      "note": "<L 2014-01-06/23 , art. 1, 051; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 79",
+      "note": "<Abrogé par L 2014-01-06/26 , art. 1, 072; En vigueur : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 80",
+      "note": "<Abrogé par L 2014-01-06/27 , art. 1, 073; En vigueur : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 81",
+      "note": "<Abrogé par L 2014-01-06/28 , art. 1, 074; En vigueur : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 82",
+      "note": "<L 2014-01-06/29 , art. 1, 054; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 100",
+      "note": "<L 2014-01-06/20 , art. 1, 048; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 103",
+      "note": "<L 1998-06-12/32, art. 1, 007; En vigueur : 16-06-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 111",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Sous-section I",
+      "note": "<L 2004-07-09/35, art. 1, 018; En vigueur : 13-08-2004>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 115",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 115",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 115",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 21-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 116",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 116",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 116",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 117",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 117",
+      "note": "<L 2014-01-06/33 , art. 1, 058; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "<L 2014-01-06/34 , art. 1, 059; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118bis",
+      "note": "<inséré par L 1996-03-25/34, art. 1, En vigueur : 19-04-1996>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118bis",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 119",
+      "note": "<L 2014-01-06/17 , art. 1, 045; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 120",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 122",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 123",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 123",
+      "note": "<L 2014-01-06/35 , art. 1, 060; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<L 1998-06-17/32, art. 1, 008; En vigueur : 18-06-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 127",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 128",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 129",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "<L 1997-05-20/44, art. 1, 006; En vigueur : 21-06-1997>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 132",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 135bis",
+      "note": "<Inséré par L 2014-01-06/42 , art. 1, 067; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 136",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 137",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 138",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 138",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 139",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 140",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "CHAPITRE V",
+      "note": "<L 2007-05-07/31 , art. 1, 026; En vigueur : 08-05-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Section II",
+      "note": "<L 2007-05-07/31 , art. 1, 026; En vigueur : 08-05-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 142",
+      "note": "<L 2007-05-07/30 , art. 1, 025; En vigueur : 08-05-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 142",
+      "note": "<L 2014-01-06/06 , art. 1, 035; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 143",
+      "note": "<L 2014-01-06/05 , art. 1, 034; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 144",
+      "note": "<L 2014-01-06/43 , art. 1, 068; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 147",
+      "note": "<L 2000-05-16/33, art. 1, 013; En vigueur : 27-05-2000>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 149",
+      "note": "<L 2019-04-22/06 , art. 1, 076; En vigueur : 02-05-2019>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 150",
+      "note": "<L 1999-05-07/32, art. 1, 012; En vigueur : 29-05-1999>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<L 1998-11-20/30, art. 1, 009; En vigueur : 24-11-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<L 2014-01-06/44 , art. 1, 069; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<L 2025-06-12/07 , art. 1, 079; En vigueur : 30-06-2025>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157",
+      "note": "<L 2002-12-17/44, art. 1, 016; En vigueur : 01-01-2004>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157",
+      "note": "<L 2002-12-17/44, art. 1, 016; En vigueur : 31-01-2003>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157",
+      "note": "<L 2002-12-17/44, art. 1, 016; En vigueur : 31-01-2003>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157bis",
+      "note": "<Inséré par L 2012-07-19/21 , art. 1, 030; En vigueur : 31-03-2014. Voir art. 61 de L 2012-07-19/36 .>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 160",
+      "note": "<L 2012-07-19/22 , art. 1, 031; En vigueur : 14-10-2012>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 162",
+      "note": "<L 2014-01-06/39 , art. 1, 064; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 166",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 167",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 167",
+      "note": "<L 2014-01-06/30 , art. 1, 055; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 168bis",
+      "note": "<Inséré par L 2012-07-19/23 , art. 1, 032; En vigueur : 22-08-2012>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 170",
+      "note": "<L 2014-01-06/40 , art. 1, 065; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 175",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 176",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 177",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 178",
+      "note": "<L 2005-02-25/40, art. 1, 019 ; En vigueur : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 180",
+      "note": "<L 2014-01-06/45 , art. 1, 070; En vigueur : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 184",
+      "note": "<L 2001-03-30/30, art. 1, 014; En vigueur : 31-03-2001>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 195",
+      "note": "<L 2026-07-15/04 , art. 1, 080; En vigueur : 24-07-2026>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. II",
+      "note": "<L 2005-12-06/47, art. 1, 021; En vigueur : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. IV",
+      "note": "<L 2005-12-06/48, art. 1, 022; En vigueur : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. V",
+      "note": "<L 2005-12-06/49, art. 1, 023; En vigueur : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<L 2005-12-06/50, art. 1, 024; En vigueur : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<L 2005-12-06/50, art. 1, 024; En vigueur : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<L 2005-12-06/50, art. 1, 024; En vigueur : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<L 2005-12-06/50, art. 1, 024; En vigueur : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. N1",
+      "note": "<Annexe non reprise pour des raisons techniques. Voir MB 17/02/1994, p. 4121 à 4133>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. N2",
+      "note": "<Annexe non reprise pour des raisons techniques. Voir MB 17/02/1994, p. 4134 à 4144>",
+      "source": "https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel"
+    }
+  ]
+}

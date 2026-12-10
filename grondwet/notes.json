@@ -1,0 +1,653 @@
+{
+  "status": [
+    {
+      "provision": "Art. 157, overgangsbepaling",
+      "state": "spent",
+      "by": "opheffing van de wet van 15 juni 1899 houdende titel I en II van het Wetboek van strafrechtspleging voor het leger door W 2003-04-10/59, art. 108",
+      "date": "2004-01-01",
+      "source": "https://www.ejustice.just.fgov.be/eli/loi/1899/06/15/1899061501/justel"
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Art. 5",
+      "note": "<W 2014-01-06/36 , art. 1, 061; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "TITEL Ibis",
+      "note": "<Ingevoegd bij W 2007-04-25/30 , art. 1, Inwerkingtreding : 26-04-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 7bis",
+      "note": "<Ingevoegd bij W 2007-04-25/30 , art. 1, Inwerkingtreding : 26-04-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 7bis",
+      "note": "<W 2024-05-15/01 , art. 1, 078; Inwerkingtreding : 03-06-2024>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 8",
+      "note": "<W 1998-12-11/30, art. 1, 010; Inwerkingtreding : 15-12-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 10",
+      "note": "<W 2002-02-21/33, art. 1, 015; Inwerkingtreding : 26-02-2002>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 11bis",
+      "note": "<Ingevoegd bij W 2002-02-21/34, art. 1; Inwerkingtreding : 26-02-2002>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 11bis",
+      "note": "<W 2014-01-06/37 , art. 1, 062; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 12",
+      "note": "<W 2017-10-24/03 , art. 1, 075; Inwerkingtreding : 29-11-2017>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 14bis",
+      "note": "<Ingevoegd bij W 2005-02-02/31, art. 1, Inwerkingtreding : 17-02-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 22bis",
+      "note": "<Ingevoegd bij W 2000-03-23/38, art. 1; Inwerkingtreding : 25-05-2000>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 22bis",
+      "note": "<W 2008-12-22/31 , art. 1, 027; Inwerkingtreding : 29-12-2008>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 22ter",
+      "note": "<Ingevoegd bij W 2021-03-17/02 , art. 1, 077; Inwerkingtreding : 30-03-2021>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 23",
+      "note": "<W 2014-01-06/41 , art. 1, 066; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 39bis",
+      "note": "<Ingevoegd bij W 2014-01-06/04 , art. 1, 033; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 39ter",
+      "note": "<Ingevoegd bij W 2014-01-06/31 , art. 1, 056; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<W 2005-03-26/31, art. 1, 020; Inwerkingtreding : 07-04-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<W 1997-03-11/36, art. 1, 005; Inwerkingtreding : 02-04-1997>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<W 1999-03-12/35, art. 1, 011; Inwerkingtreding : 09-04-1999>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<W 2005-03-26/31, art. 1, 020; Inwerkingtreding : 07-04-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 41",
+      "note": "<W 2014-01-06/38 , art. 1, 063; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 43",
+      "note": "<W 2014-01-06/07 , art. 1, 036; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 44",
+      "note": "<W 2014-01-06/08 , art. 1, 037; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 46",
+      "note": "<W 2014-01-06/09 , art. 1, 038; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 56",
+      "note": "<W 2014-01-06/18 , art. 1, 046; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 57",
+      "note": "<W 2014-01-06/19 , art. 1, 047; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 59",
+      "note": "<W 1997-02-28/31, art. 1, 004; Inwerkingtreding : 01-03-1997>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 63",
+      "note": "<W 2012-07-19/20 , art. 1, 029; Inwerkingtreding : 22-08-2012>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 64",
+      "note": "<W 2014-01-06/10 , art. 1, 039; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 65",
+      "note": "<W 2014-01-06/32 , art. 1, 057; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 66",
+      "note": "<W 1996-03-25/32, art. 1, 002; Inwerkingtreding : 1996-04-29>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 66",
+      "note": "<W 1996-03-25/32, art. 1, 002; Inwerkingtreding : 1996-04-19>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 67",
+      "note": "<W 2014-01-06/11 , art. 1, 040; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 68",
+      "note": "<W 2014-01-06/12 , art. 1, 041; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 69",
+      "note": "<W 2014-01-06/13 , art. 1, 042; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 70",
+      "note": "<W 2014-01-06/14 , art. 1, 043; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 71",
+      "note": "<W 1996-03-25/33, art. 1, 003; Inwerkingtreding : 1996-04-19>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 71",
+      "note": "<W 1996-03-25/33, art. 1, 003; Inwerkingtreding : 1996-04-19>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 71",
+      "note": "<W 2014-01-06/15 , art. 1, 044; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 72",
+      "note": "<Opgeheven bij W 2014-01-06/16 , art. 1, 071; Inwerkingtreding : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 74",
+      "note": "<W 2014-01-06/21 , art. 1, 049; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 75",
+      "note": "<W 2014-01-06/24 , art. 1, 052; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 76",
+      "note": "<W 2014-01-06/25 , art. 1, 053; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 77",
+      "note": "<W 2014-01-06/22 , art. 1, 050; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 78",
+      "note": "<W 2014-01-06/23 , art. 1, 051; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 79",
+      "note": "<Opgeheven bij W 2014-01-06/26 , art. 1, 072; Inwerkingtreding : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 80",
+      "note": "<Opgeheven bij W 2014-01-06/27 , art. 1, 073; Inwerkingtreding : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 81",
+      "note": "<Opgeheven bij W 2014-01-06/28 , art. 1, 074; Inwerkingtreding : 25-05-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 82",
+      "note": "<W 2014-01-06/29 , art. 1, 054; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 100",
+      "note": "<W 2014-01-06/20 , art. 1, 048; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 103",
+      "note": "<W 1998-06-12/32, art. 1, 007; Inwerkingtreding : 16-06-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 111",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Onderafdeling I",
+      "note": "<W 2004-07-09/35, art. 1, 018; Inwerkingtreding : 13-08-2004>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 115",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 115",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 115",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 116",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 116",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 116",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 117",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 117",
+      "note": "<W 2014-01-06/33 , art. 1, 058; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118",
+      "note": "<W 2014-01-06/34 , art. 1, 059; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 118bis",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 119",
+      "note": "<W 2014-01-06/17 , art. 1, 045; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 120",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 122",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 123",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 123",
+      "note": "<W 2014-01-06/35 , art. 1, 060; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<W 1998-06-17/32, art. 1, 008; Inwerkingtreding : 18-06-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 125",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 127",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 128",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 129",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 130",
+      "note": "<W 1997-05-20/44, art. 1, 006; Inwerkingtreding : 21-06-1997>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 132",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 135bis",
+      "note": "<Ingevoegd bij W 2014-01-06/42 , art. 1, 067; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 136",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 137",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 138",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 138",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 139",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 140",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "HOOFDSTUK V",
+      "note": "<W 2007-05-07/31 , art. 1, 026; Inwerkingtreding : 08-05-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Afdeling II",
+      "note": "<W 2007-05-07/31 , art. 1, 026; Inwerkingtreding : 08-05-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 142",
+      "note": "<W 2007-05-07/30 , art. 1, 025; Inwerkingtreding : 08-05-2007>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 142",
+      "note": "<W 2014-01-06/06 , art. 1, 035; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 143",
+      "note": "<W 2014-01-06/05 , art. 1, 034; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 144",
+      "note": "<W 2014-01-06/43 , art. 1, 068; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 147",
+      "note": "<W 2000-05-16/33, art. 1, 013; Inwerkingtreding : 27-05-2000>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 149",
+      "note": "<W 2019-04-22/06 , art. 1, 076; Inwerkingtreding : 02-05-2019>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 150",
+      "note": "<W 1999-05-07/32, art. 1, 012; Inwerkingtreding : 29-05-1999>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<W 1998-11-20/30, art. 1, 009; Inwerkingtreding : 24-11-1998>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<W 2014-01-06/44 , art. 1, 069; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 151",
+      "note": "<W 2025-06-12/07 , art. 1, 079; Inwerkingtreding : 30-06-2025>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157",
+      "note": "<W 2002-12-17/44, art. 1, 016; Inwerkingtreding : 01-01-2004>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157",
+      "note": "<W 2002-12-17/44, art. 1, 016; Inwerkingtreding : 31-01-2003>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157",
+      "note": "<W 2002-12-17/44, art. 1, 016; Inwerkingtreding : 31-01-2003>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 157bis",
+      "note": "<Ingevoegd bij W 2012-07-19/21 , art. 1, 030; Inwerkingtreding : 31-03-2014. Zie art. 61 van W 2012-07-19/36 >",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 160",
+      "note": "<W 2012-07-19/22 , art. 1, 031; Inwerkingtreding : 14-10-2012>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 162",
+      "note": "<W 2014-01-06/39 , art. 1, 064; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 166",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 167",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 167",
+      "note": "<W 2014-01-06/30 , art. 1, 055; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 168bis",
+      "note": "<Ingevoegd bij W 2012-07-19/23 , art. 1, 032; Inwerkingtreding : 22-08-2012>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 170",
+      "note": "<W 2014-01-06/40 , art. 1, 065; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 175",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 176",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 177",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 178",
+      "note": "<W 2005-02-25/40, art. 1, 019 ; Inwerkingtreding : 11-03-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 180",
+      "note": "<W 2014-01-06/45 , art. 1, 070; Inwerkingtreding : 31-01-2014>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 184",
+      "note": "<W 2001-03-30/30, art. 1, 014; Inwerkingtreding : 31-03-2001>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. 195",
+      "note": "<W 2026-07-15/04 , art. 1, 080; Inwerkingtreding : 24-07-2026>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. II",
+      "note": "<W 2005-12-06/47, art. 1, 021; Inwerkingtreding : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. IV",
+      "note": "<W 2005-12-06/48, art. 1, 022; Inwerkingtreding : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. V",
+      "note": "<W 2005-12-06/49, art. 1, 023; Inwerkingtreding : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<W 2005-12-06/50, art. 1, 024; Inwerkingtreding : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<W 2005-12-06/50, art. 1, 024; Inwerkingtreding : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<W 2005-12-06/50, art. 1, 024; Inwerkingtreding : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. VI",
+      "note": "<W 2005-12-06/50, art. 1, 024; Inwerkingtreding : 28-12-2005>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. N1",
+      "note": "<Bijlage niet opgenomen om technische redenen. Zie B.St. 17/02/1994, p. 4121 tot 4133>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    },
+    {
+      "provision": "Art. N2",
+      "note": "<Bijlage niet opgenomen om technische redenen. Zie B.St. 17/02/1994, p. 4134 tot 4144>",
+      "source": "https://www.ejustice.just.fgov.be/eli/grondwet/1994/02/17/1994021048/justel"
+    }
+  ]
+}
