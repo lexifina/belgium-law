@@ -221,3 +221,5 @@ Const. · 37 versions, from 1994-02-27 (latest in force: 2026-07-24) · <https:/
 | Disposition transitoire VI | [disp-trans-06.md](disp-trans-06.md) | 1 | 2005-12-28 |
 
 Art. 195 checked against the official coordinated text on Justel (<https://www.ejustice.just.fgov.be/eli/constitution/1994/02/17/1994021048/justel>), retrieved 2026-12-10, sha256 2597fe9569627b8ad930fcbe3ba0b165fd1bc415cd700e0c195d9b00bd66d18e.
+
+Notes de modification : notes.json reprend les notes de modification de Justel par article et par intitulé, et le statut de la disposition transitoire de l'article 157 (épuisée depuis le 1er janvier 2004).

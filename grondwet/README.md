@@ -221,3 +221,5 @@ Gw. · 18 versions, from 2008-12-02 (latest in force: 2026-07-24) · <https://ww
 | Disposition transitoire VI | [disp-trans-06.md](disp-trans-06.md) | 0 |  |
 
 Art. 1 and Art. 195 checked against the official coordinated text on Justel (<https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=nl&lg_txt=n&cn_search=1994021730>), retrieved 2026-12-10, sha256 1a79f73d52c9ab0e209d6ea2d751ec7966279b9784a1c7ca1db11e0d1b768e84.
+
+Wijzigingsnotities: notes.json bevat de wijzigingsnotities van Justel per artikel en per opschrift, en de status van de overgangsbepaling van artikel 157 (uitgewerkt sinds 1 januari 2004).
